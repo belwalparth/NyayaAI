@@ -34,15 +34,15 @@ Stack: Python, FastAPI/Pydantic, PyMuPDF, Neon PostgreSQL/pgvector, OpenAI LLM a
 - Exit: repeatable ingestion; sampled sections match source; tests detect malformed records.
 
 ### M2 — Embeddings and basic RAG
-- M2 Phase A approved: embeddings, local PostgreSQL/pgvector, exact retrieval and parent expansion. Live indexing/evaluation explicitly deferred by the developer; low-traffic portfolio cost is a constraint.
+- M2 Phase A approved: embeddings, local PostgreSQL/pgvector, exact retrieval and parent expansion. Live indexing/evaluation initially deferred, then explicitly approved and executed on 2026-12-02; low-traffic portfolio cost is a constraint.
 - [x] Implement validated multi-snapshot evidence import, four-table schema, token preflight, model-scoped cache and resumable indexing.
 - [x] Implement exact cosine search with explicit snapshot selection, full parent expansion, and no default raw-query storage/logging.
-- [x] Add eight provisional question-to-section labels, offline preflight and an opt-in evaluation CLI; labels require review and real metrics remain unmeasured.
-- [x] Complete final validation: 90 local tests passed (8 DB tests explicitly skipped), 98 tests passed with real PostgreSQL in Docker; network-disabled image ran 90 tests with 8 DB skips. Actual import: 1 snapshot, 108 parent/front-matter records, 110 chunks, 0 live embeddings.
-- [ ] Live embedding/indexing and real semantic retrieval evaluation (deferred; no paid calls authorized for execution now).
+- [x] Add eight provisional question-to-section labels, offline preflight and an opt-in evaluation CLI; labels still require human review.
+- [x] Complete initial offline validation: 90 local tests passed (8 DB tests explicitly skipped), 98 tests passed with real PostgreSQL in Docker; network-disabled image ran 90 tests with 8 DB skips. Initial import: 1 snapshot, 108 parent/front-matter records, 110 chunks, 0 live embeddings; later live results follow below.
+- [x] Execute approved live embedding/indexing and semantic retrieval evaluation: 110 chunk embeddings, zero pending; eight provisional questions, recall@5 0.875 and MRR@5 0.75. Section 35 missing from complaint question's top five. Saved [rankings and metrics](../data/processed/consumer_protection_2019.retrieval-baseline.json); these are not legal validation. Verification rerun: 90 passed / 8 skipped locally, 98 passed with PostgreSQL in Docker.
 - [ ] Human review of M2 Phase A before answer generation.
 - Walkthrough, alternatives, costs, failure modes and exercises: [retrieval guide](retrieval.md). More Acts are planned later; Constitution ingestion needs a separate structural profile.
-- [ ] Create PostgreSQL schema and pgvector storage; implement embedding and exact cosine retrieval.
+- [x] Create PostgreSQL schema and pgvector storage; implement embedding and exact cosine retrieval.
 - [ ] Generate structured, evidence-grounded answers with source links, citation ID checks and abstention.
 - [ ] Create initial labelled questions; compare fixed-size vs section-aware retrieval.
 - Learn: vector storage, retrieval, prompts, structured outputs.

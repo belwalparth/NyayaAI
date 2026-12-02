@@ -1,10 +1,10 @@
 # M2 Phase A: embeddings and exact retrieval — guided walkthrough
 
-The developer approved the implementation and dependencies, then requested that
-**live indexing remain deferred**. This phase builds and verifies the offline
-pipeline and local database. Real semantic search and retrieval quality remain
-unmeasured until explicitly enabled with an API key. Answer generation is a later
-M2 phase; nothing here produces legal advice.
+The developer approved the implementation and dependencies, initially deferring
+live indexing. On 2026-12-02, the developer explicitly approved live indexing and
+the eight-question provisional evaluation. Both have now completed; measured
+results and the observed retrieval failure appear below. Answer generation is a
+later M2 phase; nothing here produces legal advice.
 
 ## What we are building and why
 
@@ -17,7 +17,7 @@ questions with the same model/settings, then rank their numerical similarity.
 flowchart LR
     A[Validated M1 artifacts] --> B[Source snapshots / sections / chunks]
     B --> C[Token preflight and exact-text cache]
-    C --> D[Embedding provider: live calls deferred]
+    C --> D[Embedding provider: explicit live opt-in]
     D --> E[Stored chunk vectors]
     Q[Question from stdin] --> V[One query embedding]
     V --> R[Exact cosine search over selected snapshots]
@@ -188,7 +188,7 @@ only that schema afterward. Tests require an explicit local database host. They
 exercise real pgvector operations using synthetic vectors, and never create
 OpenAI embeddings in the development evidence schema.
 
-## Later live commands — deliberately not executed
+## Live commands — require explicit opt-in
 
 Only when ready, configure `OPENAI_API_KEY` in ignored `.env` locally. Do not paste
 it into chat or add it to build arguments. Then review the dry-run estimate before:
@@ -235,11 +235,12 @@ definition chunk from section 2. It does not measure whether all qualifications,
 related definitions, or claim-supporting passages were retrieved. Fixed-size vs
 section-aware retrieval comparison remains a later M2 task.
 
-No real retrieval quality metrics have been produced. No generated answers,
-citation-checking results, or claims of legal reliability are implied by passing
-unit/integration tests.
+The initial offline phase produced no real retrieval metrics. The later approved
+live baseline below measures retrieval against provisional section labels only.
+No generated answers, citation-checking results, or claims of legal reliability
+are implied by passing unit/integration tests or these retrieval scores.
 
-## Actual verification results
+## Initial offline verification results
 
 - Local suite: **90 passed, 8 integration tests skipped** because no host-side
   `TEST_DATABASE_URL` was provided (14.60 seconds).
@@ -265,6 +266,71 @@ The first full database run caught two issues, both fixed before the final run:
 `ON CONFLICT DO NOTHING` could hide a mismatched text fingerprint on an existing
 row, and cached pgvector results needed explicit `Vector.to_list()` conversion.
 The repaired paths have regression coverage in the real database tests.
+
+## Approved live baseline: 2026-12-02
+
+The developer approved indexing the existing snapshot and evaluating the eight
+provisional questions before answer generation. No retrieval code, model,
+question wording or labels were changed for this run.
+
+- Snapshot: `fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791`.
+- Model: `text-embedding-3-small`, 1536 dimensions; exact cosine search, top 5 chunks.
+- Indexing: 110 successful new embedding requests, 27,984 preflight input tokens.
+  A subsequent cache check reported zero pending chunks and zero pending tokens.
+- Evaluation: 8 successful query embedding requests, 96 preflight input tokens.
+  Provider billing totals were not queried; these counts are not an invoice.
+- Mean section recall@5: **0.875**; MRR@5: **0.75**. Five questions found their
+  expected section first, two found it second, and one missed it in the top five.
+- Evaluation CLI elapsed time including query embeddings and database work:
+  **34.64 seconds**. Captured `search_exact` calls took approximately **0.062
+  seconds total**. These are one-run observations, not a latency benchmark.
+- Existing tests rerun: **90 passed, 8 skipped** locally; **98 passed** with real
+  PostgreSQL/pgvector in Docker. Test vectors remain in disposable schemas.
+
+The [saved JSON report](../data/processed/consumer_protection_2019.retrieval-baseline.json)
+contains question text, provisional targets, ranked chunk IDs, section numbers,
+similarities, text previews, parent counts, timings and run timestamp. It contains
+only the curated public benchmark questions, not private user queries or vectors.
+
+| Question ID | Expected section | Retrieved sections, in rank order | First expected rank |
+| --- | --- | --- | --- |
+| definitions | 2 | 2, 2, 2, 35, 20 | 1 |
+| recall | 20 | 20, 87, 2, 82, 39 | 1 |
+| advertisements | 21 | 89, 21, 91, 2, 39 | 2 |
+| complaint | 35 | 48, 36, 62, 34, 38 | Miss |
+| mediation-referral | 37 | 37, 79, 77, 80, 76 | 1 |
+| limitation | 69 | 69, 38, 47, 39, 65 | 1 |
+| manufacturer | 84 | 84, 82, 86, 87, 85 | 1 |
+| liability-exceptions | 87 | 84, 87, 82, 85, 86 | 2 |
+
+Inspection against the stored source snapshot shows a concrete failure: the
+complaint question asks about making a complaint, but its first result is section
+48's text about transferring an existing complaint. The expected section 35's
+stored text describes who may file, electronic filing and accompanying fees.
+Semantic similarity found overlapping vocabulary without identifying the intended
+procedure. This is an observation about the stored snapshot, not verification of
+current legal requirements. Do not change the label or widen k just to hide the
+miss. Keyword/hybrid retrieval or including verified section headings in embedding
+inputs could be tested later against this unchanged baseline; neither was added.
+
+For definitions, the first three chunks share section 2 and expand to one full
+parent, giving three unique parents from five hits. A section-level hit alone
+does not prove all requested definitions were found in the matched chunks. Parent
+expansion preserves broader context but also creates a later generation-budget
+decision. The remaining questions each returned five unique parents.
+
+All eight labels remain provisional. The small, provision-oriented question set
+does not measure realistic user scenarios, out-of-scope questions, amendments,
+abstention, answer correctness or citation support. Related retrieved sections may
+also be relevant even when absent from the single-section labels. Human label
+review and the fixed-size versus section-aware comparison remain pending.
+
+Learning exercise: compare the complaint question's wording with stored sections
+35 and 48. Explain why vocabulary overlap can rank 48 first, and why that result
+does not justify generating filing instructions. Then compute MRR by hand:
+`(1 + 1 + 1/2 + 0 + 1 + 1 + 1 + 1/2) / 8 = 0.75`.
+
+Human review is the next step. No answer generation was implemented or executed.
 
 ## Portfolio budget and future documents
 
@@ -310,7 +376,7 @@ Finally, explain why a cached vector from a different model cannot be reused,
 why adding more Acts does not require re-embedding old unchanged text, and why
 passing SQL tests does not show that a real question retrieves sufficient evidence.
 
-Review schema, CLI behavior, cache scope, privacy and the deferred live boundary.
+Review schema, CLI behavior, cache scope, privacy and the live baseline's miss.
 Stop before answer generation or a new phase.
 
 References: [OpenAI embeddings](https://developers.openai.com/api/docs/guides/embeddings),
