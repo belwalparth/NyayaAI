@@ -1,0 +1,31 @@
+{
+  "provider": "ollama",
+  "model": "phi4:14b",
+  "num_ctx": 6144,
+  "num_predict": 384,
+  "timeout_seconds": 180.0,
+  "recorded_at_utc": "2026-12-02T16:47:39.310150+00:00",
+  "paid_api_calls": false,
+  "generation_run": true,
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "attempted_cases": 1,
+  "completed_cases": 0,
+  "error_cases": 1,
+  "status_agreement_on_completed": null,
+  "claim_support_verified": false,
+  "not_legal_validation": true,
+  "scope_note": "Four curated probes, top-1 replay only; not the full retrieval benchmark. Status agreement is not legal correctness or general abstention accuracy.",
+  "cases": [
+    {
+      "case": "supported",
+      "question_id": "limitation",
+      "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+      "expected_status": "answered",
+      "top_k": 1,
+      "synthetic_source_mutation": false,
+      "error": "Local Ollama request failed; check server, installed model, memory and timeout. No retry was made.",
+      "elapsed_seconds": 184.3061689999995
+    }
+  ]
+}

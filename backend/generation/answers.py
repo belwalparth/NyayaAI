@@ -1,0 +1,152 @@
+"""The response contract checks traceability, not legal entailment."""
+
+from dataclasses import dataclass
+from copy import deepcopy
+import json
+
+from backend.retrieval.search import SearchResult
+
+
+class GenerationError(ValueError):
+    """An answer cannot be generated or safely parsed for display."""
+
+
+@dataclass(frozen=True)
+class Evidence:
+    id: str
+    section_id: str
+    text: str
+    source: dict
+    section_number: int
+    page_spans: list[dict]
+    warnings: list[str]
+
+
+def make_evidence(result: SearchResult) -> tuple[Evidence, ...]:
+    """Use complete parents; never trim a qualification to fit a prompt."""
+    evidence = []
+    seen = set()
+    for parent in result.parent_sections:
+        if parent["section_id"] in seen:
+            continue
+        seen.add(parent["section_id"])
+        if parent["section_number"] is None:
+            continue
+        evidence.append(Evidence(f"E{len(evidence) + 1}", parent["section_id"], parent["text"],
+                                 parent["source"], parent["section_number"],
+                                 list(parent["page_spans"]), list(parent["warnings"])))
+    return tuple(evidence)
+
+
+ANSWER_SCHEMA = {
+    "type": "object", "additionalProperties": False,
+    "properties": {
+        "status": {"type": "string", "enum": ["answered", "needs_clarification", "insufficient_evidence"]},
+        "claims": {"type": "array", "maxItems": 6, "items": {
+            "type": "object", "additionalProperties": False,
+            "properties": {
+                "text": {"type": "string", "minLength": 1, "maxLength": 1200},
+                "evidence": {"type": "array", "minItems": 1, "maxItems": 5, "items": {
+                    "type": "object", "additionalProperties": False,
+                    "properties": {"id": {"type": "string"},
+                                   "supporting_quote": {"type": "string", "minLength": 12, "maxLength": 1600}},
+                    "required": ["id", "supporting_quote"]}},
+            }, "required": ["text", "evidence"]}},
+        "clarifying_questions": {"type": "array", "maxItems": 3,
+                                 "items": {"type": "string", "minLength": 1, "maxLength": 500}},
+        "limitations": {"type": "array", "minItems": 1, "maxItems": 5,
+                        "items": {"type": "string", "minLength": 1, "maxLength": 700}},
+    },
+    "required": ["status", "claims", "clarifying_questions", "limitations"],
+}
+
+
+def constrained_answer_schema() -> dict:
+    """Express the same status rules in Ollama's generation grammar as in validation."""
+    alternatives = []
+    for status in ANSWER_SCHEMA["properties"]["status"]["enum"]:
+        branch = deepcopy(ANSWER_SCHEMA)
+        properties = branch["properties"]
+        properties["status"] = {"type": "string", "const": status}
+        if status == "answered":
+            properties["claims"]["minItems"] = 1
+        else:
+            properties["claims"]["maxItems"] = 0
+        if status == "needs_clarification":
+            properties["clarifying_questions"]["minItems"] = 1
+        else:
+            properties["clarifying_questions"]["maxItems"] = 0
+        alternatives.append(branch)
+    return {"anyOf": alternatives}
+
+
+def _object(value: object, keys: set[str]) -> dict:
+    if not isinstance(value, dict) or set(value) != keys:
+        raise GenerationError("Generated response has missing or unexpected fields.")
+    return value
+
+
+def _strings(value: object, *, maximum: int, length: int, minimum: int = 0) -> list[str]:
+    if (not isinstance(value, list) or not minimum <= len(value) <= maximum
+            or any(not isinstance(item, str) or not item.strip() or len(item) > length for item in value)):
+        raise GenerationError("Generated response has invalid text fields.")
+    return value
+
+
+def validate_answer(content: str, evidence: tuple[Evidence, ...]) -> dict:
+    try:
+        # Reject duplicate JSON keys rather than silently replacing a field.
+        def unique_pairs(pairs):
+            record = {}
+            for key, value in pairs:
+                if key in record:
+                    raise GenerationError("Generated response contains duplicate fields.")
+                record[key] = value
+            return record
+
+        answer = _object(json.loads(content, object_pairs_hook=unique_pairs), set(ANSWER_SCHEMA["required"]))
+    except (ValueError, TypeError, RecursionError) as exc:
+        raise GenerationError("Generated response is not a valid answer object.") from exc
+    status = answer["status"]
+    if not isinstance(status, str) or status not in ANSWER_SCHEMA["properties"]["status"]["enum"]:
+        raise GenerationError("Generated response has an invalid status.")
+    questions = _strings(answer["clarifying_questions"], maximum=3, length=500)
+    _strings(answer["limitations"], maximum=5, length=700, minimum=1)
+    claims = answer["claims"]
+    if not isinstance(claims, list) or len(claims) > 6:
+        raise GenerationError("Generated response has invalid claims.")
+    if ((status == "answered" and (not claims or questions))
+            or (status != "answered" and claims)
+            or (status == "needs_clarification" and not questions)
+            or (status == "insufficient_evidence" and questions)):
+        raise GenerationError("Generated response contradicts its status.")
+    by_id = {item.id: item for item in evidence}
+    for claim in claims:
+        _object(claim, {"text", "evidence"})
+        _strings([claim["text"]], maximum=1, length=1200, minimum=1)
+        refs = claim["evidence"]
+        if not isinstance(refs, list) or not 1 <= len(refs) <= 5:
+            raise GenerationError("Every claim needs cited evidence.")
+        for ref in refs:
+            _object(ref, {"id", "supporting_quote"})
+            if not isinstance(ref["id"], str) or ref["id"] not in by_id:
+                raise GenerationError("A citation ID is outside the supplied evidence.")
+            quote = ref["supporting_quote"]
+            if (not isinstance(quote, str) or not 12 <= len(quote.strip()) <= 1600
+                    or " ".join(quote.split()) not in " ".join(by_id[ref["id"]].text.split())):
+                raise GenerationError("A supporting quote does not match its cited section.")
+    return answer
+
+
+def display_result(answer: dict, evidence: tuple[Evidence, ...]) -> dict:
+    used = {ref["id"] for claim in answer["claims"] for ref in claim["evidence"]}
+    return {
+        "answer": answer,
+        "sources": [{"id": e.id, "section_id": e.section_id, "section_number": e.section_number,
+                     "source": e.source, "page_spans": e.page_spans, "warnings": e.warnings}
+                    for e in evidence if e.id in used],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. "
+                  "Current amendments and commencement have not been verified.",
+        "validation": {"citation_ids_checked": True, "quotes_matched": True,
+                       "claim_support_verified": False},
+    }
