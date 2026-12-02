@@ -1,7 +1,7 @@
 # M1 Phase A: legal document extraction
 
-Implementation is ready for human review. Section-aware chunking and the rest of
-M1 remain pending.
+Phase A was accepted for progression. Section-aware chunking is now implemented
+and awaiting separate Phase B review; see the [chunking walkthrough](chunking.md).
 
 ## Setup and run
 
@@ -141,5 +141,5 @@ Learning exercise: explain why automatically deleting margin headings or joining
 hyphenated lines could change evidence. Follow one page through manifest validation,
 checksum verification, extraction, cleaning, status detection, and JSON serialization.
 
-Stop here for human review. There is no chunking, embedding, database, LLM, or
-frontend implementation in Phase A.
+Phase A itself contains no chunking, embedding, database, LLM, or frontend logic.
+The approved Phase B adds chunking separately; M1 completion still requires review.

@@ -1,6 +1,6 @@
 # Incremental local containerization
 
-M1 has one backend development image for ingestion and tests. The frontend
+M1 has one backend development image for extraction, chunking and tests. The frontend
 container is deferred to M5. There are no extra services or Kubernetes components.
 
 ## Prerequisites
@@ -27,6 +27,7 @@ See [extraction provenance and validation](extraction.md) for the expected files
 docker compose config --quiet
 docker compose build backend
 docker compose run --rm backend python -m scripts.extract_document
+docker compose run --rm backend python -m scripts.chunk_document
 docker compose run --rm backend python -m pytest -q -p no:cacheprovider
 ```
 
@@ -157,5 +158,9 @@ locked, but OS base image tags remain mutable. Image probes check the resulting
 application filesystem; continued exclusion relies on retaining the explicit
 copy rules and restricted build context when adding files later.
 
-Human review remains pending; container verification does not approve M1's next
-phase or establish legal correctness of the extracted text.
+Phase A containerization was accepted for progression. Phase B rebuilt this image
+and passed all 55 extraction/chunking tests; its section/chunk outputs match local
+outputs byte for byte for the same input pages. See the [chunking guide](chunking.md)
+for current Phase B results. The earlier 22-test result above records the Phase A
+validation, not the current suite size. Phase B human review remains pending;
+container verification does not establish legal correctness of the extracted text.
