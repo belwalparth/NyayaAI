@@ -332,6 +332,123 @@ does not justify generating filing instructions. Then compute MRR by hand:
 
 Human review is the next step. No answer generation was implemented or executed.
 
+## Expanded evaluation before answer generation
+
+After accepting the initial engineering baseline, the developer approved stronger
+evaluation before generation. Retrieval, corpus chunking and the embedding model
+were left unchanged. The original eight-question JSONL and its original measured
+report are preserved.
+
+Artifacts:
+
+- [Expanded questions](../data/processed/consumer_protection_2019.questions-expanded.jsonl):
+  eight original questions, eight paraphrases, eight everyday scenarios and eight
+  unsupported requests. The original complaint wording is preserved.
+- [Snapshot label notes](../data/processed/consumer_protection_2019.label-review.json):
+  source and processing fingerprints, section IDs, page spans, text anchors and
+  qualifications for all eight target sections. File hashes identify the original
+  and expanded datasets and the historical report.
+- [Measured expanded report](../data/processed/consumer_protection_2019.retrieval-expanded.json):
+  all rankings, per-category metrics, dataset hash and timestamp.
+
+This label check was an agent inspection of the stored official Gazette text.
+The original section targets were retained, not independently legally validated.
+All labels remain `provisional`; current amendments, commencement, rules and
+case-specific applicability were not verified. The manufacturer scenario targets
+both sections 84 and 87 because it explicitly asks for grounds and exceptions.
+No single-section match can earn full recall for that two-target question.
+
+### Label and metric contract
+
+Supported records use `expected_behavior: "retrieve"` (also the default for the
+original format) and a nonempty `expected_evidence` list. Unsupported records use
+`expected_behavior: "abstain"`, an empty evidence list and a reason. Here "abstain"
+is the desired future answer behavior, not an implemented decision. Reasons
+distinguish unrelated law, missing rules/portal information, unverified current
+coverage and an individual outcome the corpus cannot determine.
+
+An unsupported question can retrieve related material. For example, a request
+for the exact current filing fee may retrieve section 35, which refers to a
+prescribed fee but does not supply the requested current amount. Empty target
+lists mean the corpus cannot support the full requested answer, not that every
+passage is irrelevant. A future answer could explain the limit using available
+evidence without inventing the missing detail.
+
+`load_questions()` validates that labels and expected behavior agree.
+`score_ranking()` still requires nonempty targets. `summarize_results()` excludes
+unsupported probes from recall and MRR and reports `null` for abstention accuracy.
+The CLI embeds each curated question, runs the existing exact search, records
+the ranked evidence and scores only supported cases. Category scores keep the
+original question group visible instead of mixing it silently with new wording.
+
+The live CLI checks that targets exist in the selected snapshots before paying
+for queries. `--output` saves a report and refuses to overwrite an existing file;
+without `--live` it only counts tokens and writes no report. No dependencies,
+database schema, ranking algorithm, similarity threshold or generation logic
+were added. Reports should contain only curated benchmark questions; do not use
+this report-writing path to persist private user queries.
+
+### Measured run
+
+The run completed on 2026-12-02 with 32 query embedding requests and 612 preflight
+input tokens, reusing the existing chunk vectors. Provider billing totals were
+not queried. The end-to-end evaluation took 16.83 seconds, a single observation.
+
+| Group | Supported questions | Mean section recall@5 | MRR@5 |
+| --- | --- | --- | --- |
+| Original questions, fresh run | 8 | 1.000 | 0.7750 |
+| Paraphrases | 8 | 1.000 | 1.0000 |
+| Scenarios | 8 | 1.000 | 0.9375 |
+| All supported questions | 24 | 1.000 | 0.9042 |
+| Unsupported probes | 0 (8 probes) | Not scored | Not scored |
+
+All 24 supported questions retrieved all their labelled target sections within
+five chunks; 20 had a relevant section first. The scenario about seller misuse
+ranked section 86 before the target section 87. Unsupported requests all returned
+five chunks, as expected for this search function. The current-fee request ranked
+section 35 first with similarity about 0.562; this illustrates related evidence
+without the requested detail. No abstention success or failure rate is claimed.
+
+The original complaint question's target section 35 appeared at rank five in
+this fresh run, compared with a miss in the historical baseline. Section 48 still
+ranked first. Similarities differ slightly between fresh query-embedding runs
+(section 48: approximately 0.653473 previously, 0.653530 now); the cause of those
+differences has not been isolated. Do not attribute the recall change from 0.875
+to 1.0 on the original group to a retrieval improvement. The saved historical miss
+remains a regression case, and the new observation exposes fragility at the
+top-five cutoff. Future controlled comparisons should reuse identical benchmark
+query vectors as well as corpus vectors to isolate retriever changes. Query
+vectors were not saved by this run.
+
+These questions share eight provision families; the paraphrases and scenarios
+are correlated, not 24 independent legal topics. Scenario prompts are scaffolded
+and often name the intended procedure or authority, making them easier than many
+real user questions. Perfect recall on this small development set is not evidence
+of general legal reliability, complete claim support or safe answering. Human
+label review and a broader independent challenge set remain necessary. No
+similarity cutoff was tuned against the unsupported probes.
+
+Reproduce preflight, then explicitly opt into a fresh run with a new output name:
+
+```powershell
+docker compose run --rm -T backend python -m scripts.evaluate_retrieval --corpus-id fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791 --questions data/processed/consumer_protection_2019.questions-expanded.jsonl
+docker compose run --rm -T backend python -m scripts.evaluate_retrieval --corpus-id fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791 --questions data/processed/consumer_protection_2019.questions-expanded.jsonl --live --allow-provisional --output data/processed/consumer_protection_2019.retrieval-expanded-rerun.json
+```
+
+Verification: **101 passed, 8 skipped** locally, and **109 passed** in Docker
+with PostgreSQL/pgvector. Tests cover preservation of original questions,
+snapshot anchors, invalid behavior/target combinations, metric denominators,
+null unsupported scores, output protection, missing-target rejection before
+provider calls and offline preflight. No paid API calls are made by tests.
+
+Learning exercise: compare the current-fee probe with its first section-35 hit.
+Identify what the text supports and what is missing. Then explain why counting
+that hit as a successful answer would be wrong, even though its section is real.
+Finally, explain why a rank-five boundary flip can change recall@5 without fixing
+the complaint question's wrong first result.
+
+Stop for review of the dataset and these limits before answer generation.
+
 ## Portfolio budget and future documents
 
 Measured corpus preflight: **110 chunks, 27,984 tokens, maximum 1,735 tokens per

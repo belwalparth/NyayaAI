@@ -1,0 +1,228 @@
+{
+  "review_scope": "Agent cross-check against stored official Gazette snapshot only; not independent legal validation or current-law review.",
+  "label_status": "provisional",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+  "source_version": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+  "original_labels_changed": false,
+  "original_complaint_regression_preserved": true,
+  "section_reviews": [
+    {
+      "section_number": 2,
+      "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+      "source_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "page_records_sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+      "page_spans": [
+        {
+          "page_number": 2,
+          "start_char": 47,
+          "end_char": 2413
+        },
+        {
+          "page_number": 3,
+          "start_char": 0,
+          "end_char": 2980
+        },
+        {
+          "page_number": 4,
+          "start_char": 0,
+          "end_char": 3143
+        },
+        {
+          "page_number": 5,
+          "start_char": 0,
+          "end_char": 2651
+        },
+        {
+          "page_number": 6,
+          "start_char": 0,
+          "end_char": 2550
+        },
+        {
+          "page_number": 7,
+          "start_char": 0,
+          "end_char": 3040
+        },
+        {
+          "page_number": 8,
+          "start_char": 0,
+          "end_char": 2762
+        },
+        {
+          "page_number": 9,
+          "start_char": 0,
+          "end_char": 3150
+        },
+        {
+          "page_number": 10,
+          "start_char": 0,
+          "end_char": 1877
+        }
+      ],
+      "text_anchors": [
+        "consumer rights",
+        "unfair trade practice"
+      ],
+      "review_note": "Both requested definitions occur in the full section; one matching fragment alone is insufficient."
+    },
+    {
+      "section_number": 20,
+      "section_id": "f6a8bbd38cc48d85c0e247622da5f7c65742363550ef3caaa1b19bb311a9e8ac",
+      "source_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "page_records_sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+      "page_spans": [
+        {
+          "page_number": 14,
+          "start_char": 1478,
+          "end_char": 2140
+        }
+      ],
+      "text_anchors": [
+        "recalling of goods",
+        "reimbursement of the prices"
+      ],
+      "review_note": "Authority powers are conditional on investigation, evidence and an opportunity of being heard."
+    },
+    {
+      "section_number": 21,
+      "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+      "source_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "page_records_sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+      "page_spans": [
+        {
+          "page_number": 14,
+          "start_char": 2140,
+          "end_char": 3627
+        },
+        {
+          "page_number": 15,
+          "start_char": 0,
+          "end_char": 1607
+        }
+      ],
+      "text_anchors": [
+        "discontinue",
+        "impose on manufacturer or"
+      ],
+      "review_note": "Authority directions and penalties are targeted; section 89 may be related but does not replace this target."
+    },
+    {
+      "section_number": 35,
+      "section_id": "c152c12548fdad7010297ae2004716e917d5502511c00819b099820a1a780e87",
+      "source_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "page_records_sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+      "page_spans": [
+        {
+          "page_number": 18,
+          "start_char": 320,
+          "end_char": 1804
+        }
+      ],
+      "text_anchors": [
+        "may be filed with a District",
+        "filed electronically"
+      ],
+      "review_note": "Filing eligibility and electronic filing are in this section. Exact fee amounts and portal steps require other material."
+    },
+    {
+      "section_number": 37,
+      "section_id": "3a11f59a3959f8764d158aa259a6ccaa4363b0228b3268c948cbf6672a7d32ca",
+      "source_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "page_records_sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+      "page_spans": [
+        {
+          "page_number": 18,
+          "start_char": 2818,
+          "end_char": 3520
+        },
+        {
+          "page_number": 19,
+          "start_char": 0,
+          "end_char": 151
+        }
+      ],
+      "text_anchors": [
+        "consent in",
+        "refer the"
+      ],
+      "review_note": "Consent, settlement suitability and prescribed exceptions matter; referral is not automatic."
+    },
+    {
+      "section_number": 69,
+      "section_id": "bf6ececda8a609d56053226ac0062f6ba06ad082e3eb333858a7f14e8efcac13",
+      "source_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "page_records_sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+      "page_spans": [
+        {
+          "page_number": 28,
+          "start_char": 1698,
+          "end_char": 2438
+        }
+      ],
+      "text_anchors": [
+        "within two years",
+        "sufficient cause"
+      ],
+      "review_note": "The stated period and sufficient-cause exception belong together; no case-specific limitation conclusion is labelled."
+    },
+    {
+      "section_number": 84,
+      "section_id": "7e82ce8373e2f4a18dfaf33f8e6a16dd40d1dbfd2b5350cd88424b7152247009",
+      "source_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "page_records_sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+      "page_spans": [
+        {
+          "page_number": 31,
+          "start_char": 2876,
+          "end_char": 3506
+        },
+        {
+          "page_number": 32,
+          "start_char": 0,
+          "end_char": 224
+        }
+      ],
+      "text_anchors": [
+        "defective in design",
+        "express warranty"
+      ],
+      "review_note": "Manufacturer grounds are not a complete case analysis. The expanded manufacturer scenario also targets section 87."
+    },
+    {
+      "section_number": 87,
+      "section_id": "4e97fcb8693a6c514bcca3996e76abe1a52680efe53ee8218620f202d5ae93ac",
+      "source_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+      "page_records_sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+      "page_spans": [
+        {
+          "page_number": 32,
+          "start_char": 2124,
+          "end_char": 3481
+        },
+        {
+          "page_number": 33,
+          "start_char": 0,
+          "end_char": 361
+        }
+      ],
+      "text_anchors": [
+        "misused, altered, or modified",
+        "danger which is obvious"
+      ],
+      "review_note": "Seller and manufacturer exceptions differ; not all exceptions apply to every defendant."
+    }
+  ],
+  "unsupported_label_scope": "An empty evidence list means insufficient corpus evidence for the full requested answer, not that all retrieved text is irrelevant.",
+  "dataset_counts": {
+    "baseline": 8,
+    "paraphrase": 8,
+    "scenario": 8,
+    "unsupported": 8
+  },
+  "human_review_required": true,
+  "dataset_sha256": {
+    "consumer_protection_2019.questions.jsonl": "49ebf38d732774c50ff02a138f1695d30434ddcb6965c4904c88be1f527e1686",
+    "consumer_protection_2019.questions-expanded.jsonl": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+    "consumer_protection_2019.retrieval-baseline.json": "664892cac5648ed757be562d6b94a4bb0b3b013741693be436d91622795eb87e"
+  }
+}
