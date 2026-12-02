@@ -1,0 +1,37 @@
+services:
+  backend:
+    image: nyayaai-backend:dev
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    working_dir: /app
+    # Local runtime injection only; .env is neither mounted nor copied into the image.
+    env_file:
+      - path: .env
+        required: false
+        format: raw
+    volumes:
+      - type: bind
+        source: ./backend
+        target: /app/backend
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./scripts
+        target: /app/scripts
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data/raw
+        target: /app/data/raw
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data/processed
+        target: /app/data/processed
+        read_only: false
+        bind:
+          create_host_path: false

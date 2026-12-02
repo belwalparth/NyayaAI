@@ -1,0 +1,24 @@
+# Allow only files needed for this backend development image into the context.
+**
+!pyproject.toml
+!uv.lock
+!backend/
+!backend/**/
+!backend/**/*.py
+!scripts/
+!scripts/**/
+!scripts/**/*.py
+
+# Re-exclude private/local/generated files inside the allowed source directories.
+**/.env
+**/.env.*
+**/.venv
+**/__pycache__
+**/.pytest_cache
+**/*.pyc
+**/data
+**/*.pdf
+**/*.jsonl
+**/*.pem
+**/*.key
+**/credentials*

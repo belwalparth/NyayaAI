@@ -11,12 +11,20 @@ Stack: Python, FastAPI/Pydantic, PyMuPDF, Neon PostgreSQL/pgvector, OpenAI LLM a
 ## Milestones
 
 ### M0 — Setup
-- [ ] Inspect existing files; fix secret tracking, add `.env.example`, dependencies and basic test setup.
-- [ ] Agree on schema, module boundaries and first official source.
+- [x] Inspect existing files; fix secret tracking, add `.env.example`, dependencies and basic test setup.
+- [x] Agree on initial extraction schema, module boundaries and first official source; later retrieval/database schemas remain pending.
 - Learn: repository structure, environment variables, ingestion vs inference.
 - Exit: clean setup runs locally; no tracked secrets.
 
 ### M1 — Legal ingestion
+- Phase A approved for implementation: page-wise extraction only. Implementation and validation evidence: [extraction report](extraction.md). Human review pending.
+- [x] Verify the existing PDF against the official download and record source provenance.
+- [x] Extract and retain every page, preserve original text, apply conservative cleaning, and flag missing/sparse text.
+- [x] Add and run extraction unit/CLI tests (22 passed).
+- [x] Add backend Dockerfile, restricted build context and local Compose mounts; document runtime environment injection.
+- [x] Verify container build, tests (22 passed), ingestion (40 pages), raw read-only/processed writable mounts, runtime environment injection, and image data exclusion.
+- Containerization starts incrementally in M1 with one backend development image; see [container guide](containers.md). Review pending.
+- [ ] Human review of Phase A extraction artifacts and limitations.
 - [ ] Curate one official Act; preserve original document and provenance.
 - [ ] Extract text and build section-aware chunks with verified metadata; handle long sections without losing exceptions.
 - Learn: PDF parsing, chunking alternatives, metadata.
@@ -42,6 +50,7 @@ Stack: Python, FastAPI/Pydantic, PyMuPDF, Neon PostgreSQL/pgvector, OpenAI LLM a
 - Exit: tests cover amended laws, ambiguous queries, missing evidence and prompt injection.
 
 ### M5 — Product
+- [ ] Introduce the frontend container and extend local Compose for the API/UI flow.
 - [ ] Build FastAPI endpoints and Next.js chat UI with clickable citations and short-lived context.
 - [ ] Add request validation, rate limiting, privacy safeguards and error handling; stream only if verification remains intact.
 - Learn: API contracts, session context and streaming trade-offs.
@@ -50,7 +59,7 @@ Stack: Python, FastAPI/Pydantic, PyMuPDF, Neon PostgreSQL/pgvector, OpenAI LLM a
 ### M6 — Evaluation and deployment
 - [ ] Expand benchmark toward 100 labelled questions; measure recall@k, MRR, correctness, citation support, abstention, latency and cost. Use automated judges as aids, not ground truth.
 - [ ] Compare pipeline versions; document limitations, actual results and architecture decisions in `docs/` and README.
-- [ ] Dockerize, configure CI and privacy-safe monitoring; deploy a limited demo after approval. Seek legal review before public legal-information release.
+- [ ] Harden the containers introduced in M1/M5 for release, configure CI and privacy-safe monitoring; deploy a limited demo after approval. Seek legal review before public legal-information release.
 - Learn: RAG evaluation, regression testing, observability and deployment.
 - Exit: reproducible evaluation, passing tests, documented demo and interview-ready explanation.
 
