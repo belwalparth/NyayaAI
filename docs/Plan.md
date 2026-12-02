@@ -28,12 +28,20 @@ Stack: Python, FastAPI/Pydantic, PyMuPDF, Neon PostgreSQL/pgvector, OpenAI LLM a
 - [x] Curate an official Act snapshot; preserve the original document and provenance, with current-version/commencement gaps explicit.
 - [x] Implement Phase B's approved 6,000-character soft-limit chunker: full parent sections, structural chunks, page offsets, deterministic IDs and conservative ambiguity/oversize warnings.
 - [x] Verify coverage on the actual artifact (107 candidate sections, 110 chunks, 1 front-matter record) and run tests locally/in Docker (55 passed in each environment).
-- [ ] Human review of Phase B section boundaries, oversized units, retained layout artifacts and source-version limitations before completing M1.
-- Phase B learning walkthrough, alternatives, failure modes and exercises: [chunking guide](chunking.md). Implementation is ready for review; legal boundary accuracy is not independently verified.
+- [x] Human review of Phase B section boundaries, oversized units, retained layout artifacts and source-version limitations accepted for progression to M2.
+- M1 engineering milestone accepted by the developer. Phase B learning walkthrough, alternatives, failure modes and exercises: [chunking guide](chunking.md). Legal boundary accuracy and current-law coverage are not independently verified.
 - Learn: PDF parsing, chunking alternatives, metadata.
 - Exit: repeatable ingestion; sampled sections match source; tests detect malformed records.
 
 ### M2 — Embeddings and basic RAG
+- M2 Phase A approved: embeddings, local PostgreSQL/pgvector, exact retrieval and parent expansion. Live indexing/evaluation explicitly deferred by the developer; low-traffic portfolio cost is a constraint.
+- [x] Implement validated multi-snapshot evidence import, four-table schema, token preflight, model-scoped cache and resumable indexing.
+- [x] Implement exact cosine search with explicit snapshot selection, full parent expansion, and no default raw-query storage/logging.
+- [x] Add eight provisional question-to-section labels, offline preflight and an opt-in evaluation CLI; labels require review and real metrics remain unmeasured.
+- [x] Complete final validation: 90 local tests passed (8 DB tests explicitly skipped), 98 tests passed with real PostgreSQL in Docker; network-disabled image ran 90 tests with 8 DB skips. Actual import: 1 snapshot, 108 parent/front-matter records, 110 chunks, 0 live embeddings.
+- [ ] Live embedding/indexing and real semantic retrieval evaluation (deferred; no paid calls authorized for execution now).
+- [ ] Human review of M2 Phase A before answer generation.
+- Walkthrough, alternatives, costs, failure modes and exercises: [retrieval guide](retrieval.md). More Acts are planned later; Constitution ingestion needs a separate structural profile.
 - [ ] Create PostgreSQL schema and pgvector storage; implement embedding and exact cosine retrieval.
 - [ ] Generate structured, evidence-grounded answers with source links, citation ID checks and abstention.
 - [ ] Create initial labelled questions; compare fixed-size vs section-aware retrieval.

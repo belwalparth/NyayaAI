@@ -7,6 +7,7 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     UV_PYTHON_DOWNLOADS=never \
     UV_LINK_MODE=copy \
     UV_PROJECT_ENVIRONMENT=/opt/venv \
+    TIKTOKEN_CACHE_DIR=/opt/tiktoken_cache \
     PATH="/opt/venv/bin:$PATH"
 
 COPY --from=uv /uv /usr/local/bin/uv
@@ -16,6 +17,7 @@ WORKDIR /app
 # pytest is intentional: this is the M1 development/test image.
 COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --group dev --no-install-project --no-cache \
+    && /opt/venv/bin/python -c "import tiktoken; tiktoken.get_encoding('cl100k_base')" \
     && groupadd --gid 10001 nyaya \
     && useradd --uid 10001 --gid nyaya --create-home nyaya \
     && mkdir -p /app/data/raw /app/data/processed \

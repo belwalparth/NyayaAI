@@ -1,7 +1,9 @@
 # Incremental local containerization
 
-M1 has one backend development image for extraction, chunking and tests. The frontend
-container is deferred to M5. There are no extra services or Kubernetes components.
+M1 introduced one backend development image for extraction, chunking and tests.
+M2 adds the approved local PostgreSQL/pgvector service under the `retrieval` profile;
+see the [retrieval guide](retrieval.md) for setup and tests. The frontend container
+is deferred to M5. No Kubernetes components or unrelated services are introduced.
 
 ## Prerequisites
 
