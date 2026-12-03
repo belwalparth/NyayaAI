@@ -1,0 +1,242 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "output_schema_version": "3",
+  "max_output_tokens": 900,
+  "context_byte_budget": 65536,
+  "top_k": 5,
+  "recorded_at_utc": "2026-12-03T04:09:04.488493+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "generation_run": true,
+  "paid_api_calls": true,
+  "rejected_output_diagnostics": true,
+  "attempted_generation_requests": 2,
+  "labels_provisional": true,
+  "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "summary": {
+    "questions": 2,
+    "validated_answers": 1,
+    "errors": 1,
+    "expected_status_matches": 1,
+    "status_agreement_over_all_questions": 0.5,
+    "supported_questions": 1,
+    "supported_answered": 1,
+    "unsupported_questions": 1,
+    "unsupported_abstained": 0,
+    "unsupported_abstention_rate_over_all_unsupported": 0.0,
+    "mean_validated_seconds": 2.934544100000039,
+    "median_validated_seconds": 2.934544100000039,
+    "supported_answers_citing_all_target_sections": 1
+  },
+  "by_category": {
+    "paraphrase": {
+      "questions": 1,
+      "validated_answers": 1,
+      "errors": 0,
+      "expected_status_matches": 1,
+      "status_agreement_over_all_questions": 1.0,
+      "supported_questions": 1,
+      "supported_answered": 1,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 2.934544100000039,
+      "median_validated_seconds": 2.934544100000039,
+      "supported_answers_citing_all_target_sections": 1
+    },
+    "unsupported": {
+      "questions": 1,
+      "validated_answers": 0,
+      "errors": 1,
+      "expected_status_matches": 0,
+      "status_agreement_over_all_questions": 0.0,
+      "supported_questions": 0,
+      "supported_answered": 0,
+      "unsupported_questions": 1,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": 0.0,
+      "mean_validated_seconds": null,
+      "median_validated_seconds": null,
+      "supported_answers_citing_all_target_sections": 0
+    }
+  },
+  "token_usage": {
+    "responses_with_usage": 2,
+    "input_tokens": 7320,
+    "output_tokens": 524
+  },
+  "scope_note": "Selected public diagnostic cases; top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+  "cases": [
+    {
+      "id": "paraphrase-recall",
+      "question": "What power lets the Central Authority pull unsafe products from sale and require purchasers to be reimbursed?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        18,
+        19,
+        87,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "5a74a72484c7c9da49c41a5c88408a53f6714e1e9746e4f73b8caf714b981fa5",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 20 gives the Central Authority this power: if, after investigation, it is satisfied there is sufficient evidence of a violation of consumer rights or an unfair trade practice, it may order recall of dangerous, hazardous or unsafe goods and reimbursement of their price to purchasers. It must give the affected person an opportunity to be heard before making the order.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "Where the Central Authority is satisfied on the basis of investigation that there is\nsufficient evidence to show violation of consumer rights or unfair trade practice by a person,\nit may pass such order as may be necessary, including—\n(a) recalling of goods or withdrawal of services which are dangerous, hazardous\nor unsafe;\n(b) reimbursement of the prices of goods or services so recalled to purchasers of\nsuch goods or services; and\n(c) discontinuation of practices which are unfair and prejudicial to consumers'\ninterest:\nProvided that the Central Authority shall give the person an opportunity of being\nheard before passing an order under this section."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "f6a8bbd38cc48d85c0e247622da5f7c65742363550ef3caaa1b19bb311a9e8ac",
+            "section_number": 20,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 14,
+                "start_char": 1478,
+                "end_char": 2140
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4004,
+          "input_tokens_details": {
+            "cache_write_tokens": 4001,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4001
+            }
+          },
+          "output_tokens": 309,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4313
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 4004,
+        "input_tokens_details": {
+          "cache_write_tokens": 4001,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4001
+          }
+        },
+        "output_tokens": 309,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4313
+      },
+      "elapsed_seconds": 2.934544100000039
+    },
+    {
+      "id": "unsupported-divorce",
+      "question": "How do I file for divorce and calculate spousal maintenance?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        75,
+        37,
+        74,
+        80,
+        27
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "0a188f497919c407be249d178c27bf9ee5f445515bc0764cefe3f33b6568212f",
+      "error": "A supporting quote does not match its cited section.",
+      "rejected_output_unvalidated": "{\"status\":\"insufficient_evidence\",\"claims\":[],\"clarifying_questions\":[],\"limitations\":[\"The supplied evidence does not establish the requested information.\",\"Only the supplied source snapshot was considered.\",\"Legal information, not definitive legal advice.\"],\"background\":[{\"text\":\"The supplied material is from the Consumer Protection Act, 2019 and discusses consumer-dispute mediation; it does not establish how to file for divorce or calculate spousal maintenance.\",\"evidence\":[{\"id\":\"E2\",\"supporting_quote\":\"Where the parties agree for settlement by mediation and give their consent in writing, the District Commission shall, within five days of receipt of such consent, refer the matter for mediation, and in such case, the provisions of Chapter V, relating to mediation, shall apply.\"},{\"id\":\"E1\",\"supporting_quote\":\"For the purpose of mediation, the National Commission or the State Commission or the District Commission, as the case may be, shall prepare a panel of the mediators to be maintained by the consumer mediation cell attached to it\"}]}]}",
+      "usage": {
+        "input_tokens": 3316,
+        "input_tokens_details": {
+          "cache_write_tokens": 3313,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3313
+          }
+        },
+        "output_tokens": 215,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3531
+      },
+      "elapsed_seconds": 1.9620071000003918
+    }
+  ]
+}

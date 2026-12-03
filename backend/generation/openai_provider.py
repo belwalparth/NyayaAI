@@ -43,16 +43,19 @@ def prepare_openai_request(question: str, evidence: tuple[Evidence, ...], settin
 
 
 class OpenAIGenerator:
-    def __init__(self, settings: OpenAISettings, api_key: str):
+    def __init__(self, settings: OpenAISettings, api_key: str, *, capture_rejected_output: bool = False):
         if not api_key.strip():
             raise GenerationError("Set OPENAI_API_KEY in the runtime environment for live generation.")
         self.settings = settings
         self.client = OpenAI(api_key=api_key, base_url="https://api.openai.com/v1",
                              timeout=settings.timeout_seconds, max_retries=0)
         self.last_usage: dict | None = None
+        self.capture_rejected_output = capture_rejected_output
+        self.last_rejected_output: str | None = None
 
     def generate(self, question: str, evidence: tuple[Evidence, ...]) -> dict:
         self.last_usage = None
+        self.last_rejected_output = None
         payload = prepare_openai_request(question, evidence, self.settings)
         try:
             response = self.client.responses.create(**payload)
@@ -67,7 +70,13 @@ class OpenAIGenerator:
         if any(getattr(part, "type", None) == "refusal"
                for item in response.output for part in getattr(item, "content", [])):
             raise GenerationError("OpenAI refused the request.")
-        answer = validate_answer(response.output_text, evidence)
+        try:
+            answer = validate_answer(response.output_text, evidence)
+        except GenerationError:
+            # Explicit public-evaluation opt-in only. Never render this as an answer.
+            if self.capture_rejected_output:
+                self.last_rejected_output = response.output_text
+            raise
         return {**display_result(answer, evidence), "provider": "openai", "model": response.model,
                 "requested_model": self.settings.model, "output_schema_version": OUTPUT_SCHEMA_VERSION,
                 "reasoning_effort": "none", "max_output_tokens": self.settings.max_output_tokens,

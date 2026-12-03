@@ -43,6 +43,21 @@ def test_citations_use_trusted_metadata_and_whitespace_normalized_quotes(evidenc
                                         "claim_support_verified": False}
 
 
+@pytest.mark.parametrize("shortened", [
+    "The Commission shall refer the matter for mediation when consent is given.",
+    "The Commission shall refer the ... matter for mediation when consent is given.",
+])
+def test_interrupted_source_requires_separate_exact_quotes(evidence, answer, shortened):
+    evidence = (replace(evidence[0], text="The Commission shall refer the\nPAGE HEADER\nmatter for mediation when consent is given."),)
+    answer["claims"][0]["evidence"] = [{"id": "E1", "supporting_quote": shortened}]
+    with pytest.raises(GenerationError, match="quote"):
+        validate_answer(json.dumps(answer), evidence)
+    answer["claims"][0]["evidence"] = [
+        {"id": "E1", "supporting_quote": "The Commission shall refer the"},
+        {"id": "E1", "supporting_quote": "matter for mediation when consent is given."}]
+    assert validate_answer(json.dumps(answer), evidence)["status"] == "answered"
+
+
 @pytest.mark.parametrize("mutation", ["unknown-id", "wrong-quote", "short-quote", "missing-citation", "invented-source"])
 def test_invalid_citations_are_rejected_before_display(evidence, answer, mutation):
     ref = answer["claims"][0]["evidence"][0]

@@ -22,6 +22,8 @@ verbatim supporting quotes. Use claims for the requested answer and optional bac
 (at most two items) for general source explanations, including when asking questions
 or abstaining. Background must not give an individual conclusion when facts or evidence
 are missing. Quotes must actually support the statement, including material qualifications.
+Copy each supporting_quote as one continuous source substring: never insert ellipses
+or remove intervening text, including page headers. Use separate quotes for separated passages.
 Use only the supplied evidence. Do not fill gaps from memory or invent URLs, sections,
 fees, deadlines, current-law assurances or individual outcomes. An existing related
 section is not necessarily evidence for the requested answer. The corpus is a 2019

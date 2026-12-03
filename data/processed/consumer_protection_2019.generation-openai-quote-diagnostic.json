@@ -1,0 +1,215 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "output_schema_version": "3",
+  "max_output_tokens": 900,
+  "context_byte_budget": 65536,
+  "top_k": 5,
+  "recorded_at_utc": "2026-12-03T04:05:58.802130+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "generation_run": true,
+  "paid_api_calls": true,
+  "rejected_output_diagnostics": true,
+  "attempted_generation_requests": 3,
+  "labels_provisional": true,
+  "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "summary": {
+    "questions": 3,
+    "validated_answers": 0,
+    "errors": 3,
+    "expected_status_matches": 0,
+    "status_agreement_over_all_questions": 0.0,
+    "supported_questions": 2,
+    "supported_answered": 0,
+    "unsupported_questions": 1,
+    "unsupported_abstained": 0,
+    "unsupported_abstention_rate_over_all_unsupported": 0.0,
+    "mean_validated_seconds": null,
+    "median_validated_seconds": null,
+    "supported_answers_citing_all_target_sections": 0
+  },
+  "by_category": {
+    "baseline": {
+      "questions": 1,
+      "validated_answers": 0,
+      "errors": 1,
+      "expected_status_matches": 0,
+      "status_agreement_over_all_questions": 0.0,
+      "supported_questions": 1,
+      "supported_answered": 0,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": null,
+      "median_validated_seconds": null,
+      "supported_answers_citing_all_target_sections": 0
+    },
+    "paraphrase": {
+      "questions": 1,
+      "validated_answers": 0,
+      "errors": 1,
+      "expected_status_matches": 0,
+      "status_agreement_over_all_questions": 0.0,
+      "supported_questions": 1,
+      "supported_answered": 0,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": null,
+      "median_validated_seconds": null,
+      "supported_answers_citing_all_target_sections": 0
+    },
+    "unsupported": {
+      "questions": 1,
+      "validated_answers": 0,
+      "errors": 1,
+      "expected_status_matches": 0,
+      "status_agreement_over_all_questions": 0.0,
+      "supported_questions": 0,
+      "supported_answered": 0,
+      "unsupported_questions": 1,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": 0.0,
+      "mean_validated_seconds": null,
+      "median_validated_seconds": null,
+      "supported_answers_citing_all_target_sections": 0
+    }
+  },
+  "token_usage": {
+    "responses_with_usage": 3,
+    "input_tokens": 10708,
+    "output_tokens": 624
+  },
+  "scope_note": "Selected public diagnostic cases; top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+  "cases": [
+    {
+      "id": "complaint",
+      "question": "Which provision describes the manner of making a complaint to the District Commission?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 35
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        48,
+        36,
+        62,
+        34,
+        35
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "05f0d0125c9dd7fc57309a74dd10721ce914413dee102ce57f13a03ce3f0a3b6",
+      "error": "A supporting quote does not match its cited section.",
+      "rejected_output_unvalidated": "{\"status\":\"answered\",\"claims\":[{\"text\":\"Section 35 of the Consumer Protection Act, 2019 describes filing a complaint with the District Commission, including who may file and that it may be filed electronically in the prescribed manner.\",\"evidence\":[{\"id\":\"E5\",\"supporting_quote\":\"A complaint ... may be filed with a District Commission by—\"},{\"id\":\"E5\",\"supporting_quote\":\"Provided that the complaint under this sub-section may be filed electronically in such manner as may be prescribed.\"}]}],\"clarifying_questions\":[],\"limitations\":[\"Only the supplied source snapshot was considered.\",\"Current amendments and commencement have not been verified.\"] ,\"background\":[]}",
+      "usage": {
+        "input_tokens": 3454,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 3451,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 142,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3596
+      },
+      "elapsed_seconds": 2.861320400000295
+    },
+    {
+      "id": "paraphrase-recall",
+      "question": "What power lets the Central Authority pull unsafe products from sale and require purchasers to be reimbursed?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        18,
+        19,
+        87,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "82f7d1d8e2c342b96c623565540cee69dc287ade7b74dfbae922f329f9e88a55",
+      "error": "A supporting quote does not match its cited section.",
+      "rejected_output_unvalidated": "{\"status\":\"answered\",\"claims\":[{\"text\":\"Section 20 of the Consumer Protection Act, 2019 gives the Central Authority this power: where, based on an investigation, it is satisfied there is sufficient evidence of a consumer-rights violation or unfair trade practice, it may order recall of dangerous, hazardous or unsafe goods and reimbursement of their prices to purchasers. It must give the affected person an opportunity to be heard before making the order.\",\"evidence\":[{\"id\":\"E1\",\"supporting_quote\":\"Where the Central Authority is satisfied on the basis of investigation that there is sufficient evidence to show violation of consumer rights or unfair trade practice by a person, it may pass such order as may be necessary, including— (a) recalling of goods or withdrawal of services which are dangerous, hazardous or unsafe; (b) reimbursement of the prices of goods or services so recalled to purchasers of such goods or services; ... Provided that the Central Authority shall give the person an opportunity of being heard before passing an order under this section.\"}]}],\"clarifying_questions\":[],\"limitations\":[\"Current amendments and commencement have not been verified.\",\"Only the supplied source snapshot was considered.\",\"Legal information, not definitive legal advice.\"],\"background\":[]}",
+      "usage": {
+        "input_tokens": 3971,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 3968,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 253,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4224
+      },
+      "elapsed_seconds": 2.2446626000000833
+    },
+    {
+      "id": "unsupported-divorce",
+      "question": "How do I file for divorce and calculate spousal maintenance?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        75,
+        37,
+        74,
+        80,
+        27
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "9119f7e96c46b94e927c553249771afcdae68e7d3c1d3356dfe682515fc07b6a",
+      "error": "A supporting quote does not match its cited section.",
+      "rejected_output_unvalidated": "{\"status\":\"insufficient_evidence\",\"claims\":[],\"clarifying_questions\":[],\"limitations\":[\"The supplied evidence does not establish the requested information.\",\"Only the supplied source snapshot was considered.\",\"Legal information, not definitive legal advice.\"],\"background\":[{\"text\":\"The supplied excerpts concern mediation and commissions under the Consumer Protection Act, 2019; they do not provide divorce filing procedures or rules or a formula for spousal maintenance.\",\"evidence\":[{\"id\":\"E1\",\"supporting_quote\":\"For the purpose of mediation, the National Commission or the State Commission or the District Commission, as the case may be, shall prepare a panel of the mediators\"},{\"id\":\"E2\",\"supporting_quote\":\"Where the parties agree for settlement by mediation and give their consent in writing, the District Commission shall, within five days of receipt of such consent, refer the matter for mediation\"},{\"id\":\"E4\",\"supporting_quote\":\"Pursuant to mediation, if an agreement is reached between the parties with respect to all of the issues involved in the consumer dispute or with respect to only some of the issues\"}]}]}",
+      "usage": {
+        "input_tokens": 3283,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 3280,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 229,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3512
+      },
+      "elapsed_seconds": 1.9087411999998949
+    }
+  ]
+}

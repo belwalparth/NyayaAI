@@ -43,3 +43,41 @@ def test_errors_are_not_successful_abstentions_or_dropped_from_denominator():
     assert result["validated_answers"] == 1 and result["errors"] == 1
     assert result["unsupported_abstention_rate_over_all_unsupported"] == 0.5
     assert result["status_agreement_over_all_questions"] == 0.5
+
+
+def test_diagnostic_capture_is_unvalidated_and_not_printed(monkeypatch, tmp_path, capsys):
+    output = tmp_path / "diagnostic.json"
+    monkeypatch.setattr("sys.argv", ["expanded", "--diagnostic-case", "complaint", "--live",
+                                      "--allow-provisional", "--output", str(output)])
+    monkeypatch.setattr(expanded, "prepare_cases", lambda *a: [({"id": "complaint", "question": "Public test?",
+        "category": "baseline", "expected_behavior": "retrieve", "expected_status": "answered",
+        "label_status": "provisional"}, ())])
+    class FakeGenerator:
+        last_usage = None
+        last_rejected_output = "UNVALIDATED_TEST_OUTPUT"
+        def __init__(self, settings, api_key, *, capture_rejected_output=False):
+            assert capture_rejected_output is True
+        def generate(self, *a):
+            raise GenerationError("A supporting quote does not match its cited section.")
+    # main records corpus_id; the rest of the corpus is unused in this boundary test.
+    from types import SimpleNamespace
+    monkeypatch.setattr(expanded, "load_corpus", lambda *a: SimpleNamespace(corpus_id="test"))
+    monkeypatch.setattr(expanded, "OpenAIGenerator", FakeGenerator)
+    expanded.main()
+    report = json.loads(output.read_text(encoding="utf-8"))
+    assert report["cases"][0]["rejected_output_unvalidated"] == "UNVALIDATED_TEST_OUTPUT"
+    assert "result" not in report["cases"][0]
+    assert report["summary"]["errors"] == 1 and report["summary"]["validated_answers"] == 0
+    assert "UNVALIDATED_TEST_OUTPUT" not in capsys.readouterr().out
+
+
+def test_diagnostic_capture_rejects_nonpublic_dataset(monkeypatch, tmp_path):
+    path = tmp_path / "custom.jsonl"
+    path.write_text("{}", encoding="utf-8")
+    monkeypatch.setattr("sys.argv", ["expanded", "--diagnostic-case", "complaint", "--questions", str(path)])
+    monkeypatch.setattr(expanded, "load_corpus", lambda *a: None)
+    monkeypatch.setattr(expanded, "prepare_cases", lambda *a: [])
+    monkeypatch.setattr(expanded, "OpenAIGenerator", lambda *a, **kw: pytest.fail("Invalid dataset constructed client"))
+    with pytest.raises(SystemExit) as exc:
+        expanded.main()
+    assert exc.value.code == 1

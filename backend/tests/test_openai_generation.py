@@ -75,6 +75,23 @@ def test_openai_preflight_needs_no_credentials_or_client(monkeypatch, capsys):
     assert all(row["preflight_passed"] for row in report["cases"])
 
 
+@pytest.mark.parametrize("capture", [False, True])
+def test_rejected_output_requires_opt_in_and_is_cleared_between_calls(evidence, capture):
+    invalid = json.dumps({"status": "answered", "claims": [{"text": "Test.", "evidence": [
+        {"id": "E1", "supporting_quote": "An invented quotation."}]}], "background": [],
+        "clarifying_questions": [], "limitations": [LIMITATION_NOTICES[0]]})
+    response = SimpleNamespace(status="completed", output_text=invalid, model="gpt-6-luna", usage=None, output=[])
+    generator = OpenAIGenerator(OpenAISettings(), "fake-test-key", capture_rejected_output=capture)
+    generator.client = SimpleNamespace(responses=SimpleNamespace(create=lambda **kw: response))
+    with pytest.raises(GenerationError, match="quote"):
+        generator.generate("Test?", evidence)
+    assert generator.last_rejected_output == (invalid if capture else None)
+    response.output_text = json.dumps({"status": "insufficient_evidence", "claims": [], "background": [],
+                                     "clarifying_questions": [], "limitations": [LIMITATION_NOTICES[0]]})
+    assert generator.generate("Test?", evidence)["answer"]["status"] == "insufficient_evidence"
+    assert generator.last_rejected_output is None
+
+
 def test_comparison_rejects_changed_questions_and_counts_errors_as_failures():
     from copy import deepcopy
     report = {"corpus_id": "c", "retrieval_report_sha256": "r", "output_schema_version": "2",

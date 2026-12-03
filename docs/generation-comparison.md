@@ -383,3 +383,94 @@ Learning checkpoint: why can retrieval target coverage be 24/24 while only 13/24
 supported requests produce a validated answer? Trace the saved ranking, complete
 parent expansion, model response and quotation check. Which additional evidence
 would distinguish a wrong evidence ID from an altered quote in a rejected answer?
+
+## Targeted quotation diagnosis
+
+The developer approved retaining rejected output for the public benchmark and
+inspecting three failures. Added `--diagnostic-case ID` (repeatable) to the expanded
+evaluation CLI. It restricts capture to the unchanged public question-file SHA-256,
+rejects unknown IDs, and requires an output file for live diagnostics. It cannot
+enable rejected-output capture for a custom/private dataset. Ordinary generation
+does not retain rejected text, and the default evaluation mode does not capture it.
+
+`OpenAIGenerator` takes an explicit `capture_rejected_output=False` option. When
+enabled it retains a completed response that failed local answer validation in
+`last_rejected_output`, clearing that field before every call. The evaluation
+runner saves it as `rejected_output_unvalidated` only on rejected diagnostic rows.
+It never becomes a displayed answer or a successful metric, and it is not printed
+to the console. No request headers or credentials are saved. No new dependencies,
+extra model stages, retries, fuzzy acceptance or source rewriting.
+
+### What reproduced
+
+Reran `complaint`, `paraphrase-recall` and `unsupported-divorce` once each with the
+original prompt and saved top-five evidence. All three reproduced quotation failure,
+and their message hashes matched the original expanded run. Inspection found:
+
+| Case | Unvalidated status | Actual mismatch |
+| --- | --- | --- |
+| complaint | answered | Inserted `...` between “A complaint” and the filing clause in section 35. |
+| paraphrase-recall | answered | Inserted `...` while skipping section 20(c) inside one quotation. |
+| unsupported-divorce | insufficient_evidence | Removed intervening headings and the Gazette page header between “refer the” and “matter for mediation” in section 37. |
+
+These quotations did not exactly match another supplied evidence ID either. The
+observed problem was changed quotation text, not an ID pointing to another supplied
+passage. The divorce output selected the expected abstention status but still failed
+because of its background quotation. This helps explain why failed validation
+cannot be treated as proof of incorrect response routing. The findings concern
+these three reruns, not recovered evidence of every original failure.
+
+Added one focused instruction to the shared system prompt: copy continuous source
+substrings, do not insert ellipses or remove intervening page headers, and use
+separate quotes for separated passages. The schema, evidence, whitespace-only
+quotation matching and number of generation calls are unchanged.
+
+### Scoped checks and interrupted attempt
+
+A full-set rerun started before the developer's correction to “rerun only required
+cases.” It was interrupted with Ctrl-C. Six completion/progress events were observed:
+definitions, recall, advertisements, complaint and limitation validated; mediation
+referral failed quote validation. The report was not finalized, so complete answers
+and usage were not recovered. An additional in-flight request cannot be excluded.
+No complete benchmark score or confirmed total cost is claimed for that attempt.
+
+Since complaint had already validated in that interrupted attempt, it was not
+repeated. Only `paraphrase-recall` and `unsupported-divorce` were then run:
+
+- Recall validated. Its saved quotation now contains the complete continuous
+  section 20 passage, including the clause previously replaced by an ellipsis.
+- Divorce still selected `insufficient_evidence` in its unvalidated JSON but
+  removed the same embedded Gazette layout text. It was rejected again and remains
+  a failed case, not a validated abstention.
+- Complaint's improvement is supported only by the interrupted progress event;
+  its full changed response was not preserved and was not independently reviewed.
+
+There were no further paid calls. The two ellipsis cases showed a narrow improvement,
+while the layout-copying issue persists (also seen in the interrupted mediation
+case). The original **16/32** benchmark result remains unchanged. A separate design
+decision is needed for robust treatment of source layout; do not remove provenance
+or weaken quotation checks based on these observations.
+
+Saved usage for the three diagnostic requests plus the final two checks: **18,028
+input tokens** (7,314 cache-write and 10,699 cached-read tokens), **1,148 output
+tokens**. Estimated cost at the previously recorded rates: **$0.00159674**. This
+explicitly excludes the interrupted attempt, whose usage/billing was not recovered.
+It is not a verified invoice or the total spend of this task.
+
+Artifacts:
+
+- [Original-prompt diagnostic responses, including rejected output](../data/processed/consumer_protection_2019.generation-openai-quote-diagnostic.json)
+- [Exact quotes, source text and inspection findings](../data/processed/consumer_protection_2019.generation-openai-quote-diagnostic-review.json)
+- [Final two targeted checks](../data/processed/consumer_protection_2019.generation-openai-quote-targeted-check.json)
+- [Targeted review, observed interrupted progress and cost limits](../data/processed/consumer_protection_2019.generation-openai-quote-targeted-review.json)
+
+Verification after the targeted change: **185 passed, 8 database integration tests
+skipped**, 11.96 seconds locally. Tests cover default-off capture, clearing it
+between requests, keeping rejected text out of console/results/metrics, rejecting
+custom datasets, rejecting stripped-header/ellipsis quotations and accepting two
+separate exact quotations around an interruption. `git diff --check` passed.
+
+Learning checkpoint: a legal quotation can be editorially understandable yet fail
+an exact substring check. Why should we prefer preserving separate source spans
+over accepting arbitrary omitted text? How could we distinguish provenance-preserving
+layout treatment from edits that accidentally remove a legal qualification?

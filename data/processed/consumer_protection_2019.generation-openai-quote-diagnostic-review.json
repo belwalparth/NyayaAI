@@ -1,0 +1,52 @@
+{
+  "diagnostic_report_sha256": "0f803a2585513521397905a45a3846917488fcb5710c161f9d59ec1970dbf0e3",
+  "review_scope": "Agent inspection against stored snapshot, not legal validation or an automated acceptance rule.",
+  "all_three_reproduced_quote_failure": true,
+  "findings": [
+    {
+      "case": "complaint",
+      "same_messages_as_original_expanded_run": true,
+      "unvalidated_status": "answered",
+      "field": "claims",
+      "statement_number": 1,
+      "evidence_id": "E5",
+      "section": 35,
+      "quote": "A complaint ... may be filed with a District Commission by—",
+      "source_text_whitespace_normalized": "35. (1) A complaint, in relation to any goods sold or delivered or agreed to be sold or delivered or any service provided or agreed to be provided, may be filed with a District Commission by— (a) the consumer,— (i) to whom such goods are sold or delivered or agreed to be sold or delivered or such service is provided or agreed to be provided; or (ii) who alleges unfair trade practice in respect of such goods or service; (b) any recognised consumer association, whether the consumer to whom such goods are sold or delivered or agreed to be sold or delivered or such service is provided or agreed to be provided, or who alleges unfair trade practice in respect of such goods or service, is a member of such association or not; (c) one or more consumers, where there are numerous consumers having the same interest, with the permission of the District Commission, on behalf of, or for the benefit of, all consumers so interested; or (d) the Central Government, the Central Authority or the State Government, as the case may be: Provided that the complaint under this sub-section may be filed electronically in such manner as may be prescribed. Explanation.—For the purposes of this sub-section, \"recognised consumer association\" means any voluntary consumer association registered under any law for the time being in force. (2) Every complaint filed under sub-section (1) shall be accompanied with such fee and payable in such manner, including electronic form, as may be prescribed.",
+      "matches_other_supplied_evidence_ids": [],
+      "agent_classification": "inserted_ellipsis_and_omitted_text",
+      "source_section_id": "c152c12548fdad7010297ae2004716e917d5502511c00819b099820a1a780e87"
+    },
+    {
+      "case": "paraphrase-recall",
+      "same_messages_as_original_expanded_run": true,
+      "unvalidated_status": "answered",
+      "field": "claims",
+      "statement_number": 1,
+      "evidence_id": "E1",
+      "section": 20,
+      "quote": "Where the Central Authority is satisfied on the basis of investigation that there is sufficient evidence to show violation of consumer rights or unfair trade practice by a person, it may pass such order as may be necessary, including— (a) recalling of goods or withdrawal of services which are dangerous, hazardous or unsafe; (b) reimbursement of the prices of goods or services so recalled to purchasers of such goods or services; ... Provided that the Central Authority shall give the person an opportunity of being heard before passing an order under this section.",
+      "source_text_whitespace_normalized": "20. Where the Central Authority is satisfied on the basis of investigation that there is sufficient evidence to show violation of consumer rights or unfair trade practice by a person, it may pass such order as may be necessary, including— (a) recalling of goods or withdrawal of services which are dangerous, hazardous or unsafe; (b) reimbursement of the prices of goods or services so recalled to purchasers of such goods or services; and (c) discontinuation of practices which are unfair and prejudicial to consumers' interest: Provided that the Central Authority shall give the person an opportunity of being heard before passing an order under this section.",
+      "matches_other_supplied_evidence_ids": [],
+      "agent_classification": "inserted_ellipsis_and_omitted_text",
+      "source_section_id": "f6a8bbd38cc48d85c0e247622da5f7c65742363550ef3caaa1b19bb311a9e8ac"
+    },
+    {
+      "case": "unsupported-divorce",
+      "same_messages_as_original_expanded_run": true,
+      "unvalidated_status": "insufficient_evidence",
+      "field": "background",
+      "statement_number": 1,
+      "evidence_id": "E2",
+      "section": 37,
+      "quote": "Where the parties agree for settlement by mediation and give their consent in writing, the District Commission shall, within five days of receipt of such consent, refer the matter for mediation",
+      "source_text_whitespace_normalized": "37. (1) At the first hearing of the complaint after its admission, or at any later stage, if it appears to the District Commission that there exists elements of a settlement which may be acceptable to the parties, except in such cases as may be prescribed, it may direct the parties to give in writing, within five days, consent to have their dispute settled by mediation in accordance with the provisions of Chapter V. (2) Where the parties agree for settlement by mediation and give their consent in writing, the District Commission shall, within five days of receipt of such consent, refer the Manner in which complaint shall be made. Proceedings before District Commission. Reference to mediation. SEC. 1] THE GAZETTE OF INDIA EXTRAORDINARY 19 matter for mediation, and in such case, the provisions of Chapter V, relating to mediation, shall apply.",
+      "matches_other_supplied_evidence_ids": [],
+      "agent_classification": "removed_intervening_gazette_layout_text",
+      "source_section_id": "3a11f59a3959f8764d158aa259a6ccaa4363b0228b3268c948cbf6672a7d32ca"
+    }
+  ],
+  "targeted_change": "One prompt instruction: continuous source substrings, no inserted ellipses or removed headers; separate quotes across gaps.",
+  "validator_changed": false,
+  "original_32_run_rescored": false
+}

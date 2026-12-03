@@ -1,0 +1,63 @@
+{
+  "review_scope": "Agent inspection of fixed public cases against the stored snapshot; not independent legal review.",
+  "targeted_prompt_sha256": "455a459fbaa77e27e0ed03b41e04631aa6248848729be6f82a36a72c8d0478e3",
+  "validator_changed": false,
+  "additional_generation_calls_per_question": 0,
+  "recorded_targeted_cases": [
+    {
+      "id": "paraphrase-recall",
+      "validated": true,
+      "finding": "The quote now copies the full continuous section 20 passage, including the previously omitted subclause."
+    },
+    {
+      "id": "unsupported-divorce",
+      "validated": false,
+      "unvalidated_status": "insufficient_evidence",
+      "finding": "The E2 section 37 quote still silently removes the intervening Gazette headings/page header between refer the and matter for mediation. No successful abstention counted."
+    }
+  ],
+  "interrupted_full_set_attempt": {
+    "reason": "User narrowed reruns to required cases; process interrupted with Ctrl-C.",
+    "report_finalized": false,
+    "completed_progress_events": [
+      {
+        "id": "definitions",
+        "validated": true
+      },
+      {
+        "id": "recall",
+        "validated": true
+      },
+      {
+        "id": "advertisements",
+        "validated": true
+      },
+      {
+        "id": "complaint",
+        "validated": true
+      },
+      {
+        "id": "mediation-referral",
+        "validated": false,
+        "error": "A supporting quote does not match its cited section."
+      },
+      {
+        "id": "limitation",
+        "validated": true
+      }
+    ],
+    "full_responses_and_usage_recovered": false,
+    "an_additional_in_flight_request_cannot_be_excluded": true,
+    "no_complete_benchmark_score_claimed": true
+  },
+  "captured_usage_only": {
+    "responses": 5,
+    "input_tokens": 18028,
+    "output_tokens": 1148,
+    "cache_write_tokens": 7314,
+    "cached_read_tokens": 10699,
+    "estimated_usd_at_previously_recorded_rates": 0.00159674,
+    "excludes_interrupted_attempt_cost": true
+  },
+  "conclusion": "Two diagnosed ellipsis cases passed after the prompt change (complaint progress event only, recall with a saved response). The page-layout omission persists; general reliability and original 32-case score remain unresolved."
+}

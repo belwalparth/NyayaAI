@@ -19,6 +19,9 @@ from backend.retrieval.corpus import RetrievalError, load_corpus
 from backend.retrieval.evaluation import load_questions
 
 
+PUBLIC_QUESTIONS_SHA256 = "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb"
+
+
 def prepare_cases(questions_path: Path, report_path: Path, corpus, settings: OpenAISettings) -> list:
     questions = load_questions(questions_path)
     report = json.loads(report_path.read_text(encoding="utf-8"))
@@ -74,6 +77,7 @@ def main() -> None:
     parser.add_argument("--report", type=Path, default=Path(base + ".retrieval-expanded.json"))
     parser.add_argument("--output", type=Path)
     parser.add_argument("--allow-provisional", action="store_true")
+    parser.add_argument("--diagnostic-case", action="append", help="Select a public benchmark ID; captures rejected text only for this diagnostic run")
     parser.add_argument("--live", action="store_true")
     args = parser.parse_args()
     try:
@@ -82,9 +86,19 @@ def main() -> None:
         settings = OpenAISettings()
         corpus = load_corpus(Path(base + ".pages.jsonl"), Path(base + ".sections.jsonl"), Path(base + ".chunks.jsonl"))
         cases = prepare_cases(args.questions, args.report, corpus, settings)
+        if args.diagnostic_case:
+            if sha256(args.questions.read_bytes()).hexdigest() != PUBLIC_QUESTIONS_SHA256:
+                raise GenerationError("Rejected-output diagnostics are restricted to the unchanged public 32-question set.")
+            selected = set(args.diagnostic_case)
+            if not selected <= {row["id"] for row, _ in cases}:
+                raise GenerationError("Unknown public diagnostic question ID.")
+            if args.live and not args.output:
+                raise GenerationError("Live diagnostics need a new --output file; rejected text is never printed.")
+            cases = [(row, evidence) for row, evidence in cases if row["id"] in selected]
         if args.live and not args.allow_provisional and any(r["label_status"] == "provisional" for r, _ in cases):
             raise GenerationError("Use --allow-provisional to acknowledge the unreviewed labels.")
-        generator = OpenAIGenerator(settings, os.environ.get("OPENAI_API_KEY", "")) if args.live else None
+        generator = OpenAIGenerator(settings, os.environ.get("OPENAI_API_KEY", ""),
+                                    capture_rejected_output=bool(args.diagnostic_case)) if args.live else None
         rows = []
         for row, evidence in cases:
             started = time.perf_counter()
@@ -99,6 +113,8 @@ def main() -> None:
                     row["all_expected_sections_cited"] = targets <= cited if targets else None
                 except GenerationError as exc:
                     row["error"] = str(exc)
+                    if args.diagnostic_case and generator.last_rejected_output is not None:
+                        row["rejected_output_unvalidated"] = generator.last_rejected_output
                 row["usage"] = generator.last_usage
             else:
                 row["preflight_passed"] = True
@@ -114,6 +130,7 @@ def main() -> None:
                   "questions_sha256": sha256(args.questions.read_bytes()).hexdigest(),
                   "retrieval_report_sha256": sha256(args.report.read_bytes()).hexdigest(),
                   "generation_run": args.live, "paid_api_calls": args.live,
+                  "rejected_output_diagnostics": bool(args.diagnostic_case),
                   "attempted_generation_requests": len(rows) if args.live else 0,
                   "labels_provisional": any(r["label_status"] == "provisional" for r in rows),
                   "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
@@ -123,7 +140,8 @@ def main() -> None:
                   "token_usage": {"responses_with_usage": len(usage),
                                   "input_tokens": sum(u["input_tokens"] for u in usage),
                                   "output_tokens": sum(u["output_tokens"] for u in usage)},
-                  "scope_note": "All labelled questions, top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+                  "scope_note": ("Selected public diagnostic cases" if args.diagnostic_case else "All labelled questions")
+                                + "; top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
                   "cases": rows}
         if args.output:
             with args.output.open("x", encoding="utf-8") as handle:
