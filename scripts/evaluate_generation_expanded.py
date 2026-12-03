@@ -14,6 +14,7 @@ from backend.generation.openai_provider import (
     OPENAI_CONTEXT_BYTE_BUDGET, OPENAI_OUTPUT_SCHEMA_VERSION, OpenAIGenerator, OpenAISettings, prepare_openai_request,
 )
 from backend.generation.replay import load_replay
+from backend.generation.spans import SPAN_PROMPT_VERSION
 from backend.retrieval.corpus import RetrievalError, load_corpus
 from backend.retrieval.evaluation import load_questions
 
@@ -124,6 +125,7 @@ def main() -> None:
         usage = [r["usage"] for r in rows if r.get("usage")]
         report = {"provider": "openai", "model": settings.model, "reasoning_effort": "none",
                   "output_schema_version": OPENAI_OUTPUT_SCHEMA_VERSION, "max_output_tokens": settings.max_output_tokens,
+                  "prompt_version": SPAN_PROMPT_VERSION,
                   "context_byte_budget": OPENAI_CONTEXT_BYTE_BUDGET, "top_k": 5,
                   "recorded_at_utc": datetime.now(timezone.utc).isoformat(), "corpus_id": corpus.corpus_id,
                   "questions_sha256": sha256(args.questions.read_bytes()).hexdigest(),

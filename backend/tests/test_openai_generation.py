@@ -9,7 +9,7 @@ import pytest
 from backend.generation.answers import LIMITATION_NOTICES, Evidence, GenerationError
 from backend.generation.ollama import OllamaSettings, prepare_request
 from backend.generation.openai_provider import OpenAIGenerator, OpenAISettings, prepare_openai_request
-from backend.generation.spans import make_source_spans
+from backend.generation.spans import SPAN_PROMPT_VERSION, make_source_spans
 from scripts import evaluate_generation
 from scripts.compare_generation import compare_reports
 
@@ -63,7 +63,9 @@ def test_openai_failures_cannot_bypass_shared_validation(evidence, kind):
         return response
     generator.client = SimpleNamespace(responses=SimpleNamespace(create=create))
     if kind == "valid":
-        assert generator.generate("A test?", evidence)["validation"]["quotes_matched"] is True
+        result = generator.generate("A test?", evidence)
+        assert result["validation"]["quotes_matched"] is True
+        assert result["prompt_version"] == SPAN_PROMPT_VERSION
     else:
         with pytest.raises(GenerationError):
             generator.generate("A test?", evidence)

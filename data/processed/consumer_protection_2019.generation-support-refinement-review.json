@@ -1,0 +1,153 @@
+{
+  "recorded_at_utc": "2026-12-03T05:59:48.900195+00:00",
+  "report_sha256": "38d17018202f3a122bdbc23b2ab888990e633aae787e7555df60ddc5347bafae",
+  "baseline_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+  "review_scope": "All eight claims from the four affected public cases inspected by the implementing agent against their own selected passages. Mechanical source checks are separate from semantic inspection; not independent legal validation.",
+  "prompt_version": "2",
+  "schema_version": "4",
+  "mechanical_audit": {
+    "cases": 4,
+    "exact_source_slices": 14,
+    "all_passed": true
+  },
+  "known_failure": "The historical paraphrase-definitions claim 2 covered later examples beyond its selected citations. This rerun narrows the examples and selects the receipt passage; the observed gap is not reproduced.",
+  "checks": [
+    {
+      "id": "definitions",
+      "status_matches_expectation": true,
+      "exact_source_slices": 2,
+      "trusted_metadata_matches": true,
+      "claims": [
+        {
+          "claim_number": 1,
+          "text": "In the supplied 2019 Gazette text of the Consumer Protection Act, 2019, section 2(9) defines “consumer rights,” and section 2(47) defines “unfair trade practice.”",
+          "selected_span_ids": [
+            "13c597f93254:4384",
+            "13c597f93254:17188"
+          ],
+          "agent_inspection": "supported_by_selected_passages_in_this_run",
+          "rationale": "Locates consumer rights at 2(9) and unfair trade practice at 2(47); both headings appear in its own selected passages."
+        }
+      ]
+    },
+    {
+      "id": "paraphrase-definitions",
+      "status_matches_expectation": true,
+      "exact_source_slices": 6,
+      "trusted_metadata_matches": true,
+      "claims": [
+        {
+          "claim_number": 1,
+          "text": "The Act explains consumer rights in section 2(9), which lists rights including protection from goods or services hazardous to life and property, information about quality and price, access to a variety of goods or services at competitive prices where possible, being heard, redress against unfair trade practices, and consumer awareness.",
+          "selected_span_ids": [
+            "13c597f93254:4384",
+            "13c597f93254:5213"
+          ],
+          "agent_inspection": "supported_by_selected_passages_in_this_run",
+          "rationale": "Consumer-rights examples appear across the two selected passages; the competitive-price access qualification where possible is retained."
+        },
+        {
+          "claim_number": 2,
+          "text": "The Act defines “unfair trade practice” in section 2(47) as a practice used to promote the sale, use or supply of goods, or provision of services, that adopts an unfair method or unfair or deceptive practice. Examples include false claims about a product’s quality or a service’s standard, advertising a bargain price for goods not intended to be offered at that price, and failing to issue a bill or receipt as prescribed.",
+          "selected_span_ids": [
+            "13c597f93254:17188",
+            "13c597f93254:18066",
+            "13c597f93254:20621",
+            "13c597f93254:23207"
+          ],
+          "agent_inspection": "supported_by_selected_passages_in_this_run",
+          "rationale": "Definition opening, false-representation examples, bargain-price example and bill/receipt provision each appear in selected passages. Receipt wording retains as prescribed. The previous unsupported catalogue and refund deadline are absent."
+        }
+      ]
+    },
+    {
+      "id": "scenario-definitions",
+      "status_matches_expectation": true,
+      "exact_source_slices": 5,
+      "trusted_metadata_matches": true,
+      "claims": [
+        {
+          "claim_number": 1,
+          "text": "Section 2(9) defines “consumer rights” to include protection against marketing goods, products or services hazardous to life and property; information about quality, quantity, potency, purity, standard and price to protect against unfair trade practices; and the right to seek redressal against unfair trade practices, among other listed rights.",
+          "selected_span_ids": [
+            "13c597f93254:4384",
+            "13c597f93254:5213"
+          ],
+          "agent_inspection": "supported_by_selected_passages_in_this_run",
+          "rationale": "The selected two passages cover the listed rights; among other listed rights makes the summary nonexhaustive."
+        },
+        {
+          "claim_number": 2,
+          "text": "Section 2(47) defines “unfair trade practice” as a trade practice for promoting the sale, use or supply of goods, or provision of services, that adopts an unfair method or unfair or deceptive practice, including the practices listed in the provision.",
+          "selected_span_ids": [
+            "13c597f93254:17188"
+          ],
+          "agent_inspection": "supported_by_selected_passages_in_this_run",
+          "rationale": "The selected passage contains the opening 2(47) definition; no later examples are asserted in this statement."
+        },
+        {
+          "claim_number": 3,
+          "text": "Examples under section 2(47) include falsely representing goods as having a particular standard, quality, quantity, grade, composition, style or model; representing that goods have benefits or characteristics they do not have; and making a false or misleading representation about the need for or usefulness of goods.",
+          "selected_span_ids": [
+            "13c597f93254:18066"
+          ],
+          "agent_inspection": "supported_by_selected_passages_in_this_run",
+          "rationale": "The selected passage covers 2(47)(i)(a), (d) and (f), corresponding to the three labelled examples."
+        },
+        {
+          "claim_number": 4,
+          "text": "Section 2(28) defines a “misleading advertisement” to include an advertisement that falsely describes a product or gives a false guarantee, or is likely to mislead consumers about its nature, substance, quantity or quality.",
+          "selected_span_ids": [
+            "13c597f93254:10325"
+          ],
+          "agent_inspection": "supported_by_selected_passages_in_this_run",
+          "rationale": "The selected passage covers 2(28)(i)-(ii); include signals a nonexhaustive description."
+        }
+      ]
+    },
+    {
+      "id": "scenario-mediation-referral",
+      "status_matches_expectation": true,
+      "exact_source_slices": 1,
+      "trusted_metadata_matches": true,
+      "claims": [
+        {
+          "claim_number": 1,
+          "text": "Section 37(1) of the supplied Act passage says that at the first hearing after admission, or at a later stage, if the District Commission considers that settlement may be acceptable to the parties, it may direct them—except in prescribed cases—to give written consent within five days to mediation. Under section 37(2), if the parties agree and give written consent, the Commission shall refer the matter to mediation within five days after receiving that consent.",
+          "selected_span_ids": [
+            "3a11f59a3959:0"
+          ],
+          "agent_inspection": "supported_by_selected_passages_in_this_run",
+          "rationale": "Selected section 37 covers both stages, prescribed-case exception, discretion to seek consent, written agreement and the two five-day periods. It describes the provision rather than guaranteeing an outcome."
+        }
+      ]
+    }
+  ],
+  "automated_semantic_support_verification": false,
+  "independent_legal_validation": false,
+  "remaining_limits": [
+    "Only four cases rerun once; no new 32-case score.",
+    "No dedicated clarification or injection probes in this refinement.",
+    "Prompt instructions cannot guarantee faithful claims or detect semantic support failures.",
+    "Current amendments, commencement and broader legal applicability remain unverified."
+  ],
+  "usage": {
+    "input_tokens": 30635,
+    "cache_write_30m_tokens": 30623,
+    "cached_read_tokens": 0,
+    "uncached_input_tokens": 12,
+    "output_tokens": 952,
+    "reasoning_tokens": 0
+  },
+  "cost_estimate": {
+    "usd": 0.004305075,
+    "rates_usd_per_million_previously_recorded": {
+      "uncached_input": 0.1,
+      "cache_write_30m": 0.125,
+      "cached_read": 0.01,
+      "output": 0.5
+    },
+    "billing_verified": false,
+    "note": "Uses rates previously recorded in generation-comparison.md; not a current pricing check or invoice."
+  }
+}

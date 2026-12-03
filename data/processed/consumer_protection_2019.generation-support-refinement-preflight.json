@@ -1,0 +1,132 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "output_schema_version": "4",
+  "max_output_tokens": 900,
+  "prompt_version": "2",
+  "context_byte_budget": 65536,
+  "top_k": 5,
+  "recorded_at_utc": "2026-12-03T05:58:00.768924+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "generation_run": false,
+  "paid_api_calls": false,
+  "rejected_output_diagnostics": true,
+  "attempted_generation_requests": 0,
+  "labels_provisional": true,
+  "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "summary": {
+    "preflight_passed": 4
+  },
+  "by_category": {},
+  "token_usage": {
+    "responses_with_usage": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "scope_note": "Selected public diagnostic cases; top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+  "cases": [
+    {
+      "id": "definitions",
+      "question": "Which provision defines consumer rights and an unfair trade practice?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        35,
+        20
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "911c13d7d2b38967b5607c1b595f6247a9697db9edf6457cf0a0baa1141f219c",
+      "preflight_passed": true,
+      "elapsed_seconds": 2.5000008463393897e-06
+    },
+    {
+      "id": "paraphrase-definitions",
+      "question": "Where does the Act explain consumer rights and what counts as an unfair trading practice?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        35,
+        17
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "0c9a66b09d559acc1000576826b01851e3567e2757630c53a6137b364067649b",
+      "preflight_passed": true,
+      "elapsed_seconds": 1.7000002117129043e-06
+    },
+    {
+      "id": "scenario-definitions",
+      "question": "An online shop advertises a product using false claims. I want the Act passages defining consumer rights and unfair trade practice, rather than a decision about my case.",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        17,
+        20
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "b5a89cd53246ea90426e9fa0f6e6135563368a2cb0555cc341e32451b5efe049",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.999998731771484e-07
+    },
+    {
+      "id": "scenario-mediation-referral",
+      "question": "Our consumer complaint has been admitted and both sides would consider settlement. Which passage describes written consent and referral by the District Commission to mediation?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        80,
+        81,
+        76,
+        78
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "8b8422424aab1cbc8ef39d6d4a71c5786ba8a91655057eddd5d5d29b6a64f321",
+      "preflight_passed": true,
+      "elapsed_seconds": 5.000001692678779e-07
+    }
+  ]
+}

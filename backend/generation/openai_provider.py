@@ -6,7 +6,7 @@ import json
 from openai import OpenAI, OpenAIError
 
 from backend.generation.answers import Evidence, GenerationError, display_result
-from backend.generation.spans import prepare_span_input, resolve_span_answer
+from backend.generation.spans import SPAN_PROMPT_VERSION, prepare_span_input, resolve_span_answer
 
 
 DEFAULT_OPENAI_MODEL = "gpt-6-luna"
@@ -80,6 +80,7 @@ class OpenAIGenerator:
             raise
         return {**display_result(answer, evidence), "provider": "openai", "model": response.model,
                 "requested_model": self.settings.model, "output_schema_version": OPENAI_OUTPUT_SCHEMA_VERSION,
+                "prompt_version": SPAN_PROMPT_VERSION,
                 "citation_spans": citation_spans,
                 "reasoning_effort": "none", "max_output_tokens": self.settings.max_output_tokens,
                 "usage": self.last_usage, "store": False}

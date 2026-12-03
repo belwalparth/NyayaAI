@@ -669,3 +669,101 @@ to move forward. The claim-support finding remains open for reliability work;
 this human progression decision does not establish independent legal correctness
 or approve public release. M3 implementation remains subject to the milestone
 approach/approval workflow recorded in the plan.
+
+
+## Focused claim-support refinement: prompt 2
+
+On 2026-12-03 the developer approved moving from retrieval tuning to the known
+answer-support failure. Scope: refine statement-to-citation alignment and test only
+affected cases, while retaining vector retrieval, full parent context, schema 4,
+source-span extraction, the small OpenAI model, reasoning none and 900 output tokens.
+No extra model step, retry, semantic judge or dependency was introduced.
+
+### What changed and why
+
+The historical `paraphrase-definitions` claim 2 summarized many section 2(47)
+examples and exceptions while its five selected passages stopped in clause (ii).
+The later text existed in the full source context but was not covered by that
+claim's citations. Existing checks correctly verified the selected quotations;
+they could not establish that those quotations supported the whole statement.
+
+`backend/generation/spans.py` now asks the model to select passages before wording
+each focused proposition, split or narrow statements needing more than five
+passages, give labelled examples instead of exhaustive catalogues, and remove
+clauses unsupported by their own citations while keeping material qualifications.
+These instructions replace the previous general support sentence rather than
+adding a second prompt or call. There is no enforced semantic reasoning trace.
+
+The data flow remains: full parents -> labelled passages -> one generation call ->
+Python extracts selected source slices -> existing structural/status/citation
+validation -> rendered answer. `prompt_version: "2"` is recorded separately from
+unchanged `output_schema_version: "4"` in OpenAI results and the expanded evaluation
+report. Older version-less reports are preserved as historical measurements.
+
+A schema change or a second-model judge would add complexity and still require
+validation of semantic judgments. The selected refinement is cheaper and smaller,
+but its trade-off is important: prompt compliance is not guaranteed, and no new
+programmatic entailment checker was implemented. `claim_support_verified` stays
+**false** in runtime and evaluation results. The existing test demonstrating that
+a real span can accompany a misleading claim is deliberately retained.
+
+### Targeted results and inspection
+
+Only four public questions were run once, selected before the run:
+
+| Case | Reason for selection | Outcome |
+| --- | --- | --- |
+| `definitions` | Basic provision identification | Answered; two selected passages cover both headings |
+| `paraphrase-definitions` | Known long-catalogue support gap | Answered; narrower examples cite their respective passages |
+| `scenario-definitions` | Same long section with an applied question | Answered; definition and examples separated, cited misleading-advertisement context retained |
+| `scenario-mediation-referral` | Check material conditions survive concision | Answered; written consent, prescribed-case exception and both five-day periods retained |
+
+All four returned validated structures and matched their provisionally expected
+status. Agent inspection covered **all eight claims** against each claim's own
+selected passages, rather than merely finding matching section numbers. The new
+paraphrase claim uses false-representation, bargain-price and receipt examples;
+it now selects the later receipt passage and retains `as prescribed`. The prior
+long list including gifts, safety, hoarding, confidential information and refund
+deadlines is absent. The observed support gap is not reproduced in this run.
+
+The inspection is by the implementing agent, not independent legal validation or
+an automated correctness guarantee. Examples are deliberately nonexhaustive;
+source currency, commencement and real-world applicability remain unverified.
+These four cases do not measure broader status accuracy, clarification or injection
+resistance. The historical 32-case report remains unchanged; no new 32-case result
+is claimed. Differences in one sampled response do not establish reproducibility
+or isolate prompt effects from model variability.
+
+An offline audit rebuilt full evidence from the validated corpus and saved vector
+rankings, reapplied answer validation, checked offsets and exact source slices,
+matched every claim reference to its selected passage and verified trusted metadata:
+**14 selected slices passed across all four cases**. This mechanical audit is
+separate from the eight-claim semantic inspection.
+
+### Usage and verification
+
+Exactly **four generation requests**, no query embeddings or extra judge calls.
+Mean validated response latency: **2.95s**. Usage: **30,635 input**, **952 output**,
+zero reasoning tokens. Input detail: 30,623 30-minute cache-write tokens, zero
+cached-read tokens and 12 uncached tokens. Using the previously recorded rates
+produces an estimate of **$0.004305075**, about **0.43 US cents**; rates were not
+rechecked in this task and this is not verified billing. Input context was retained,
+so this is not an input-token optimization.
+
+Local suite: **217 passed, 11 PostgreSQL tests skipped**, 14.09s. Database code did
+not change; the DB suite was not rerun for this prompt refinement. Existing mocked
+provider tests still verify exactly one request and strict rejection of invalid
+citations/statuses, with prompt-version provenance checked on successful output.
+`git diff --check` passed. No test purports to prove arbitrary semantic support.
+
+Artifacts:
+
+- [Four-case preflight](../data/processed/consumer_protection_2019.generation-support-refinement-preflight.json)
+- [Answers, source selections and actual usage](../data/processed/consumer_protection_2019.generation-support-refinement.json)
+- [Mechanical audit and per-claim inspection](../data/processed/consumer_protection_2019.generation-support-refinement-review.json)
+
+Learning exercise: compare historical `paraphrase-definitions` claim 2 with the
+new one. Locate the selected passage for each new example, especially receipts.
+Explain why removing unsupported detail can improve citation alignment without
+changing retrieval, and why a prompt instruction cannot make
+`claim_support_verified` true. Human review is pending before further M4 work.

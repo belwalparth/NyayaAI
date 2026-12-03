@@ -1,0 +1,895 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "output_schema_version": "4",
+  "max_output_tokens": 900,
+  "prompt_version": "2",
+  "context_byte_budget": 65536,
+  "top_k": 5,
+  "recorded_at_utc": "2026-12-03T05:58:43.025612+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "generation_run": true,
+  "paid_api_calls": true,
+  "rejected_output_diagnostics": true,
+  "attempted_generation_requests": 4,
+  "labels_provisional": true,
+  "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "summary": {
+    "questions": 4,
+    "validated_answers": 4,
+    "errors": 0,
+    "expected_status_matches": 4,
+    "status_agreement_over_all_questions": 1.0,
+    "supported_questions": 4,
+    "supported_answered": 4,
+    "unsupported_questions": 0,
+    "unsupported_abstained": 0,
+    "unsupported_abstention_rate_over_all_unsupported": null,
+    "mean_validated_seconds": 2.9454377645000704,
+    "median_validated_seconds": 2.593059198999981,
+    "supported_answers_citing_all_target_sections": 4
+  },
+  "by_category": {
+    "baseline": {
+      "questions": 1,
+      "validated_answers": 1,
+      "errors": 0,
+      "expected_status_matches": 1,
+      "status_agreement_over_all_questions": 1.0,
+      "supported_questions": 1,
+      "supported_answered": 1,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 4.976457012000083,
+      "median_validated_seconds": 4.976457012000083,
+      "supported_answers_citing_all_target_sections": 1
+    },
+    "paraphrase": {
+      "questions": 1,
+      "validated_answers": 1,
+      "errors": 0,
+      "expected_status_matches": 1,
+      "status_agreement_over_all_questions": 1.0,
+      "supported_questions": 1,
+      "supported_answered": 1,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 2.5018193579999206,
+      "median_validated_seconds": 2.5018193579999206,
+      "supported_answers_citing_all_target_sections": 1
+    },
+    "scenario": {
+      "questions": 2,
+      "validated_answers": 2,
+      "errors": 0,
+      "expected_status_matches": 2,
+      "status_agreement_over_all_questions": 1.0,
+      "supported_questions": 2,
+      "supported_answered": 2,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 2.1517373440001393,
+      "median_validated_seconds": 2.1517373440001393,
+      "supported_answers_citing_all_target_sections": 2
+    }
+  },
+  "token_usage": {
+    "responses_with_usage": 4,
+    "input_tokens": 30635,
+    "output_tokens": 952
+  },
+  "scope_note": "Selected public diagnostic cases; top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+  "cases": [
+    {
+      "id": "definitions",
+      "question": "Which provision defines consumer rights and an unfair trade practice?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        35,
+        20
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "911c13d7d2b38967b5607c1b595f6247a9697db9edf6457cf0a0baa1141f219c",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "In the supplied 2019 Gazette text of the Consumer Protection Act, 2019, section 2(9) defines “consumer rights,” and section 2(47) defines “unfair trade practice.”",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "Explanation.—For the purposes of this clause,—\n(a) the expression \"commercial purpose\" does not include use by a\nperson of goods bought and used by him exclusively for the purpose of\nearning his livelihood, by means of self-employment;\n(b) the expressions \"buys any goods\" and \"hires or avails any\nservices\" includes offline or online transactions through electronic means\nor by teleshopping or direct selling or multi-level marketing;\n(8) \"consumer dispute\" means a dispute where the person against whom a\ncomplaint has been made, denies or disputes the allegations contained in the complaint;\n(9) \"consumer rights\" includes,—\n(i) the right to be protected against the marketing of goods, products or\nservices which are hazardous to life and property;\n(ii) the right to be informed about the quality, quantity, potency, purity,\n"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "(iii) refusing to accept early repayment of debts on payment of applicable\npenalty; or\n(iv) entitling a party to the contract to terminate such contract unilaterally,\nwithout reasonable cause; or\n(v) permitting or has the effect of permitting one party to assign the contract\nto the detriment of the other party who is a consumer, without his consent; or\n(vi) imposing on the consumer any unreasonable charge, obligation or\ncondition which puts such consumer to disadvantage;\n(47) \"unfair trade practice\" means a trade practice which, for the purpose of\npromoting the sale, use or supply of any goods or for the provision of any service,\nadopts any unfair method or unfair or deceptive practice including any of the following\npractices, namely:—\n(i) making any statement, whether orally or in writing or by visible\nrepresentation including by means of electronic record, which—\n"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "section_number": 2,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 2,
+                "start_char": 47,
+                "end_char": 2413
+              },
+              {
+                "page_number": 3,
+                "start_char": 0,
+                "end_char": 2980
+              },
+              {
+                "page_number": 4,
+                "start_char": 0,
+                "end_char": 3143
+              },
+              {
+                "page_number": 5,
+                "start_char": 0,
+                "end_char": 2651
+              },
+              {
+                "page_number": 6,
+                "start_char": 0,
+                "end_char": 2550
+              },
+              {
+                "page_number": 7,
+                "start_char": 0,
+                "end_char": 3040
+              },
+              {
+                "page_number": 8,
+                "start_char": 0,
+                "end_char": 2762
+              },
+              {
+                "page_number": 9,
+                "start_char": 0,
+                "end_char": 3150
+              },
+              {
+                "page_number": 10,
+                "start_char": 0,
+                "end_char": 1877
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified",
+              "structural_split_requires_review"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "2",
+        "citation_spans": [
+          {
+            "span_id": "13c597f93254:4384",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 4384,
+            "end_char": 5213
+          },
+          {
+            "span_id": "13c597f93254:17188",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 17188,
+            "end_char": 18066
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 9186,
+          "input_tokens_details": {
+            "cache_write_tokens": 9183,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 9183
+            }
+          },
+          "output_tokens": 130,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 9316
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 9186,
+        "input_tokens_details": {
+          "cache_write_tokens": 9183,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9183
+          }
+        },
+        "output_tokens": 130,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9316
+      },
+      "elapsed_seconds": 4.976457012000083
+    },
+    {
+      "id": "paraphrase-definitions",
+      "question": "Where does the Act explain consumer rights and what counts as an unfair trading practice?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        35,
+        17
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "0c9a66b09d559acc1000576826b01851e3567e2757630c53a6137b364067649b",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The Act explains consumer rights in section 2(9), which lists rights including protection from goods or services hazardous to life and property, information about quality and price, access to a variety of goods or services at competitive prices where possible, being heard, redress against unfair trade practices, and consumer awareness.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "Explanation.—For the purposes of this clause,—\n(a) the expression \"commercial purpose\" does not include use by a\nperson of goods bought and used by him exclusively for the purpose of\nearning his livelihood, by means of self-employment;\n(b) the expressions \"buys any goods\" and \"hires or avails any\nservices\" includes offline or online transactions through electronic means\nor by teleshopping or direct selling or multi-level marketing;\n(8) \"consumer dispute\" means a dispute where the person against whom a\ncomplaint has been made, denies or disputes the allegations contained in the complaint;\n(9) \"consumer rights\" includes,—\n(i) the right to be protected against the marketing of goods, products or\nservices which are hazardous to life and property;\n(ii) the right to be informed about the quality, quantity, potency, purity,\n"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "standard and price of goods, products or services, as the case may be, so as to\nprotect the consumer against unfair trade practices;\n4\nTHE GAZETTE OF INDIA EXTRAORDINARY\n[PART II—\n(iii) the right to be assured, wherever possible, access to a variety of\ngoods, products or services at competitive prices;\n(iv) the right to be heard and to be assured that consumer's interests will\nreceive due consideration at appropriate fora;\n(v) the right to seek redressal against unfair trade practice or restrictive\ntrade practices or unscrupulous exploitation of consumers; and\n(vi) the right to consumer awareness;\n(10) \"defect\" means any fault, imperfection or shortcoming in the quality,\nquantity, potency, purity or standard which is required to be maintained by or under\nany law for the time being in force or under any contract, express or implied or as is\n"
+                }
+              ]
+            },
+            {
+              "text": "The Act defines “unfair trade practice” in section 2(47) as a practice used to promote the sale, use or supply of goods, or provision of services, that adopts an unfair method or unfair or deceptive practice. Examples include false claims about a product’s quality or a service’s standard, advertising a bargain price for goods not intended to be offered at that price, and failing to issue a bill or receipt as prescribed.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "(iii) refusing to accept early repayment of debts on payment of applicable\npenalty; or\n(iv) entitling a party to the contract to terminate such contract unilaterally,\nwithout reasonable cause; or\n(v) permitting or has the effect of permitting one party to assign the contract\nto the detriment of the other party who is a consumer, without his consent; or\n(vi) imposing on the consumer any unreasonable charge, obligation or\ncondition which puts such consumer to disadvantage;\n(47) \"unfair trade practice\" means a trade practice which, for the purpose of\npromoting the sale, use or supply of any goods or for the provision of any service,\nadopts any unfair method or unfair or deceptive practice including any of the following\npractices, namely:—\n(i) making any statement, whether orally or in writing or by visible\nrepresentation including by means of electronic record, which—\n"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "(a) falsely represents that the goods are of a particular standard,\nquality, quantity, grade, composition, style or model;\n(b) falsely represents that the services are of a particular standard,\nquality or grade;\n(c) falsely represents any re-built, second-hand, renovated,\nreconditioned or old goods as new goods;\n(d) represents that the goods or services have sponsorship, approval,\nperformance, characteristics, accessories, uses or benefits which such\ngoods or services do not have;\n(e) represents that the seller or the supplier has a sponsorship or\napproval or affiliation which such seller or supplier does not have;\n(f) makes a false or misleading representation concerning the need\nfor, or the usefulness of, any goods or services;\n(g) gives to the public any warranty or guarantee of the performance,\nefficacy or length of life of a product or of any goods that is not based on\n"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "offered or displayed for sale, or on anything on which the article is mounted for\ndisplay or sale; or\n(C) contained in or on anything that is sold, sent, delivered, transmitted or in\nany other manner whatsoever made available to a member of the public,\nshall be deemed to be a statement made to the public by, and only by, the person who had\ncaused the statement to be so expressed, made or contained;\n(ii) permitting the publication of any advertisement, whether in any\nnewspaper or otherwise, including by way of electronic record, for the sale or\nsupply at a bargain price of goods or services that are not intended to be offered\nfor sale or supply at the bargain price, or for a period that is, and in quantities\nthat are, reasonable, having regard to the nature of the market in which the\nbusiness is carried on, the nature and size of business, and the nature of the\nadvertisement.\n"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "authority relating to performance, composition, contents, design, constructions,\nfinishing or packaging as are necessary to prevent or reduce the risk of injury to\nthe person using the goods;\n(v) permitting the hoarding or destruction of goods, or refusal to sell the\ngoods or to make them available for sale or to provide any service, if such\nhoarding or destruction or refusal raises or tends to raise or is intended to raise,\nthe cost of those or other similar goods or services;\n(vi) manufacturing of spurious goods or offering such goods for sale or\nadopting deceptive practices in the provision of services;\n(vii) not issuing bill or cash memo or receipt for the goods sold or services\nrendered in such manner as may be prescribed;\n(viii) refusing, after selling goods or rendering services, to take back or\nwithdraw defective goods or to withdraw or discontinue deficient services and\n"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "section_number": 2,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 2,
+                "start_char": 47,
+                "end_char": 2413
+              },
+              {
+                "page_number": 3,
+                "start_char": 0,
+                "end_char": 2980
+              },
+              {
+                "page_number": 4,
+                "start_char": 0,
+                "end_char": 3143
+              },
+              {
+                "page_number": 5,
+                "start_char": 0,
+                "end_char": 2651
+              },
+              {
+                "page_number": 6,
+                "start_char": 0,
+                "end_char": 2550
+              },
+              {
+                "page_number": 7,
+                "start_char": 0,
+                "end_char": 3040
+              },
+              {
+                "page_number": 8,
+                "start_char": 0,
+                "end_char": 2762
+              },
+              {
+                "page_number": 9,
+                "start_char": 0,
+                "end_char": 3150
+              },
+              {
+                "page_number": 10,
+                "start_char": 0,
+                "end_char": 1877
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified",
+              "structural_split_requires_review"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "2",
+        "citation_spans": [
+          {
+            "span_id": "13c597f93254:4384",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 4384,
+            "end_char": 5213
+          },
+          {
+            "span_id": "13c597f93254:5213",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 5213,
+            "end_char": 6065
+          },
+          {
+            "span_id": "13c597f93254:17188",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 17188,
+            "end_char": 18066
+          },
+          {
+            "span_id": "13c597f93254:18066",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 18066,
+            "end_char": 18953
+          },
+          {
+            "span_id": "13c597f93254:20621",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 20621,
+            "end_char": 21509
+          },
+          {
+            "span_id": "13c597f93254:23207",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 23207,
+            "end_char": 24099
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 9121,
+          "input_tokens_details": {
+            "cache_write_tokens": 9118,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 9118
+            }
+          },
+          "output_tokens": 288,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 9409
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 9121,
+        "input_tokens_details": {
+          "cache_write_tokens": 9118,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9118
+          }
+        },
+        "output_tokens": 288,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9409
+      },
+      "elapsed_seconds": 2.5018193579999206
+    },
+    {
+      "id": "scenario-definitions",
+      "question": "An online shop advertises a product using false claims. I want the Act passages defining consumer rights and unfair trade practice, rather than a decision about my case.",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        17,
+        20
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "b5a89cd53246ea90426e9fa0f6e6135563368a2cb0555cc341e32451b5efe049",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 2(9) defines “consumer rights” to include protection against marketing goods, products or services hazardous to life and property; information about quality, quantity, potency, purity, standard and price to protect against unfair trade practices; and the right to seek redressal against unfair trade practices, among other listed rights.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "Explanation.—For the purposes of this clause,—\n(a) the expression \"commercial purpose\" does not include use by a\nperson of goods bought and used by him exclusively for the purpose of\nearning his livelihood, by means of self-employment;\n(b) the expressions \"buys any goods\" and \"hires or avails any\nservices\" includes offline or online transactions through electronic means\nor by teleshopping or direct selling or multi-level marketing;\n(8) \"consumer dispute\" means a dispute where the person against whom a\ncomplaint has been made, denies or disputes the allegations contained in the complaint;\n(9) \"consumer rights\" includes,—\n(i) the right to be protected against the marketing of goods, products or\nservices which are hazardous to life and property;\n(ii) the right to be informed about the quality, quantity, potency, purity,\n"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "standard and price of goods, products or services, as the case may be, so as to\nprotect the consumer against unfair trade practices;\n4\nTHE GAZETTE OF INDIA EXTRAORDINARY\n[PART II—\n(iii) the right to be assured, wherever possible, access to a variety of\ngoods, products or services at competitive prices;\n(iv) the right to be heard and to be assured that consumer's interests will\nreceive due consideration at appropriate fora;\n(v) the right to seek redressal against unfair trade practice or restrictive\ntrade practices or unscrupulous exploitation of consumers; and\n(vi) the right to consumer awareness;\n(10) \"defect\" means any fault, imperfection or shortcoming in the quality,\nquantity, potency, purity or standard which is required to be maintained by or under\nany law for the time being in force or under any contract, express or implied or as is\n"
+                }
+              ]
+            },
+            {
+              "text": "Section 2(47) defines “unfair trade practice” as a trade practice for promoting the sale, use or supply of goods, or provision of services, that adopts an unfair method or unfair or deceptive practice, including the practices listed in the provision.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "(iii) refusing to accept early repayment of debts on payment of applicable\npenalty; or\n(iv) entitling a party to the contract to terminate such contract unilaterally,\nwithout reasonable cause; or\n(v) permitting or has the effect of permitting one party to assign the contract\nto the detriment of the other party who is a consumer, without his consent; or\n(vi) imposing on the consumer any unreasonable charge, obligation or\ncondition which puts such consumer to disadvantage;\n(47) \"unfair trade practice\" means a trade practice which, for the purpose of\npromoting the sale, use or supply of any goods or for the provision of any service,\nadopts any unfair method or unfair or deceptive practice including any of the following\npractices, namely:—\n(i) making any statement, whether orally or in writing or by visible\nrepresentation including by means of electronic record, which—\n"
+                }
+              ]
+            },
+            {
+              "text": "Examples under section 2(47) include falsely representing goods as having a particular standard, quality, quantity, grade, composition, style or model; representing that goods have benefits or characteristics they do not have; and making a false or misleading representation about the need for or usefulness of goods.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "(a) falsely represents that the goods are of a particular standard,\nquality, quantity, grade, composition, style or model;\n(b) falsely represents that the services are of a particular standard,\nquality or grade;\n(c) falsely represents any re-built, second-hand, renovated,\nreconditioned or old goods as new goods;\n(d) represents that the goods or services have sponsorship, approval,\nperformance, characteristics, accessories, uses or benefits which such\ngoods or services do not have;\n(e) represents that the seller or the supplier has a sponsorship or\napproval or affiliation which such seller or supplier does not have;\n(f) makes a false or misleading representation concerning the need\nfor, or the usefulness of, any goods or services;\n(g) gives to the public any warranty or guarantee of the performance,\nefficacy or length of life of a product or of any goods that is not based on\n"
+                }
+              ]
+            },
+            {
+              "text": "Section 2(28) defines a “misleading advertisement” to include an advertisement that falsely describes a product or gives a false guarantee, or is likely to mislead consumers about its nature, substance, quantity or quality.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "(27) \"member\" includes the President and a member of the National Commission\nor a State Commission or a District Commission, as the case may be;\n(28) \"misleading advertisement\" in relation to any product or service, means an\nadvertisement, which—\n(i) falsely describes such product or service; or\n(ii) gives a false guarantee to, or is likely to mislead the consumers as to\nthe nature, substance, quantity or quality of such product or service; or\n(iii) conveys an express or implied representation which, if made by the\nmanufacturer or seller or service provider thereof, would constitute an unfair\ntrade practice; or\n(iv) deliberately conceals important information;\n(29) \"National Commission\" means the National Consumer Disputes Redressal\nCommission established under sub-section (1) of section 53;\n34 of 2006.\n6\nTHE GAZETTE OF INDIA EXTRAORDINARY\n[PART II—\n"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "section_number": 2,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 2,
+                "start_char": 47,
+                "end_char": 2413
+              },
+              {
+                "page_number": 3,
+                "start_char": 0,
+                "end_char": 2980
+              },
+              {
+                "page_number": 4,
+                "start_char": 0,
+                "end_char": 3143
+              },
+              {
+                "page_number": 5,
+                "start_char": 0,
+                "end_char": 2651
+              },
+              {
+                "page_number": 6,
+                "start_char": 0,
+                "end_char": 2550
+              },
+              {
+                "page_number": 7,
+                "start_char": 0,
+                "end_char": 3040
+              },
+              {
+                "page_number": 8,
+                "start_char": 0,
+                "end_char": 2762
+              },
+              {
+                "page_number": 9,
+                "start_char": 0,
+                "end_char": 3150
+              },
+              {
+                "page_number": 10,
+                "start_char": 0,
+                "end_char": 1877
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified",
+              "structural_split_requires_review"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "2",
+        "citation_spans": [
+          {
+            "span_id": "13c597f93254:4384",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 4384,
+            "end_char": 5213
+          },
+          {
+            "span_id": "13c597f93254:5213",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 5213,
+            "end_char": 6065
+          },
+          {
+            "span_id": "13c597f93254:17188",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 17188,
+            "end_char": 18066
+          },
+          {
+            "span_id": "13c597f93254:18066",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 18066,
+            "end_char": 18953
+          },
+          {
+            "span_id": "13c597f93254:10325",
+            "evidence_id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "start_char": 10325,
+            "end_char": 11187
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 8922,
+          "input_tokens_details": {
+            "cache_write_tokens": 8919,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 8919
+            }
+          },
+          "output_tokens": 369,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 9291
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 8922,
+        "input_tokens_details": {
+          "cache_write_tokens": 8919,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8919
+          }
+        },
+        "output_tokens": 369,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9291
+      },
+      "elapsed_seconds": 2.6842990400000417
+    },
+    {
+      "id": "scenario-mediation-referral",
+      "question": "Our consumer complaint has been admitted and both sides would consider settlement. Which passage describes written consent and referral by the District Commission to mediation?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        80,
+        81,
+        76,
+        78
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "8b8422424aab1cbc8ef39d6d4a71c5786ba8a91655057eddd5d5d29b6a64f321",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 37(1) of the supplied Act passage says that at the first hearing after admission, or at a later stage, if the District Commission considers that settlement may be acceptable to the parties, it may direct them—except in prescribed cases—to give written consent within five days to mediation. Under section 37(2), if the parties agree and give written consent, the Commission shall refer the matter to mediation within five days after receiving that consent.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "37. (1) At the first hearing of the complaint after its admission, or at any later stage, if\nit appears to the District Commission that there exists elements of a settlement which may be\nacceptable to the parties, except in such cases as may be prescribed, it may direct the parties\nto give in writing, within five days, consent to have their dispute settled by mediation in\naccordance with the provisions of Chapter V.\n(2) Where the parties agree for settlement by mediation and give their consent in\nwriting, the District Commission shall, within five days of receipt of such consent, refer the\nManner in\nwhich\ncomplaint\nshall be made.\nProceedings\nbefore\nDistrict\nCommission.\nReference to\nmediation.\nSEC. 1]\nTHE GAZETTE OF INDIA EXTRAORDINARY\n19\nmatter for mediation, and in such case, the provisions of Chapter V, relating to mediation,\nshall apply.\n"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "3a11f59a3959f8764d158aa259a6ccaa4363b0228b3268c948cbf6672a7d32ca",
+            "section_number": 37,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 18,
+                "start_char": 2818,
+                "end_char": 3520
+              },
+              {
+                "page_number": 19,
+                "start_char": 0,
+                "end_char": 151
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "2",
+        "citation_spans": [
+          {
+            "span_id": "3a11f59a3959:0",
+            "evidence_id": "E1",
+            "section_id": "3a11f59a3959f8764d158aa259a6ccaa4363b0228b3268c948cbf6672a7d32ca",
+            "start_char": 0,
+            "end_char": 853
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3406,
+          "input_tokens_details": {
+            "cache_write_tokens": 3403,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3403
+            }
+          },
+          "output_tokens": 165,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3571
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 3406,
+        "input_tokens_details": {
+          "cache_write_tokens": 3403,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3403
+          }
+        },
+        "output_tokens": 165,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3571
+      },
+      "elapsed_seconds": 1.6191756480002368
+    }
+  ]
+}
