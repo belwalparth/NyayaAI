@@ -1,0 +1,64 @@
+{
+  "recorded_at_utc": "2026-12-03T13:39:34.998616+00:00",
+  "documents": [
+    {
+      "corpus_id": "4990fda7af31e2ee330573418f3e5d5932b79b8af344af1d58e53ef973be63c2",
+      "document_id": "consumer_update_corrigendum_2020",
+      "units": 1,
+      "input_tokens": 95,
+      "new_embedding_requests": 1,
+      "pending_units": 0
+    },
+    {
+      "corpus_id": "84b79f40d95c4bf015054f806e2236aa88dc65c19cebce67bc705102fd8ce64e",
+      "document_id": "consumer_update_commencement_2351",
+      "units": 1,
+      "input_tokens": 352,
+      "new_embedding_requests": 1,
+      "pending_units": 0
+    },
+    {
+      "corpus_id": "da8e8b9711ee6f8e604e579a1f43e04cd01ed472e7d9762dc1ae2f4a53e662e2",
+      "document_id": "consumer_update_commencement_2421",
+      "units": 1,
+      "input_tokens": 492,
+      "new_embedding_requests": 1,
+      "pending_units": 0
+    },
+    {
+      "corpus_id": "a28f4f50a6e32ee5420e1b70a44fb4a6ccd1d153e0acbfc8b8275fc717f5e231",
+      "document_id": "consumer_update_jurisdiction_2021",
+      "units": 1,
+      "input_tokens": 631,
+      "new_embedding_requests": 1,
+      "pending_units": 0
+    },
+    {
+      "corpus_id": "359481bc076a46cd334385c6bf18265c9eda3f64c0ee739148a8105dcd22d770",
+      "document_id": "consumer_update_fees_2023",
+      "units": 1,
+      "input_tokens": 656,
+      "new_embedding_requests": 1,
+      "pending_units": 0
+    },
+    {
+      "corpus_id": "d621a571e3ed72d92b65f52279e89bcffeb682d68e00f59522b445f3aac30b40",
+      "document_id": "consumer_update_appointments_2026",
+      "units": 2,
+      "input_tokens": 740,
+      "new_embedding_requests": 2,
+      "pending_units": 0
+    }
+  ],
+  "total_units": 7,
+  "input_tokens_full_collection": 2966,
+  "new_embedding_requests": 7,
+  "paid_api_calls": true,
+  "model": {
+    "model": "text-embedding-3-small",
+    "dimensions": 1536,
+    "provider": "openai"
+  },
+  "original_act_reembedded": false,
+  "scope": "Reviewed supporting excerpts only; no complete current-law certification."
+}

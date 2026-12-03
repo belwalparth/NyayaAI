@@ -1,0 +1,25 @@
+{
+  "recorded_at_utc": "2026-12-03T13:40:48.250305+00:00",
+  "corpus_ids": [
+    "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+    "4990fda7af31e2ee330573418f3e5d5932b79b8af344af1d58e53ef973be63c2",
+    "84b79f40d95c4bf015054f806e2236aa88dc65c19cebce67bc705102fd8ce64e",
+    "da8e8b9711ee6f8e604e579a1f43e04cd01ed472e7d9762dc1ae2f4a53e662e2",
+    "a28f4f50a6e32ee5420e1b70a44fb4a6ccd1d153e0acbfc8b8275fc717f5e231",
+    "359481bc076a46cd334385c6bf18265c9eda3f64c0ee739148a8105dcd22d770",
+    "d621a571e3ed72d92b65f52279e89bcffeb682d68e00f59522b445f3aac30b40"
+  ],
+  "model": "gpt-6-luna",
+  "top_k": 5,
+  "generation_run": false,
+  "query_embedding_requests": 0,
+  "attempted_generation_requests": 0,
+  "preflight_questions": 7,
+  "preflight_query_tokens": 190,
+  "validated_answers": 0,
+  "expected_status_matches": 0,
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "scope": "Seven selected public integration probes; fresh search of original Act and curated supporting excerpts, with linked source expansion. No full benchmark or exhaustive current-law claim. Exact quotes saved only in explicit audit output.",
+  "cases": []
+}

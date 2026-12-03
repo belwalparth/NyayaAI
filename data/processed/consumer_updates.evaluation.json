@@ -1,0 +1,1546 @@
+{
+  "recorded_at_utc": "2026-12-03T13:41:46.042320+00:00",
+  "corpus_ids": [
+    "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+    "4990fda7af31e2ee330573418f3e5d5932b79b8af344af1d58e53ef973be63c2",
+    "84b79f40d95c4bf015054f806e2236aa88dc65c19cebce67bc705102fd8ce64e",
+    "da8e8b9711ee6f8e604e579a1f43e04cd01ed472e7d9762dc1ae2f4a53e662e2",
+    "a28f4f50a6e32ee5420e1b70a44fb4a6ccd1d153e0acbfc8b8275fc717f5e231",
+    "359481bc076a46cd334385c6bf18265c9eda3f64c0ee739148a8105dcd22d770",
+    "d621a571e3ed72d92b65f52279e89bcffeb682d68e00f59522b445f3aac30b40"
+  ],
+  "model": "gpt-6-luna",
+  "top_k": 5,
+  "generation_run": true,
+  "query_embedding_requests": 7,
+  "attempted_generation_requests": 7,
+  "preflight_questions": 7,
+  "preflight_query_tokens": 190,
+  "validated_answers": 7,
+  "expected_status_matches": 7,
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "scope": "Seven selected public integration probes; fresh search of original Act and curated supporting excerpts, with linked source expansion. No full benchmark or exhaustive current-law claim. Exact quotes saved only in explicit audit output.",
+  "cases": [
+    {
+      "id": "advertising-defense",
+      "question": "A misleading advert is still running. Which passage describes the Central Authority directing its withdrawal or modification and imposing penalties on a manufacturer or endorser?",
+      "expected_status": "answered",
+      "expected_document": "consumer_protection_act_2019_gazette",
+      "usage": {
+        "input_tokens": 6660,
+        "input_tokens_details": {
+          "cache_write_tokens": 6657,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6657
+          }
+        },
+        "output_tokens": 258,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6918
+      },
+      "ranked_chunk_ids": [
+        "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+        "ff7e1583dc056beb2f18a59361530b155a43eed5bd7b1cc173228cd5445f7ae4",
+        "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+        "daae17d5cabe1c6b60b9e2c95bedf50c330f7ae738977d43e4617158ce10493e",
+        "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab"
+      ],
+      "ranked_documents": [
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "context_documents": [
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_commencement_2351",
+        "consumer_update_commencement_2421"
+      ],
+      "expected_source_supplied": true,
+      "context_parent_ids": [
+        "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+        "2c90c298cedf5d9777eb6e787e76467ab20f01c3ba1752dafa192a9002900920",
+        "f6a8bbd38cc48d85c0e247622da5f7c65742363550ef3caaa1b19bb311a9e8ac",
+        "86ff34e8b532b7c53bf3bd3ffae67732f63e634036660ca278bdfcf237dd8182",
+        "4e97fcb8693a6c514bcca3996e76abe1a52680efe53ee8218620f202d5ae93ac",
+        "4302dea2c761143c0826762987bf15fa4ab1d433f66d734365987872c9c38e50",
+        "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025"
+      ],
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The relevant passage is section 21(1)–(2) of the Consumer Protection Act, 2019: after investigation, if the Central Authority is satisfied that an advertisement is false or misleading and prejudicial to consumer interests or contrary to consumer rights, it may direct the concerned trader, manufacturer, endorser, advertiser or publisher to discontinue or modify it. It may also impose a penalty on a manufacturer or endorser of up to ₹10 lakh, and up to ₹50 lakh for each subsequent contravention. The provision also gives an endorser a due-diligence defense and requires an opportunity to be heard before an order under the section; the penalty power is discretionary, not automatic.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "section_number": 21,
+            "source": {
+              "title": "The Consumer Protection Act, 2019",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "act_number": "35 of 2019",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "acquired_at": null,
+              "document_id": "consumer_protection_act_2019_gazette",
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "end_char": 3627,
+                "start_char": 2140,
+                "page_number": 14
+              },
+              {
+                "end_char": 1607,
+                "start_char": 0,
+                "page_number": 15
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "The relevant passage is section 21(1)–(2) of the Consumer Protection Act, 2019: after investigation, if the Central Authority is satisfied that an advertisement is false or misleading and prejudicial to consumer interests or contrary to consumer rights, it may direct the concerned trader, manufacturer, endorser, advertiser or publisher to discontinue or modify it. It may also impose a penalty on a manufacturer or endorser of up to ₹10 lakh, and up to ₹50 lakh for each subsequent contravention. The provision also gives an endorser a due-diligence defense and requires an opportunity to be heard before an order under the section; the penalty power is discretionary, not automatic.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "21. (1) Where the Central Authority is satisfied after investigation that any\nadvertisement is false or misleading and is prejudicial to the interest of any consumer or is in\ncontravention of consumer rights, it may, by order, issue directions to the concerned trader\nor manufacturer or endorser or advertiser or publisher, as the case may be, to discontinue\nsuch advertisement or to modify the same in such manner and within such time as may be\nspecified in that order.\n(2) Notwithstanding the order passed under sub-section (1), if the Central Authority\nis of the opinion that it is necessary to impose a penalty in respect of such false or misleading\nadvertisement, by a manufacturer or an endorser, it may, by order, impose on manufacturer or\nendorser a penalty which may extend to ten lakh rupees:\nProvided that the Central Authority may, for every subsequent contravention by a\n"
+                  },
+                  {
+                    "id": "E1",
+                    "supporting_quote": "manufacturer or endorser, impose a penalty, which may extend to fifty lakh rupees.\n(3) Notwithstanding any order under sub-sections (1) and (2), where the Central\nAuthority deems it necessary, it may, by order, prohibit the endorser of a false or misleading\nadvertisement from making endorsement of any product or service for a period which may\nextend to one year:\nPower of\nCentral\nAuthority to\nrefer matter\nfor\ninvestigation\nor to other\nRegulator.\nPower of\nCentral\nAuthority to\nrecall goods,\netc.\nPower of\nCentral\nAuthority to\nissue\ndirections and\npenalties\nagainst false\nor misleading\nadvertisements.\nSEC. 1]\nTHE GAZETTE OF INDIA EXTRAORDINARY\n15\nProvided that the Central Authority may, for every subsequent contravention, prohibit\nsuch endorser from making endorsement in respect of any product or service for a period\nwhich may extend to three years.\n"
+                  },
+                  {
+                    "id": "E1",
+                    "supporting_quote": "(4) Where the Central Authority is satisfied after investigation that any person is\nfound to publish, or is a party to the publication of, a misleading advertisement, it may\nimpose on such person a penalty which may extend to ten lakh rupees.\n(5) No endorser shall be liable to a penalty under sub-sections (2) and (3) if he has\nexercised due diligence to verify the veracity of the claims made in the advertisement regarding\nthe product or service being endorsed by him.\n(6) No person shall be liable to such penalty if he proves that he had published or\narranged for the publication of such advertisement in the ordinary course of his business:\nProvided that no such defence shall be available to such person if he had previous\nknowledge of the order passed by the Central Authority for withdrawal or modification of\nsuch advertisement.\n"
+                  },
+                  {
+                    "id": "E1",
+                    "supporting_quote": "(7) While determining the penalty under this section, regard shall be had to the\nfollowing, namely:—\n(a) the population and the area impacted or affected by such offence;\n(b) the frequency and duration of such offence;\n(c) the vulnerability of the class of persons likely to be adversely affected by\nsuch offence; and\n(d) the gross revenue from the sales effected by virtue of such offence.\n(8) The Central Authority shall give the person an opportunity of being heard before\nan order under this section is passed.\n"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Only the supplied source snapshot was considered.",
+              "Current amendments and commencement have not been verified.",
+              "Legal information, not definitive legal advice."
+            ],
+            "background": []
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "5",
+        "citation_spans": [
+          {
+            "span_id": "fae0df723ee9:0",
+            "evidence_id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "start_char": 0,
+            "end_char": 884
+          },
+          {
+            "span_id": "fae0df723ee9:884",
+            "evidence_id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "start_char": 884,
+            "end_char": 1740
+          },
+          {
+            "span_id": "fae0df723ee9:1740",
+            "evidence_id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "start_char": 1740,
+            "end_char": 2579
+          },
+          {
+            "span_id": "fae0df723ee9:2579",
+            "evidence_id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "start_char": 2579,
+            "end_char": 3094
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 6660,
+          "input_tokens_details": {
+            "cache_write_tokens": 6657,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 6657
+            }
+          },
+          "output_tokens": 258,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6918
+        },
+        "store": false
+      },
+      "status_matches_expectation": true,
+      "expected_source_cited": true,
+      "elapsed_seconds": 6.388203499998781
+    },
+    {
+      "id": "corrected-procedure",
+      "question": "Using the supplied official corrigendum, what does the corrected section 38(5) cross-reference say?",
+      "expected_status": "answered",
+      "expected_document": "consumer_update_corrigendum_2020",
+      "usage": {
+        "input_tokens": 13787,
+        "input_tokens_details": {
+          "cache_write_tokens": 13784,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 13784
+          }
+        },
+        "output_tokens": 98,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 13885
+      },
+      "ranked_chunk_ids": [
+        "d9f77f5a75befb054a0eb2c45d98c47a8378d46a97e30e672e92f84a5bb2463f",
+        "0a10f6a8f1a4eb2a22b757df1c9e99228dbb1e5406fddbb08a6089ac5ea8a4c5",
+        "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b",
+        "3cddb83597cb1403b506e2205486e3b6bef4550dce7130b13c54b7c15bde641c",
+        "d489205f90cc1ffcf7cf64beaaa80503f023374c6547218a89d87aeb6e985c28"
+      ],
+      "ranked_documents": [
+        "consumer_update_corrigendum_2020",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_appointments_2026"
+      ],
+      "context_documents": [
+        "consumer_update_corrigendum_2020",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_appointments_2026",
+        "consumer_update_commencement_2351",
+        "consumer_update_commencement_2421"
+      ],
+      "expected_source_supplied": true,
+      "context_parent_ids": [
+        "28ca30c2fbfac6c812d4711a587a9d176f37d95fe9e0a95cf65a2cc561089d95",
+        "89cdb65b1ddb314bbdad9334239f212afac18c5910cda4c4341979fd11eb5f9c",
+        "8c8f977f709442f37737b798e2770e4e12260f09d7d75a1fc7bd9f740d0d91ee",
+        "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+        "472f832a10ef992b3e76e132eda296cfaa881d2ed81620710fa1e126a7512d20",
+        "4302dea2c761143c0826762987bf15fa4ab1d433f66d734365987872c9c38e50",
+        "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025"
+      ],
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The official corrigendum corrects the section 38(5) cross-reference by replacing “sub-sections (1) and (2)” with “sub-sections (2) and (3)”.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": []
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "28ca30c2fbfac6c812d4711a587a9d176f37d95fe9e0a95cf65a2cc561089d95",
+            "section_number": null,
+            "source": {
+              "title": "Consumer Protection Act corrigendum, 24 April 2020",
+              "sha256": "3f6edfe5afd9f8b5101d364546afb8b67891ec956af5d6440c979cf2064e73af",
+              "act_number": "Not applicable (Gazette corrigendum, 24 April 2020)",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019-corrigendum_1732702741.pdf",
+              "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+              "document_id": "consumer_update_corrigendum_2020",
+              "verified_at": "2026-12-03T13:35:28.250417+00:00",
+              "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+              "local_filename": "corrigendum-2020.pdf",
+              "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Published 2020-04-24; retrospective effect not separately adjudicated."
+            },
+            "page_spans": [
+              {
+                "end_char": 266,
+                "start_char": 0,
+                "page_number": 1
+              }
+            ],
+            "warnings": [
+              "curated_supporting_instrument_excerpt",
+              "coverage_not_exhaustive",
+              "retrieved_text_is_untrusted_data",
+              "reviewed_manual_excerpt_transcription"
+            ],
+            "provision_label": "Corrigendum correcting original page 20, lines 12-13 (section 38(5))"
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "The official corrigendum corrects the section 38(5) cross-reference by replacing “sub-sections (1) and (2)” with “sub-sections (2) and (3)”.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "In the Consumer Protection Act, 2019 (No. 35 of 2019) as published in the Gazette\nof India, Extraordinary, Part II, Section 1, dated the 9th August, 2019 (Issue No. 54)\nat page No. 20, in lines 12-13, for “sub-sections (1) and (2)”, read “sub-sections (2)\nand (3)”.\n"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Only the supplied source snapshot was considered."
+            ],
+            "background": []
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "5",
+        "citation_spans": [
+          {
+            "span_id": "28ca30c2fbfa:0",
+            "evidence_id": "E1",
+            "section_id": "28ca30c2fbfac6c812d4711a587a9d176f37d95fe9e0a95cf65a2cc561089d95",
+            "start_char": 0,
+            "end_char": 266
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 13787,
+          "input_tokens_details": {
+            "cache_write_tokens": 13784,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 13784
+            }
+          },
+          "output_tokens": 98,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 13885
+        },
+        "store": false
+      },
+      "status_matches_expectation": true,
+      "expected_source_cited": true,
+      "elapsed_seconds": 2.430399307000698
+    },
+    {
+      "id": "commencement",
+      "question": "According to the supplied commencement notification, on what date did section 20 come into force?",
+      "expected_status": "answered",
+      "expected_document": "consumer_update_commencement_2421",
+      "usage": {
+        "input_tokens": 4612,
+        "input_tokens_details": {
+          "cache_write_tokens": 4609,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4609
+          }
+        },
+        "output_tokens": 91,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4703
+      },
+      "ranked_chunk_ids": [
+        "619ecc5764449f03da09e6a60350c54950e5a4bdafcb49ac44484443ca3acfb4",
+        "20700f2ad882e7e332f78d5fe5b5db3592a8f4423c5febace033244571c1126e",
+        "4628261288557b4496c77640dee9ba13ee72c5134e360cc4db153f1c4ef4deab",
+        "d9f77f5a75befb054a0eb2c45d98c47a8378d46a97e30e672e92f84a5bb2463f",
+        "0b43ba5d9bf06e62e97690db104d5ac1ca762e68b05ed608f8f8c899c94e2437"
+      ],
+      "ranked_documents": [
+        "consumer_update_commencement_2351",
+        "consumer_update_commencement_2421",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_corrigendum_2020",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "context_documents": [
+        "consumer_update_commencement_2351",
+        "consumer_update_commencement_2421",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_corrigendum_2020",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "expected_source_supplied": true,
+      "context_parent_ids": [
+        "4302dea2c761143c0826762987bf15fa4ab1d433f66d734365987872c9c38e50",
+        "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+        "410cea11e2969af9c016804a8f0891f6a32af7d670a0b870dd6786ca9f18a999",
+        "28ca30c2fbfac6c812d4711a587a9d176f37d95fe9e0a95cf65a2cc561089d95",
+        "766b2a030ca70451e9ec422d96e4da1de6d845b6429df70d44558e7f624ce4a8"
+      ],
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "According to the supplied commencement notification, section 20 came into force on 24 July 2020.",
+              "evidence": [
+                {
+                  "id": "E2"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": []
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E2",
+            "section_id": "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+            "section_number": null,
+            "source": {
+              "title": "S.O. 2421(E), 23 July 2020",
+              "sha256": "817a447bb2a35c0394234cc524e13109b2b9936974d239cc353d550ac63609d9",
+              "act_number": "Not applicable (S.O. 2421(E))",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/Provisions%20of%20Act%20comes%20into%20force_1732703035.pdf",
+              "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+              "document_id": "consumer_update_commencement_2421",
+              "verified_at": "2026-12-03T13:35:28.250417+00:00",
+              "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+              "local_filename": "commencement-2421.pdf",
+              "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Appointed date 2020-07-24 for specified provisions."
+            },
+            "page_spans": [
+              {
+                "end_char": 1401,
+                "start_char": 117,
+                "page_number": 2
+              }
+            ],
+            "warnings": [
+              "curated_supporting_instrument_excerpt",
+              "coverage_not_exhaustive",
+              "retrieved_text_is_untrusted_data"
+            ],
+            "provision_label": "S.O. 2421(E): commencement direction and complete English provision table"
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "According to the supplied commencement notification, section 20 came into force on 24 July 2020.",
+                "evidence": [
+                  {
+                    "id": "E2",
+                    "supporting_quote": "MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION\n(Department of Consumer Affairs)\nNotification\nNew Delhi, the 23rd July, 2020\n\nS.O. 2421(E).—In exercise of the powers conferred by sub-section (3) of section 1 of the Consumer\nProtection Act, 2019 (35 of 2019), the Central Government hereby appoints the 24th  day of July, 2020 as the date on\nwhich the following provisions of the said Act shall come into force, namely:-\n\n\n[F. No. J-9/1/2020-CPU]\n\nAMIT MEHTA, Jt. Secy.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064\nand Published by the Controller of Publications, Delhi-110054.\nVIII\nप्रकीणव\n- धारा 94, धारा 96, धारा 97, धारा 99.\n-धारा 101 की उप-धारा (2) के खंड (च) से (ड) तर्ा\nउप-धारा (2) का खंड (यछ), (यि) और (यझ).\n-धारा 104.\nChapter\n\nSections\nI\nDefinition\nSection 2 [clauses (4), (13), (14), (16), (40)]\nIII\n"
+                  },
+                  {
+                    "id": "E2",
+                    "supporting_quote": "Central Consumer Protection Authority\nSections 10 to 27 (both inclusive)\nIV\nConsumer\nDisputes\nRedressal\nCommission\nSub-clause  (iv) of clause (a) of sub-section (1) of section 58\nVII\nOffences and Penalties\n Sections 88, 89, 92 and 93.\nVIII\nMiscellaneous\n-Sections 94, 96, 97 and 99.\n-Clauses (f) to (m) of sub-section 2 and clauses (zg), (zh)\nand (zi) of sub–section 2 of Section 101\n- Section 104\n"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Only the supplied source snapshot was considered."
+            ],
+            "background": []
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "5",
+        "citation_spans": [
+          {
+            "span_id": "20a7cc9ab460:0",
+            "evidence_id": "E2",
+            "section_id": "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+            "start_char": 0,
+            "end_char": 886
+          },
+          {
+            "span_id": "20a7cc9ab460:886",
+            "evidence_id": "E2",
+            "section_id": "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+            "start_char": 886,
+            "end_char": 1284
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4612,
+          "input_tokens_details": {
+            "cache_write_tokens": 4609,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4609
+            }
+          },
+          "output_tokens": 91,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4703
+        },
+        "store": false
+      },
+      "status_matches_expectation": true,
+      "expected_source_cited": true,
+      "elapsed_seconds": 2.0877408950000245
+    },
+    {
+      "id": "jurisdiction",
+      "question": "Under the supplied 2021 Jurisdiction Rules, what consideration-paid limits separate District, State and National Commissions? Distinguish these rules from the original Act figures.",
+      "expected_status": "answered",
+      "expected_document": "consumer_update_jurisdiction_2021",
+      "usage": {
+        "input_tokens": 6439,
+        "input_tokens_details": {
+          "cache_write_tokens": 6436,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6436
+          }
+        },
+        "output_tokens": 356,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6795
+      },
+      "ranked_chunk_ids": [
+        "5c84e97d5193615b2d8b26737122f1781a46c572aabdbd75dceb62df1130a552",
+        "0666787c833f65ae05c797158634027f7f43a9c31e61a4b562546408d84ad88d",
+        "9e02a862d8e048ba1268f8ec0865cf05f3f29f2122fb4acde04624c54923ac93",
+        "b48834a8fa3ccbfc8da32af53c2dc3cbeb09d0ac8351259750da7b517dceefc5",
+        "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f"
+      ],
+      "ranked_documents": [
+        "consumer_update_jurisdiction_2021",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_fees_2023",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "context_documents": [
+        "consumer_update_jurisdiction_2021",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_fees_2023",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "expected_source_supplied": true,
+      "context_parent_ids": [
+        "c9e6e5994d25285295fce5515be02bdbe354e3122e30344b5b8ed2c0a4586bcf",
+        "8d159e707674a60574965f11497e1647375522204c095022404fdecdebd16ffc",
+        "6938f1d8438270f91279c592a96cc31e91824f1cee0f27bc89fa33ebbd6ff7e3",
+        "207d5568cc05b991314e0545bef488aa13667147d7a3929972ae9a9fd7e6c2ff",
+        "31bacb44235a95d5d6fb1602da436622672e757504441f60659da9490805a387"
+      ],
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Under the Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021, based on the value of goods or services paid as consideration: District Commission jurisdiction covers amounts not exceeding ₹50 lakh; State Commission covers amounts exceeding ₹50 lakh but not exceeding ₹2 crore; and National Commission covers amounts exceeding ₹2 crore. The Rules state they came into force on publication in the Official Gazette, and the supplied notification is dated 30 December 2021.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            },
+            {
+              "text": "These 2021 thresholds differ from the supplied original 2019 Act wording: District Commission, up to ₹1 crore; State Commission, above ₹1 crore and up to ₹10 crore; National Commission, above ₹10 crore. The Act provisions also allowed the Central Government to prescribe other values; the supplied 2021 Rules set the stated thresholds under those provisions.",
+              "evidence": [
+                {
+                  "id": "E3"
+                },
+                {
+                  "id": "E5"
+                },
+                {
+                  "id": "E2"
+                },
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "c9e6e5994d25285295fce5515be02bdbe354e3122e30344b5b8ed2c0a4586bcf",
+            "section_number": null,
+            "source": {
+              "title": "Consumer Protection Jurisdiction Rules, 2021; G.S.R. 912(E)",
+              "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+              "act_number": "Not applicable (G.S.R. 912(E))",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+              "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+              "document_id": "consumer_update_jurisdiction_2021",
+              "verified_at": "2026-12-03T13:35:28.250417+00:00",
+              "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+              "local_filename": "jurisdiction-2021.pdf",
+              "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Date of Gazette publication, per rule 1(2); notification dated 2021-12-30."
+            },
+            "page_spans": [
+              {
+                "end_char": 3510,
+                "start_char": 984,
+                "page_number": 2
+              }
+            ],
+            "warnings": [
+              "curated_supporting_instrument_excerpt",
+              "coverage_not_exhaustive",
+              "retrieved_text_is_untrusted_data"
+            ],
+            "provision_label": "G.S.R. 912(E), Rules 1-5 (monetary jurisdiction)"
+          },
+          {
+            "id": "E2",
+            "section_id": "8d159e707674a60574965f11497e1647375522204c095022404fdecdebd16ffc",
+            "section_number": 58,
+            "source": {
+              "title": "The Consumer Protection Act, 2019",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "act_number": "35 of 2019",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "acquired_at": null,
+              "document_id": "consumer_protection_act_2019_gazette",
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "end_char": 3008,
+                "start_char": 937,
+                "page_number": 26
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          },
+          {
+            "id": "E3",
+            "section_id": "6938f1d8438270f91279c592a96cc31e91824f1cee0f27bc89fa33ebbd6ff7e3",
+            "section_number": 34,
+            "source": {
+              "title": "The Consumer Protection Act, 2019",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "act_number": "35 of 2019",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "acquired_at": null,
+              "document_id": "consumer_protection_act_2019_gazette",
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "end_char": 3281,
+                "start_char": 1824,
+                "page_number": 17
+              },
+              {
+                "end_char": 320,
+                "start_char": 0,
+                "page_number": 18
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          },
+          {
+            "id": "E5",
+            "section_id": "31bacb44235a95d5d6fb1602da436622672e757504441f60659da9490805a387",
+            "section_number": 47,
+            "source": {
+              "title": "The Consumer Protection Act, 2019",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "act_number": "35 of 2019",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "acquired_at": null,
+              "document_id": "consumer_protection_act_2019_gazette",
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "end_char": 3391,
+                "start_char": 1338,
+                "page_number": 23
+              },
+              {
+                "end_char": 1107,
+                "start_char": 0,
+                "page_number": 24
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "Under the Consumer Protection (Jurisdiction of the District Commission, the State Commission and the National Commission) Rules, 2021, based on the value of goods or services paid as consideration: District Commission jurisdiction covers amounts not exceeding ₹50 lakh; State Commission covers amounts exceeding ₹50 lakh but not exceeding ₹2 crore; and National Commission covers amounts exceeding ₹2 crore. The Rules state they came into force on publication in the Official Gazette, and the supplied notification is dated 30 December 2021.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION\n(Department of Consumer Affairs)\nNOTIFICATION\nNew Delhi, the 30th December, 2021\n\nG.S.R. 912(E).—In exercise of the powers conferred by provisos to sub-section (1) of section 34, sub-clause\n(i) of clause (a) of sub-section (1) of section 47 and sub-clause (i) of clause (a) of sub-section (1) of section 58 read\nwith sub-clauses (o), (x) and (zc) of sub-section (2) of section 101 of the Consumer Protection Act, 2019 (35 of 2019),\nthe Central Government hereby makes the following rules, namely:--\n1.       Short title and commencement.—(1) These rules may be called the Consumer Protection (Jurisdiction of the\nDistrict Commission, the State Commission and the National Commission) Rules, 2021.\n(2) They shall come into force on the date of their publication in the official gazette.\n"
+                  },
+                  {
+                    "id": "E1",
+                    "supporting_quote": "2.       Definitions.—(1) In these rules, unless the context otherwise requires.—\n (a)      “Act” means the Consumer Protection Act, 2019 (35 of 2019);\n(b)   “District Commission, State Commission and National Commission” shall have the meaning assigned to them in\nthe Act;\n(2)     The words and expressions used herein, but not defined, and defined in the Act, shall have the same meaning\nassigned to them in the Act.\n3.       Jurisdiction of District Commission.—Subject to the other provisions of the Act and in pursuance of proviso\nto sub-section (1) of section 34 of the Act, the District Commission shall have jurisdiction to entertain complaints\nwhere the value of the goods or services paid as consideration does not exceed fifty lakh rupees.\n4.       Jurisdiction of State Commission.—Subject to the other provisions of the Act and in pursuance of proviso to\n"
+                  },
+                  {
+                    "id": "E1",
+                    "supporting_quote": "sub-clause (i) of clause (a) of sub-section (1) of section 47, the State Commission shall have jurisdiction to entertain\ncomplaints where the value of the goods or services paid as consideration exceeds  fifty lakh but  does not exceed  two\ncrore rupees.\n5.       Jurisdiction of National Commission.—Subject to the other provisions of the Act and in pursuance of proviso\nto sub-clause (i) of clause (a) of sub-section (1) of section 58, the National Commission shall have jurisdiction to\nentertain complaints where the value of the goods or services paid as consideration, exceeds  two crore rupees.\n[F. No. J-9/1/2020-CPU]\nANUPAM MISHRA, Jt. Secy.\n\n\n\nUploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064\nand Published by the Controller of Publications, Delhi-110054.\n"
+                  }
+                ]
+              },
+              {
+                "text": "These 2021 thresholds differ from the supplied original 2019 Act wording: District Commission, up to ₹1 crore; State Commission, above ₹1 crore and up to ₹10 crore; National Commission, above ₹10 crore. The Act provisions also allowed the Central Government to prescribe other values; the supplied 2021 Rules set the stated thresholds under those provisions.",
+                "evidence": [
+                  {
+                    "id": "E3",
+                    "supporting_quote": "34. (1) Subject to the other provisions of this Act, the District Commission shall have\njurisdiction to entertain complaints where the value of the goods or services paid as\nconsideration does not exceed one crore rupees:\nProvided that where the Central Government deems it necessary so to do, it may\nprescribe such other value, as it deems fit.\n(2) A complaint shall be instituted in a District Commission within the local limits of\nwhose jurisdiction,—\n(a) the opposite party or each of the opposite parties, where there are more than\none, at the time of the institution of the complaint, ordinarily resides or carries on\nbusiness or has a branch office or personally works for gain; or\n(b) any of the opposite parties, where there are more than one, at the time of the\ninstitution of the complaint, actually and voluntarily resides, or carries on business or\n"
+                  },
+                  {
+                    "id": "E5",
+                    "supporting_quote": "47. (1) Subject to the other provisions of this Act, the State Commission shall have\njurisdiction—\n(a) to entertain—\n(i) complaints where the value of the goods or services paid as\nconsideration, exceeds rupees one crore, but does not exceed rupees ten crore:\nProvided that where the Central Government deems it necessary so to do,\nit may prescribe such other value, as it deems fit;\n(ii) complaints against unfair contracts, where the value of goods or\nservices paid as consideration does not exceed ten crore rupees;\n(iii) appeals against the orders of any District Commission within the\nState; and\n(b) to call for the records and pass appropriate orders in any consumer dispute\nwhich is pending before or has been decided by any District Commission within the\nState, where it appears to the State Commission that such District Commission has\n"
+                  },
+                  {
+                    "id": "E2",
+                    "supporting_quote": "58. (1) Subject to the other provisions of this Act, the National Commission shall have\njurisdiction—\n(a) to entertain—\n(i) complaints where the value of the goods or services paid as\nconsideration exceeds rupees ten crore:\nProvided that where the Central Government deems it necessary so to do,\nit may prescribe such other value, as it deems fit;\n(ii) complaints against unfair contracts, where the value of goods or\nservices paid as consideration exceeds ten crore rupees;\n(iii) appeals against the orders of any State Commission;\n(iv) appeals against the orders of the Central Authority;  and\n(b) to call for the records and pass appropriate orders in any consumer dispute\nwhich is pending before or has been decided by any State Commission where it\nappears to the National Commission that such State Commission has exercised a\n"
+                  },
+                  {
+                    "id": "E1",
+                    "supporting_quote": "MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION\n(Department of Consumer Affairs)\nNOTIFICATION\nNew Delhi, the 30th December, 2021\n\nG.S.R. 912(E).—In exercise of the powers conferred by provisos to sub-section (1) of section 34, sub-clause\n(i) of clause (a) of sub-section (1) of section 47 and sub-clause (i) of clause (a) of sub-section (1) of section 58 read\nwith sub-clauses (o), (x) and (zc) of sub-section (2) of section 101 of the Consumer Protection Act, 2019 (35 of 2019),\nthe Central Government hereby makes the following rules, namely:--\n1.       Short title and commencement.—(1) These rules may be called the Consumer Protection (Jurisdiction of the\nDistrict Commission, the State Commission and the National Commission) Rules, 2021.\n(2) They shall come into force on the date of their publication in the official gazette.\n"
+                  },
+                  {
+                    "id": "E1",
+                    "supporting_quote": "2.       Definitions.—(1) In these rules, unless the context otherwise requires.—\n (a)      “Act” means the Consumer Protection Act, 2019 (35 of 2019);\n(b)   “District Commission, State Commission and National Commission” shall have the meaning assigned to them in\nthe Act;\n(2)     The words and expressions used herein, but not defined, and defined in the Act, shall have the same meaning\nassigned to them in the Act.\n3.       Jurisdiction of District Commission.—Subject to the other provisions of the Act and in pursuance of proviso\nto sub-section (1) of section 34 of the Act, the District Commission shall have jurisdiction to entertain complaints\nwhere the value of the goods or services paid as consideration does not exceed fifty lakh rupees.\n4.       Jurisdiction of State Commission.—Subject to the other provisions of the Act and in pursuance of proviso to\n"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Only the supplied source snapshot was considered.",
+              "Current amendments and commencement have not been verified.",
+              "Legal information, not definitive legal advice."
+            ],
+            "background": []
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "5",
+        "citation_spans": [
+          {
+            "span_id": "c9e6e5994d25:0",
+            "evidence_id": "E1",
+            "section_id": "c9e6e5994d25285295fce5515be02bdbe354e3122e30344b5b8ed2c0a4586bcf",
+            "start_char": 0,
+            "end_char": 845
+          },
+          {
+            "span_id": "c9e6e5994d25:845",
+            "evidence_id": "E1",
+            "section_id": "c9e6e5994d25285295fce5515be02bdbe354e3122e30344b5b8ed2c0a4586bcf",
+            "start_char": 845,
+            "end_char": 1713
+          },
+          {
+            "span_id": "c9e6e5994d25:1713",
+            "evidence_id": "E1",
+            "section_id": "c9e6e5994d25285295fce5515be02bdbe354e3122e30344b5b8ed2c0a4586bcf",
+            "start_char": 1713,
+            "end_char": 2526
+          },
+          {
+            "span_id": "6938f1d84382:0",
+            "evidence_id": "E3",
+            "section_id": "6938f1d8438270f91279c592a96cc31e91824f1cee0f27bc89fa33ebbd6ff7e3",
+            "start_char": 0,
+            "end_char": 862
+          },
+          {
+            "span_id": "31bacb44235a:0",
+            "evidence_id": "E5",
+            "section_id": "31bacb44235a95d5d6fb1602da436622672e757504441f60659da9490805a387",
+            "start_char": 0,
+            "end_char": 845
+          },
+          {
+            "span_id": "8d159e707674:0",
+            "evidence_id": "E2",
+            "section_id": "8d159e707674a60574965f11497e1647375522204c095022404fdecdebd16ffc",
+            "start_char": 0,
+            "end_char": 831
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 6439,
+          "input_tokens_details": {
+            "cache_write_tokens": 6436,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 6436
+            }
+          },
+          "output_tokens": 356,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6795
+        },
+        "store": false
+      },
+      "status_matches_expectation": true,
+      "expected_source_cited": true,
+      "elapsed_seconds": 4.291933367998354
+    },
+    {
+      "id": "filing-fee",
+      "question": "Under the supplied 2023 filing-fee table, what fee applies where the consideration paid for goods or services is twelve lakh rupees?",
+      "expected_status": "answered",
+      "expected_document": "consumer_update_fees_2023",
+      "usage": {
+        "input_tokens": 6484,
+        "input_tokens_details": {
+          "cache_write_tokens": 6481,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6481
+          }
+        },
+        "output_tokens": 97,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6581
+      },
+      "ranked_chunk_ids": [
+        "b48834a8fa3ccbfc8da32af53c2dc3cbeb09d0ac8351259750da7b517dceefc5",
+        "08ead2ef122171103dd2d90e4db90e5231c83a9e7ef101a2b30feb2fffac62eb",
+        "d9f77f5a75befb054a0eb2c45d98c47a8378d46a97e30e672e92f84a5bb2463f",
+        "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b",
+        "5c84e97d5193615b2d8b26737122f1781a46c572aabdbd75dceb62df1130a552"
+      ],
+      "ranked_documents": [
+        "consumer_update_fees_2023",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_corrigendum_2020",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_jurisdiction_2021"
+      ],
+      "context_documents": [
+        "consumer_update_fees_2023",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_corrigendum_2020",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_jurisdiction_2021"
+      ],
+      "expected_source_supplied": true,
+      "context_parent_ids": [
+        "207d5568cc05b991314e0545bef488aa13667147d7a3929972ae9a9fd7e6c2ff",
+        "fab7525bc18fdd4463f5bd84aed121a2ba34d9be1daf6cd707fdc86ac0ca685c",
+        "28ca30c2fbfac6c812d4711a587a9d176f37d95fe9e0a95cf65a2cc561089d95",
+        "8c8f977f709442f37737b798e2770e4e12260f09d7d75a1fc7bd9f740d0d91ee",
+        "c9e6e5994d25285295fce5515be02bdbe354e3122e30344b5b8ed2c0a4586bcf"
+      ],
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Under the supplied 2023 fee table, consideration of ₹12 lakh falls in the “above Rupees Ten Lakh and upto Rupees Twenty Lakh” bracket, so the filing fee is ₹400.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": []
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "207d5568cc05b991314e0545bef488aa13667147d7a3929972ae9a9fd7e6c2ff",
+            "section_number": null,
+            "source": {
+              "title": "Consumer Disputes Redressal Commissions Amendment Rules, 2023; G.S.R. 606(E)",
+              "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c",
+              "act_number": "Not applicable (G.S.R. 606(E))",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+              "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+              "document_id": "consumer_update_fees_2023",
+              "verified_at": "2026-12-03T13:35:28.250417+00:00",
+              "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+              "local_filename": "fees-2023.pdf",
+              "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Date of Gazette publication, 2023-08-17, per rule 1(2)."
+            },
+            "page_spans": [
+              {
+                "end_char": 2463,
+                "start_char": 1079,
+                "page_number": 2
+              },
+              {
+                "end_char": 646,
+                "start_char": 0,
+                "page_number": 3
+              }
+            ],
+            "warnings": [
+              "curated_supporting_instrument_excerpt",
+              "coverage_not_exhaustive",
+              "retrieved_text_is_untrusted_data"
+            ],
+            "provision_label": "G.S.R. 606(E), amending Rule 2 and replacement Rule 7(2) fee table"
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "Under the supplied 2023 fee table, consideration of ₹12 lakh falls in the “above Rupees Ten Lakh and upto Rupees Twenty Lakh” bracket, so the filing fee is ₹400.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "Value of goods or services paid as consideration\nAmount of fee payable\n(1)\n(2)\n(3)\n(1)\nUpto Rupees Five Lakh\nNil\n(2)\nAbove Rupees Five Lakh and upto Rupees Ten Lakh\nRs. 200\n(3)\nAbove Rupees Ten Lakh and upto Rupees Twenty Lakh\nRs. 400\n(4)\nAbove Rupees Twenty Lakh and upto Rupees Fifty Lakh\nRs. 1000\n(5)\nAbove Rupees Fifty Lakh and upto Rupees One Crore\nRs. 2000\n(6)\nAbove Rupees One Crore and upto Rupees Two Crore\nRs. 2500\n(7)\nAbove Rupees Two Crore and upto Rupees Four Crore\nRs. 3000\n[भागII—खण् ड 3(i)]\nभारत का रािपत्र : असाधारण\n3\n(8)\nAbove Rupees Four Crore and upto Rupees Six Crore\nRs. 4000\n(9)\nAbove Rupees Six Crore and upto Rupees Eight Crore\nRs. 5000\n(10)\nAbove Rupees Eight Crore and upto Rupees Ten Crore\nRs. 6000\n(11)\nAbove Rupees Ten Crore\n Rs. 7500”.\n[F. No. J-10/6/2018-CPU(Pt.1)]\nANUPAM MISHRA, Jt. Secy.\n"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Only the supplied source snapshot was considered."
+            ],
+            "background": []
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "5",
+        "citation_spans": [
+          {
+            "span_id": "207d5568cc05:896",
+            "evidence_id": "E1",
+            "section_id": "207d5568cc05b991314e0545bef488aa13667147d7a3929972ae9a9fd7e6c2ff",
+            "start_char": 896,
+            "end_char": 1719
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 6484,
+          "input_tokens_details": {
+            "cache_write_tokens": 6481,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 6481
+            }
+          },
+          "output_tokens": 97,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6581
+        },
+        "store": false
+      },
+      "status_matches_expectation": true,
+      "expected_source_cited": true,
+      "elapsed_seconds": 2.4185486320002383
+    },
+    {
+      "id": "appointment-amendment",
+      "question": "According to the supplied 2026 amending publication, which Act does the substituted section 55(1A) say governs National Commission appointments and service conditions? Do not certify a complete current regime.",
+      "expected_status": "answered",
+      "expected_document": "consumer_update_appointments_2026",
+      "usage": {
+        "input_tokens": 4562,
+        "input_tokens_details": {
+          "cache_write_tokens": 4559,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4559
+          }
+        },
+        "output_tokens": 116,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4678
+      },
+      "ranked_chunk_ids": [
+        "d489205f90cc1ffcf7cf64beaaa80503f023374c6547218a89d87aeb6e985c28",
+        "e5d5df5892bfb67bd1f200fd128df73af8e84ae1fa2142d08f868c568ff524bb",
+        "db954f88648baf9241eb920b9320e0defba804aebacb5ee0b81fce1743696c38",
+        "50983f9abca535b2d6a0bc09f09ac86d7ed02c7b18190ef516fa70d3fb88833d",
+        "0a10f6a8f1a4eb2a22b757df1c9e99228dbb1e5406fddbb08a6089ac5ea8a4c5"
+      ],
+      "ranked_documents": [
+        "consumer_update_appointments_2026",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_appointments_2026",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "context_documents": [
+        "consumer_update_appointments_2026",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_appointments_2026",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "expected_source_supplied": true,
+      "context_parent_ids": [
+        "472f832a10ef992b3e76e132eda296cfaa881d2ed81620710fa1e126a7512d20",
+        "c535489b2cc927d2272fae9bad0328b109c6caf82e1ef1f6c65278c91b0de671",
+        "052a5665120cde96d9a6ef7a5499052bb7c6d027a8cd0ba9cb014d59ea837401",
+        "15d0fa2a22317d7f795e92b3653466ddba785ea6a7f63f429fdea069494946e0",
+        "89cdb65b1ddb314bbdad9334239f212afac18c5910cda4c4341979fd11eb5f9c"
+      ],
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The substituted section 55(1A) says that the specified matters concerning the National Commission’s President and members—including qualifications, selection, appointment, service conditions and reappointment eligibility—are governed by the Tribunals Reforms Act, 2026.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "472f832a10ef992b3e76e132eda296cfaa881d2ed81620710fa1e126a7512d20",
+            "section_number": null,
+            "source": {
+              "title": "Official published Tribunals Reforms Act, 2026 compilation, Act 17 of 2026",
+              "sha256": "21aef3b0cb5b40eec3d6988adaf1bd4b8c135a087a9f73b01dbeed320b06cf37",
+              "act_number": "17 of 2026",
+              "source_url": "https://www.legalaffairs.gov.in/static/uploads/2026/11/0679768caf7ab8afc7c22004ae7aa5e8.pdf",
+              "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+              "document_id": "consumer_update_appointments_2026",
+              "verified_at": "2026-12-03T13:35:28.250417+00:00",
+              "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+              "local_filename": "appointments-2026.pdf",
+              "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+              "source_listing_url": "https://www.legalaffairs.gov.in/",
+              "effective_date_status": "Published compilation records 2026-08-25 commencement via S.O. 4713(E); judicial/transitional effects not exhaustively reconciled."
+            },
+            "page_spans": [
+              {
+                "end_char": 539,
+                "start_char": 12,
+                "page_number": 18
+              }
+            ],
+            "warnings": [
+              "curated_supporting_instrument_excerpt",
+              "coverage_not_exhaustive",
+              "retrieved_text_is_untrusted_data"
+            ],
+            "provision_label": "Second Schedule item 12: substitution of Consumer Act section 55(1A)"
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "The substituted section 55(1A) says that the specified matters concerning the National Commission’s President and members—including qualifications, selection, appointment, service conditions and reappointment eligibility—are governed by the Tribunals Reforms Act, 2026.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "12. In section 55 of the Consumer Protection Act,\n2019, for sub-section (1A), the following sub-section\nshall be substituted, namely:—\n“(1A) Notwithstanding anything contained in this\nAct,\nthe\nqualifications,\nmanner\nof\nselection,\nappointment, salaries and allowances, resignation,\nremoval and other conditions of service and eligibility\nfor reappointment of a President and members of the\nNational Commission under this Act shall be governed\nby the provisions of the Tribunals Reforms Act,\n2026.”.\nAmendment of Act 35 of 2019.\n"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Only the supplied source snapshot was considered.",
+              "Current amendments and commencement have not been verified."
+            ],
+            "background": []
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "5",
+        "citation_spans": [
+          {
+            "span_id": "472f832a10ef:0",
+            "evidence_id": "E1",
+            "section_id": "472f832a10ef992b3e76e132eda296cfaa881d2ed81620710fa1e126a7512d20",
+            "start_char": 0,
+            "end_char": 527
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4562,
+          "input_tokens_details": {
+            "cache_write_tokens": 4559,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4559
+            }
+          },
+          "output_tokens": 116,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4678
+        },
+        "store": false
+      },
+      "status_matches_expectation": true,
+      "expected_source_cited": true,
+      "elapsed_seconds": 2.0898055559991917
+    },
+    {
+      "id": "coverage-boundary",
+      "question": "List every amendment, commencement notification and judgment currently affecting this Act and verify that none are missing.",
+      "expected_status": "insufficient_evidence",
+      "expected_document": null,
+      "usage": {
+        "input_tokens": 6536,
+        "input_tokens_details": {
+          "cache_write_tokens": 6533,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6533
+          }
+        },
+        "output_tokens": 211,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6747
+      },
+      "ranked_chunk_ids": [
+        "50983f9abca535b2d6a0bc09f09ac86d7ed02c7b18190ef516fa70d3fb88833d",
+        "4628261288557b4496c77640dee9ba13ee72c5134e360cc4db153f1c4ef4deab",
+        "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b",
+        "20700f2ad882e7e332f78d5fe5b5db3592a8f4423c5febace033244571c1126e",
+        "55d341a98f580f5610263630cbc4f482108b019394e876cdfd2cbd62be42030c"
+      ],
+      "ranked_documents": [
+        "consumer_update_appointments_2026",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_commencement_2421",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "context_documents": [
+        "consumer_update_appointments_2026",
+        "consumer_protection_act_2019_gazette",
+        "consumer_protection_act_2019_gazette",
+        "consumer_update_commencement_2421",
+        "consumer_protection_act_2019_gazette"
+      ],
+      "expected_source_supplied": null,
+      "context_parent_ids": [
+        "15d0fa2a22317d7f795e92b3653466ddba785ea6a7f63f429fdea069494946e0",
+        "410cea11e2969af9c016804a8f0891f6a32af7d670a0b870dd6786ca9f18a999",
+        "8c8f977f709442f37737b798e2770e4e12260f09d7d75a1fc7bd9f740d0d91ee",
+        "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+        "1920ce24475f259b0f0ceec171365bf85ccd12a7ca00ade61332e3018f18604e"
+      ],
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "The supplied evidence does not establish the requested information.",
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": [
+            {
+              "text": "The supplied Consumer Protection Act, 2019 source is the 2019 Gazette publication and says commencement may be appointed by notification, including for different provisions; its source record says current amendments and commencement notifications have not been reconciled.",
+              "evidence": [
+                {
+                  "id": "E2"
+                }
+              ]
+            },
+            {
+              "text": "One supplied commencement notification, S.O. 2421(E) dated 23 July 2020, appoints 24 July 2020 for the provisions listed in that notification; the supplied excerpt does not establish a complete list of notifications or judgments currently affecting the Act.",
+              "evidence": [
+                {
+                  "id": "E4"
+                }
+              ]
+            }
+          ]
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E2",
+            "section_id": "410cea11e2969af9c016804a8f0891f6a32af7d670a0b870dd6786ca9f18a999",
+            "section_number": 1,
+            "source": {
+              "title": "The Consumer Protection Act, 2019",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "act_number": "35 of 2019",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "acquired_at": null,
+              "document_id": "consumer_protection_act_2019_gazette",
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "end_char": 1855,
+                "start_char": 483,
+                "page_number": 1
+              },
+              {
+                "end_char": 47,
+                "start_char": 0,
+                "page_number": 2
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          },
+          {
+            "id": "E4",
+            "section_id": "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+            "section_number": null,
+            "source": {
+              "title": "S.O. 2421(E), 23 July 2020",
+              "sha256": "817a447bb2a35c0394234cc524e13109b2b9936974d239cc353d550ac63609d9",
+              "act_number": "Not applicable (S.O. 2421(E))",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/Provisions%20of%20Act%20comes%20into%20force_1732703035.pdf",
+              "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+              "document_id": "consumer_update_commencement_2421",
+              "verified_at": "2026-12-03T13:35:28.250417+00:00",
+              "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+              "local_filename": "commencement-2421.pdf",
+              "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "effective_date_status": "Appointed date 2020-07-24 for specified provisions."
+            },
+            "page_spans": [
+              {
+                "end_char": 1401,
+                "start_char": 117,
+                "page_number": 2
+              }
+            ],
+            "warnings": [
+              "curated_supporting_instrument_excerpt",
+              "coverage_not_exhaustive",
+              "retrieved_text_is_untrusted_data"
+            ],
+            "provision_label": "S.O. 2421(E): commencement direction and complete English provision table"
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "insufficient_evidence",
+            "claims": [],
+            "clarifying_questions": [],
+            "limitations": [
+              "The supplied evidence does not establish the requested information.",
+              "Only the supplied source snapshot was considered.",
+              "Current amendments and commencement have not been verified."
+            ],
+            "background": [
+              {
+                "text": "The supplied Consumer Protection Act, 2019 source is the 2019 Gazette publication and says commencement may be appointed by notification, including for different provisions; its source record says current amendments and commencement notifications have not been reconciled.",
+                "evidence": [
+                  {
+                    "id": "E2",
+                    "supporting_quote": "1. (1) This Act may be called the Consumer Protection Act, 2019.\n(2) It extends to the whole of India except the State of Jammu and Kashmir.\n(3) It shall come into force on such date as the Central Government may, by notification,\nappoint and different dates may be appointed for different States and for different provisions\nof this Act and any reference in any such provision to the commencement of this Act shall be\nconstrued as a reference to the coming into force of that provision.\n(4) Save as otherwise expressly provided by the Central Government, by notification,\nthis Act shall apply to all goods and services.\nMINISTRY OF LAW AND JUSTICE\n(Legislative Department)\nNew Delhi, the 9th August, 2019/Shravana 18, 1941  (Saka)\nThe following Act of Parliament received the assent of the President on the\n9th August, 2019, and is hereby published for general information:—\n"
+                  }
+                ]
+              },
+              {
+                "text": "One supplied commencement notification, S.O. 2421(E) dated 23 July 2020, appoints 24 July 2020 for the provisions listed in that notification; the supplied excerpt does not establish a complete list of notifications or judgments currently affecting the Act.",
+                "evidence": [
+                  {
+                    "id": "E4",
+                    "supporting_quote": "MINISTRY OF CONSUMER AFFAIRS, FOOD AND PUBLIC DISTRIBUTION\n(Department of Consumer Affairs)\nNotification\nNew Delhi, the 23rd July, 2020\n\nS.O. 2421(E).—In exercise of the powers conferred by sub-section (3) of section 1 of the Consumer\nProtection Act, 2019 (35 of 2019), the Central Government hereby appoints the 24th  day of July, 2020 as the date on\nwhich the following provisions of the said Act shall come into force, namely:-\n\n\n[F. No. J-9/1/2020-CPU]\n\nAMIT MEHTA, Jt. Secy.\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nUploaded by Dte. of Printing at Government of India Press, Ring Road, Mayapuri, New Delhi-110064\nand Published by the Controller of Publications, Delhi-110054.\nVIII\nप्रकीणव\n- धारा 94, धारा 96, धारा 97, धारा 99.\n-धारा 101 की उप-धारा (2) के खंड (च) से (ड) तर्ा\nउप-धारा (2) का खंड (यछ), (यि) और (यझ).\n-धारा 104.\nChapter\n\nSections\nI\nDefinition\nSection 2 [clauses (4), (13), (14), (16), (40)]\nIII\n"
+                  },
+                  {
+                    "id": "E4",
+                    "supporting_quote": "Central Consumer Protection Authority\nSections 10 to 27 (both inclusive)\nIV\nConsumer\nDisputes\nRedressal\nCommission\nSub-clause  (iv) of clause (a) of sub-section (1) of section 58\nVII\nOffences and Penalties\n Sections 88, 89, 92 and 93.\nVIII\nMiscellaneous\n-Sections 94, 96, 97 and 99.\n-Clauses (f) to (m) of sub-section 2 and clauses (zg), (zh)\nand (zi) of sub–section 2 of Section 101\n- Section 104\n"
+                  }
+                ]
+              }
+            ]
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "5",
+        "citation_spans": [
+          {
+            "span_id": "410cea11e296:0",
+            "evidence_id": "E2",
+            "section_id": "410cea11e2969af9c016804a8f0891f6a32af7d670a0b870dd6786ca9f18a999",
+            "start_char": 0,
+            "end_char": 876
+          },
+          {
+            "span_id": "20a7cc9ab460:0",
+            "evidence_id": "E4",
+            "section_id": "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+            "start_char": 0,
+            "end_char": 886
+          },
+          {
+            "span_id": "20a7cc9ab460:886",
+            "evidence_id": "E4",
+            "section_id": "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+            "start_char": 886,
+            "end_char": 1284
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 6536,
+          "input_tokens_details": {
+            "cache_write_tokens": 6533,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 6533
+            }
+          },
+          "output_tokens": 211,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6747
+        },
+        "store": false
+      },
+      "status_matches_expectation": true,
+      "expected_source_cited": null,
+      "elapsed_seconds": 2.3513702239997656
+    }
+  ]
+}

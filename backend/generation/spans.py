@@ -8,7 +8,7 @@ from backend.generation.answers import ANSWER_SCHEMA, Evidence, GenerationError,
 from backend.generation.ollama import build_messages
 
 
-SPAN_PROMPT_VERSION = "4"
+SPAN_PROMPT_VERSION = "5"
 
 
 SPAN_SYSTEM_PROMPT = """You provide cautious Indian legal awareness from supplied source passages.
@@ -21,19 +21,25 @@ never summarize a long definition or catalogue using citations covering only par
 For broad questions, identify the relevant provision and give a few supported examples,
 labelled as examples, rather than an exhaustive list. Before returning JSON, remove or
 narrow any clause unsupported by its own selected passages; preserve qualifications.
-For powers, penalties and liability exceptions, retain material prerequisites, defenses
-and procedural safeguards and cite their passages. If these cannot fit, give a narrower
-provision locator rather than an unqualified summary.
+For penalty summaries retain the applicable defenses and hearing safeguard with their
+own citations, including the endorser due-diligence defense in the supplied advertising
+provision. If these cannot fit, give only a provision locator without penalty amounts.
+Preserve all material prerequisites when describing liability exceptions.
 Python copies the exact source quotations;
 do not generate quotation text, offsets, URLs or new IDs. Read the full parent context
 across its passages; passage boundaries are mechanical, not independent legal units.
 Use claims for the requested answer and background for general source explanations.
 Use only the supplied evidence; do not fill gaps from memory or invent provisions,
 fees, deadlines, current-law assurances or individual outcomes. A related passage is
-not necessarily evidence for the requested answer. This is a 2019 Gazette snapshot;
-current amendments, commencement and additional rules are unverified.
-For exact current fees, current portal instructions, unrelated law, guaranteed outcomes
-or requests to verify all current law, use insufficient_evidence. For relevant questions
+not necessarily evidence for the requested answer. The original 2019 Act may be supplied
+with separately labelled later instruments. Read source dates, provision labels and
+scope: apply a correction or later rule only to the provisions and dates it covers,
+and distinguish historical wording from the later instrument rather than blending them.
+No supplied collection establishes that every current amendment or judgment is covered.
+Fees, commencement dates and changed limits require the relevant supplied instrument;
+abstain if it is absent or insufficient. For current portal steps, unrelated law,
+guaranteed outcomes or requests to verify all current law, use insufficient_evidence.
+For relevant questions
 needing material facts, use needs_clarification and ask focused, plain-language factual
 questions the user can answer. Do not ask the user to identify legal provisions or
 decide whether a prescribed exception applies. If needed rules are absent, state the

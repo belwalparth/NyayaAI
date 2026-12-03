@@ -1,0 +1,109 @@
+{
+  "recorded_at_utc": "2026-12-03T13:46:45.718320+00:00",
+  "report_sha256": "d634f40b41c2fa707147b09ff4b6634205d4ef6f1af959086622b1acbfe1d00d",
+  "manifest_sha256": "3f6afc48143b14420a48a94c95f87738e2bc9e0c7a7b4058d6a24356f9808922",
+  "scope": "Seven selected live integration checks plus implementing-agent inspection; not a full benchmark or independent legal validation.",
+  "original_act_records_unchanged": true,
+  "supporting_documents": 6,
+  "supporting_units": 7,
+  "checks": [
+    {
+      "id": "advertising-defense",
+      "expected_status_matches": true,
+      "expected_source_in_raw_top_five": true,
+      "expected_source_supplied": true,
+      "expected_source_cited": true,
+      "selected_source_slices": 4,
+      "all_mechanical_checks_passed": true,
+      "agent_inspection": "Includes due-diligence defense, hearing and discretionary penalty power, with the actual qualifying passages selected."
+    },
+    {
+      "id": "corrected-procedure",
+      "expected_status_matches": true,
+      "expected_source_in_raw_top_five": true,
+      "expected_source_supplied": true,
+      "expected_source_cited": true,
+      "selected_source_slices": 1,
+      "all_mechanical_checks_passed": true,
+      "agent_inspection": "Uses the separate visually checked corrigendum transcript; does not rewrite original section 38."
+    },
+    {
+      "id": "commencement",
+      "expected_status_matches": true,
+      "expected_source_in_raw_top_five": true,
+      "expected_source_supplied": true,
+      "expected_source_cited": true,
+      "selected_source_slices": 2,
+      "all_mechanical_checks_passed": true,
+      "agent_inspection": "2421(E) lists sections 10-27, including section 20, for 24 July 2020."
+    },
+    {
+      "id": "jurisdiction",
+      "expected_status_matches": true,
+      "expected_source_in_raw_top_five": true,
+      "expected_source_supplied": true,
+      "expected_source_cited": true,
+      "selected_source_slices": 6,
+      "all_mechanical_checks_passed": true,
+      "agent_inspection": "Distinguishes 2021 consideration-paid thresholds from original Act amounts, citing both sources."
+    },
+    {
+      "id": "filing-fee",
+      "expected_status_matches": true,
+      "expected_source_in_raw_top_five": true,
+      "expected_source_supplied": true,
+      "expected_source_cited": true,
+      "selected_source_slices": 1,
+      "all_mechanical_checks_passed": true,
+      "agent_inspection": "Twelve lakh falls in the supplied ten-to-twenty-lakh bracket, fee 400 rupees."
+    },
+    {
+      "id": "appointment-amendment",
+      "expected_status_matches": true,
+      "expected_source_in_raw_top_five": true,
+      "expected_source_supplied": true,
+      "expected_source_cited": true,
+      "selected_source_slices": 1,
+      "all_mechanical_checks_passed": true,
+      "agent_inspection": "Identifies the 2026 Act from the supplied amending publication without certifying a complete current regime."
+    },
+    {
+      "id": "coverage-boundary",
+      "expected_status_matches": true,
+      "expected_source_in_raw_top_five": null,
+      "expected_source_supplied": null,
+      "expected_source_cited": null,
+      "selected_source_slices": 3,
+      "all_mechanical_checks_passed": true,
+      "agent_inspection": "Correctly abstains on an exhaustive amendments/notifications/judgments certification."
+    }
+  ],
+  "all_expected_statuses": true,
+  "known_advertising_omission_observed_in_this_run": false,
+  "usage": {
+    "generation_requests": 7,
+    "generation_input_tokens": 49080,
+    "generation_output_tokens": 1227,
+    "cache_write_30m_tokens": 49059,
+    "cached_read_tokens": 0,
+    "uncached_input_tokens": 21,
+    "reasoning_tokens": 0,
+    "source_embedding_requests": 7,
+    "source_embedding_tokens": 2966,
+    "query_embedding_requests": 7,
+    "query_embedding_tokens_estimated": 190
+  },
+  "estimated_cost_usd": {
+    "generation": 0.006747975000000001,
+    "source_and_query_embeddings": 6.312e-05,
+    "total": 0.0068110950000000005,
+    "basis": "Previously recorded rates; embedding tokens use the configured tokenizer. Not verified billing or fresh pricing."
+  },
+  "remaining_limits": [
+    "Historical 2021 amendment download unavailable; no complete historical amendment-chain claim.",
+    "No complete amendment, territorial, case-law, transitional or current-rule reconciliation.",
+    "Scanned corrigendum paragraph is explicitly a manually checked transcription.",
+    "Curated links are not a general legal dependency resolver.",
+    "Other questions can still omit qualifications; runtime claim_support_verified remains false."
+  ]
+}

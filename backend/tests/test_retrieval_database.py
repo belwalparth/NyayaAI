@@ -45,6 +45,22 @@ def vector(a, b=0.0):
     return [a, b] + [0.0] * 1534
 
 
+def test_supporting_instruments_import_search_and_keep_provision_labels(connection):
+    from backend.ingestion.consumer_updates import load_consumer_updates
+    from backend.generation.answers import make_evidence
+    updates = load_consumer_updates()
+    for corpus in updates:
+        import_corpus(connection, corpus)
+        import_corpus(connection, corpus)
+        for chunk in corpus.chunks:
+            save_embedding(connection, chunk.chunk_id, chunk.text, TEST_SPEC, vector(1), 1)
+    result = search_exact(connection, [c.corpus_id for c in updates], TEST_SPEC, vector(1), top_k=7)
+    assert len(result.matches) == 7 and len(result.parent_sections) == 7
+    evidence = make_evidence(result)
+    assert all(e.section_number is None and e.provision_label for e in evidence)
+    assert {e.text for e in evidence} == {p.text for c in updates for p in c.sections}
+
+
 def embed_fixture(connection, corpus):
     import_corpus(connection, corpus)
     for chunk in corpus.chunks:

@@ -17,9 +17,10 @@ class Evidence:
     section_id: str
     text: str
     source: dict
-    section_number: int
+    section_number: int | None
     page_spans: list[dict]
     warnings: list[str]
+    provision_label: str | None = None
 
 
 def make_evidence(result: SearchResult) -> tuple[Evidence, ...]:
@@ -30,11 +31,11 @@ def make_evidence(result: SearchResult) -> tuple[Evidence, ...]:
         if parent["section_id"] in seen:
             continue
         seen.add(parent["section_id"])
-        if parent["section_number"] is None:
+        if parent["section_number"] is None and not parent.get("provision_label"):
             continue
         evidence.append(Evidence(f"E{len(evidence) + 1}", parent["section_id"], parent["text"],
                                  parent["source"], parent["section_number"],
-                                 list(parent["page_spans"]), list(parent["warnings"])))
+                                 list(parent["page_spans"]), list(parent["warnings"]), parent.get("provision_label")))
     return tuple(evidence)
 
 
@@ -179,6 +180,7 @@ def display_result(answer: dict, evidence: tuple[Evidence, ...], *, include_audi
         "presentation_version": PRESENTATION_VERSION,
         "sources": [{"id": e.id, "section_id": e.section_id, "section_number": e.section_number,
                      "source": e.source, "page_spans": e.page_spans, "warnings": e.warnings}
+                    | ({"provision_label": e.provision_label} if e.provision_label else {})
                     for e in evidence if e.id in used],
         "notice": "Legal information from the selected source snapshot, not definitive legal advice. "
                   "This is not a verified current-law compilation; corrections, amendments, "

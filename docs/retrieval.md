@@ -979,3 +979,122 @@ Learning exercise: explain why reranking five unchanged candidates cannot improv
 recall@5 but can change MRR. Compare the complaint paraphrase before and after:
 its reciprocal rank falls from 1 to 0.25. Then explain why taking the maximum over
 many windows could favor a long section even when only one passage is relevant.
+
+
+## Consumer supporting instruments integration
+
+The developer approved fixing the remaining advertising omission and integrating
+Consumer Act supporting sources before additional domains. This is a small curated
+collection using the existing database and plain Python pipeline, not a general
+PDF parser, amendment-merging engine or complete current-law corpus.
+
+Six official PDFs and their checksums are retained in `data/raw/consumer_updates/`.
+The [manifest](../data/raw/consumer_updates/manifest.json) defines seven reviewed
+units using physical pages, exact character ranges, text checksums, provision labels
+and curated links to affected Act sections. Original 2019 artifacts/IDs remain
+unchanged. Units cover the April 2020 corrigendum, two July 2020 commencement
+notifications, 2021 monetary jurisdiction rules, 2023 fee table and two relevant
+units from the published 2026 appointment amendment compilation.
+
+The historical 2021 appointment amendment could not be downloaded through the
+reviewed official endpoints after bounded retries. It remains explicitly unindexed;
+the later 2026 amending text does not certify the full historical chain. Announced
+2027-effective e-commerce rules are excluded. Judicial, territorial and transitional
+coverage remains incomplete. No independent legal validation is claimed.
+
+### Source preparation and data flow
+
+1. `backend/ingestion/consumer_updates.py` verifies each PDF checksum, extracts
+   pages with the pinned PyMuPDF version, checks reviewed page ranges/text hashes,
+   and constructs full legal units. The existing consecutive-section parser is
+   retained for the original Act. Supporting units have a provision label and
+   nullable section number, avoiding invented Act section numbers for rules or
+   notifications. No database migration was needed.
+2. The scanned corrigendum has no useful machine-readable text. Its legal paragraph
+   was transcribed and visually checked against the scan. The transcript, checksum
+   and manual-transcription warning are explicit; offsets refer to that transcript,
+   not machine-extracted scan characters. The original PDF remains untouched.
+   Other units use exact extracted source slices, including retained layout.
+3. `scripts/index_consumer_updates.py` defaults to a no-call preflight. Explicit
+   import/live modes reuse transactional import, exact-text embedding cache and
+   resumable indexing. Six separate source snapshots/seven units were indexed with
+   seven requests and 2,966 input tokens; zero pending. Original Act embeddings
+   were neither rewritten nor regenerated. [Index report](../data/processed/consumer_updates.index.json).
+4. `backend/retrieval/consumer_updates.py` expands retrieved original provisions
+   with linked supporting units only within explicitly selected snapshots. For
+   example, retrieved section 38 carries its separate corrigendum. It checks that
+   retrieved parent records match validated local source records. It preserves
+   vector ordering/scores and original text; these links are not a general legal
+   dependency resolver or exhaustive statement of an instrument's legal effects.
+5. `answer_question --consumer-updates --provider openai` selects the original Act
+   plus the reviewed collection, performs one vector query, adds linked context
+   and makes one generation call. Private questions still come from stdin and are
+   not persisted by this CLI. Legacy explicit snapshot/replay modes remain available;
+   default mode is still preflight and default provider remains Ollama.
+
+Prompt version **5** reads source-specific labels/dates and distinguishes later
+instruments from historical wording. A relevant supplied instrument is needed for
+changed limits, fees or commencement; requests to certify all current law still
+abstain. The previously general safeguard instruction now explicitly requires the
+advertising endorser due-diligence defense and hearing when summarizing penalties,
+or a provision locator without penalty amounts. This remains prompt guidance,
+not semantic verification. Schema 4, 900 output tokens and citation-only presentation
+version 2 remain; full audit quotes require explicit evaluation opt-in.
+
+### Actual verification
+
+[Seven fresh integration checks](../data/processed/consumer_updates.evaluation.json)
+all validate and match expected statuses. The required source for each of the six
+supported questions occurs in raw vector top five and is cited. These are selected
+engineering probes, not a new full-32 or held-out legal-accuracy benchmark:
+
+- The unchanged advertising scenario now includes the due-diligence defense,
+  hearing and discretionary penalty power; its selected passages cover those points.
+- The corrected-reference question uses the separate corrigendum rather than
+  silently editing original section 38(5).
+- The commencement answer selects 24 July 2020 for section 20 from the supplied
+  notification's sections 10-27 table.
+- Jurisdiction answers distinguish the supplied 2021 rules from original Act
+  amounts; the fee example correctly applies the supplied 2023 table to twelve
+  lakh consideration. These are dated-source explanations, not guarantees that
+  no later law affects an actual case.
+- The appointment answer is limited to the supplied 2026 substituted provision.
+- The exhaustive-current-law question still returns insufficient evidence.
+
+An implementing-agent review and mechanical audit reconstruct all context from
+validated source records, check public projections, trusted labels/URLs/pages and
+all **18 selected source slices**, and confirm the original Act records are
+unchanged. The advertising audit specifically verifies that due-diligence and
+hearing text is among its own selected quotations. The first audit assertion used
+an overly literal hyphen comparison for the authored phrase `due-diligence`;
+normalizing the check resolved that audit issue without another model request.
+[Review, usage and limitations](../data/processed/consumer_updates.evaluation-review.json).
+
+Full PostgreSQL suite: **248 passed**, 16.35s. After separating ingestion from
+retrieval expansion, **eight focused tests passed**, 5.18s. Tests cover checksum
+failures, path boundaries, source-text consistency, selected-snapshot isolation,
+original/correction separation, provision-labelled DB import/search, and unchanged
+normal CLI preflight/replay behavior. No dependency or database schema change.
+`git diff --check` passed.
+
+Seven generation calls used **49,080 input / 1,227 output tokens**, zero reasoning.
+Seven source embedding requests used 2,966 tokens; seven query embeddings used an
+estimated 190 tokens. Total estimated cost at previously recorded rates:
+**$0.006811095**, about **0.68 US cents**, not a verified bill or current price check.
+No judge/repair call or full generation benchmark rerun occurred.
+
+```powershell
+# No database or API calls:
+.venv/Scripts/python.exe -m scripts.index_consumer_updates
+.venv/Scripts/python.exe -m scripts.evaluate_consumer_updates
+# Explicit paid indexing; exact-text cache avoids re-embedding existing units:
+docker compose run --rm --no-deps backend python -m scripts.index_consumer_updates --live
+# Enter a question through stdin; requires the reviewed collection to be indexed:
+docker compose run --rm --no-deps -T backend python -m scripts.answer_question --consumer-updates --provider openai --live
+```
+
+Learning exercise: trace a section 38 question through vector results, added
+corrigendum, source label and exact citation audit. Explain why keeping the original
+text and correction separately is safer to audit than overwriting it. Then explain
+why a successful dated fee-table example does not prove full current-law coverage.
+Human review of this checkpoint remains pending before adding other domains.

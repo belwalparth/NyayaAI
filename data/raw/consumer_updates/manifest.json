@@ -1,0 +1,261 @@
+{
+  "version": "consumer-updates-1",
+  "reviewed_at": "2026-12-03T13:35:28.250417+00:00",
+  "scope": "Named supporting instruments and exact reviewed excerpts only; no complete current-law claim. Original 2019 corpus stays immutable. Historical 2021 amendment download unavailable; later 2026 amending publication included without certifying a complete historical chain. applies_to lists curated context links, not exhaustive legal effect.",
+  "excluded_future_instruments": [
+    "E-Commerce Amendment Rules, 2026: announced commencement 2027-01-01, not active on review date."
+  ],
+  "documents": [
+    {
+      "id": "corrigendum-2020",
+      "source": {
+        "document_id": "consumer_update_corrigendum_2020",
+        "title": "Consumer Protection Act corrigendum, 24 April 2020",
+        "act_number": "Not applicable (Gazette corrigendum, 24 April 2020)",
+        "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+        "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019-corrigendum_1732702741.pdf",
+        "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+        "local_filename": "corrigendum-2020.pdf",
+        "sha256": "3f6edfe5afd9f8b5101d364546afb8b67891ec956af5d6440c979cf2064e73af",
+        "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+        "verified_at": "2026-12-03T13:35:28.250417+00:00",
+        "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+        "effective_date_status": "Published 2020-04-24; retrospective effect not separately adjudicated."
+      },
+      "expected_pages": 1,
+      "effective_from": "Published 2020-04-24; retrospective effect not separately adjudicated.",
+      "units": [
+        {
+          "id": "correction",
+          "provision_label": "Corrigendum correcting original page 20, lines 12-13 (section 38(5))",
+          "applies_to": [
+            38
+          ],
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 266
+            }
+          ],
+          "text_sha256": "85ca5797047fd26ccb03a204cdfc67e05313b2696ec10380a06452bf3f1f5f23"
+        }
+      ],
+      "transcription": {
+        "file": "corrigendum-2020.transcript.txt",
+        "sha256": "85ca5797047fd26ccb03a204cdfc67e05313b2696ec10380a06452bf3f1f5f23",
+        "review_method": "Corrigendum paragraph transcribed and visually checked against official scan; not OCR or a full-page transcript."
+      }
+    },
+    {
+      "id": "commencement-2351",
+      "source": {
+        "document_id": "consumer_update_commencement_2351",
+        "title": "S.O. 2351(E), 15 July 2020",
+        "act_number": "Not applicable (S.O. 2351(E))",
+        "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+        "source_url": "https://consumeraffairs.gov.in/public/upload/files/Act%20into%20force_1732702865.pdf",
+        "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+        "local_filename": "commencement-2351.pdf",
+        "sha256": "636aa9e92a972c1cf556f0421aedf0c181bd2a29bbc37f484917d987cd488ed5",
+        "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+        "verified_at": "2026-12-03T13:35:28.250417+00:00",
+        "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+        "effective_date_status": "Appointed date 2020-07-20 for specified provisions/exclusions."
+      },
+      "expected_pages": 2,
+      "effective_from": "Appointed date 2020-07-20 for specified provisions/exclusions.",
+      "units": [
+        {
+          "id": "notification",
+          "provision_label": "S.O. 2351(E): commencement table and exclusions",
+          "applies_to": [
+            2,
+            35,
+            37,
+            38,
+            69,
+            84,
+            87
+          ],
+          "parts": [
+            {
+              "page": 2,
+              "start": 123,
+              "end": 1157
+            }
+          ],
+          "text_sha256": "e72186aa4231a0467594d7098c7926112e934963c0b74ab6e81ab76eed4e28c4"
+        }
+      ]
+    },
+    {
+      "id": "commencement-2421",
+      "source": {
+        "document_id": "consumer_update_commencement_2421",
+        "title": "S.O. 2421(E), 23 July 2020",
+        "act_number": "Not applicable (S.O. 2421(E))",
+        "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+        "source_url": "https://consumeraffairs.gov.in/public/upload/files/Provisions%20of%20Act%20comes%20into%20force_1732703035.pdf",
+        "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+        "local_filename": "commencement-2421.pdf",
+        "sha256": "817a447bb2a35c0394234cc524e13109b2b9936974d239cc353d550ac63609d9",
+        "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+        "verified_at": "2026-12-03T13:35:28.250417+00:00",
+        "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+        "effective_date_status": "Appointed date 2020-07-24 for specified provisions."
+      },
+      "expected_pages": 2,
+      "effective_from": "Appointed date 2020-07-24 for specified provisions.",
+      "units": [
+        {
+          "id": "notification",
+          "provision_label": "S.O. 2421(E): commencement direction and complete English provision table",
+          "applies_to": [
+            2,
+            20,
+            21
+          ],
+          "parts": [
+            {
+              "page": 2,
+              "start": 117,
+              "end": 1401
+            }
+          ],
+          "text_sha256": "39292b55d079cb6e64f9149b1e6c7c21c2eb748ffd49c9612e4e8fa3280ac8ec"
+        }
+      ]
+    },
+    {
+      "id": "jurisdiction-2021",
+      "source": {
+        "document_id": "consumer_update_jurisdiction_2021",
+        "title": "Consumer Protection Jurisdiction Rules, 2021; G.S.R. 912(E)",
+        "act_number": "Not applicable (G.S.R. 912(E))",
+        "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+        "source_url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+        "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+        "local_filename": "jurisdiction-2021.pdf",
+        "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7",
+        "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+        "verified_at": "2026-12-03T13:35:28.250417+00:00",
+        "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+        "effective_date_status": "Date of Gazette publication, per rule 1(2); notification dated 2021-12-30."
+      },
+      "expected_pages": 2,
+      "effective_from": "Date of Gazette publication, per rule 1(2); notification dated 2021-12-30.",
+      "units": [
+        {
+          "id": "rules",
+          "provision_label": "G.S.R. 912(E), Rules 1-5 (monetary jurisdiction)",
+          "applies_to": [
+            34,
+            47,
+            58
+          ],
+          "parts": [
+            {
+              "page": 2,
+              "start": 984,
+              "end": 3510
+            }
+          ],
+          "text_sha256": "e3840f6e4c10aa7804f4221eb3ee697034fa790bb13e6a79f0b77c6a58a453ae"
+        }
+      ]
+    },
+    {
+      "id": "fees-2023",
+      "source": {
+        "document_id": "consumer_update_fees_2023",
+        "title": "Consumer Disputes Redressal Commissions Amendment Rules, 2023; G.S.R. 606(E)",
+        "act_number": "Not applicable (G.S.R. 606(E))",
+        "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+        "source_url": "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+        "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+        "local_filename": "fees-2023.pdf",
+        "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c",
+        "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+        "verified_at": "2026-12-03T13:35:28.250417+00:00",
+        "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+        "effective_date_status": "Date of Gazette publication, 2023-08-17, per rule 1(2)."
+      },
+      "expected_pages": 3,
+      "effective_from": "Date of Gazette publication, 2023-08-17, per rule 1(2).",
+      "units": [
+        {
+          "id": "fee-table",
+          "provision_label": "G.S.R. 606(E), amending Rule 2 and replacement Rule 7(2) fee table",
+          "applies_to": [
+            35
+          ],
+          "parts": [
+            {
+              "page": 2,
+              "start": 1079,
+              "end": 2463
+            },
+            {
+              "page": 3,
+              "start": 0,
+              "end": 646
+            }
+          ],
+          "text_sha256": "37c3ba8cdef584cba4b7e957d3e3ea7ec14c3079d93e037e063a0bd9479f0a9e"
+        }
+      ]
+    },
+    {
+      "id": "appointments-2026",
+      "source": {
+        "document_id": "consumer_update_appointments_2026",
+        "title": "Official published Tribunals Reforms Act, 2026 compilation, Act 17 of 2026",
+        "act_number": "17 of 2026",
+        "jurisdiction": "India - Central instrument; case-specific and territorial applicability require review.",
+        "source_url": "https://www.legalaffairs.gov.in/static/uploads/2026/11/0679768caf7ab8afc7c22004ae7aa5e8.pdf",
+        "source_listing_url": "https://www.legalaffairs.gov.in/",
+        "local_filename": "appointments-2026.pdf",
+        "sha256": "21aef3b0cb5b40eec3d6988adaf1bd4b8c135a087a9f73b01dbeed320b06cf37",
+        "acquired_at": "2026-12-03T13:35:28.250417+00:00",
+        "verified_at": "2026-12-03T13:35:28.250417+00:00",
+        "version_status": "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+        "effective_date_status": "Published compilation records 2026-08-25 commencement via S.O. 4713(E); judicial/transitional effects not exhaustively reconciled."
+      },
+      "expected_pages": 19,
+      "effective_from": "Published compilation records 2026-08-25 commencement via S.O. 4713(E); judicial/transitional effects not exhaustively reconciled.",
+      "units": [
+        {
+          "id": "commencement",
+          "provision_label": "Section 1 and published commencement footnote (PDF page 4)",
+          "applies_to": [
+            55
+          ],
+          "parts": [
+            {
+              "page": 4,
+              "start": 0,
+              "end": 2589
+            }
+          ],
+          "text_sha256": "cc71e76b5e8fe56a5b3b8457cc4e7b11c308ee59373b69a4ae08b496a0ed021f"
+        },
+        {
+          "id": "amendment",
+          "provision_label": "Second Schedule item 12: substitution of Consumer Act section 55(1A)",
+          "applies_to": [
+            55
+          ],
+          "parts": [
+            {
+              "page": 18,
+              "start": 12,
+              "end": 539
+            }
+          ],
+          "text_sha256": "260903c3e3ed61680de09b22b17124dcad069c779809ea87e0bf2892afbcb557"
+        }
+      ]
+    }
+  ]
+}

@@ -18,7 +18,8 @@
       "finding": "Cross-reference corrected from subsections (1) and (2) to (2) and (3). Original indexed wording remains uncorrected.",
       "published_date": "2020-04-24",
       "sha256": "3f6edfe5afd9f8b5101d364546afb8b67891ec956af5d6440c979cf2064e73af",
-      "retrieval_status": "not_indexed"
+      "retrieval_status": "indexed_as_separate_reviewed_supporting_excerpt",
+      "corpus_id": "4990fda7af31e2ee330573418f3e5d5932b79b8af344af1d58e53ef973be63c2"
     },
     {
       "id": "commencement-2351",
@@ -28,7 +29,9 @@
       "finding": "Lists provisions commencing 20 July 2020 with express exclusions. The date must not be assigned indiscriminately to every provision.",
       "published_notification_date": "2020-07-15",
       "appointed_date": "2020-07-20",
-      "retrieval_status": "not_indexed"
+      "retrieval_status": "indexed_as_separate_reviewed_supporting_excerpt",
+      "corpus_id": "84b79f40d95c4bf015054f806e2236aa88dc65c19cebce67bc705102fd8ce64e",
+      "sha256": "636aa9e92a972c1cf556f0421aedf0c181bd2a29bbc37f484917d987cd488ed5"
     },
     {
       "id": "commencement-2421",
@@ -38,7 +41,9 @@
       "finding": "Lists provisions commencing 24 July 2020, including sections 10-27 and specified clauses/provisions excluded from the earlier notification.",
       "published_notification_date": "2020-07-23",
       "appointed_date": "2020-07-24",
-      "retrieval_status": "not_indexed"
+      "retrieval_status": "indexed_as_separate_reviewed_supporting_excerpt",
+      "corpus_id": "da8e8b9711ee6f8e604e579a1f43e04cd01ed472e7d9762dc1ae2f4a53e662e2",
+      "sha256": "817a447bb2a35c0394234cc524e13109b2b9936974d239cc353d550ac63609d9"
     },
     {
       "id": "jurisdiction-2021",
@@ -53,7 +58,9 @@
       "finding": "Prescribes monetary jurisdiction amounts differing from the original Act. The District threshold in rule 3 is fifty lakh rupees of consideration paid; this review does not certify the absence of every later change or resolve case-specific applicability.",
       "notification_date": "2021-12-30",
       "commencement_wording": "Date of publication in the Official Gazette; a separate consolidated applicability review is still required.",
-      "retrieval_status": "not_indexed"
+      "retrieval_status": "indexed_as_separate_reviewed_supporting_excerpt",
+      "corpus_id": "a28f4f50a6e32ee5420e1b70a44fb4a6ccd1d153e0acbfc8b8275fc717f5e231",
+      "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7"
     },
     {
       "id": "fees-2023",
@@ -65,7 +72,9 @@
       ],
       "finding": "Replaces the filing-fee table in the 2020 rules. An exact current fee cannot be established from section 35 alone.",
       "notification_date": "2023-08-17",
-      "retrieval_status": "not_indexed"
+      "retrieval_status": "indexed_as_separate_reviewed_supporting_excerpt",
+      "corpus_id": "359481bc076a46cd334385c6bf18265c9eda3f64c0ee739148a8105dcd22d770",
+      "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c"
     },
     {
       "id": "appointments-2021",
@@ -76,7 +85,7 @@
         "55"
       ],
       "finding": "Inserts section 55(1A), demonstrating that the original 2019 section alone does not establish later appointment/service law. This historical amendment is not treated as the entire current regime.",
-      "retrieval_status": "not_indexed"
+      "retrieval_status": "not_indexed_download_unavailable"
     },
     {
       "id": "appointments-2026",
@@ -88,7 +97,9 @@
       ],
       "finding": "Published amending text substitutes section 55(1A). Compilation footnote identifies S.O. 4713(E), 25 August 2026. Separate Gazette reconciliation, transitional issues and judicial effects have not been exhaustively reviewed.",
       "compilation_as_of": "2026-08-25",
-      "retrieval_status": "not_indexed"
+      "retrieval_status": "indexed_as_separate_reviewed_supporting_excerpt",
+      "corpus_id": "d621a571e3ed72d92b65f52279e89bcffeb682d68e00f59522b445f3aac30b40",
+      "sha256": "21aef3b0cb5b40eec3d6988adaf1bd4b8c135a087a9f73b01dbeed320b06cf37"
     },
     {
       "id": "ecommerce-2026-discovery",
@@ -108,5 +119,8 @@
     "Rules prescribing mediation exceptions and other supporting procedures remain outside the retrieval corpus.",
     "A separately validated updated corpus and temporal/source selection are still required before answering current-law questions reliably."
   ],
-  "safe_runtime_scope": "Explain supplied historical provisions with clear limitations; abstain where requested current or corrected information requires absent instruments."
+  "safe_runtime_scope": "Explain supplied historical provisions with clear limitations; abstain where requested current or corrected information requires absent instruments.",
+  "integration_checked_at_utc": "2026-12-03T13:48:56.438992+00:00",
+  "integration_manifest": "data/raw/consumer_updates/manifest.json",
+  "integration_scope": "Six documents/seven units indexed separately. Original snapshot unchanged; original review findings remain historical. This does not certify a complete current-law or historical amendment chain."
 }

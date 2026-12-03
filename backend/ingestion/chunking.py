@@ -49,7 +49,7 @@ class SectionRecord:
 class ChunkRecord:
     chunk_id: str
     parent_section_id: str
-    section_number: int
+    section_number: int | None
     chunk_index: int
     section_start_char: int
     section_end_char: int
