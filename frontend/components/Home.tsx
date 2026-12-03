@@ -315,6 +315,13 @@ export default function Home({
             Nyaya<span>AI</span>
           </a>
           <p>Legal awareness. In everyday language.</p>
+          <a
+            href="https://portfolio-pi-six-954qi95541.vercel.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Built by the developer
+          </a>
         </div>
         <p>
           An independent learning project. Not a government service.
