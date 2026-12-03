@@ -9,6 +9,7 @@ import pytest
 from backend.generation.answers import LIMITATION_NOTICES, Evidence, GenerationError
 from backend.generation.ollama import OllamaSettings, prepare_request
 from backend.generation.openai_provider import OpenAIGenerator, OpenAISettings, prepare_openai_request
+from backend.generation.spans import make_source_spans
 from scripts import evaluate_generation
 from scripts.compare_generation import compare_reports
 
@@ -18,9 +19,14 @@ def evidence():
     return (Evidence("E1", "s1", "A fictional source with a material condition.", {}, 1, [], []),)
 
 
-def test_openai_preserves_prompt_and_full_evidence(evidence):
+def test_openai_preserves_full_evidence_and_uses_span_selection(evidence):
     payload = prepare_openai_request("A test?", evidence, OpenAISettings())
-    assert payload["input"] == prepare_request("A test?", evidence, OllamaSettings())["messages"]
+    supplied = json.loads(payload["input"][1]["content"])["evidence"][0]
+    assert "".join(p["text"] for p in supplied["passages"]) == evidence[0].text
+    assert "text" not in supplied  # Full text is present once, inside the labelled passages.
+    ref_schema = payload["text"]["format"]["schema"]["properties"]["claims"]["items"]["properties"]["evidence"]["items"]
+    assert ref_schema["required"] == ["span_id"]
+    assert set(ref_schema["properties"]["span_id"]["enum"]) == {s.id for s in make_source_spans(evidence)}
     assert payload["store"] is False
     assert payload["max_output_tokens"] == 900
     assert payload["reasoning"] == {"effort": "none"}
@@ -29,7 +35,7 @@ def test_openai_preserves_prompt_and_full_evidence(evidence):
 def test_openai_long_parents_are_preserved_with_a_bounded_input_budget(evidence):
     large = (replace(evidence[0], text="x" * 25_000),)
     payload = prepare_openai_request("Test?", large, OpenAISettings())
-    assert json.loads(payload["input"][1]["content"])["evidence"][0]["text"] == large[0].text
+    assert "".join(p["text"] for p in json.loads(payload["input"][1]["content"])["evidence"][0]["passages"]) == large[0].text
     with pytest.raises(GenerationError, match="context budget"):
         prepare_request("Test?", large, OllamaSettings())
     with pytest.raises(GenerationError, match="OpenAI context budget"):
@@ -39,10 +45,10 @@ def test_openai_long_parents_are_preserved_with_a_bounded_input_budget(evidence)
 @pytest.mark.parametrize("kind", ["valid", "unknown-citation", "wrong-quote", "bad-status", "incomplete", "refusal"])
 def test_openai_failures_cannot_bypass_shared_validation(evidence, kind):
     answer = {"status": "answered", "claims": [{"text": "A fictional claim.", "evidence": [
-        {"id": "E1", "supporting_quote": "with a material condition."}]}],
+        {"span_id": make_source_spans(evidence)[0].id}]}],
         "background": [], "clarifying_questions": [], "limitations": [LIMITATION_NOTICES[0]]}
     if kind == "unknown-citation":
-        answer["claims"][0]["evidence"][0]["id"] = "E999"
+        answer["claims"][0]["evidence"][0]["span_id"] = "unknown:999"
     if kind == "wrong-quote":
         answer["claims"][0]["evidence"][0]["supporting_quote"] = "An invented quotation."
     if kind == "bad-status":

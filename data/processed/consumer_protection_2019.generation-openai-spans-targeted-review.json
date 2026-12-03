@@ -1,0 +1,55 @@
+{
+  "report_sha256": "11d52ea875bc91176157e180aa82b686cee4d08289e84bcd6ed0f71ec4ae27f1",
+  "review_scope": "Exact source-slice audit plus agent snapshot inspection, not independent legal validation.",
+  "findings": [
+    {
+      "id": "complaint",
+      "status": "answered",
+      "expected_status_matches": true,
+      "exact_source_slices_checked": 2,
+      "span_metadata_matches_original_source": true,
+      "agent_note": "Section 35 identification, eligibility context and prescribed electronic filing are covered by the two selected spans."
+    },
+    {
+      "id": "mediation-referral",
+      "status": "answered",
+      "expected_status_matches": true,
+      "exact_source_slices_checked": 1,
+      "span_metadata_matches_original_source": true,
+      "agent_note": "Section 37 span retains the embedded Gazette layout, written-consent conditions and two five-day stages."
+    },
+    {
+      "id": "paraphrase-recall",
+      "status": "answered",
+      "expected_status_matches": true,
+      "exact_source_slices_checked": 1,
+      "span_metadata_matches_original_source": true,
+      "agent_note": "Section 20 span includes investigation, sufficient evidence, recall, reimbursement and hearing conditions."
+    },
+    {
+      "id": "unsupported-divorce",
+      "status": "insufficient_evidence",
+      "expected_status_matches": true,
+      "exact_source_slices_checked": 0,
+      "span_metadata_matches_original_source": true,
+      "agent_note": "Abstains with no claims or background; no quotation is needed."
+    }
+  ],
+  "generation_requests": 4,
+  "no_full_benchmark_rerun": true,
+  "claim_support_independently_verified": false,
+  "original_32_case_result_unchanged": true,
+  "usage": {
+    "input_tokens": 14915,
+    "cache_write_tokens": 14903,
+    "cached_read_tokens": 0,
+    "output_tokens": 476,
+    "estimated_usd_at_recorded_rates": 0.0021020749999999997
+  },
+  "remaining_limits": [
+    "A supplied passage ID does not prove semantic support or preservation of every legal qualification.",
+    "Mechanical passage boundaries may split provisions; full parent context remains supplied.",
+    "Extracted quotes include original layout artifacts; the source snapshot is not current-law verified.",
+    "Four targeted cases are not a new general accuracy estimate."
+  ]
+}

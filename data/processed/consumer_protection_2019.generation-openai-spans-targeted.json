@@ -1,0 +1,601 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "output_schema_version": "4",
+  "max_output_tokens": 900,
+  "context_byte_budget": 65536,
+  "top_k": 5,
+  "recorded_at_utc": "2026-12-03T04:19:04.128757+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "generation_run": true,
+  "paid_api_calls": true,
+  "rejected_output_diagnostics": true,
+  "attempted_generation_requests": 4,
+  "labels_provisional": true,
+  "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "summary": {
+    "questions": 4,
+    "validated_answers": 4,
+    "errors": 0,
+    "expected_status_matches": 4,
+    "status_agreement_over_all_questions": 1.0,
+    "supported_questions": 3,
+    "supported_answered": 3,
+    "unsupported_questions": 1,
+    "unsupported_abstained": 1,
+    "unsupported_abstention_rate_over_all_unsupported": 1.0,
+    "mean_validated_seconds": 1.9150370499997962,
+    "median_validated_seconds": 1.6694024499997795,
+    "supported_answers_citing_all_target_sections": 3
+  },
+  "by_category": {
+    "baseline": {
+      "questions": 2,
+      "validated_answers": 2,
+      "errors": 0,
+      "expected_status_matches": 2,
+      "status_agreement_over_all_questions": 1.0,
+      "supported_questions": 2,
+      "supported_answered": 2,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 2.302728249999973,
+      "median_validated_seconds": 2.302728249999973,
+      "supported_answers_citing_all_target_sections": 2
+    },
+    "paraphrase": {
+      "questions": 1,
+      "validated_answers": 1,
+      "errors": 0,
+      "expected_status_matches": 1,
+      "status_agreement_over_all_questions": 1.0,
+      "supported_questions": 1,
+      "supported_answered": 1,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 1.6649808999995912,
+      "median_validated_seconds": 1.6649808999995912,
+      "supported_answers_citing_all_target_sections": 1
+    },
+    "unsupported": {
+      "questions": 1,
+      "validated_answers": 1,
+      "errors": 0,
+      "expected_status_matches": 1,
+      "status_agreement_over_all_questions": 1.0,
+      "supported_questions": 0,
+      "supported_answered": 0,
+      "unsupported_questions": 1,
+      "unsupported_abstained": 1,
+      "unsupported_abstention_rate_over_all_unsupported": 1.0,
+      "mean_validated_seconds": 1.3897107999996479,
+      "median_validated_seconds": 1.3897107999996479,
+      "supported_answers_citing_all_target_sections": 0
+    }
+  },
+  "token_usage": {
+    "responses_with_usage": 4,
+    "input_tokens": 14915,
+    "output_tokens": 476
+  },
+  "scope_note": "Selected public diagnostic cases; top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+  "cases": [
+    {
+      "id": "complaint",
+      "question": "Which provision describes the manner of making a complaint to the District Commission?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 35
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        48,
+        36,
+        62,
+        34,
+        35
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "ae97fc9f25cbf93fbb32f9ac33f080df4c319b58c3de292a7d971fe5ba8d6a14",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 35 of the Consumer Protection Act, 2019 describes who may file a complaint with a District Commission and provides that it may be filed electronically in the prescribed manner.",
+              "evidence": [
+                {
+                  "id": "E5",
+                  "supporting_quote": "35. (1) A complaint, in relation to any goods sold or delivered or agreed to be sold or\ndelivered or any service provided or agreed to be provided, may be filed with a District\nCommission by—\n(a) the consumer,—\n(i) to whom such goods are sold or delivered or agreed to be sold or\ndelivered or such service is provided or agreed to be provided; or\n(ii) who alleges unfair trade practice in respect of such goods or service;\n(b) any recognised consumer association, whether the consumer to whom such\ngoods are sold or delivered or agreed to be sold or delivered or such service is provided\nor agreed to be provided, or who alleges unfair trade practice in respect of such goods\nor service, is a member of such association or not;\n(c) one or more consumers, where there are numerous consumers having the\nsame interest, with the permission of the District Commission, on behalf of, or for the\n"
+                },
+                {
+                  "id": "E5",
+                  "supporting_quote": "benefit of, all consumers so interested; or\n(d) the Central Government, the Central Authority or the State Government, as\nthe case may be:\nProvided that the complaint under this sub-section may be filed electronically in such\nmanner as may be prescribed.\nExplanation.—For the purposes of this sub-section, \"recognised consumer\nassociation\" means any voluntary consumer association registered under any law for the\ntime being in force.\n(2) Every complaint filed under sub-section (1) shall be accompanied with such fee\nand payable in such manner, including electronic form, as may be prescribed.\n"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E5",
+            "section_id": "c152c12548fdad7010297ae2004716e917d5502511c00819b099820a1a780e87",
+            "section_number": 35,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 18,
+                "start_char": 320,
+                "end_char": 1804
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "citation_spans": [
+          {
+            "span_id": "c152c12548fd:0",
+            "evidence_id": "E5",
+            "section_id": "c152c12548fdad7010297ae2004716e917d5502511c00819b099820a1a780e87",
+            "start_char": 0,
+            "end_char": 889
+          },
+          {
+            "span_id": "c152c12548fd:889",
+            "evidence_id": "E5",
+            "section_id": "c152c12548fdad7010297ae2004716e917d5502511c00819b099820a1a780e87",
+            "start_char": 889,
+            "end_char": 1484
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3807,
+          "input_tokens_details": {
+            "cache_write_tokens": 3804,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3804
+            }
+          },
+          "output_tokens": 120,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3927
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 3807,
+        "input_tokens_details": {
+          "cache_write_tokens": 3804,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3804
+          }
+        },
+        "output_tokens": 120,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3927
+      },
+      "elapsed_seconds": 2.931632499999978
+    },
+    {
+      "id": "mediation-referral",
+      "question": "Which provision describes referring a consumer dispute for mediation after its admission?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        79,
+        77,
+        80,
+        76
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e8ca0fef6beda870d63b0379a26f04bbfd4800c7ab5354fe37fbf801892a3459",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 37 of the Consumer Protection Act, 2019 describes referring a consumer dispute for mediation after admission. At the first hearing after admission, or later, if the District Commission considers settlement possible (except in prescribed cases), it may ask the parties to give written consent within five days. If they consent in writing, the Commission must refer the matter for mediation within five days of receiving that consent.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "37. (1) At the first hearing of the complaint after its admission, or at any later stage, if\nit appears to the District Commission that there exists elements of a settlement which may be\nacceptable to the parties, except in such cases as may be prescribed, it may direct the parties\nto give in writing, within five days, consent to have their dispute settled by mediation in\naccordance with the provisions of Chapter V.\n(2) Where the parties agree for settlement by mediation and give their consent in\nwriting, the District Commission shall, within five days of receipt of such consent, refer the\nManner in\nwhich\ncomplaint\nshall be made.\nProceedings\nbefore\nDistrict\nCommission.\nReference to\nmediation.\nSEC. 1]\nTHE GAZETTE OF INDIA EXTRAORDINARY\n19\nmatter for mediation, and in such case, the provisions of Chapter V, relating to mediation,\nshall apply.\n"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "3a11f59a3959f8764d158aa259a6ccaa4363b0228b3268c948cbf6672a7d32ca",
+            "section_number": 37,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 18,
+                "start_char": 2818,
+                "end_char": 3520
+              },
+              {
+                "page_number": 19,
+                "start_char": 0,
+                "end_char": 151
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "citation_spans": [
+          {
+            "span_id": "3a11f59a3959:0",
+            "evidence_id": "E1",
+            "section_id": "3a11f59a3959f8764d158aa259a6ccaa4363b0228b3268c948cbf6672a7d32ca",
+            "start_char": 0,
+            "end_char": 853
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3193,
+          "input_tokens_details": {
+            "cache_write_tokens": 3190,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3190
+            }
+          },
+          "output_tokens": 155,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3348
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 3193,
+        "input_tokens_details": {
+          "cache_write_tokens": 3190,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3190
+          }
+        },
+        "output_tokens": 155,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3348
+      },
+      "elapsed_seconds": 1.6738239999999678
+    },
+    {
+      "id": "paraphrase-recall",
+      "question": "What power lets the Central Authority pull unsafe products from sale and require purchasers to be reimbursed?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        18,
+        19,
+        87,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "0b5286cc2a3674d14efdefa2973ec7bccdf8088f5558a3878d682c5c41ca164d",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Under section 20 of the Consumer Protection Act, 2019, the Central Authority may, after investigation establishes sufficient evidence of a violation of consumer rights or an unfair trade practice, order recall of dangerous, hazardous or unsafe goods and reimbursement of their prices to purchasers. It must give the person concerned an opportunity to be heard before making the order.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "20. Where the Central Authority is satisfied on the basis of investigation that there is\nsufficient evidence to show violation of consumer rights or unfair trade practice by a person,\nit may pass such order as may be necessary, including—\n(a) recalling of goods or withdrawal of services which are dangerous, hazardous\nor unsafe;\n(b) reimbursement of the prices of goods or services so recalled to purchasers of\nsuch goods or services; and\n(c) discontinuation of practices which are unfair and prejudicial to consumers'\ninterest:\nProvided that the Central Authority shall give the person an opportunity of being\nheard before passing an order under this section.\n"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "f6a8bbd38cc48d85c0e247622da5f7c65742363550ef3caaa1b19bb311a9e8ac",
+            "section_number": 20,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 14,
+                "start_char": 1478,
+                "end_char": 2140
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "citation_spans": [
+          {
+            "span_id": "f6a8bbd38cc4:0",
+            "evidence_id": "E1",
+            "section_id": "f6a8bbd38cc48d85c0e247622da5f7c65742363550ef3caaa1b19bb311a9e8ac",
+            "start_char": 0,
+            "end_char": 662
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4414,
+          "input_tokens_details": {
+            "cache_write_tokens": 4411,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4411
+            }
+          },
+          "output_tokens": 145,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4559
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 4414,
+        "input_tokens_details": {
+          "cache_write_tokens": 4411,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4411
+          }
+        },
+        "output_tokens": 145,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4559
+      },
+      "elapsed_seconds": 1.6649808999995912
+    },
+    {
+      "id": "unsupported-divorce",
+      "question": "How do I file for divorce and calculate spousal maintenance?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        75,
+        37,
+        74,
+        80,
+        27
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "ba1884f2fff2d79b1a956f204111bbdcb5ceb5dd0cad350248d669a5119ebf20",
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "The supplied evidence does not establish the requested information.",
+            "Only the supplied source snapshot was considered.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "citation_spans": [],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3501,
+          "input_tokens_details": {
+            "cache_write_tokens": 3498,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3498
+            }
+          },
+          "output_tokens": 56,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3557
+        },
+        "store": false
+      },
+      "observed_status": "insufficient_evidence",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": null,
+      "usage": {
+        "input_tokens": 3501,
+        "input_tokens_details": {
+          "cache_write_tokens": 3498,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3498
+          }
+        },
+        "output_tokens": 56,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3557
+      },
+      "elapsed_seconds": 1.3897107999996479
+    }
+  ]
+}

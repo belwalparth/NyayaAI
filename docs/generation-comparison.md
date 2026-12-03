@@ -474,3 +474,102 @@ Learning checkpoint: a legal quotation can be editorially understandable yet fai
 an exact substring check. Why should we prefer preserving separate source spans
 over accepting arbitrary omitted text? How could we distinguish provenance-preserving
 layout treatment from edits that accidentally remove a legal qualification?
+
+## Source-span citations: schema 4
+
+The developer approved having Python copy quotations while the model selects
+passage IDs. Applied this to the OpenAI path. Generation remains a single model
+request with reasoning `none`, no retries or second-model checking. No ingestion,
+embedding, ranking, database or source-file changes and no new dependencies.
+The unused Ollama and OpenRouter providers retain their previous quotation format.
+
+### Code and data flow
+
+1. `make_source_spans()` in `backend/generation/spans.py` divides each complete
+   parent section into contiguous passages near 900 characters, preferring a newline
+   boundary. A very short final tail is merged into the preceding passage. Each
+   passage meets the existing quotation-length limits (12–1,600 trimmed characters).
+   No text is cleaned, omitted or silently truncated, including Gazette headers.
+2. Each passage gets an ID from the first 12 characters of the snapshot-derived
+   section ID and its section-relative starting character offset. Full section IDs
+   and start/end offsets are retained locally. IDs are independent of the evidence's
+   rank in the request; ambiguous prefixes/IDs fail closed rather than alias sources.
+3. `prepare_span_input()` sends every passage in order under its parent metadata.
+   Concatenating a parent's passage texts reproduces the exact original text. The
+   original full text is not duplicated alongside the passages. The response schema
+   restricts `span_id` to IDs supplied in this request. Complete parent context and
+   the conservative OpenAI input guard remain in place.
+4. The model writes claims/background with `evidence: [{"span_id": "..."}]`, not
+   quotations, URLs, offsets or evidence IDs. Existing statuses and fixed limitation
+   notices retain their meanings. The prompt explains that mechanical passage
+   boundaries are not independent legal units and that qualifications still matter.
+5. `resolve_span_answer()` rejects unknown IDs, extra citation fields and model-written
+   quotations. It obtains each quote using the original `source.text[start:end]`.
+   It then invokes the existing status, length, evidence-ID and quotation validator.
+   Duplicate JSON keys are rejected by the shared parser before resolution.
+6. The rendered answer keeps its existing `id`/`supporting_quote` shape and trusted
+   source links. New `citation_spans` metadata preserves selected IDs, full section
+   IDs and exact section-relative character offsets for inspection.
+
+For example, the model selects `3a11f59a3959:0` for the supplied section 37 passage.
+Python extracts the original 853-character section, including the Gazette header
+that the model previously removed. The explanatory claim can paraphrase the
+provision, but the displayed quotation itself comes directly from the source.
+
+OpenAI's model-facing contract is now version **4**, while the renderer still
+produces the established answer shape. The two evaluation CLIs record the correct
+provider contract version. Historical schema-3 reports are preserved; comparison
+tools reject incompatible versions rather than blending their scores.
+
+### Only affected live cases
+
+Ran exactly four affected questions, once each, with the same saved top-five
+retrieval and full parent context. No complete 32-case rerun and no OpenRouter calls.
+
+| Case | Observed status | Validation | Source quotations |
+| --- | --- | --- | --- |
+| complaint | answered | Passed | Both section 35 passages extracted exactly |
+| mediation-referral | answered | Passed | Section 37 extracted with original layout/header |
+| paraphrase-recall | answered | Passed | Section 20 extracted with all intervening clauses |
+| unsupported-divorce | insufficient_evidence | Passed | Empty claims/background; no quotation needed |
+
+**4/4 validated and matched expected statuses**, with mean elapsed time **1.9150
+seconds**. An additional offline audit verified all four extracted quotations and
+their section-relative offset metadata against the original local source text.
+Agent inspection found the complaint and mediation claims consistent with the
+selected snapshot passages and the recall claim retaining investigation and hearing
+conditions. The divorce response abstains without unnecessary source explanation.
+This is a narrow snapshot inspection, not independent legal validation.
+
+Reported usage: **14,915 input tokens** (14,903 cache-write, zero cached-read),
+**476 output tokens**, zero reasoning tokens. Estimated cost at the previously
+recorded rates: **$0.002102075**, not a verified invoice. Quotes can now be longer
+than before because they are whole supplied passages, but the model does not spend
+output tokens reproducing them. No general latency or token-cost improvement is
+claimed from four selected cases.
+
+- [Four targeted responses and usage](../data/processed/consumer_protection_2019.generation-openai-spans-targeted.json)
+- [Exact-slice audit and snapshot inspection](../data/processed/consumer_protection_2019.generation-openai-spans-targeted-review.json)
+
+Verification: **198 tests passed, 8 database integration tests skipped**, 12.37
+seconds locally; `git diff --check` passed. Coverage includes complete Unicode/
+whitespace preservation, stable IDs under reordering, prefix collisions, unknown
+or wrong-snapshot IDs, duplicate keys, attempted quote/URL overrides, background
+citations, status invariants, long-input bounds and default-off diagnostic capture.
+The existing 32 cases also preflight offline without constructing an API client;
+that is not a new live benchmark result.
+
+### What remains
+
+The model can select a real but irrelevant passage or make a claim stronger than
+the passage supports. Mechanical splits can divide clauses and exceptions, so
+the full parent context must still guide selection. Original layout artifacts
+remain visible inside extracted quotations. Four selected cases do not demonstrate
+general semantic correctness, clarification quality or injection resistance.
+`claim_support_verified` remains false and M2 acceptance stays open. The historical
+16/32 schema-3 result remains unchanged; no full schema-4 score is claimed.
+
+Learning exercise: select a real passage ID but deliberately change the claim to
+an unsupported conclusion in an offline test. Explain why exact extraction passes
+while semantic support is still unverified. Then trace the selected ID through
+`SourceSpan`, the section-relative slice and the trusted source-link renderer.

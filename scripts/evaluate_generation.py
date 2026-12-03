@@ -15,7 +15,7 @@ from backend.generation.ollama import (
 )
 from backend.generation.replay import load_replay
 from backend.generation.openai_provider import (
-    DEFAULT_OPENAI_MODEL, OpenAIGenerator, OpenAISettings, prepare_openai_request,
+    DEFAULT_OPENAI_MODEL, OPENAI_OUTPUT_SCHEMA_VERSION, OpenAIGenerator, OpenAISettings, prepare_openai_request,
 )
 from backend.generation.openrouter_provider import (
     FREE_MODELS, OpenRouterGenerator, OpenRouterSettings, prepare_openrouter_request,
@@ -112,11 +112,11 @@ def main() -> None:
         completed = [row for row in rows if "result" in row]
         report = {"provider": args.provider, "model": settings.model,
                   "num_ctx": 8192 if is_openai or is_openrouter else settings.num_ctx,
-                  "output_schema_version": OUTPUT_SCHEMA_VERSION,
+                  "output_schema_version": OPENAI_OUTPUT_SCHEMA_VERSION if is_openai else OUTPUT_SCHEMA_VERSION,
                   "num_predict": args.max_output_tokens, "timeout_seconds": settings.timeout_seconds,
                   "recorded_at_utc": datetime.now(timezone.utc).isoformat(), "paid_api_calls": is_openai and args.live,
                   "free_only": is_openrouter,
-                  "provider_schema_note": "OpenAI/OpenRouter use the base object schema; Ollama uses status-specific anyOf. "
+                  "provider_schema_note": "OpenAI selects source spans; OpenRouter uses quote objects; Ollama uses status-specific anyOf. "
                                           "Both use the identical local status/citation/quote validator.",
                   "generation_run": args.live, "retrieval_report_sha256": sha256(args.report.read_bytes()).hexdigest(),
                   "corpus_id": corpus.corpus_id, "attempted_cases": len(rows) if args.live else 0,

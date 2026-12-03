@@ -1,15 +1,16 @@
-"""Small, explicit OpenAI adapter sharing the local prompt and answer validator."""
+"""OpenAI generation with source-span selection and shared answer validation."""
 
 from dataclasses import dataclass
 import json
 
 from openai import OpenAI, OpenAIError
 
-from backend.generation.answers import ANSWER_SCHEMA, Evidence, GenerationError, display_result, validate_answer
-from backend.generation.ollama import OUTPUT_SCHEMA_VERSION, build_messages
+from backend.generation.answers import Evidence, GenerationError, display_result
+from backend.generation.spans import prepare_span_input, resolve_span_answer
 
 
 DEFAULT_OPENAI_MODEL = "gpt-6-luna"
+OPENAI_OUTPUT_SCHEMA_VERSION = "4"
 # Conservative byte-based application cap, well below Luna's context capacity.
 # Unlike the local model's 8K budget, this admits complete long legal sections.
 OPENAI_CONTEXT_BYTE_BUDGET = 65_536
@@ -30,16 +31,16 @@ class OpenAISettings:
 
 
 def prepare_openai_request(question: str, evidence: tuple[Evidence, ...], settings: OpenAISettings) -> dict:
-    messages = build_messages(question, evidence)
-    bound = len(json.dumps({"messages": messages, "schema": ANSWER_SCHEMA}, ensure_ascii=False).encode("utf-8")) + 512
+    messages, schema = prepare_span_input(question, evidence)
+    bound = len(json.dumps({"messages": messages, "schema": schema}, ensure_ascii=False).encode("utf-8")) + 512
     if bound + settings.max_output_tokens > OPENAI_CONTEXT_BYTE_BUDGET:
         raise GenerationError("Full evidence exceeds the conservative OpenAI context budget; parents were not truncated.")
-    # OpenAI disallows root anyOf. Status invariants remain enforced locally by
-    # validate_answer; record this grammar difference rather than changing Qwen.
+    # OpenAI needs an object root. The shared validator checks status invariants
+    # after source-span references have been resolved to exact quotations.
     return {"model": settings.model, "input": messages, "store": False,
             "reasoning": {"effort": "none"}, "max_output_tokens": settings.max_output_tokens,
             "text": {"format": {"type": "json_schema", "name": "legal_answer",
-                                "strict": True, "schema": ANSWER_SCHEMA}}}
+                                "strict": True, "schema": schema}}}
 
 
 class OpenAIGenerator:
@@ -71,13 +72,14 @@ class OpenAIGenerator:
                for item in response.output for part in getattr(item, "content", [])):
             raise GenerationError("OpenAI refused the request.")
         try:
-            answer = validate_answer(response.output_text, evidence)
+            answer, citation_spans = resolve_span_answer(response.output_text, evidence)
         except GenerationError:
             # Explicit public-evaluation opt-in only. Never render this as an answer.
             if self.capture_rejected_output:
                 self.last_rejected_output = response.output_text
             raise
         return {**display_result(answer, evidence), "provider": "openai", "model": response.model,
-                "requested_model": self.settings.model, "output_schema_version": OUTPUT_SCHEMA_VERSION,
+                "requested_model": self.settings.model, "output_schema_version": OPENAI_OUTPUT_SCHEMA_VERSION,
+                "citation_spans": citation_spans,
                 "reasoning_effort": "none", "max_output_tokens": self.settings.max_output_tokens,
                 "usage": self.last_usage, "store": False}

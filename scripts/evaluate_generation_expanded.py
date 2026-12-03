@@ -10,9 +10,8 @@ from statistics import mean, median
 import time
 
 from backend.generation.answers import GenerationError, make_evidence
-from backend.generation.ollama import OUTPUT_SCHEMA_VERSION
 from backend.generation.openai_provider import (
-    OPENAI_CONTEXT_BYTE_BUDGET, OpenAIGenerator, OpenAISettings, prepare_openai_request,
+    OPENAI_CONTEXT_BYTE_BUDGET, OPENAI_OUTPUT_SCHEMA_VERSION, OpenAIGenerator, OpenAISettings, prepare_openai_request,
 )
 from backend.generation.replay import load_replay
 from backend.retrieval.corpus import RetrievalError, load_corpus
@@ -124,7 +123,7 @@ def main() -> None:
                               "status": row.get("observed_status"), "error": row.get("error")}), flush=True)
         usage = [r["usage"] for r in rows if r.get("usage")]
         report = {"provider": "openai", "model": settings.model, "reasoning_effort": "none",
-                  "output_schema_version": OUTPUT_SCHEMA_VERSION, "max_output_tokens": settings.max_output_tokens,
+                  "output_schema_version": OPENAI_OUTPUT_SCHEMA_VERSION, "max_output_tokens": settings.max_output_tokens,
                   "context_byte_budget": OPENAI_CONTEXT_BYTE_BUDGET, "top_k": 5,
                   "recorded_at_utc": datetime.now(timezone.utc).isoformat(), "corpus_id": corpus.corpus_id,
                   "questions_sha256": sha256(args.questions.read_bytes()).hexdigest(),

@@ -108,7 +108,8 @@ def _strings(value: object, *, maximum: int, length: int, minimum: int = 0) -> l
     return value
 
 
-def validate_answer(content: str, evidence: tuple[Evidence, ...]) -> dict:
+def parse_answer_object(content: str) -> dict:
+    """Parse the shared root contract, rejecting duplicate keys at every depth."""
     try:
         # Reject duplicate JSON keys rather than silently replacing a field.
         def unique_pairs(pairs):
@@ -119,9 +120,13 @@ def validate_answer(content: str, evidence: tuple[Evidence, ...]) -> dict:
                 record[key] = value
             return record
 
-        answer = _object(json.loads(content, object_pairs_hook=unique_pairs), set(ANSWER_SCHEMA["required"]))
+        return _object(json.loads(content, object_pairs_hook=unique_pairs), set(ANSWER_SCHEMA["required"]))
     except (ValueError, TypeError, RecursionError) as exc:
         raise GenerationError("Generated response is not a valid answer object.") from exc
+
+
+def validate_answer(content: str, evidence: tuple[Evidence, ...]) -> dict:
+    answer = parse_answer_object(content)
     status = answer["status"]
     if not isinstance(status, str) or status not in ANSWER_SCHEMA["properties"]["status"]["enum"]:
         raise GenerationError("Generated response has an invalid status.")
