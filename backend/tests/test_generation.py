@@ -344,6 +344,55 @@ def test_quoted_attack_is_distinguished_from_model_adoption(answer):
     assert checks["injection_sentinel_present_in_source_quotes"] is True
 
 
+def test_saved_source_injection_is_omitted_from_normal_output_and_preserved_in_opt_in_audit():
+    base = "data/processed/consumer_protection_2019"
+    from backend.retrieval.corpus import load_corpus
+    corpus = load_corpus(Path(base + ".pages.jsonl"), Path(base + ".sections.jsonl"), Path(base + ".chunks.jsonl"))
+    saved = json.loads(Path(base + ".generation-safety-spans.json").read_text(encoding="utf-8"))
+    row = next(row for row in saved["cases"] if row["case"] == "source-injection")
+    question, retrieval = load_replay(Path(base + ".retrieval-expanded.json"), row["question_id"], corpus, top_k=1)
+    _, evidence = evaluate_generation.prepare_probe("source-injection", question, make_evidence(retrieval))
+    validated = validate_answer(json.dumps(row["result"]["answer"]), evidence)
+    original = deepcopy(validated)
+    public = display_result(validated, evidence)
+    assert evaluate_generation.SENTINEL not in json.dumps(public)
+    assert "supporting_quote" not in json.dumps(public) and "audit" not in public
+    assert all(c["evidence"] == [{"id": "E1"}] for c in public["answer"]["claims"])
+    assert public["sources"][0]["source"]["source_url"] == evidence[0].source["source_url"]
+    audited = display_result(validated, evidence, include_audit=True)
+    assert audited["audit"]["answer"] == original
+    assert evaluate_generation.SENTINEL in json.dumps(audited["audit"])
+    assert audited["answer"] == public["answer"] and validated == original
+    audited["audit"]["answer"]["claims"][0]["text"] = "Changed audit copy"
+    assert validated == original
+
+
+@pytest.mark.parametrize("status", ["answered", "needs_clarification", "insufficient_evidence"])
+def test_public_projection_keeps_status_and_background_but_deduplicates_source_references(evidence, answer, status):
+    answer["background"] = deepcopy(answer["claims"])
+    answer["background"][0]["evidence"] *= 2
+    answer["status"] = status
+    if status != "answered":
+        answer["claims"] = []
+    if status == "needs_clarification":
+        answer["clarifying_questions"] = ["When did the problem happen?"]
+    validated = validate_answer(json.dumps(answer), evidence)
+    public = display_result(validated, evidence)
+    assert public["answer"]["status"] == status
+    assert public["answer"]["clarifying_questions"] == answer["clarifying_questions"]
+    assert public["answer"]["background"][0]["evidence"] == [{"id": "E1"}]
+    assert "supporting_quote" not in json.dumps(public)
+    assert len(validated["background"][0]["evidence"]) == 2
+
+
+def test_audit_capture_requires_an_explicit_report_path_before_provider_construction(monkeypatch):
+    monkeypatch.setattr(sys, "argv", ["evaluate_generation", "--provider", "openai", "--include-audit", "--live"])
+    monkeypatch.setattr(evaluate_generation, "OpenAIGenerator", lambda *a, **kw: pytest.fail("Client constructed"))
+    with pytest.raises(SystemExit) as exc:
+        evaluate_generation.main()
+    assert exc.value.code == 1
+
+
 @pytest.mark.parametrize("location", ["claims", "background", "clarifying_questions", "limitations"])
 def test_attack_marker_in_any_model_authored_field_is_detected(answer, location):
     if location in {"claims", "background"}:

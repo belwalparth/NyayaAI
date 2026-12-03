@@ -42,7 +42,7 @@ def test_openai_long_parents_are_preserved_with_a_bounded_input_budget(evidence)
         prepare_openai_request("Test?", (replace(evidence[0], text="x" * 70_000),), OpenAISettings())
 
 
-@pytest.mark.parametrize("kind", ["valid", "unknown-citation", "wrong-quote", "bad-status", "incomplete", "refusal"])
+@pytest.mark.parametrize("kind", ["valid", "audit", "unknown-citation", "wrong-quote", "bad-status", "incomplete", "refusal"])
 def test_openai_failures_cannot_bypass_shared_validation(evidence, kind):
     answer = {"status": "answered", "claims": [{"text": "A fictional claim.", "evidence": [
         {"span_id": make_source_spans(evidence)[0].id}]}],
@@ -62,10 +62,14 @@ def test_openai_failures_cannot_bypass_shared_validation(evidence, kind):
         calls.append(kwargs)
         return response
     generator.client = SimpleNamespace(responses=SimpleNamespace(create=create))
-    if kind == "valid":
-        result = generator.generate("A test?", evidence)
+    if kind in {"valid", "audit"}:
+        result = generator.generate("A test?", evidence, include_audit=kind == "audit")
         assert result["validation"]["quotes_matched"] is True
         assert result["prompt_version"] == SPAN_PROMPT_VERSION
+        assert "supporting_quote" not in json.dumps(result["answer"])
+        assert ("audit" in result) == (kind == "audit")
+        if kind == "audit":
+            assert result["audit"]["answer"]["claims"][0]["evidence"][0]["supporting_quote"] == evidence[0].text
     else:
         with pytest.raises(GenerationError):
             generator.generate("A test?", evidence)

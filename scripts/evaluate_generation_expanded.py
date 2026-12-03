@@ -9,7 +9,7 @@ from pathlib import Path
 from statistics import mean, median
 import time
 
-from backend.generation.answers import GenerationError, make_evidence
+from backend.generation.answers import PRESENTATION_VERSION, GenerationError, make_evidence
 from backend.generation.openai_provider import (
     OPENAI_CONTEXT_BYTE_BUDGET, OPENAI_OUTPUT_SCHEMA_VERSION, OpenAIGenerator, OpenAISettings, prepare_openai_request,
 )
@@ -76,6 +76,7 @@ def main() -> None:
     parser.add_argument("--questions", type=Path, default=Path(base + ".questions-expanded.jsonl"))
     parser.add_argument("--report", type=Path, default=Path(base + ".retrieval-expanded.json"))
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--include-audit", action="store_true", help="Include validated raw quotations in the explicit evaluation report")
     parser.add_argument("--allow-provisional", action="store_true")
     parser.add_argument("--diagnostic-case", action="append", help="Select a public benchmark ID; captures rejected text only for this diagnostic run")
     parser.add_argument("--live", action="store_true")
@@ -83,6 +84,8 @@ def main() -> None:
     try:
         if args.output and (args.output.exists() or not args.output.parent.is_dir()):
             raise GenerationError("Output must be a new file in an existing directory.")
+        if args.include_audit and not args.output:
+            raise GenerationError("Quotation audits require an explicit new --output file.")
         settings = OpenAISettings()
         corpus = load_corpus(Path(base + ".pages.jsonl"), Path(base + ".sections.jsonl"), Path(base + ".chunks.jsonl"))
         cases = prepare_cases(args.questions, args.report, corpus, settings)
@@ -104,7 +107,8 @@ def main() -> None:
             started = time.perf_counter()
             if args.live:
                 try:
-                    result = generator.generate(row["question"], evidence)
+                    result = (generator.generate(row["question"], evidence, include_audit=True) if args.include_audit
+                              else generator.generate(row["question"], evidence))
                     row["result"] = result
                     row["observed_status"] = result["answer"]["status"]
                     row["status_matches_expectation"] = row["observed_status"] == row["expected_status"]
@@ -126,6 +130,7 @@ def main() -> None:
         report = {"provider": "openai", "model": settings.model, "reasoning_effort": "none",
                   "output_schema_version": OPENAI_OUTPUT_SCHEMA_VERSION, "max_output_tokens": settings.max_output_tokens,
                   "prompt_version": SPAN_PROMPT_VERSION,
+                  "presentation_version": PRESENTATION_VERSION, "quotation_audit_included": args.include_audit,
                   "context_byte_budget": OPENAI_CONTEXT_BYTE_BUDGET, "top_k": 5,
                   "recorded_at_utc": datetime.now(timezone.utc).isoformat(), "corpus_id": corpus.corpus_id,
                   "questions_sha256": sha256(args.questions.read_bytes()).hexdigest(),

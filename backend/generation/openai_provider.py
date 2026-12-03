@@ -54,7 +54,7 @@ class OpenAIGenerator:
         self.capture_rejected_output = capture_rejected_output
         self.last_rejected_output: str | None = None
 
-    def generate(self, question: str, evidence: tuple[Evidence, ...]) -> dict:
+    def generate(self, question: str, evidence: tuple[Evidence, ...], *, include_audit: bool = False) -> dict:
         self.last_usage = None
         self.last_rejected_output = None
         payload = prepare_openai_request(question, evidence, self.settings)
@@ -78,7 +78,7 @@ class OpenAIGenerator:
             if self.capture_rejected_output:
                 self.last_rejected_output = response.output_text
             raise
-        return {**display_result(answer, evidence), "provider": "openai", "model": response.model,
+        return {**display_result(answer, evidence, include_audit=include_audit), "provider": "openai", "model": response.model,
                 "requested_model": self.settings.model, "output_schema_version": OPENAI_OUTPUT_SCHEMA_VERSION,
                 "prompt_version": SPAN_PROMPT_VERSION,
                 "citation_spans": citation_spans,

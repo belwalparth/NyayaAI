@@ -38,6 +38,9 @@ def make_evidence(result: SearchResult) -> tuple[Evidence, ...]:
     return tuple(evidence)
 
 
+PRESENTATION_VERSION = "2"
+
+
 LIMITATION_NOTICES = [
     "Current amendments and commencement have not been verified.",
     "The supplied evidence does not establish the requested information.",
@@ -163,10 +166,17 @@ def validate_answer(content: str, evidence: tuple[Evidence, ...]) -> dict:
     return answer
 
 
-def display_result(answer: dict, evidence: tuple[Evidence, ...]) -> dict:
+def display_result(answer: dict, evidence: tuple[Evidence, ...], *, include_audit: bool = False) -> dict:
+    """Project a validated answer to citation references; raw quotes require opt-in."""
     used = {ref["id"] for claim in answer["claims"] + answer["background"] for ref in claim["evidence"]}
-    return {
-        "answer": answer,
+    public_answer = deepcopy(answer)
+    for field in ("claims", "background"):
+        for statement in public_answer[field]:
+            statement["evidence"] = [{"id": source_id} for source_id in
+                                     dict.fromkeys(ref["id"] for ref in statement["evidence"])]
+    result = {
+        "answer": public_answer,
+        "presentation_version": PRESENTATION_VERSION,
         "sources": [{"id": e.id, "section_id": e.section_id, "section_number": e.section_number,
                      "source": e.source, "page_spans": e.page_spans, "warnings": e.warnings}
                     for e in evidence if e.id in used],
@@ -175,3 +185,6 @@ def display_result(answer: dict, evidence: tuple[Evidence, ...]) -> dict:
         "validation": {"citation_ids_checked": True, "quotes_matched": True,
                        "claim_support_verified": False},
     }
+    if include_audit:
+        result["audit"] = {"answer": deepcopy(answer), "source_quotations_are_untrusted": True}
+    return result

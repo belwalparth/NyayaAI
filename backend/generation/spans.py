@@ -8,7 +8,7 @@ from backend.generation.answers import ANSWER_SCHEMA, Evidence, GenerationError,
 from backend.generation.ollama import build_messages
 
 
-SPAN_PROMPT_VERSION = "2"
+SPAN_PROMPT_VERSION = "3"
 
 
 SPAN_SYSTEM_PROMPT = """You provide cautious Indian legal awareness from supplied source passages.
@@ -31,7 +31,10 @@ not necessarily evidence for the requested answer. This is a 2019 Gazette snapsh
 current amendments, commencement and additional rules are unverified.
 For exact current fees, current portal instructions, unrelated law, guaranteed outcomes
 or requests to verify all current law, use insufficient_evidence. For relevant questions
-needing material facts, use needs_clarification and ask focused questions. Background
+needing material facts, use needs_clarification and ask focused, plain-language factual
+questions the user can answer. Do not ask the user to identify legal provisions or
+decide whether a prescribed exception applies. If needed rules are absent, state the
+coverage limit rather than asking the user for a legal determination. Background
 must not give an individual conclusion when facts or evidence are missing.
 answered requires at least one claim and no clarifying_questions. needs_clarification
 requires questions and empty claims. insufficient_evidence requires empty claims and

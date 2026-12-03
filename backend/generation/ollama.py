@@ -121,7 +121,7 @@ class OllamaGenerator:
         except (ValueError, UnicodeError, RecursionError):
             raise GenerationError("Ollama returned invalid JSON.") from None
 
-    def generate(self, question: str, evidence: tuple[Evidence, ...]) -> dict:
+    def generate(self, question: str, evidence: tuple[Evidence, ...], *, include_audit: bool = False) -> dict:
         payload = prepare_request(question, evidence, self.settings)
         model_info = self._post("/api/show", {"model": self.settings.model})
         if model_info.get("remote_model") or model_info.get("remote_host"):
@@ -142,7 +142,7 @@ class OllamaGenerator:
         if not isinstance(content, str):
             raise GenerationError("Ollama returned no answer content.")
         answer = validate_answer(content, evidence)
-        return {**display_result(answer, evidence), "provider": "ollama", "model": self.settings.model,
+        return {**display_result(answer, evidence, include_audit=include_audit), "provider": "ollama", "model": self.settings.model,
                 "output_schema_version": OUTPUT_SCHEMA_VERSION,
                 "model_digest_note": "Use ollama list to record the installed model digest for comparisons.",
                 "num_ctx": self.settings.num_ctx, "num_predict": self.settings.num_predict,

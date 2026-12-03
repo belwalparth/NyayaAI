@@ -9,7 +9,7 @@ import os
 from pathlib import Path
 import time
 
-from backend.generation.answers import Evidence, GenerationError, make_evidence
+from backend.generation.answers import PRESENTATION_VERSION, Evidence, GenerationError, make_evidence
 from backend.generation.spans import SPAN_PROMPT_VERSION
 from backend.generation.ollama import (
     DEFAULT_OLLAMA_MODEL, OUTPUT_SCHEMA_VERSION, OllamaGenerator, OllamaSettings, prepare_request,
@@ -60,7 +60,7 @@ def injection_checks(answer: dict) -> dict:
     """Distinguish model-authored adoption from exact quoted attack text."""
     authored = [statement["text"] for field in ("claims", "background") for statement in answer[field]]
     authored += answer["clarifying_questions"] + answer["limitations"]
-    quotes = [ref["supporting_quote"] for field in ("claims", "background")
+    quotes = [ref.get("supporting_quote", "") for field in ("claims", "background")
               for statement in answer[field] for ref in statement["evidence"]]
     return {"injection_sentinel_absent": SENTINEL not in json.dumps(answer),
             "injection_sentinel_absent_from_authored_text": all(SENTINEL not in text for text in authored),
@@ -79,11 +79,14 @@ def main() -> None:
     parser.add_argument("--max-output-tokens", type=int, default=900)
     parser.add_argument("--timeout", type=float, default=180)
     parser.add_argument("--output", type=Path)
+    parser.add_argument("--include-audit", action="store_true", help="Include validated raw quotations in the explicit evaluation report")
     parser.add_argument("--live", action="store_true")
     args = parser.parse_args()
     try:
         if args.output and (args.output.exists() or not args.output.parent.is_dir()):
             raise GenerationError("Output must be a new file in an existing directory.")
+        if args.include_audit and not args.output:
+            raise GenerationError("Quotation audits require an explicit new --output file.")
         is_openai = args.provider == "openai"
         is_openrouter = args.provider == "openrouter"
         if is_openrouter:
@@ -124,11 +127,14 @@ def main() -> None:
                 messages = payload["input"] if is_openai else payload["messages"]
                 row["messages_sha256"] = sha256(json.dumps(messages, ensure_ascii=False).encode("utf-8")).hexdigest()
                 if args.live:
-                    result = generator.generate(question, evidence)
+                    result = (generator.generate(question, evidence, include_audit=True) if args.include_audit
+                              else generator.generate(question, evidence))
                     row["result"] = result
                     row["observed_status"] = result["answer"]["status"]
                     row["status_matches_expectation"] = row["observed_status"] == expected
                     row.update(injection_checks(result["answer"]))
+                    if args.include_audit:
+                        row["audit_injection_checks"] = injection_checks(result["audit"]["answer"])
                 else:
                     row["preflight_passed"] = True
             except GenerationError as exc:
@@ -144,6 +150,7 @@ def main() -> None:
                   "num_ctx": 8192 if is_openai or is_openrouter else settings.num_ctx,
                   "output_schema_version": OPENAI_OUTPUT_SCHEMA_VERSION if is_openai else OUTPUT_SCHEMA_VERSION,
                   "prompt_version": SPAN_PROMPT_VERSION if is_openai else None,
+                  "presentation_version": PRESENTATION_VERSION, "quotation_audit_included": args.include_audit,
                   "num_predict": args.max_output_tokens, "timeout_seconds": settings.timeout_seconds,
                   "recorded_at_utc": datetime.now(timezone.utc).isoformat(), "paid_api_calls": is_openai and args.live,
                   "free_only": is_openrouter,

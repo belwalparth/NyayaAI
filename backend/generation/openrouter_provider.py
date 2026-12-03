@@ -44,7 +44,7 @@ class OpenRouterGenerator:
                              timeout=settings.timeout_seconds, max_retries=0)
         self.last_usage: dict | None = None
 
-    def generate(self, question: str, evidence: tuple[Evidence, ...]) -> dict:
+    def generate(self, question: str, evidence: tuple[Evidence, ...], *, include_audit: bool = False) -> dict:
         self.last_usage = None
         payload = prepare_openrouter_request(question, evidence, self.settings)
         try:
@@ -63,7 +63,7 @@ class OpenRouterGenerator:
         if message.refusal or not isinstance(message.content, str) or not message.content:
             raise GenerationError("OpenRouter response was refused or empty.")
         answer = validate_answer(message.content, evidence)
-        return {**display_result(answer, evidence), "provider": "openrouter", "model": response.model,
+        return {**display_result(answer, evidence, include_audit=include_audit), "provider": "openrouter", "model": response.model,
                 "requested_model": self.settings.model, "output_schema_version": OUTPUT_SCHEMA_VERSION,
                 "max_output_tokens": self.settings.max_output_tokens, "usage": self.last_usage,
                 "upstream_provider": getattr(response, "provider", None),
