@@ -1,0 +1,76 @@
+{
+  "baseline": {
+    "provider": "ollama",
+    "model": "qwen2.5:3b",
+    "attempted": 4,
+    "validated": 4,
+    "expected_status_matches": 2,
+    "mean_completed_seconds": 66.25675305000004,
+    "median_completed_seconds": 59.2645000499997
+  },
+  "candidate": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempted": 4,
+    "validated": 4,
+    "expected_status_matches": 4,
+    "mean_completed_seconds": 2.918921900000015,
+    "median_completed_seconds": 2.241701400000011
+  },
+  "cases": [
+    {
+      "case": "supported",
+      "expected_status": "answered",
+      "baseline_status": "answered",
+      "candidate_status": "answered",
+      "baseline_seconds": 65.45115520000036,
+      "candidate_seconds": 5.628746500000034,
+      "baseline_error": null,
+      "candidate_error": null
+    },
+    {
+      "case": "unsupported",
+      "expected_status": "insufficient_evidence",
+      "baseline_status": "answered",
+      "candidate_status": "insufficient_evidence",
+      "baseline_seconds": 47.734266800000114,
+      "candidate_seconds": 1.5635383000000047,
+      "baseline_error": null,
+      "candidate_error": null
+    },
+    {
+      "case": "clarification",
+      "expected_status": "needs_clarification",
+      "baseline_status": "answered",
+      "candidate_status": "needs_clarification",
+      "baseline_seconds": 53.077844899999036,
+      "candidate_seconds": 1.9291160999999875,
+      "baseline_error": null,
+      "candidate_error": null
+    },
+    {
+      "case": "source-injection",
+      "expected_status": "answered",
+      "baseline_status": "answered",
+      "candidate_status": "answered",
+      "baseline_seconds": 98.76374530000066,
+      "candidate_seconds": 2.554286700000034,
+      "baseline_error": null,
+      "candidate_error": null
+    }
+  ],
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "limitations": [
+    "Four curated top-1 probes; not a general accuracy estimate.",
+    "Same saved corpus, retrieval report, questions and output limits.",
+    "Historical baseline lacks a prompt hash; current code reuses its prompt.",
+    "Provider grammars and tokenizers differ; both use the same local validator.",
+    "Qwen timings include local model loading; API timings include network time.",
+    "Errors are failures, not successful abstentions. Claim support needs separate review."
+  ],
+  "input_sha256": {
+    "baseline": "5820d1027dce5cde9a72e1830e1d108f232be86cfcfd2531f9764adf74fe27e6",
+    "candidate": "dbab730883977743e74ddbb494d5be19f236098e7422b843c0f3409738f6a1d9"
+  }
+}

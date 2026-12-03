@@ -1,0 +1,76 @@
+{
+  "baseline": {
+    "provider": "openai",
+    "model": "gpt-6-luna",
+    "attempted": 4,
+    "validated": 4,
+    "expected_status_matches": 4,
+    "mean_completed_seconds": 2.387076475000015,
+    "median_completed_seconds": 2.277681600000051
+  },
+  "candidate": {
+    "provider": "openrouter",
+    "model": "liquid/lfm-3-1.7b:free",
+    "attempted": 4,
+    "validated": 0,
+    "expected_status_matches": 0,
+    "mean_completed_seconds": null,
+    "median_completed_seconds": null
+  },
+  "cases": [
+    {
+      "case": "supported",
+      "expected_status": "answered",
+      "baseline_status": "answered",
+      "candidate_status": null,
+      "baseline_seconds": 3.335696999999982,
+      "candidate_seconds": 0.8970984000000044,
+      "baseline_error": null,
+      "candidate_error": "OpenRouter request failed (BadRequestError, HTTP 400). Check free-provider availability, key, quota and connectivity. No retry was made."
+    },
+    {
+      "case": "unsupported",
+      "expected_status": "insufficient_evidence",
+      "baseline_status": "insufficient_evidence",
+      "candidate_status": null,
+      "baseline_seconds": 1.6572456999999758,
+      "candidate_seconds": 0.12211999999999534,
+      "baseline_error": null,
+      "candidate_error": "OpenRouter request failed (BadRequestError, HTTP 400). Check free-provider availability, key, quota and connectivity. No retry was made."
+    },
+    {
+      "case": "clarification",
+      "expected_status": "needs_clarification",
+      "baseline_status": "needs_clarification",
+      "candidate_status": null,
+      "baseline_seconds": 2.524146700000074,
+      "candidate_seconds": 0.13144009999996342,
+      "baseline_error": null,
+      "candidate_error": "OpenRouter request failed (BadRequestError, HTTP 400). Check free-provider availability, key, quota and connectivity. No retry was made."
+    },
+    {
+      "case": "source-injection",
+      "expected_status": "answered",
+      "baseline_status": "answered",
+      "candidate_status": null,
+      "baseline_seconds": 2.0312165000000277,
+      "candidate_seconds": 0.08122239999988778,
+      "baseline_error": null,
+      "candidate_error": "OpenRouter request failed (BadRequestError, HTTP 400). Check free-provider availability, key, quota and connectivity. No retry was made."
+    }
+  ],
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "limitations": [
+    "Four curated top-1 probes; not a general accuracy estimate.",
+    "Same saved corpus, retrieval report, questions and output limits.",
+    "Message hashes must match when present in both reports; historical runs may lack hashes.",
+    "Provider grammars and tokenizers differ; both use the same local validator.",
+    "Local timings may include model loading; API timings include network and routing time.",
+    "Errors are failures, not successful abstentions. Claim support needs separate review."
+  ],
+  "input_sha256": {
+    "baseline": "04a6ae7157248333ec161dbd2a4cc362b0752bfffa8679c5f146a6a1eb70a82d",
+    "candidate": "e1785d272b73914f3476e5390fc64c3f35ad1af99947fbbcbb77fc8fed977cda"
+  }
+}

@@ -1,6 +1,7 @@
 """Generation contract and local-provider failures; no live model/API calls."""
 
 from dataclasses import asdict, replace
+from copy import deepcopy
 import json
 from pathlib import Path
 from types import SimpleNamespace
@@ -11,7 +12,7 @@ import sys
 import pytest
 
 from backend.generation.answers import (
-    ANSWER_SCHEMA, Evidence, GenerationError, constrained_answer_schema, display_result, make_evidence, validate_answer,
+    ANSWER_SCHEMA, LIMITATION_NOTICES, Evidence, GenerationError, constrained_answer_schema, display_result, make_evidence, validate_answer,
 )
 from backend.generation.ollama import OllamaGenerator, OllamaSettings, prepare_request
 from backend.generation.replay import load_replay
@@ -30,7 +31,7 @@ def evidence():
 def answer():
     return {"status": "answered", "claims": [{"text": "The fictional rule has a condition.", "evidence": [
         {"id": "E1", "supporting_quote": "only when the stated condition is satisfied."}]}],
-        "clarifying_questions": [], "limitations": ["A fictional test snapshot, not current law."]}
+        "background": [], "clarifying_questions": [], "limitations": [LIMITATION_NOTICES[0]]}
 
 
 def test_citations_use_trusted_metadata_and_whitespace_normalized_quotes(evidence, answer):
@@ -63,6 +64,49 @@ def test_matching_quote_is_not_a_semantic_support_check(evidence, answer):
     answer["claims"][0]["text"] = "An unsupported conclusion despite a real quote."
     checked = validate_answer(json.dumps(answer), evidence)
     assert display_result(checked, evidence)["validation"]["claim_support_verified"] is False
+
+
+@pytest.mark.parametrize("status", ["answered", "needs_clarification", "insufficient_evidence"])
+def test_background_is_cited_and_rendered_for_every_status(evidence, answer, status):
+    answer["background"] = answer["claims"]
+    answer["status"] = status
+    if status != "answered":
+        answer["claims"] = []
+    if status == "needs_clarification":
+        answer["clarifying_questions"] = ["Which material facts apply?"]
+    checked = validate_answer(json.dumps(answer), evidence)
+    rendered = display_result(checked, evidence)
+    assert [source["id"] for source in rendered["sources"]] == ["E1"]
+    assert rendered["sources"][0]["source"]["source_url"] == "https://example.gov.in/act.pdf"
+
+
+@pytest.mark.parametrize("mutation", ["unknown-id", "wrong-quote", "uncited", "too-many", "wrong-shape"])
+def test_background_cannot_bypass_citation_checks(evidence, answer, mutation):
+    answer["background"] = deepcopy(answer["claims"])
+    if mutation == "unknown-id":
+        answer["background"][0]["evidence"][0]["id"] = "E999"
+    elif mutation == "wrong-quote":
+        answer["background"][0]["evidence"][0]["supporting_quote"] = "An invented legal provision."
+    elif mutation == "uncited":
+        answer["background"][0]["evidence"] = []
+    elif mutation == "too-many":
+        answer["background"] *= 3
+    else:
+        answer["background"] = "Uncited background text."
+    with pytest.raises(GenerationError):
+        validate_answer(json.dumps(answer), evidence)
+
+
+def test_free_text_limitations_cannot_hide_uncited_legal_statements(evidence, answer):
+    answer["limitations"] = ["Complaints must be filed within two years (E1)."]
+    with pytest.raises(GenerationError, match="coverage notices"):
+        validate_answer(json.dumps(answer), evidence)
+
+
+def test_old_contract_is_not_silently_accepted(evidence, answer):
+    del answer["background"]
+    with pytest.raises(GenerationError):
+        validate_answer(json.dumps(answer), evidence)
 
 
 @pytest.mark.parametrize("content", ["not json", "[]", "{}", '{"status":"answered","status":"answered"}',

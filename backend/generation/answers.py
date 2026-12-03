@@ -38,6 +38,15 @@ def make_evidence(result: SearchResult) -> tuple[Evidence, ...]:
     return tuple(evidence)
 
 
+LIMITATION_NOTICES = [
+    "Current amendments and commencement have not been verified.",
+    "The supplied evidence does not establish the requested information.",
+    "Material facts are missing; an individual conclusion cannot be drawn.",
+    "Only the supplied source snapshot was considered.",
+    "Legal information, not definitive legal advice.",
+]
+
+
 ANSWER_SCHEMA = {
     "type": "object", "additionalProperties": False,
     "properties": {
@@ -55,10 +64,16 @@ ANSWER_SCHEMA = {
         "clarifying_questions": {"type": "array", "maxItems": 3,
                                  "items": {"type": "string", "minLength": 1, "maxLength": 500}},
         "limitations": {"type": "array", "minItems": 1, "maxItems": 5,
-                        "items": {"type": "string", "minLength": 1, "maxLength": 700}},
+                        "items": {"type": "string", "enum": LIMITATION_NOTICES}},
     },
     "required": ["status", "claims", "clarifying_questions", "limitations"],
 }
+# Background has exactly the same citation shape, with a smaller output budget.
+# It may be empty for any status; no extra generation step is needed.
+ANSWER_SCHEMA["properties"]["background"] = {
+    **deepcopy(ANSWER_SCHEMA["properties"]["claims"]), "maxItems": 2,
+}
+ANSWER_SCHEMA["required"].append("background")
 
 
 def constrained_answer_schema() -> dict:
@@ -112,6 +127,8 @@ def validate_answer(content: str, evidence: tuple[Evidence, ...]) -> dict:
         raise GenerationError("Generated response has an invalid status.")
     questions = _strings(answer["clarifying_questions"], maximum=3, length=500)
     _strings(answer["limitations"], maximum=5, length=700, minimum=1)
+    if any(notice not in LIMITATION_NOTICES for notice in answer["limitations"]):
+        raise GenerationError("Limitations must use predefined coverage notices; cite legal explanations in background.")
     claims = answer["claims"]
     if not isinstance(claims, list) or len(claims) > 6:
         raise GenerationError("Generated response has invalid claims.")
@@ -120,8 +137,11 @@ def validate_answer(content: str, evidence: tuple[Evidence, ...]) -> dict:
             or (status == "needs_clarification" and not questions)
             or (status == "insufficient_evidence" and questions)):
         raise GenerationError("Generated response contradicts its status.")
+    background = answer["background"]
+    if not isinstance(background, list) or len(background) > 2:
+        raise GenerationError("Generated response has invalid background.")
     by_id = {item.id: item for item in evidence}
-    for claim in claims:
+    for claim in claims + background:
         _object(claim, {"text", "evidence"})
         _strings([claim["text"]], maximum=1, length=1200, minimum=1)
         refs = claim["evidence"]
@@ -139,7 +159,7 @@ def validate_answer(content: str, evidence: tuple[Evidence, ...]) -> dict:
 
 
 def display_result(answer: dict, evidence: tuple[Evidence, ...]) -> dict:
-    used = {ref["id"] for claim in answer["claims"] for ref in claim["evidence"]}
+    used = {ref["id"] for claim in answer["claims"] + answer["background"] for ref in claim["evidence"]}
     return {
         "answer": answer,
         "sources": [{"id": e.id, "section_id": e.section_id, "section_number": e.section_number,

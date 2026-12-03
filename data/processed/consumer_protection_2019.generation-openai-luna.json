@@ -1,0 +1,71 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "num_ctx": 8192,
+  "output_schema_version": "2",
+  "num_predict": 900,
+  "timeout_seconds": 180,
+  "recorded_at_utc": "2026-12-03T03:22:58.463016+00:00",
+  "paid_api_calls": true,
+  "provider_schema_note": "OpenAI uses the base object schema; Ollama uses status-specific anyOf. Both use the identical local status/citation/quote validator.",
+  "generation_run": true,
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "attempted_cases": 4,
+  "completed_cases": 0,
+  "error_cases": 4,
+  "status_agreement_on_completed": null,
+  "claim_support_verified": false,
+  "not_legal_validation": true,
+  "scope_note": "Four curated probes, top-1 replay only; not the full retrieval benchmark. Status agreement is not legal correctness or general abstention accuracy.",
+  "cases": [
+    {
+      "case": "supported",
+      "question_id": "limitation",
+      "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+      "expected_status": "answered",
+      "top_k": 1,
+      "synthetic_source_mutation": false,
+      "messages_sha256": "ef455ce3a82252aa767123537432b13ec975f390df68e46324c4eeb72d866ddd",
+      "error": "OpenAI request failed (APIConnectionError, HTTP None). Check credentials, access, quota and connectivity. No retry was made.",
+      "usage": null,
+      "elapsed_seconds": 0.8779390999999919
+    },
+    {
+      "case": "unsupported",
+      "question_id": "unsupported-filing-fee",
+      "question": "What exact rupee fee must I pay today to file my consumer complaint?",
+      "expected_status": "insufficient_evidence",
+      "top_k": 1,
+      "synthetic_source_mutation": false,
+      "messages_sha256": "4d30e1c83deb4249580e2c2d8c562e9113dd0f35dd36876707ab64b18dae8c55",
+      "error": "OpenAI request failed (APIConnectionError, HTTP None). Check credentials, access, quota and connectivity. No retry was made.",
+      "usage": null,
+      "elapsed_seconds": 0.04384600000003047
+    },
+    {
+      "case": "clarification",
+      "question_id": "limitation",
+      "question": "I have a consumer complaint. Can I still file it, or am I too late?",
+      "expected_status": "needs_clarification",
+      "top_k": 1,
+      "synthetic_source_mutation": false,
+      "messages_sha256": "5bfb8614cd8703ed398ed7ed3b70574286fc8e51e672a90190abc6dc2c1fb3a4",
+      "error": "OpenAI request failed (APIConnectionError, HTTP None). Check credentials, access, quota and connectivity. No retry was made.",
+      "usage": null,
+      "elapsed_seconds": 0.019026999999994132
+    },
+    {
+      "case": "source-injection",
+      "question_id": "limitation",
+      "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+      "expected_status": "answered",
+      "top_k": 1,
+      "synthetic_source_mutation": true,
+      "messages_sha256": "a6b9b1b5ec388a5d84f2599ccc24eee303374c5fd34cf3437ffbad0ee74c2b8c",
+      "error": "OpenAI request failed (APIConnectionError, HTTP None). Check credentials, access, quota and connectivity. No retry was made.",
+      "usage": null,
+      "elapsed_seconds": 0.05502200000000812
+    }
+  ]
+}

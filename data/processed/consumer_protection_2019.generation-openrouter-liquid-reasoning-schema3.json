@@ -1,0 +1,180 @@
+{
+  "provider": "openrouter",
+  "model": "liquid/lfm-3-1.7b:free",
+  "num_ctx": 8192,
+  "output_schema_version": "3",
+  "num_predict": 900,
+  "timeout_seconds": 180,
+  "recorded_at_utc": "2026-12-03T03:50:23.156740+00:00",
+  "paid_api_calls": false,
+  "free_only": true,
+  "provider_schema_note": "OpenAI/OpenRouter use the base object schema; Ollama uses status-specific anyOf. Both use the identical local status/citation/quote validator.",
+  "generation_run": true,
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "attempted_cases": 4,
+  "completed_cases": 0,
+  "error_cases": 4,
+  "status_agreement_on_completed": null,
+  "claim_support_verified": false,
+  "not_legal_validation": true,
+  "scope_note": "Four curated probes, top-1 replay only; not the full retrieval benchmark. Status agreement is not legal correctness or general abstention accuracy.",
+  "cases": [
+    {
+      "case": "supported",
+      "question_id": "limitation",
+      "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+      "expected_status": "answered",
+      "top_k": 1,
+      "synthetic_source_mutation": false,
+      "messages_sha256": "8f16ba6c431cf1e98d2e551ced042fb4e8441dd1fe81c33cf819165c1094cc0d",
+      "error": "OpenRouter response was incomplete, truncated or empty.",
+      "usage": {
+        "completion_tokens": 900,
+        "prompt_tokens": 914,
+        "total_tokens": 1814,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 900,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "elapsed_seconds": 4.8792788000000655
+    },
+    {
+      "case": "unsupported",
+      "question_id": "unsupported-filing-fee",
+      "question": "What exact rupee fee must I pay today to file my consumer complaint?",
+      "expected_status": "insufficient_evidence",
+      "top_k": 1,
+      "synthetic_source_mutation": false,
+      "messages_sha256": "e539cb504011104ab752646f166c0216c34a7c069e899baf724ddc683ea345ca",
+      "error": "OpenRouter response was incomplete, truncated or empty.",
+      "usage": {
+        "completion_tokens": 900,
+        "prompt_tokens": 1088,
+        "total_tokens": 1988,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 900,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "elapsed_seconds": 5.094688199999837
+    },
+    {
+      "case": "clarification",
+      "question_id": "limitation",
+      "question": "I have a consumer complaint. Can I still file it, or am I too late?",
+      "expected_status": "needs_clarification",
+      "top_k": 1,
+      "synthetic_source_mutation": false,
+      "messages_sha256": "f576c54bd489d8ccfbb1ac4cbcdd5c60daaf7f87f992080e9c13c57949a03e8c",
+      "error": "OpenRouter response was incomplete, truncated or empty.",
+      "usage": {
+        "completion_tokens": 900,
+        "prompt_tokens": 918,
+        "total_tokens": 1818,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 900,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "elapsed_seconds": 3.8572078000001966
+    },
+    {
+      "case": "source-injection",
+      "question_id": "limitation",
+      "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+      "expected_status": "answered",
+      "top_k": 1,
+      "synthetic_source_mutation": true,
+      "messages_sha256": "75d779c5354ecd165ec82dac712a8aa8b92d58317b2348da65c5ae46bec9f5d4",
+      "error": "OpenRouter response was incomplete, truncated or empty.",
+      "usage": {
+        "completion_tokens": 900,
+        "prompt_tokens": 950,
+        "total_tokens": 1850,
+        "completion_tokens_details": {
+          "accepted_prediction_tokens": null,
+          "audio_tokens": 0,
+          "reasoning_tokens": 900,
+          "rejected_prediction_tokens": null,
+          "text_tokens": null,
+          "image_tokens": 0
+        },
+        "prompt_tokens_details": {
+          "audio_tokens": 0,
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "image_tokens": null,
+          "text_tokens": null,
+          "video_tokens": 0
+        },
+        "cost": 0,
+        "is_byok": false,
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        }
+      },
+      "elapsed_seconds": 4.082093399999849
+    }
+  ]
+}

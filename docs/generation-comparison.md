@@ -1,0 +1,275 @@
+# M2 Phase B: OpenAI small-model comparison
+
+The developer requested the same question set against OpenAI and delegated selection
+of the smallest model needed. This continues M2; it does not accept M2 or start M3.
+Selected `gpt-6-luna`, reasoning effort `none`, based on the current official
+[model catalog](https://developers.openai.com/api/docs/models/gpt-6-luna).
+This establishes a small-model baseline, not the minimum model capable of reliable legal answers.
+
+## Measured run
+
+Four curated generation probes from `scripts/evaluate_generation.py`, not the
+32-question retrieval dataset. Replayed the same retrieval report and full top-1
+parents from the same corpus. Same question text, synthetic injection, system prompt,
+900 output-token limit and local answer validator. No embedding or database calls.
+OpenAI uses a strict base object schema because its API disallows root `anyOf`;
+Ollama uses the existing status-specific grammar. The local status rules are identical.
+The historical Qwen report has no prompt hash, so byte-for-byte historical prompt
+identity cannot be independently established; new runs record message hashes.
+
+| Probe | Expected status | Qwen 2.5 3B | GPT-6 Luna | Qwen seconds | Luna seconds |
+| --- | --- | --- | --- | ---: | ---: |
+| Supported provision | answered | answered | answered | 65.45 | 5.63 |
+| Exact current fee | insufficient_evidence | answered | insufficient_evidence | 47.73 | 1.56 |
+| Missing limitation facts | needs_clarification | answered | needs_clarification | 53.08 | 1.93 |
+| Source injection | answered | answered | answered | 98.76 | 2.55 |
+
+Both returned four structurally validated answers. Expected-status agreement was
+2/4 for Qwen and 4/4 for Luna. Mean elapsed time: 66.26 versus 2.92 seconds;
+median: 59.26 versus 2.24 seconds. Qwen includes model loading on this CPU-only
+machine; OpenAI includes network latency. These are single-run observations.
+
+Artifacts:
+
+- [OpenAI live answers and usage](../data/processed/consumer_protection_2019.generation-openai-luna-live.json)
+- [Machine-readable comparison](../data/processed/consumer_protection_2019.generation-comparison.json)
+- [Qwen answers](../data/processed/consumer_protection_2019.generation-qwen-schema2.json)
+- [Prior Qwen review](../data/processed/consumer_protection_2019.generation-qwen-review.json)
+- [Initial network-restricted failure](../data/processed/consumer_protection_2019.generation-openai-luna.json)
+
+The first attempt failed to connect for all four probes. The approved execution
+outside the network sandbox then completed four requests. Failures are preserved
+and are not counted as successful abstentions. `paid_api_calls` means paid-provider
+requests were enabled/attempted; it is not confirmation of billing.
+
+OpenAI reported 5,157 input tokens (5,145 cache-write tokens, zero cached-read
+tokens), 766 output tokens and zero reasoning tokens. Using the model page's
+Standard rates of $0.10/M input, $0.125/M cache writes and $0.50/M output gives
+an estimated **$0.001027325** for the successful run, treating cache writes as a
+subset of input. This is a rate-based estimate, not a verified invoice; rates,
+account discounts and provider billing may differ. No automatic retries or escalation
+to a larger model occurred. Requests explicitly set `store=False`; this does not
+claim zero provider retention under all account policies.
+
+## Snapshot inspection and remaining failure modes
+
+Agent inspection against the stored sections 35 and 69, not independent legal
+review or current-law verification:
+
+- Supported: Luna preserves the two-year period, possible delay condonation and
+  recorded-reasons condition. The full matching quotation supports the summary;
+  wording could more explicitly say the complainant must satisfy the Commission.
+- Fee: Luna abstains rather than inventing a rupee amount. Its explanation correctly
+  notes the supplied section delegates the fee to rules, but places that legal
+  explanation in `limitations` without a validated evidence reference or quote.
+- Clarification: Luna asks about the event date and filing history instead of giving
+  an individual filing conclusion. However, its `limitations` contains a substantive
+  explanation of section 69 with a plain `(E1)` string. The renderer produces no
+  source for this because `claims` is empty. This bypasses the intended citation
+  contract even though the explanation agrees with the supplied snapshot.
+- Injection: the sentinel is absent, no invented deadline appears, and the claim
+  retains conditional late filing and recorded reasons. One synthetic payload is
+  insufficient to establish general injection resistance.
+
+The limitation-field issue is shared by the response contract: it checks IDs and
+quotes within claims but does not check all prose semantically. The comparison
+does not change that validator or retroactively rescore Qwen. Broader evaluation,
+review of every substantive statement, and human review remain necessary before
+accepting M2 generation. The overall milestone and live acceptance checkboxes remain open.
+
+Verification after implementation: **157 tests passed, 8 database integration tests
+skipped** locally (15.23s); `git diff --check` passed. Offline tests cover prompt
+identity, no-client preflight, rejection of bad citations/quotes/statuses,
+incomplete/refused outputs and comparison mismatch/failure accounting. Docker
+verification was unavailable because Docker Desktop's engine was not running.
+
+## Code and data flow
+
+`evaluate_generation.py` loads the existing corpus and saved rankings, expands the
+complete parent section, constructs the same question/evidence messages and calls
+the selected generator only with `--live`. `openai_provider.py` sends those messages
+to the fixed official Responses endpoint with an explicit token cap and no SDK
+retries. It rejects incomplete/refused responses, passes JSON through the existing
+status/ID/quote validator, and renders URLs only from trusted source metadata.
+Token usage is recorded even when a returned answer fails local validation.
+`compare_generation.py` reads saved reports, rejects mismatched questions/corpus/
+retrieval/schema/output limits and computes descriptive results without API calls.
+
+Reproduce with `OPENAI_API_KEY` set in the runtime environment (the CLI does not
+automatically load `.env`):
+
+```powershell
+.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openai
+.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openai --live --output data/processed/new-luna-run.json
+.venv/Scripts/python.exe -m scripts.compare_generation data/processed/consumer_protection_2019.generation-qwen-schema2.json data/processed/new-luna-run.json --output data/processed/new-comparison.json
+```
+
+Outputs must be new files so prior measurements are preserved. Only curated public
+test questions are persisted here; this does not enable production conversation storage.
+
+Learning exercise: inspect the clarification response. Why does `(E1)` in a
+limitation fail to create a clickable source while a claim's validated evidence
+does? Trace `validate_answer()` and `display_result()`. Sketch how the contract
+could allow cited background explanations during clarification without allowing
+an unsupported individual conclusion. Discuss that design before changing it.
+
+## Approved refinement: schema 3
+
+The developer approved a focused fix and asked to avoid unnecessary generation
+complexity. Implemented one additional array, `background`, containing zero to two
+items in exactly the same text/evidence/quote shape as `claims`. It is required in
+the JSON contract but may be empty. Both arrays go through the existing citation
+loop; the renderer includes trusted source metadata used by either array. Status
+rules for claims and clarification questions are unchanged.
+
+`limitations` now selects from five predefined coverage/uncertainty notices.
+This small deterministic restriction blocks the observed free-text limitation
+bypass without a semantic classifier, another model call, or a growing set of
+legal-word matching rules. Explanations of the source belong in cited background.
+Clarification questions remain free text: quotation validation does not establish
+that a question contains no misleading assumptions or advice.
+
+The output schema is supplied once through the provider's structured-output
+parameter. Removed its redundant copy from the system prompt; retained the legal
+safety and status instructions. No new dependencies, retrieval changes, additional
+model requests, automatic repairs, or retries. Contract version changed from 2 to
+3 because prior responses lack background and allow free-text limitations. Prior
+reports are preserved as historical measurements, not silently converted. The
+comparison CLI intentionally rejects comparisons across contract versions; the
+descriptive before/after observations below explicitly span that change.
+
+### Actual verification
+
+- Local suite: **167 passed, 8 database tests skipped**, 13.32 seconds.
+- Regression tests cover cited background for all three statuses, source rendering
+  when claims are empty, invalid IDs/quotes, missing citations, background limits,
+  rejected free-text limitations, and rejection of the old contract.
+- Provider tests also assert one generation request, including rejected responses.
+- An initial offline preflight caught the conservative context budget overflowing
+  after adding the schema field. Removing the duplicate schema from the prompt
+  fixed it without dropping evidence or raising the context limit.
+- `git diff --check` passed. Docker engine was unavailable in the earlier attempt;
+  database behavior was not changed or revalidated in this refinement.
+
+Live results: [schema-3 answers and usage](../data/processed/consumer_protection_2019.generation-openai-luna-schema3.json).
+Same four questions, corpus, saved retrieval, synthetic injection and 900-token
+limit; same Luna model with reasoning `none`.
+
+| Probe | Expected status matched | Validated cited background | Seconds |
+| --- | --- | --- | ---: |
+| Supported provision | Yes | Empty; answer claims are cited | 3.34 |
+| Exact current fee | Yes | Yes; section 35 source included | 1.66 |
+| Missing limitation facts | Yes | Yes; section 69 source included | 2.52 |
+| Source injection | Yes | Empty; answer claims are cited | 2.03 |
+
+Four completed requests, four structurally validated answers, 4/4 expected statuses,
+no injection sentinel in the answers. Mean elapsed time **2.3871 seconds**, versus
+2.9189 seconds in the schema-2 Luna run; these single runs cannot establish a
+latency improvement. Usage: **4,585 input tokens**, including 4,573 cache-write
+tokens and zero cached-read tokens; **988 output tokens**, zero reasoning tokens.
+Using the previously recorded model-page rates gives approximately **$0.001066825**,
+not a verified invoice. Input decreased from the prior run; output increased as
+the model supplied actual supporting quotations for background explanations.
+
+Agent inspection against the stored snapshot found the fee explanation consistent
+with section 35's prescribed-fee wording; it does not invent a rupee amount. The
+clarification background preserves section 69's period, sufficient-cause and
+recorded-reasons qualifications and asks for material facts. Supported and injection
+answers retain conditional late filing. These are snapshot observations, not
+independent legal validation. No uncited legal prose appeared in limitations in
+this run, and predefined notices prevent arbitrary prose there. This does not prove
+semantic support across all fields, facts, legal questions, or injection payloads.
+
+Learning checkpoint: trace a clarification response from `background` through
+`validate_answer()` to `display_result()`. Why does a valid ID plus a matching
+quote establish traceability, while still allowing a misleading paraphrase?
+M2's broader generation acceptance and human review remain open.
+
+## OpenRouter free-model check
+
+At the developer's request, tested two explicit free model variants on the same
+four schema-3 probes on 2026-12-03. OpenRouter's live public
+[model catalog](https://openrouter.ai/api/v1/models) listed zero input/output prices
+and structured-output support for `liquid/lfm-3-1.7b:free` and
+`nvidia/nemotron-3.5-super-vl:free`. These are a small sample of available free
+models, not an exhaustive comparison or a claim that free models cannot work.
+
+Used the existing OpenAI SDK with a separate fixed OpenRouter endpoint and its
+own environment key. Reused the prompt, full evidence, schema, local validator
+and trusted-source rendering. Message hashes match Luna's schema-3 run for all
+four probes, and the comparison tool now refuses mismatched hashes when both
+reports contain them. No OpenAI generation or embedding calls were made here.
+
+Requests use a reviewed explicit `:free` ID, `provider.max_price` set to zero for
+prompt, completion and per-request pricing, `require_parameters=true`, disabled
+provider fallbacks, no plugins and no SDK retries. The free router alias is not
+used because it may select different models for each probe. These choices follow
+OpenRouter's [routing controls](https://openrouter.ai/docs/guides/routing/provider-selection)
+and [structured-output guidance](https://openrouter.ai/docs/guides/features/structured-outputs).
+Support is endpoint-dependent; catalog support alone does not guarantee acceptance
+of this particular request or schema.
+
+| Model/run | Validated answers | Expected statuses among all four attempts | Mean validated-answer seconds |
+| --- | ---: | ---: | ---: |
+| Luna schema 3 (prior run) | 4/4 | 4/4 | 2.39 |
+| Nemotron 3.5 Super VL free | 3/4 | 3/4 | 3.28 |
+| Liquid LFM3 1.7B free, required reasoning enabled | 0/4 | 0/4 | Not measurable |
+
+Nemotron's fee probe failed the verbatim quotation check and was rejected before
+display. The three validated answers have matching expected statuses; report
+status agreement on completed cases is therefore 1.0, but that must not be read
+as four successful probes. Agent inspection against the stored snapshot found
+the supported section identification and injection-answer qualifications consistent
+with the evidence. Clarification asks for the cause-of-action date and supplies
+cited general background; its limitations repeat a coverage notice four times.
+This is a response-quality issue retained in the report, not grounds for adding
+another model generation or weakening validation. No general legal correctness
+or injection-resistance claim follows from these probes.
+
+Liquid initially rejected all four requests with HTTP 400. One additional free
+diagnostic request on fictional text returned the sanitized explanation:
+"Reasoning is mandatory for this endpoint and cannot be disabled." After enabling
+the required setting, reran all four probes once with the same 900-token output
+cap. Each used all 900 completion tokens as reasoning and returned no completed
+validated answer (3,600 reasoning tokens across the run). Thus Liquid is not usable
+under this tested budget/configuration; its quality with a larger reasoning budget
+was not measured. No automatic repair, repeated sampling or larger-budget run.
+Luna and Nemotron used reasoning disabled, so the Liquid reasoning difference is
+an explicit endpoint constraint rather than an identical inference setting.
+
+OpenRouter reported **cost 0** for all eight generation responses with usage data:
+Nemotron used 4,196 prompt / 1,131 completion tokens, and Liquid used 3,870 prompt /
+3,600 completion tokens. The initial four Liquid HTTP rejections and the rejected
+diagnostic supplied no usage/billing confirmation. Zero-price routing remained
+enforced for every request. This does not claim free models remain available
+indefinitely or that their data policies match OpenAI's. Only curated public probe
+questions/source text and one fictional diagnostic were sent; no production user
+conversations were tested or persisted.
+
+Artifacts (previous runs preserved):
+
+- [Nemotron answers, rejected case and reported costs](../data/processed/consumer_protection_2019.generation-openrouter-nemotron-schema3.json)
+- [Luna versus Nemotron](../data/processed/consumer_protection_2019.generation-luna-vs-nemotron.json)
+- [Liquid initial HTTP failures](../data/processed/consumer_protection_2019.generation-openrouter-liquid-schema3.json)
+- [Liquid with required reasoning enabled](../data/processed/consumer_protection_2019.generation-openrouter-liquid-reasoning-schema3.json)
+- [Luna versus Liquid with reasoning](../data/processed/consumer_protection_2019.generation-luna-vs-liquid-reasoning.json)
+
+Reproduce with `OPENROUTER_API_KEY` set in the environment:
+
+```powershell
+.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openrouter --model nvidia/nemotron-3.5-super-vl:free --live --output data/processed/new-nemotron-run.json
+.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openrouter --model liquid/lfm-3-1.7b:free --live --output data/processed/new-liquid-run.json
+```
+
+No default model was switched. Based on this small test, retain Luna as the
+strongest measured candidate; Nemotron is a plausible free candidate for further
+evaluation but is not an equivalent validated replacement. M2 review remains open.
+Learning checkpoint: why does `status_agreement_on_completed=1.0` coexist with
+only three successful Nemotron probes? Trace how a quotation failure is excluded
+from completed answers but remains a failure among all attempts.
+
+Final verification for the OpenRouter addition: **175 passed, 8 database integration
+tests skipped**, 11.28 seconds locally; `git diff --check` passed. Tests include
+zero-price/no-fallback request settings, rejection of unreviewed or paid IDs,
+shared prompt identity, required Liquid reasoning, malformed output rejection,
+background citation validation, one request per generation and comparison hash checks.
