@@ -1,0 +1,433 @@
+"use client";
+
+import { useEffect, useRef, useState } from "react";
+import { createAuthClient } from "better-auth/react";
+import { answerSchema, answerText, type Turn } from "@/lib/contracts";
+import AnswerView from "./AnswerView";
+import Icon from "./Icon";
+
+const authClient = createAuthClient();
+type Identity = {
+  configured: boolean;
+  user: { name: string } | null;
+  unavailable?: boolean;
+};
+type SavedChat = { id: string; title: string };
+
+export default function ChatPanel({
+  prompt,
+  onClose,
+}: {
+  prompt: string;
+  onClose: () => void;
+}) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  const input = useRef<HTMLTextAreaElement>(null);
+  const controller = useRef<AbortController | null>(null);
+  const version = useRef(0);
+  const pendingRef = useRef(false);
+  const [question, setQuestion] = useState(prompt);
+  const [turns, setTurns] = useState<Turn[]>([]);
+  const [identity, setIdentity] = useState<Identity>({
+    configured: false,
+    user: null,
+  });
+  const [pending, setPending] = useState(false);
+  const [error, setError] = useState("");
+  const [note, setNote] = useState("");
+  const [saveHistory, setSaveHistory] = useState(false);
+  const [conversationId, setConversationId] = useState<string | null>(null);
+  const [saved, setSaved] = useState<SavedChat[]>([]);
+  const [showSaved, setShowSaved] = useState(false);
+  const end = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const node = dialog.current;
+    const previous = document.activeElement as HTMLElement | null;
+    node?.showModal();
+    input.current?.focus();
+    const originalOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    let active = true;
+    fetch("/api/session", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((data) => {
+        if (active) setIdentity(data);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+      controller.current?.abort();
+      node?.close();
+      document.body.style.overflow = originalOverflow;
+      previous?.focus();
+    };
+  }, []);
+
+  useEffect(() => {
+    end.current?.scrollIntoView({ block: "nearest" });
+  }, [turns, pending]);
+
+  function reset() {
+    version.current++;
+    controller.current?.abort();
+    pendingRef.current = false;
+    setPending(false);
+    setTurns([]);
+    setQuestion("");
+    setConversationId(null);
+    setError("");
+    setNote("");
+    input.current?.focus();
+  }
+
+  async function submit(event: React.FormEvent) {
+    event.preventDefault();
+    if (pendingRef.current || !question.trim()) return;
+    pendingRef.current = true;
+    const current = ++version.current;
+    const asked = question.trim();
+    const abort = new AbortController();
+    controller.current = abort;
+    setPending(true);
+    setError("");
+    setNote("");
+    try {
+      // Only this panel's conversation; no browser persistence or other saved chats.
+      const selected =
+        turns.length > 5 ? [turns[0], ...turns.slice(-4)] : turns;
+      const history = saveHistory
+        ? []
+        : selected.flatMap((t) => [
+            { role: "user", content: t.question },
+            { role: "assistant", content: answerText(t.result).slice(0, 2000) },
+          ]);
+      const response = await fetch("/api/chat", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          question: asked,
+          history,
+          saveHistory,
+          conversationId,
+        }),
+        signal: abort.signal,
+      });
+      const data = await response.json();
+      if (!response.ok)
+        throw new Error(data.error ?? "The assistant is unavailable.");
+      const result = answerSchema.parse(data.result);
+      if (current !== version.current) return;
+      setTurns((previous) => [...previous, { question: asked, result }]);
+      setQuestion("");
+      setConversationId(data.conversationId);
+      setNote(
+        data.saveError
+          ? "Your answer is ready, but this turn could not be saved. Start a new chat before continuing."
+          : data.contextOmitted || turns.length > 5
+            ? "Some earlier context was omitted to keep this chat small. Please restate any important facts."
+            : "",
+      );
+      if (data.saveError) setSaveHistory(false);
+    } catch (cause) {
+      if (!abort.signal.aborted && current === version.current)
+        setError(cause instanceof Error ? cause.message : "Please try again.");
+    } finally {
+      if (current === version.current) {
+        pendingRef.current = false;
+        setPending(false);
+        input.current?.focus();
+      }
+    }
+  }
+
+  async function signIn() {
+    setError("");
+    try {
+      const result = await authClient.signIn.social({
+        provider: "google",
+        callbackURL: "/?chat=1",
+      });
+      if (result.error)
+        setError("Google sign-in could not be started. Please try again.");
+    } catch {
+      setError("Google sign-in is unavailable.");
+    }
+  }
+
+  async function signOut() {
+    try {
+      const result = await authClient.signOut();
+      if (result.error) throw new Error();
+      reset();
+      setIdentity((i) => ({ ...i, user: null }));
+      setSaveHistory(false);
+      setSaved([]);
+      setShowSaved(false);
+    } catch {
+      setError("Sign-out could not be completed. Please try again.");
+    }
+  }
+
+  async function listSaved() {
+    const current = version.current;
+    try {
+      const response = await fetch("/api/history", { cache: "no-store" });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error);
+      if (current !== version.current) return;
+      setSaved(data.conversations);
+      setShowSaved(true);
+    } catch {
+      if (current === version.current) setError("Saved chats are unavailable.");
+    }
+  }
+
+  async function loadSaved(id: string) {
+    reset();
+    const current = version.current;
+    try {
+      const response = await fetch(
+        `/api/history?id=${encodeURIComponent(id)}`,
+        { cache: "no-store" },
+      );
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error);
+      const loaded: Turn[] = [];
+      for (let i = 0; i + 1 < data.messages.length; i += 2)
+        loaded.push({
+          question: data.messages[i].content,
+          result: answerSchema.parse(data.messages[i + 1].answer),
+          createdAt: data.messages[i + 1].created_at,
+        });
+      if (current !== version.current) return;
+      setTurns(loaded);
+      setConversationId(id);
+      setSaveHistory(true);
+      setShowSaved(false);
+      setNote(
+        "Saved answers reflect the sources available when they were generated. New questions retrieve fresh evidence.",
+      );
+    } catch {
+      if (current === version.current)
+        setError("This chat has expired or could not be loaded.");
+    }
+  }
+
+  async function deleteSaved(id?: string) {
+    if (
+      !window.confirm(
+        id ? "Delete this saved chat?" : "Delete all your saved chats?",
+      )
+    )
+      return;
+    try {
+      const response = await fetch(
+        `/api/history${id ? `?id=${encodeURIComponent(id)}` : ""}`,
+        { method: "DELETE" },
+      );
+      if (!response.ok) throw new Error();
+      if (!id || id === conversationId) reset();
+      await listSaved();
+    } catch {
+      setError("Saved chats could not be deleted.");
+    }
+  }
+
+  return (
+    <dialog
+      ref={dialog}
+      className="chat-dialog"
+      aria-labelledby="chat-title"
+      onCancel={(event) => {
+        event.preventDefault();
+        onClose();
+      }}
+    >
+      <div className="chat-header">
+        <div className="chat-mark">
+          <Icon name="scales" />
+        </div>
+        <div>
+          <h2 id="chat-title">NyayaAI</h2>
+          <p>A clearer understanding of your rights</p>
+        </div>
+        <button
+          onClick={onClose}
+          className="icon-button"
+          aria-label="Close assistant"
+        >
+          <Icon name="close" />
+        </button>
+      </div>
+      <div className="chat-toolbar">
+        <span className="scope-tag">Consumer rights</span>
+        <button onClick={reset}>
+          <Icon name="plus" size={16} /> New question
+        </button>
+      </div>
+      <div
+        className="chat-scroll"
+        role="region"
+        tabIndex={0}
+        aria-label="Conversation area"
+      >
+        <div className="identity-bar">
+          {identity.user ? (
+            <>
+              <span>Signed in as {identity.user.name.split(" ")[0]}</span>
+              <div>
+                <button onClick={listSaved} disabled={pending}>
+                  Saved chats
+                </button>
+                <button onClick={signOut}>Sign out</button>
+              </div>
+            </>
+          ) : (
+            <>
+              <p>Ask without an account. Sign in to save a chat.</p>
+              <button
+                className="google-button"
+                onClick={signIn}
+                disabled={!identity.configured || identity.unavailable}
+              >
+                <Icon name="google" size={18} /> Continue with Google
+              </button>
+              {!identity.configured ? (
+                <small>Google sign-in will be available after setup.</small>
+              ) : null}
+            </>
+          )}
+        </div>
+        {identity.user ? (
+          <label className="save-choice">
+            <input
+              type="checkbox"
+              checked={saveHistory}
+              disabled={pending}
+              onChange={(e) => {
+                reset();
+                setSaveHistory(e.target.checked);
+              }}
+            />{" "}
+            Save this chat for 7 days{" "}
+            <small>
+              Changing this starts a new chat. You can delete it sooner.
+            </small>
+          </label>
+        ) : null}
+        {showSaved ? (
+          <section className="saved-list" aria-label="Saved chats">
+            <div>
+              <strong>Your saved chats</strong>
+              <button onClick={() => setShowSaved(false)}>Close list</button>
+            </div>
+            {saved.length ? (
+              <>
+                <p>Each message expires 7 days after it was sent.</p>
+                {saved.map((chat) => (
+                  <div key={chat.id}>
+                    <button onClick={() => loadSaved(chat.id)}>
+                      {chat.title}
+                    </button>
+                    <button
+                      onClick={() => deleteSaved(chat.id)}
+                      aria-label={`Delete ${chat.title}`}
+                    >
+                      Delete
+                    </button>
+                  </div>
+                ))}
+                <button onClick={() => deleteSaved()}>
+                  Delete all saved chats
+                </button>
+              </>
+            ) : (
+              <p>No saved chats yet.</p>
+            )}
+          </section>
+        ) : null}
+        {!turns.length ? (
+          <div className="chat-welcome">
+            <span className="eyebrow">LET’S START WITH YOUR SITUATION</span>
+            <h3>You don’t need to know the legal words.</h3>
+            <p>
+              Tell me what happened. I’ll explain what the selected consumer-law
+              sources say, and ask for any facts that are missing.
+            </p>
+            <div className="chat-example">
+              “I bought a phone that stopped working. The seller won’t help.
+              What should I understand?”
+            </div>
+          </div>
+        ) : null}
+        <div
+          role="log"
+          aria-label="Conversation"
+          aria-live="polite"
+          aria-relevant="additions"
+        >
+          {turns.map((turn, i) => (
+            <div className="chat-turn" key={i}>
+              <div className="user-message">
+                <span>You</span>
+                <p>{turn.question}</p>
+              </div>
+              <div className="bot-message">
+                <span className="bot-label">
+                  <Icon name="scales" size={17} /> NyayaAI{" "}
+                  {turn.createdAt ? <small>Saved answer</small> : null}
+                </span>
+                <AnswerView result={turn.result} />
+              </div>
+            </div>
+          ))}
+        </div>
+        {pending ? (
+          <p className="thinking" role="status">
+            Reading the selected sources…
+          </p>
+        ) : null}
+        {note ? (
+          <p className="context-note" role="status">
+            {note}
+          </p>
+        ) : null}
+        {error ? (
+          <p className="chat-error" role="alert">
+            {error} Your question is still below; submit again only if you want
+            to retry.
+          </p>
+        ) : null}
+        <div ref={end} />
+      </div>
+      <form className="chat-composer" onSubmit={submit}>
+        <label htmlFor="question">Your question</label>
+        <div className="composer-field">
+          <textarea
+            id="question"
+            ref={input}
+            value={question}
+            onChange={(e) => setQuestion(e.target.value)}
+            maxLength={2000}
+            rows={3}
+            placeholder="Tell me what happened…"
+            disabled={pending}
+          />
+          <button
+            type="submit"
+            disabled={pending || !question.trim()}
+            aria-label="Send question"
+          >
+            <Icon name="send" size={21} />
+          </button>
+        </div>
+        <p>
+          Leave out names, account numbers and other sensitive details.
+          Questions are sent to OpenAI. Legal information, not definitive legal
+          advice.
+        </p>
+      </form>
+    </dialog>
+  );
+}

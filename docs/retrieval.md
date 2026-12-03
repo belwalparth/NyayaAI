@@ -1098,3 +1098,241 @@ corrigendum, source label and exact citation audit. Explain why keeping the orig
 text and correction separately is safer to audit than overwriting it. Then explain
 why a successful dated fee-table example does not prove full current-law coverage.
 Human review of this checkpoint remains pending before adding other domains.
+## MVP API: validated answers and active-conversation context
+
+M5 Phase A adds a FastAPI boundary around the existing plain-Python pipeline.
+The web frontend, Google sign-in and seven-day optional history are later parts
+of M5 and are not implemented by this API checkpoint. No conversation is stored.
+The API is a local development service, not an approved public deployment.
+
+Run from the repository root after `uv sync --locked`:
+
+```powershell
+uv run --env-file .env uvicorn backend.api.app:app --host 127.0.0.1 --port 8000 --no-access-log --no-proxy-headers
+```
+
+The existing `.env` database host `db` is for the Compose network. For a native
+server, use a database URL reachable from that host; do not expose credentials in
+command arguments. Alternatively, use the existing backend image and Compose
+mounts, without changing the extraction image's default command:
+
+```powershell
+docker compose run --rm -p 127.0.0.1:8000:8000 backend python -m uvicorn backend.api.app:app --host 0.0.0.0 --port 8000 --no-access-log --no-proxy-headers
+```
+
+`GET /api/health` checks only that the application responds. It explicitly does
+not certify database readiness, valid credentials or model access.
+`GET /api/coverage` lists the seven selected official documents and unsupported
+domains without a database or model call. The first coverage request reconstructs
+the checksum-verified public collection; later requests use a process-local cache.
+Inspect the typed contract at `/api/docs` or `/api/openapi.json`.
+
+`POST /api/questions` accepts only a current question and optional active-chat
+history. A follow-up looks like this (fictional input, not a legal conclusion):
+
+```json
+{
+  "question": "What facts would you need to explain my options?",
+  "history": [
+    {"role": "user", "content": "A shop sold me a defective product."},
+    {"role": "assistant", "content": "When did you buy it, and was it for personal use?"}
+  ]
+}
+```
+
+A new question uses an empty history. Requests allow a nonempty current question
+of at most 2,000 characters and at most ten previous messages in completed
+user/assistant pairs, each at most 2,000 characters. The serialized history must
+fit 2,000 `cl100k_base` tokens. The entire JSON body is limited to 32,768 bytes,
+including chunked uploads, and must arrive within ten seconds. The API refuses
+oversized history rather than silently discarding material facts. The frontend
+will need to show omitted older context and ask for restated facts when needed.
+No system/developer messages, client-selected snapshots or audit flags are allowed.
+
+The data flow is deliberately visible:
+
+1. `backend/api/contracts.py` validates input before paid work. History is
+   untrusted conversation data, even if a caller labels a message `assistant`.
+2. `backend/api/service.py` selects the reviewed Consumer Act collection and
+   creates request-local embedding/generation clients. Missing configuration
+   fails without constructing clients or loading documents.
+3. `backend/answering.py` checks indexed readiness before the embedding call.
+   The retrieval query combines earlier user facts and the current question;
+   earlier assistant prose does not determine legal evidence. Exact vector
+   search retrieves full parents and expands reviewed supporting sources.
+4. Generation receives only that active conversation and fresh evidence in one
+   call. Earlier bot replies are conversation context, not legal authority;
+   their old citation IDs cannot authorize a new answer. The existing source-span
+   parser and citation/quotation validator still decide whether output can pass.
+5. A strict public projection returns `answer`, `sources`, `notice` and
+   `validation`. Sources contain the official URL, title, provision, pages,
+   jurisdiction and verification/version limits. Internal quotations, local
+   filenames, hashes, usage and provider payloads are not HTTP response fields.
+
+The CLI now shares the retrieval/answer functions; existing replay, preflight,
+Ollama and OpenAI modes remain available. No re-embedding or generation benchmark
+was needed to expose the HTTP boundary. Structural citation checks still do not
+establish semantic claim support or current-law completeness.
+
+Failures use an `error` envelope without rejected input or raw exception details:
+422 for invalid fields/JSON/history; 413 for an oversized body; 415 for non-JSON;
+429 for rate limits; 503 for missing setup, unavailable sources or busy workers;
+502 for failed generation/answer validation; 504 for the HTTP answer deadline.
+Failed model output is never converted into a successful legal answer. Health
+and coverage remain available while the answer workers are occupied.
+
+Defaults allow six validated submissions per minute per peer and two concurrent
+answer workers. Both limits are configurable in `.env.example`. Peer addresses
+are held as salted hashes in a bounded, short-lived process-local map, not logged
+or persisted. Explicit origins/hosts are required; wildcard origins are rejected.
+Run with access logs and forwarded-header trust disabled as above. These are
+single-process local/demo limits, not distributed abuse prevention or identity. Requests through the Next.js proxy share its backend peer budget; multi-user public deployment needs a shared, verified-user-aware limit.
+Google identity and owner-scoped stored history must be integrated before claiming
+that a saved conversation came from an authenticated account.
+
+The HTTP deadline is 90 seconds. Synchronous database/provider calls have their
+own timeouts and no automatic retries; already-started remote work may finish
+after the HTTP response times out and may still be charged. Its worker slot stays
+occupied until actual completion, preventing timeouts from creating an unbounded
+background queue. Shutdown waits for the bounded workers. The API stores no
+conversation state, writes no query reports and disables shared HTTP caching.
+
+Verification for this checkpoint uses deterministic model/embedding substitutes,
+not a new live quality score. API tests cover the three answer states, rejected
+private input, body/history limits, explicit hosts/origins, throttling, safe errors,
+and timeout slot ownership. Disposable-PostgreSQL tests exercise real SQL, shared
+orchestration and the actual source-span validator; an invalid returned passage ID
+must become HTTP 502, and a valid passage becomes a source link with no raw quote.
+See `docs/Plan.md` for the actual final test counts and remaining phases.
+
+Learning exercise: follow one factual clarification through
+`QuestionRequest.retrieval_query()`, `retrieve_question()`,
+`QuestionRequest.generation_question()` and `public_response()`. Explain why the
+retrieval query omits earlier bot prose, why stored chat is not legal evidence,
+and why a 504 response cannot guarantee a provider request was not charged.
+
+Implementation references: [FastAPI request models](https://fastapi.tiangolo.com/tutorial/body/)
+and [FastAPI testing](https://fastapi.tiangolo.com/tutorial/testing/).
+
+## Local citizen-awareness app, Google sign-in and seven-day history
+
+M5 now includes the Next.js interface in `frontend/`: an ivory/navy/gold homepage,
+a typographic Preamble treatment, six editorial common-question cards, scope and
+source information, and one accessible chat panel. Native CSS keeps this small
+interface direct; no component/animation framework or Tailwind dependency was
+needed. The precise Legal Hue reference was not provided, so this is an original
+implementation of the agreed visual direction rather than a reproduced site.
+The shortened Preamble lettering was checked against the Legislative Department
+Constitution publication; it does not enable constitutional RAG coverage.
+
+Start the local app from the repository root:
+
+```powershell
+uv sync --locked
+uv run python -m scripts.configure_app
+docker compose --profile web build
+docker compose --profile web up -d db
+docker compose --profile web run --rm --no-deps frontend npm run db:migrate
+docker compose --profile web up -d api frontend history_cleanup
+```
+
+Use `http://localhost:3000`, matching the configured OAuth origin. The existing
+local database settings must already be configured (see the earlier retrieval
+setup); `configure_app` fills missing local app settings and generates an ignored
+secret once, without printing or replacing credentials. The `web` profile reuses
+the original legal database and read-only source mounts. A separate `nyaya_web`
+schema contains library-managed identities/sessions and the small chat tables;
+the legal corpus tables and vectors are unchanged. Migration is explicit, not
+performed by each web request. Existing indexed sources are required for answers;
+a fresh empty database needs the earlier `index_corpus` and
+`index_consumer_updates` steps, which incur embedding costs only when run live.
+
+The frontend container has its own narrow build context excluding `.env`,
+`node_modules` and generated output. The cleanup worker reuses that same image,
+with no separate build. Ports 3000/8000 bind to loopback only. This is a development
+app, not a public deployment; the production Next.js build is checked separately.
+Stop the web services with `docker compose --profile web stop frontend api
+history_cleanup`; do not remove the database volume just to stop the app.
+
+Google sign-in uses Better Auth 1.7.29 with the existing PostgreSQL connection.
+To enable the real Google flow:
+
+1. Create a Google Cloud OAuth web client with only the identity/profile/email
+   scopes needed for sign-in. Configure the local authorized origin
+   `http://localhost:3000` and callback
+   `http://localhost:3000/api/auth/callback/google`.
+2. Put its client ID and secret in the ignored root `.env` as
+   `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`. Keep
+   `BETTER_AUTH_URL=http://localhost:3000`; use that exact browser origin rather
+   than switching between localhost and 127.0.0.1 during sign-in.
+3. Recreate the frontend service so Compose picks up those environment values:
+   `docker compose --profile web up -d --force-recreate frontend`.
+4. Complete a real sign-in/sign-out check before claiming OAuth is verified.
+   Deployment needs separately registered HTTPS origins/callbacks and release
+   approval; never paste the client secret into chat or source control.
+
+Credentials were absent during implementation. Sign-in is visibly unavailable
+in that condition, the public page/temporary chat still work, and private-history
+routes return 401. No test-login bypass or fake signed-in user exists in the app.
+Better Auth performs OAuth/session checks and encrypts stored OAuth tokens with the app secret; Next.js reads identity server-side.
+FastAPI receives only the bounded question/history, not a browser-supplied user
+identity. All private storage is handled by owner-scoped Next.js database methods,
+so calling FastAPI directly cannot read another user's saved chats.
+
+Saving is off by default, including after sign-in. Choosing to save starts a new
+conversation; guests remain temporary. Store only the submitted question and
+validated public answer/source metadata, never full evidence, raw quotes,
+prompts, provider payloads or extra embeddings. The saved-chat title comes from
+its first question without a model request. Lists are bounded by the 20-chat quota;
+a conversation accepts at most 50 messages. Every list/read/write/delete checks
+the verified owner. Logout/account switching clears client state, and active
+request versions prevent stale responses from restoring an old conversation.
+
+Each message has a database creation timestamp and expires after seven days;
+new activity never extends older timestamps. PostgreSQL reads exclude expired
+messages immediately. The hourly `history_cleanup` service physically deletes
+expired rows and empty conversations; deletion is also performed for an owner
+before new saves. Users can delete one chat or all saved chats sooner. This app
+retention policy does not promise the same deletion deadline for external model
+providers, database backups or underlying storage snapshots.
+
+The model receives only the active selected conversation. Saved history is loaded
+server-side after ownership checks; client history is ignored for saved requests.
+Temporary chats use only the current panel's messages. Keep the first question
+and recent complete pairs, with at most ten earlier messages and an 1,800-token
+frontend history budget (200 tokens reserved within the API's 2,000-token ceiling
+for serialization differences). Omitted context is disclosed; users must restate
+important facts. If the essential first pair cannot fit, refuse and request a new
+question rather than add a paid summarization call. Prior bot prose is context,
+not legal evidence; each turn retrieves fresh official passages and uses fresh
+citation IDs. Reading history, opening chat and prefilling a card never generate
+an answer automatically. Browser localStorage/sessionStorage are not used.
+
+Validation recorded for this implementation:
+
+- Complete backend suite with real disposable-schema PostgreSQL: 284 passed.
+- Frontend tests in the final container: eight passed, including real PostgreSQL
+  ownership, exact expiry, no renewal, deletion and concurrent quota checks.
+- Next.js production build, TypeScript and ESLint passed. React checks covered
+  dependency boundaries, request cancellation/version guards, escaped text and
+  server-side authentication at private endpoints.
+- Three real public-question browser checks traversed Next.js, FastAPI, indexed
+  PostgreSQL and OpenAI: a cited consumer definition, a same-session follow-up,
+  and a fresh unsupported divorce question that abstained. Recorded usage:
+  34,312 generation input / 583 output and 59 query-embedding tokens, estimated
+  $0.004581455 at previously recorded rates, not a billing confirmation.
+  See `data/processed/mvp.browser-smoke.json`. No full benchmark rerun.
+- Browser checks covered question prefill, reset, source links, mobile width
+  (390px without horizontal overflow), temporary storage, unavailable sign-in
+  and safe private-route failures. Automated WCAG checks found zero violations
+  after contrast/keyboard fixes; contrast analysis of overlapped/decorative
+  content remained incomplete, so this is not a complete accessibility certification.
+- Real Google OAuth callbacks and a signed-in browser history flow remain
+  unverified pending the user's Google credentials. Database/session-boundary
+  tests are not a substitute for that check. No public deployment was made.
+
+Learning exercise: trace a saved follow-up through `sessionUser`,
+`HistoryStore.checkCapacity`, `sessionContext`, the FastAPI contract and the source
+validator. Explain why the browser cannot choose an owner, why expiring a saved
+message also removes it from future context, and why displaying a past answer does
+not verify it against current law.

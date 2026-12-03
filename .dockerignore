@@ -22,3 +22,7 @@
 **/*.pem
 **/*.key
 **/credentials*
+**/node_modules
+**/.next
+**/*.tsbuildinfo
+**/test-results

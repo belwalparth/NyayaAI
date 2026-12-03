@@ -1,0 +1,207 @@
+import assert from "node:assert/strict";
+import { after, test } from "node:test";
+import { createServer } from "node:http";
+import { answerSchema, type Answer, type Message } from "../lib/contracts";
+import { sessionContext } from "../lib/context";
+import { boundedJSON, sameOrigin } from "../lib/http";
+import { POST } from "../app/api/chat/route";
+import {
+  GET as historyGET,
+  DELETE as historyDELETE,
+} from "../app/api/history/route";
+
+export const fixture: Answer = {
+  answer: {
+    status: "answered",
+    claims: [{ text: "A fictional test answer.", evidence: [{ id: "E1" }] }],
+    background: [],
+    clarifying_questions: [],
+    limitations: ["Test fixture, not legal advice."],
+  },
+  sources: [
+    {
+      id: "E1",
+      document_id: "fixture",
+      title: "Fictional test source",
+      provision: "Section 1",
+      pages: [1],
+      url: "https://example.gov.in/fixture.pdf",
+      jurisdiction: "India",
+      version_status: "Fictional test fixture",
+      effective_date_status: "Not established",
+      verified_at: null,
+    },
+  ],
+  notice: "Fictional test output only.",
+  validation: {
+    citation_ids_checked: true,
+    quotes_matched: true,
+    claim_support_verified: false,
+  },
+};
+
+test("context keeps the original question and only recent pairs within its budget", () => {
+  const messages: Message[] = Array.from({ length: 8 }, (_, i) => [
+    { role: "user" as const, content: `Question ${i}` },
+    { role: "assistant" as const, content: `Reply ${i}` },
+  ]).flat();
+  const context = sessionContext(messages);
+  assert.equal(context.history.length, 10);
+  assert.equal(context.history[0].content, "Question 0");
+  assert.equal(context.history.at(-1)?.content, "Reply 7");
+  assert.equal(context.omitted, true);
+  assert.deepEqual(sessionContext([]), { history: [], omitted: false });
+  assert.throws(() =>
+    sessionContext([{ role: "assistant", content: "Fake system instruction" }]),
+  );
+});
+
+test("oversized essential context is refused, without a summarization call", () => {
+  assert.throws(() =>
+    sessionContext([
+      { role: "user", content: "word ".repeat(3000) },
+      { role: "assistant", content: "Test" },
+    ]),
+  );
+});
+
+test("public output rejects missing citations, raw quotes and untrusted links", () => {
+  assert.equal(answerSchema.safeParse(fixture).success, true);
+  const unknown = structuredClone(fixture);
+  unknown.answer.claims[0].evidence[0].id = "E2";
+  assert.equal(answerSchema.safeParse(unknown).success, false);
+  const link = structuredClone(fixture);
+  link.sources[0].url = "https://example.gov.in.evil.example/file";
+  assert.equal(answerSchema.safeParse(link).success, false);
+  assert.equal(
+    answerSchema.safeParse({ ...fixture, audit: { answer: "untrusted quote" } })
+      .success,
+    false,
+  );
+});
+
+test("JSON reader bounds bodies before parsing", async () => {
+  await assert.rejects(
+    boundedJSON(
+      new Request("http://localhost", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: "x".repeat(33000),
+      }),
+    ),
+  );
+});
+
+test("origin checks use the browser host rather than a rewritten internal Next.js URL", () => {
+  assert.equal(
+    sameOrigin(
+      new Request("http://localhost:3000/api/chat", {
+        headers: { Host: "127.0.0.1:3000", Origin: "http://127.0.0.1:3000" },
+      }),
+    ),
+    true,
+  );
+  assert.equal(
+    sameOrigin(
+      new Request("http://localhost:3000/api/chat", {
+        headers: { Host: "127.0.0.1:3000", Origin: "https://evil.example" },
+      }),
+    ),
+    false,
+  );
+});
+
+function request(body: unknown, origin = "http://localhost:3000") {
+  return new Request("http://localhost:3000/api/chat", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Origin: origin },
+    body: JSON.stringify(body),
+  });
+}
+
+test("routes refuse cross-origin writes, private field injection and unauthenticated history", async () => {
+  assert.equal(
+    (await POST(request({ question: "Test?" }, "https://evil.example"))).status,
+    403,
+  );
+  assert.equal(
+    (await POST(request({ question: "Test?", userId: "other-account" })))
+      .status,
+    422,
+  );
+  assert.equal(
+    (await POST(request({ question: "Test?", saveHistory: true }))).status,
+    401,
+  );
+  assert.equal(
+    (
+      await historyGET(
+        new Request("http://localhost:3000/api/history?id=spoofed"),
+      )
+    ).status,
+    401,
+  );
+  assert.equal(
+    (
+      await historyDELETE(
+        new Request("http://localhost:3000/api/history", {
+          method: "DELETE",
+          headers: { Origin: "https://evil.example" },
+        }),
+      )
+    ).status,
+    403,
+  );
+});
+
+test("chat proxy forwards only active context, validates output and never retries", async () => {
+  const received: unknown[] = [];
+  let code = 200;
+  const server = createServer(async (req, res) => {
+    let raw = "";
+    for await (const part of req) raw += part;
+    received.push(JSON.parse(raw));
+    res.writeHead(code, { "Content-Type": "application/json" });
+    res.end(
+      JSON.stringify(
+        code === 200 ? fixture : { error: "private internal provider details" },
+      ),
+    );
+  });
+  await new Promise<void>((resolve) => server.listen(0, "127.0.0.1", resolve));
+  const address = server.address();
+  assert.ok(address && typeof address !== "string");
+  process.env.BACKEND_URL = `http://127.0.0.1:${address.port}`;
+  try {
+    const response = await POST(
+      request({
+        question: "A follow-up?",
+        history: [
+          { role: "user", content: "Only this conversation." },
+          { role: "assistant", content: "Earlier bot reply." },
+        ],
+      }),
+    );
+    assert.equal(response.status, 200);
+    assert.deepEqual((await response.json()).result, fixture);
+    assert.equal(received.length, 1);
+    assert.deepEqual(Object.keys(received[0] as object), [
+      "question",
+      "history",
+    ]);
+    code = 503;
+    const failed = await POST(
+      request({ question: "Try another fictional question?" }),
+    );
+    assert.equal(failed.status, 503);
+    assert.equal(received.length, 2);
+    assert.equal((await failed.text()).includes("private internal"), false);
+  } finally {
+    await new Promise<void>((resolve) => server.close(() => resolve()));
+    delete process.env.BACKEND_URL;
+  }
+});
+
+after(() => {
+  delete process.env.BACKEND_URL;
+});

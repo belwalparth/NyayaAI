@@ -8,16 +8,15 @@ import sys
 
 import psycopg
 
+from backend.answering import answer_question, retrieve_question
 from backend.generation.answers import GenerationError, make_evidence
 from backend.generation.ollama import DEFAULT_OLLAMA_MODEL, OllamaGenerator, OllamaSettings, prepare_request
 from backend.generation.openai_provider import DEFAULT_OPENAI_MODEL, OpenAIGenerator, OpenAISettings, prepare_openai_request
 from backend.ingestion.consumer_updates import load_consumer_updates
-from backend.retrieval.consumer_updates import expand_consumer_context
 from backend.generation.replay import load_replay
 from backend.retrieval.corpus import RetrievalError, load_corpus
 from backend.retrieval.database import connect_database, register_types
 from backend.retrieval.embeddings import EmbeddingSpec, OpenAIEmbedder, token_counts
-from backend.retrieval.search import require_ready, search_exact
 
 
 def main() -> None:
@@ -72,11 +71,9 @@ def main() -> None:
                 return
             with connect_database(os.environ.get("DATABASE_URL", "")) as connection:
                 register_types(connection)
-                require_ready(connection, corpus_ids, spec)
-                vector = OpenAIEmbedder(os.environ.get("OPENAI_API_KEY", "")).embed([question], spec)[0]
-                result = search_exact(connection, corpus_ids, spec, vector, top_k=args.top_k)
-                if args.consumer_updates:
-                    result = expand_consumer_context(result, original, updates)
+                result = retrieve_question(question, connection, corpus_ids, spec,
+                    OpenAIEmbedder(os.environ.get("OPENAI_API_KEY", "")), top_k=args.top_k,
+                    original=original, updates=updates or ())
         evidence = make_evidence(result)
         payload = prepare_openai_request(question, evidence, settings) if is_openai else prepare_request(question, evidence, settings)
         if not args.live:
@@ -86,7 +83,7 @@ def main() -> None:
                               "message_utf8_bytes": len(json.dumps(payload["input"] if is_openai else payload["messages"], ensure_ascii=False).encode("utf-8"))}))
             return
         generator = (OpenAIGenerator(settings, os.environ.get("OPENAI_API_KEY", "")) if is_openai else OllamaGenerator(settings))
-        answer = generator.generate(question, evidence)
+        answer = answer_question(question, result, generator)
         print(json.dumps({**answer, "corpus_ids": result.corpus_ids, "top_k": args.top_k,
                           "retrieval_mode": "replay" if args.replay_report else "fresh",
                           "retrieval_warnings": result.warnings}, ensure_ascii=False, indent=2))

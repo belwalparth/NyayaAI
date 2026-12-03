@@ -6,3 +6,7 @@ __pycache__/
 .pytest_cache/
 *.pyc
 .cache/
+node_modules/
+.next/
+*.tsbuildinfo
+frontend/test-results/

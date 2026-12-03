@@ -35,9 +35,47 @@ services:
         read_only: false
         bind:
           create_host_path: false
+  api:
+    extends:
+      service: backend
+    profiles: [web]
+    command: [python, -m, uvicorn, "backend.api.app:app", --host, "0.0.0.0", --port, "8000", --no-access-log, --no-proxy-headers]
+    environment:
+      API_ALLOWED_HOSTS: localhost,127.0.0.1,api
+    ports:
+      - "127.0.0.1:8000:8000"
+    depends_on:
+      db:
+        condition: service_healthy
+  frontend:
+    profiles: [web]
+    image: nyayaai-frontend:dev
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "127.0.0.1:3000:3000"
+    environment:
+      BACKEND_URL: http://api:8000
+      AUTH_DATABASE_URL: ${AUTH_DATABASE_URL:-}
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:-}
+      BETTER_AUTH_URL: ${BETTER_AUTH_URL:-http://localhost:3000}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+    depends_on:
+      - api
+  history_cleanup:
+    profiles: [web]
+    image: nyayaai-frontend:dev
+    command: [sh, -c, "while true; do npm run history:cleanup; sleep 3600; done"]
+    environment:
+      AUTH_DATABASE_URL: ${AUTH_DATABASE_URL:-}
+    depends_on:
+      db:
+        condition: service_healthy
   db:
     image: pgvector/pgvector:pg17
-    profiles: [retrieval]
+    profiles: [retrieval, web]
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-nyaya}
       POSTGRES_DB: ${POSTGRES_DB:-nyaya}

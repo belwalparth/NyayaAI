@@ -1,0 +1,71 @@
+{
+  "recorded_at_utc": "2026-12-03T16:31:28.800294+00:00",
+  "scope": "Three public-question browser -> Next.js -> FastAPI -> local PostgreSQL -> OpenAI checks; no new full benchmark or independent legal validation.",
+  "generation_requests": 3,
+  "embedding_requests": 3,
+  "cases": [
+    {
+      "case": "consumer_definition",
+      "expected_status": "answered",
+      "embedding_tokens": 16,
+      "observed_status": "answered",
+      "usage": {
+        "input_tokens": 11559,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 11556
+        },
+        "output_tokens": 396,
+        "total_tokens": 11955
+      }
+    },
+    {
+      "case": "active_session_follow_up",
+      "expected_status": "answered",
+      "embedding_tokens": 31,
+      "observed_status": "answered",
+      "usage": {
+        "input_tokens": 12824,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 12821
+        },
+        "output_tokens": 139,
+        "total_tokens": 12963
+      }
+    },
+    {
+      "case": "new_chat_unsupported_divorce",
+      "expected_status": "insufficient_evidence",
+      "embedding_tokens": 12,
+      "observed_status": "insufficient_evidence",
+      "usage": {
+        "input_tokens": 9929,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 9926
+        },
+        "output_tokens": 48,
+        "total_tokens": 9977
+      }
+    }
+  ],
+  "totals": {
+    "embedding_tokens": 59,
+    "input_tokens": 34312,
+    "cached_tokens": 0,
+    "cache_write_tokens": 34303,
+    "output_tokens": 583
+  },
+  "estimated_usd_at_previously_recorded_rates": 0.004581455,
+  "billing_verified": false,
+  "notes": [
+    "One initial same-origin rejection caused no paid request; fixed and covered by a regression test.",
+    "Normal answers contained source links without raw quotations. Active history followed by a new-chat reset was inspected.",
+    "Google credentials absent: disabled sign-in and unauthorized history routes checked; real Google callback not verified.",
+    "No private questions, user identifiers, authentication cookies or raw provider outputs saved in this report."
+  ],
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "generation_run": true
+}
