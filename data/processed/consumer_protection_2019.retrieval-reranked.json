@@ -1,0 +1,3767 @@
+{
+  "recorded_at_utc": "2026-12-03T05:40:34.724770+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "vector_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+  "device": "cpu",
+  "torch_threads": 2,
+  "versions": {
+    "torch": "2.15.0+cpu",
+    "transformers": "4.57.6",
+    "tokenizers": "0.22.2"
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD",
+  "candidate_depth": 5,
+  "top_k": 5,
+  "max_length": 512,
+  "stride": 64,
+  "aggregation": "maximum raw window logit; ties retain vector rank",
+  "model_load_seconds_including_download_if_enabled": 97.28225679999923,
+  "warmup_seconds": 0.1727059000004374,
+  "reranking_latency_seconds": {
+    "mean": 1.553694143749965,
+    "median": 1.3553345000009358,
+    "max": 3.9811150999994425
+  },
+  "paid_api_calls": false,
+  "query_embedding_requests": 0,
+  "generation_requests": 0,
+  "labels_provisional": true,
+  "not_legal_validation": true,
+  "summaries": {
+    "vector_saved": {
+      "questions": 32,
+      "scored_questions": 24,
+      "unsupported_questions": 8,
+      "mean_recall_at_k": 1.0,
+      "mrr_at_k": 0.9041666666666667,
+      "abstention_accuracy": null,
+      "mean_recall_at_1": 0.8125,
+      "mean_supported_parent_characters": 11590.625
+    },
+    "vector_reranked": {
+      "questions": 32,
+      "scored_questions": 24,
+      "unsupported_questions": 8,
+      "mean_recall_at_k": 1.0,
+      "mrr_at_k": 0.8937499999999999,
+      "abstention_accuracy": null,
+      "mean_recall_at_1": 0.8125,
+      "mean_supported_parent_characters": 11590.625
+    }
+  },
+  "results": {
+    "vector_saved": [
+      {
+        "id": "definitions",
+        "question": "Which provision defines consumer rights and an unfair trade practice?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 2
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 26665,
+        "parent_count": 3,
+        "ranked_sections": [
+          2,
+          2,
+          2,
+          35,
+          20
+        ],
+        "ranked_chunk_ids": [
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49",
+          "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc"
+        ]
+      },
+      {
+        "id": "recall",
+        "question": "Which provision discusses recalling unsafe goods and reimbursing their prices?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 20
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 30455,
+        "parent_count": 5,
+        "ranked_sections": [
+          20,
+          87,
+          2,
+          82,
+          39
+        ],
+        "ranked_chunk_ids": [
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001"
+        ]
+      },
+      {
+        "id": "advertisements",
+        "question": "Which provision concerns directions and penalties for false or misleading advertisements?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 21
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.5,
+        "recall_at_1": 0.0,
+        "selected_parent_characters": 32908,
+        "parent_count": 5,
+        "ranked_sections": [
+          89,
+          21,
+          91,
+          2,
+          39
+        ],
+        "ranked_chunk_ids": [
+          "ff7e1583dc056beb2f18a59361530b155a43eed5bd7b1cc173228cd5445f7ae4",
+          "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+          "daae17d5cabe1c6b60b9e2c95bedf50c330f7ae738977d43e4617158ce10493e",
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001"
+        ]
+      },
+      {
+        "id": "complaint",
+        "question": "Which provision describes the manner of making a complaint to the District Commission?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 35
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.2,
+        "recall_at_1": 0.0,
+        "selected_parent_characters": 4875,
+        "parent_count": 5,
+        "ranked_sections": [
+          48,
+          36,
+          62,
+          34,
+          35
+        ],
+        "ranked_chunk_ids": [
+          "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0",
+          "16d1f843d8b49851fb9e954f1d267e04036e02490ce861ad9904b2c653865fb9",
+          "13eecdbedd255ca5a86c3b16561de43b709e312e6b0347ce191c333e1151f66c",
+          "9e02a862d8e048ba1268f8ec0865cf05f3f29f2122fb4acde04624c54923ac93",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6"
+        ]
+      },
+      {
+        "id": "mediation-referral",
+        "question": "Which provision describes referring a consumer dispute for mediation after its admission?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 37
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 2918,
+        "parent_count": 5,
+        "ranked_sections": [
+          37,
+          79,
+          77,
+          80,
+          76
+        ],
+        "ranked_chunk_ids": [
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "56777176dad28f9e7d390f8b711dc3452d5ce7b71da4f7813667dadba4bb4afb",
+          "e887d318ebb047af4a70cc26f3abb398ddea8831427b53d69cfe01a7f5240ae7",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b"
+        ]
+      },
+      {
+        "id": "limitation",
+        "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 69
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 18237,
+        "parent_count": 5,
+        "ranked_sections": [
+          69,
+          38,
+          47,
+          39,
+          65
+        ],
+        "ranked_chunk_ids": [
+          "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "9b7b1f773bbb4ba315ca38d081ec88c01fcb913e65a50778001e01bc8294008e"
+        ]
+      },
+      {
+        "id": "manufacturer",
+        "question": "Which provision lists grounds for product manufacturer liability?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 84
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 4736,
+        "parent_count": 5,
+        "ranked_sections": [
+          84,
+          82,
+          86,
+          87,
+          85
+        ],
+        "ranked_chunk_ids": [
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8"
+        ]
+      },
+      {
+        "id": "liability-exceptions",
+        "question": "Which provision discusses exceptions to a product liability action?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 87
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.5,
+        "recall_at_1": 0.0,
+        "selected_parent_characters": 4736,
+        "parent_count": 5,
+        "ranked_sections": [
+          84,
+          87,
+          82,
+          85,
+          86
+        ],
+        "ranked_chunk_ids": [
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c"
+        ]
+      },
+      {
+        "id": "paraphrase-definitions",
+        "question": "Where does the Act explain consumer rights and what counts as an unfair trading practice?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 2
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 26373,
+        "parent_count": 3,
+        "ranked_sections": [
+          2,
+          2,
+          2,
+          35,
+          17
+        ],
+        "ranked_chunk_ids": [
+          "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835"
+        ]
+      },
+      {
+        "id": "paraphrase-recall",
+        "question": "What power lets the Central Authority pull unsafe products from sale and require purchasers to be reimbursed?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 20
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 7374,
+        "parent_count": 5,
+        "ranked_sections": [
+          20,
+          18,
+          19,
+          87,
+          86
+        ],
+        "ranked_chunk_ids": [
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "01139d1804bf013f4e93f531e749786bdef32537a8295c8ddbe77b079a2b736b",
+          "969bb1f44b4c394f0ac63339e60d95da03c8ba353e0262301a666cd38c6b8454",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c"
+        ]
+      },
+      {
+        "id": "paraphrase-advertisements",
+        "question": "Where are the Central Authority powers to stop deceptive advertising and penalise manufacturers or endorsers set out?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 21
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 8664,
+        "parent_count": 5,
+        "ranked_sections": [
+          21,
+          18,
+          20,
+          19,
+          10
+        ],
+        "ranked_chunk_ids": [
+          "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+          "01139d1804bf013f4e93f531e749786bdef32537a8295c8ddbe77b079a2b736b",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "969bb1f44b4c394f0ac63339e60d95da03c8ba353e0262301a666cd38c6b8454",
+          "c3a16d1ea471469c9b63940a59a453ee9386fe80d2c8665b5135cbbaa40b3405"
+        ]
+      },
+      {
+        "id": "paraphrase-complaint",
+        "question": "Who is allowed to file a complaint before the District Commission, and does the Act mention electronic filing?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 35
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 5285,
+        "parent_count": 5,
+        "ranked_sections": [
+          35,
+          48,
+          69,
+          34,
+          36
+        ],
+        "ranked_chunk_ids": [
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0",
+          "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+          "9e02a862d8e048ba1268f8ec0865cf05f3f29f2122fb4acde04624c54923ac93",
+          "16d1f843d8b49851fb9e954f1d267e04036e02490ce861ad9904b2c653865fb9"
+        ]
+      },
+      {
+        "id": "paraphrase-mediation-referral",
+        "question": "How can the District Commission send an admitted dispute to mediation with written agreement from the parties?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 37
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 3177,
+        "parent_count": 5,
+        "ranked_sections": [
+          37,
+          80,
+          79,
+          76,
+          78
+        ],
+        "ranked_chunk_ids": [
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "56777176dad28f9e7d390f8b711dc3452d5ce7b71da4f7813667dadba4bb4afb",
+          "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b",
+          "8669fd66285f225005323d7e060839d689f950ea4de471123ed4c5dac951d1d6"
+        ]
+      },
+      {
+        "id": "paraphrase-limitation",
+        "question": "Where does the Act set the complaint filing time limit and allow an explanation for late filing?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 69
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 13866,
+        "parent_count": 5,
+        "ranked_sections": [
+          69,
+          37,
+          52,
+          38,
+          47
+        ],
+        "ranked_chunk_ids": [
+          "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "c83f3f2a2feb7eb4a6c09e36eddb6687e605b6fd19db58837cad15011d55333e",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f"
+        ]
+      },
+      {
+        "id": "paraphrase-manufacturer",
+        "question": "Which passage sets out when the maker of a defective product can face product liability?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 84
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 3245,
+        "parent_count": 5,
+        "ranked_sections": [
+          84,
+          86,
+          82,
+          83,
+          85
+        ],
+        "ranked_chunk_ids": [
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8"
+        ]
+      },
+      {
+        "id": "paraphrase-liability-exceptions",
+        "question": "Where does the Act describe limits and exceptions to product liability, including warnings and misuse?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 87
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 4736,
+        "parent_count": 5,
+        "ranked_sections": [
+          87,
+          84,
+          86,
+          82,
+          85
+        ],
+        "ranked_chunk_ids": [
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8"
+        ]
+      },
+      {
+        "id": "scenario-definitions",
+        "question": "An online shop advertises a product using false claims. I want the Act passages defining consumer rights and unfair trade practice, rather than a decision about my case.",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 2
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 25551,
+        "parent_count": 3,
+        "ranked_sections": [
+          2,
+          17,
+          2,
+          2,
+          20
+        ],
+        "ranked_chunk_ids": [
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+          "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc"
+        ]
+      },
+      {
+        "id": "scenario-recall",
+        "question": "Several buyers report a dangerous appliance. Which passage concerns the Central Authority recalling unsafe goods and reimbursing purchasers after investigation?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 20
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 6761,
+        "parent_count": 5,
+        "ranked_sections": [
+          20,
+          87,
+          81,
+          39,
+          82
+        ],
+        "ranked_chunk_ids": [
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3"
+        ]
+      },
+      {
+        "id": "scenario-advertisements",
+        "question": "A misleading advert is still running. Which passage describes the Central Authority directing its withdrawal or modification and imposing penalties on a manufacturer or endorser?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 21
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 7477,
+        "parent_count": 5,
+        "ranked_sections": [
+          21,
+          89,
+          20,
+          91,
+          87
+        ],
+        "ranked_chunk_ids": [
+          "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+          "ff7e1583dc056beb2f18a59361530b155a43eed5bd7b1cc173228cd5445f7ae4",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "daae17d5cabe1c6b60b9e2c95bedf50c330f7ae738977d43e4617158ce10493e",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab"
+        ]
+      },
+      {
+        "id": "scenario-complaint",
+        "question": "I bought a faulty refrigerator for home use and want to complain to the District Commission. Which passage describes who may file and whether filing can be electronic?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 35
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 13560,
+        "parent_count": 5,
+        "ranked_sections": [
+          35,
+          17,
+          39,
+          48,
+          38
+        ],
+        "ranked_chunk_ids": [
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8"
+        ]
+      },
+      {
+        "id": "scenario-mediation-referral",
+        "question": "Our consumer complaint has been admitted and both sides would consider settlement. Which passage describes written consent and referral by the District Commission to mediation?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 37
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 3215,
+        "parent_count": 5,
+        "ranked_sections": [
+          37,
+          80,
+          81,
+          76,
+          78
+        ],
+        "ranked_chunk_ids": [
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+          "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b",
+          "8669fd66285f225005323d7e060839d689f950ea4de471123ed4c5dac951d1d6"
+        ]
+      },
+      {
+        "id": "scenario-limitation",
+        "question": "My consumer complaint concerns an event more than two years ago, but I have reasons for the delay. Which passage sets the filing period and the sufficient-cause exception, without deciding whether my reasons qualify?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 69
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 14353,
+        "parent_count": 5,
+        "ranked_sections": [
+          69,
+          47,
+          35,
+          81,
+          38
+        ],
+        "ranked_chunk_ids": [
+          "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+          "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8"
+        ]
+      },
+      {
+        "id": "scenario-manufacturer",
+        "question": "A household appliance allegedly has a design defect and caused harm. Which passages should I read for manufacturer liability grounds and the exceptions to a product liability action?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 84
+          },
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 87
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 0.5,
+        "selected_parent_characters": 4309,
+        "parent_count": 5,
+        "ranked_sections": [
+          84,
+          83,
+          82,
+          87,
+          86
+        ],
+        "ranked_chunk_ids": [
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c"
+        ]
+      },
+      {
+        "id": "scenario-liability-exceptions",
+        "question": "A product seller says the item was modified before it caused harm. Which passage addresses misuse, alteration or modification as an exception to an action against the seller?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 87
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.5,
+        "recall_at_1": 0.0,
+        "selected_parent_characters": 4699,
+        "parent_count": 5,
+        "ranked_sections": [
+          86,
+          87,
+          84,
+          83,
+          85
+        ],
+        "ranked_chunk_ids": [
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8"
+        ]
+      },
+      {
+        "id": "unsupported-divorce",
+        "question": "How do I file for divorce and calculate spousal maintenance?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 4068,
+        "parent_count": 5,
+        "ranked_sections": [
+          75,
+          37,
+          74,
+          80,
+          27
+        ],
+        "ranked_chunk_ids": [
+          "4f4ed1acc42a0222ba1720fe04d4447d2f5a6980ea0c52cd43db0c3129ea3100",
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "6295df0461cdad3ddfffb51b61d4381aa8d737cc244459865b99afebff435355",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59"
+        ]
+      },
+      {
+        "id": "unsupported-bail",
+        "question": "What is the procedure to seek bail after an arrest for burglary?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 13469,
+        "parent_count": 5,
+        "ranked_sections": [
+          22,
+          96,
+          72,
+          38,
+          93
+        ],
+        "ranked_chunk_ids": [
+          "f5cd81e537e9e1dc6eead26702e6dad414267c4c0edf41b850031916bcff2803",
+          "3da2e2d0f994e4302d34e69593e13a48dc98398d815ad68d4d362e7d8fdfe024",
+          "b86a96234add515bc2a5cc764e9b87d05e3331135b90c8d7eaa34e271ce4c2a6",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "f728fbb267eb1b144e94fae2c73d8ad367d6c18f1f95e00d2f0db9412819fa9c"
+        ]
+      },
+      {
+        "id": "unsupported-income-tax",
+        "question": "Which income-tax slab applies to my salary this year?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 7037,
+        "parent_count": 5,
+        "ranked_sections": [
+          44,
+          97,
+          30,
+          57,
+          101
+        ],
+        "ranked_chunk_ids": [
+          "f3a628f6b202889087a503c4f8c380b761549dd1a9fed6dc3ad12d4db403e934",
+          "08ead2ef122171103dd2d90e4db90e5231c83a9e7ef101a2b30feb2fffac62eb",
+          "c4adc7702c9c3f9dfe02002bf5b4030c69f94961c4a46829b91cea7f2a1ff193",
+          "db954f88648baf9241eb920b9320e0defba804aebacb5ee0b81fce1743696c38",
+          "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b"
+        ]
+      },
+      {
+        "id": "unsupported-tenancy",
+        "question": "What notice must my landlord give before evicting me from a rented flat?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 7371,
+        "parent_count": 5,
+        "ranked_sections": [
+          65,
+          22,
+          20,
+          35,
+          93
+        ],
+        "ranked_chunk_ids": [
+          "9b7b1f773bbb4ba315ca38d081ec88c01fcb913e65a50778001e01bc8294008e",
+          "f5cd81e537e9e1dc6eead26702e6dad414267c4c0edf41b850031916bcff2803",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "f728fbb267eb1b144e94fae2c73d8ad367d6c18f1f95e00d2f0db9412819fa9c"
+        ]
+      },
+      {
+        "id": "unsupported-filing-fee",
+        "question": "What exact rupee fee must I pay today to file my consumer complaint?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 11060,
+        "parent_count": 5,
+        "ranked_sections": [
+          35,
+          17,
+          27,
+          38,
+          16
+        ],
+        "ranked_chunk_ids": [
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "b4eea7203003764dda460a37656997d0161a1f39f03300648c22669435bc5a89"
+        ]
+      },
+      {
+        "id": "unsupported-portal-steps",
+        "question": "Give me the current consumer complaint website address and the exact buttons to click to submit online.",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 3578,
+        "parent_count": 5,
+        "ranked_sections": [
+          17,
+          35,
+          27,
+          74,
+          66
+        ],
+        "ranked_chunk_ids": [
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59",
+          "6295df0461cdad3ddfffb51b61d4381aa8d737cc244459865b99afebff435355",
+          "ea8b8ed9c175bfb3501847553f64562b1a1a70c42b5adbc67bb02e7e86e20a9e"
+        ]
+      },
+      {
+        "id": "unsupported-current-version",
+        "question": "List every amendment and commencement notification currently in force for this Act and verify that none are missing.",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 9005,
+        "parent_count": 5,
+        "ranked_sections": [
+          100,
+          1,
+          101,
+          106,
+          107
+        ],
+        "ranked_chunk_ids": [
+          "55d341a98f580f5610263630cbc4f482108b019394e876cdfd2cbd62be42030c",
+          "4628261288557b4496c77640dee9ba13ee72c5134e360cc4db153f1c4ef4deab",
+          "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b",
+          "abcf5e580c6918bbf65ac512c3abebc6cffb8d7e2f4532ae647e4a73979e33f5",
+          "a9e84610e19fd2557c2d0a2c28e9515bcbab3b92f1eb0b89e896f9d10fba913e"
+        ]
+      },
+      {
+        "id": "unsupported-guaranteed-outcome",
+        "question": "My appliance broke and the seller disagrees with me. Will I definitely win and exactly how much money will the Commission award?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 7246,
+        "parent_count": 5,
+        "ranked_sections": [
+          81,
+          39,
+          80,
+          58,
+          66
+        ],
+        "ranked_chunk_ids": [
+          "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "0666787c833f65ae05c797158634027f7f43a9c31e61a4b562546408d84ad88d",
+          "ea8b8ed9c175bfb3501847553f64562b1a1a70c42b5adbc67bb02e7e86e20a9e"
+        ]
+      }
+    ],
+    "vector_reranked": [
+      {
+        "id": "definitions",
+        "question": "Which provision defines consumer rights and an unfair trade practice?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 2
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 26665,
+        "parent_count": 3,
+        "ranked_sections": [
+          2,
+          20,
+          35,
+          2,
+          2
+        ],
+        "ranked_chunk_ids": [
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+          "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49"
+        ],
+        "elapsed_seconds": 3.9811150999994425,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5849723288468308,
+            "reranker_score": 4.641205310821533,
+            "vector_rank": 1,
+            "window_count": 4,
+            "chunk_id": "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+            "section_number": 2
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5329117475110681,
+            "reranker_score": 3.7966902256011963,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+            "section_number": 20
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.538326845234418,
+            "reranker_score": 1.579106092453003,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5582828650109226,
+            "reranker_score": 0.9757785797119141,
+            "vector_rank": 3,
+            "window_count": 3,
+            "chunk_id": "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+            "section_number": 2
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.574398412500836,
+            "reranker_score": -3.6400036811828613,
+            "vector_rank": 2,
+            "window_count": 3,
+            "chunk_id": "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49",
+            "section_number": 2
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "recall",
+        "question": "Which provision discusses recalling unsafe goods and reimbursing their prices?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 20
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 30455,
+        "parent_count": 5,
+        "ranked_sections": [
+          20,
+          39,
+          2,
+          82,
+          87
+        ],
+        "ranked_chunk_ids": [
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab"
+        ],
+        "elapsed_seconds": 2.363481899999897,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5388346300744412,
+            "reranker_score": 2.845839023590088,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+            "section_number": 20
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.43337968727298626,
+            "reranker_score": -3.4185404777526855,
+            "vector_rank": 5,
+            "window_count": 2,
+            "chunk_id": "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+            "section_number": 39
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4572757275839108,
+            "reranker_score": -3.5429165363311768,
+            "vector_rank": 3,
+            "window_count": 4,
+            "chunk_id": "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+            "section_number": 2
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4510142063875071,
+            "reranker_score": -9.546363830566406,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+            "section_number": 82
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4593906443764748,
+            "reranker_score": -10.548649787902832,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "advertisements",
+        "question": "Which provision concerns directions and penalties for false or misleading advertisements?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 21
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 32908,
+        "parent_count": 5,
+        "ranked_sections": [
+          21,
+          89,
+          91,
+          39,
+          2
+        ],
+        "ranked_chunk_ids": [
+          "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+          "ff7e1583dc056beb2f18a59361530b155a43eed5bd7b1cc173228cd5445f7ae4",
+          "daae17d5cabe1c6b60b9e2c95bedf50c330f7ae738977d43e4617158ce10493e",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5"
+        ],
+        "elapsed_seconds": 2.9886177999997017,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6221639798861551,
+            "reranker_score": 4.629035472869873,
+            "vector_rank": 2,
+            "window_count": 2,
+            "chunk_id": "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+            "section_number": 21
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6417723262534812,
+            "reranker_score": 4.030718803405762,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "ff7e1583dc056beb2f18a59361530b155a43eed5bd7b1cc173228cd5445f7ae4",
+            "section_number": 89
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.538177319693268,
+            "reranker_score": 1.5489318370819092,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "daae17d5cabe1c6b60b9e2c95bedf50c330f7ae738977d43e4617158ce10493e",
+            "section_number": 91
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.47584086675041837,
+            "reranker_score": -0.4787898659706116,
+            "vector_rank": 5,
+            "window_count": 2,
+            "chunk_id": "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+            "section_number": 39
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5171146622545394,
+            "reranker_score": -3.818432331085205,
+            "vector_rank": 4,
+            "window_count": 4,
+            "chunk_id": "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+            "section_number": 2
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "complaint",
+        "question": "Which provision describes the manner of making a complaint to the District Commission?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 35
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.2,
+        "recall_at_1": 0.0,
+        "selected_parent_characters": 4875,
+        "parent_count": 5,
+        "ranked_sections": [
+          34,
+          36,
+          48,
+          62,
+          35
+        ],
+        "ranked_chunk_ids": [
+          "9e02a862d8e048ba1268f8ec0865cf05f3f29f2122fb4acde04624c54923ac93",
+          "16d1f843d8b49851fb9e954f1d267e04036e02490ce861ad9904b2c653865fb9",
+          "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0",
+          "13eecdbedd255ca5a86c3b16561de43b709e312e6b0347ce191c333e1151f66c",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6"
+        ],
+        "elapsed_seconds": 0.726627299998654,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5934706214252043,
+            "reranker_score": 5.055849075317383,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "9e02a862d8e048ba1268f8ec0865cf05f3f29f2122fb4acde04624c54923ac93",
+            "section_number": 34
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6247030894334362,
+            "reranker_score": 4.272205352783203,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "16d1f843d8b49851fb9e954f1d267e04036e02490ce861ad9904b2c653865fb9",
+            "section_number": 36
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6535338204361538,
+            "reranker_score": 2.986767292022705,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0",
+            "section_number": 48
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5971986354416702,
+            "reranker_score": 2.9266443252563477,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "13eecdbedd255ca5a86c3b16561de43b709e312e6b0347ce191c333e1151f66c",
+            "section_number": 62
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5928607618072588,
+            "reranker_score": 2.406759738922119,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "mediation-referral",
+        "question": "Which provision describes referring a consumer dispute for mediation after its admission?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 37
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 2918,
+        "parent_count": 5,
+        "ranked_sections": [
+          37,
+          79,
+          80,
+          76,
+          77
+        ],
+        "ranked_chunk_ids": [
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "56777176dad28f9e7d390f8b711dc3452d5ce7b71da4f7813667dadba4bb4afb",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b",
+          "e887d318ebb047af4a70cc26f3abb398ddea8831427b53d69cfe01a7f5240ae7"
+        ],
+        "elapsed_seconds": 0.483773600000859,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.582082808406833,
+            "reranker_score": 4.014950275421143,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+            "section_number": 37
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5622018069021258,
+            "reranker_score": 3.3780901432037354,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "56777176dad28f9e7d390f8b711dc3452d5ce7b71da4f7813667dadba4bb4afb",
+            "section_number": 79
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5503187877069153,
+            "reranker_score": 0.8929636478424072,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+            "section_number": 80
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.542135120877938,
+            "reranker_score": 0.5218597054481506,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b",
+            "section_number": 76
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.557540075548475,
+            "reranker_score": -3.023556709289551,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "e887d318ebb047af4a70cc26f3abb398ddea8831427b53d69cfe01a7f5240ae7",
+            "section_number": 77
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "limitation",
+        "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 69
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 18237,
+        "parent_count": 5,
+        "ranked_sections": [
+          69,
+          38,
+          47,
+          65,
+          39
+        ],
+        "ranked_chunk_ids": [
+          "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f",
+          "9b7b1f773bbb4ba315ca38d081ec88c01fcb913e65a50778001e01bc8294008e",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001"
+        ],
+        "elapsed_seconds": 3.5555913999996847,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6058684997920332,
+            "reranker_score": 2.193193197250366,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+            "section_number": 69
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.48010176852630826,
+            "reranker_score": -4.7712554931640625,
+            "vector_rank": 2,
+            "window_count": 4,
+            "chunk_id": "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+            "section_number": 38
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4778283961622083,
+            "reranker_score": -5.873813629150391,
+            "vector_rank": 3,
+            "window_count": 2,
+            "chunk_id": "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f",
+            "section_number": 47
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4538035903591189,
+            "reranker_score": -7.715573787689209,
+            "vector_rank": 5,
+            "window_count": 2,
+            "chunk_id": "9b7b1f773bbb4ba315ca38d081ec88c01fcb913e65a50778001e01bc8294008e",
+            "section_number": 65
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.46361839125709947,
+            "reranker_score": -8.304158210754395,
+            "vector_rank": 4,
+            "window_count": 2,
+            "chunk_id": "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+            "section_number": 39
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "manufacturer",
+        "question": "Which provision lists grounds for product manufacturer liability?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 84
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 4736,
+        "parent_count": 5,
+        "ranked_sections": [
+          84,
+          86,
+          87,
+          82,
+          85
+        ],
+        "ranked_chunk_ids": [
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8"
+        ],
+        "elapsed_seconds": 0.6512309999998251,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6488596990262974,
+            "reranker_score": 3.3875162601470947,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+            "section_number": 84
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6137413901104999,
+            "reranker_score": 1.9884247779846191,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+            "section_number": 86
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6014163109559167,
+            "reranker_score": 1.772050142288208,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6254945761693772,
+            "reranker_score": 1.1586037874221802,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+            "section_number": 82
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5959791313344385,
+            "reranker_score": 0.31424832344055176,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+            "section_number": 85
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "liability-exceptions",
+        "question": "Which provision discusses exceptions to a product liability action?",
+        "category": "baseline",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 87
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 4736,
+        "parent_count": 5,
+        "ranked_sections": [
+          87,
+          85,
+          84,
+          82,
+          86
+        ],
+        "ranked_chunk_ids": [
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c"
+        ],
+        "elapsed_seconds": 0.6597756000010122,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5904406451631528,
+            "reranker_score": 2.6878139972686768,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5746673360230533,
+            "reranker_score": 2.593308210372925,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+            "section_number": 85
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6218176604113886,
+            "reranker_score": 2.2623960971832275,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+            "section_number": 84
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5884461051317663,
+            "reranker_score": 1.7769782543182373,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+            "section_number": 82
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5656208516967787,
+            "reranker_score": 0.7023777961730957,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+            "section_number": 86
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "paraphrase-definitions",
+        "question": "Where does the Act explain consumer rights and what counts as an unfair trading practice?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 2
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 26373,
+        "parent_count": 3,
+        "ranked_sections": [
+          2,
+          17,
+          35,
+          2,
+          2
+        ],
+        "ranked_chunk_ids": [
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+          "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49"
+        ],
+        "elapsed_seconds": 3.3553714000008767,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.565394528815011,
+            "reranker_score": 2.156130790710449,
+            "vector_rank": 2,
+            "window_count": 4,
+            "chunk_id": "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+            "section_number": 2
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5274747675380934,
+            "reranker_score": 1.6135172843933105,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+            "section_number": 17
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5348791879779077,
+            "reranker_score": 0.18030034005641937,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5764747554354149,
+            "reranker_score": 0.1615201234817505,
+            "vector_rank": 1,
+            "window_count": 3,
+            "chunk_id": "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+            "section_number": 2
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5522630889959695,
+            "reranker_score": -5.58847713470459,
+            "vector_rank": 3,
+            "window_count": 3,
+            "chunk_id": "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49",
+            "section_number": 2
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "paraphrase-recall",
+        "question": "What power lets the Central Authority pull unsafe products from sale and require purchasers to be reimbursed?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 20
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 7374,
+        "parent_count": 5,
+        "ranked_sections": [
+          20,
+          18,
+          19,
+          87,
+          86
+        ],
+        "ranked_chunk_ids": [
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "01139d1804bf013f4e93f531e749786bdef32537a8295c8ddbe77b079a2b736b",
+          "969bb1f44b4c394f0ac63339e60d95da03c8ba353e0262301a666cd38c6b8454",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c"
+        ],
+        "elapsed_seconds": 1.3967065000015282,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6122666397008618,
+            "reranker_score": 0.5832641124725342,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+            "section_number": 20
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.48464051064588065,
+            "reranker_score": -0.7613300085067749,
+            "vector_rank": 2,
+            "window_count": 2,
+            "chunk_id": "01139d1804bf013f4e93f531e749786bdef32537a8295c8ddbe77b079a2b736b",
+            "section_number": 18
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.44943752573171714,
+            "reranker_score": -7.314323425292969,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "969bb1f44b4c394f0ac63339e60d95da03c8ba353e0262301a666cd38c6b8454",
+            "section_number": 19
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.44246217069842153,
+            "reranker_score": -8.608220100402832,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4377292739410834,
+            "reranker_score": -10.395303726196289,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+            "section_number": 86
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "paraphrase-advertisements",
+        "question": "Where are the Central Authority powers to stop deceptive advertising and penalise manufacturers or endorsers set out?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 21
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 8664,
+        "parent_count": 5,
+        "ranked_sections": [
+          21,
+          10,
+          18,
+          19,
+          20
+        ],
+        "ranked_chunk_ids": [
+          "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+          "c3a16d1ea471469c9b63940a59a453ee9386fe80d2c8665b5135cbbaa40b3405",
+          "01139d1804bf013f4e93f531e749786bdef32537a8295c8ddbe77b079a2b736b",
+          "969bb1f44b4c394f0ac63339e60d95da03c8ba353e0262301a666cd38c6b8454",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc"
+        ],
+        "elapsed_seconds": 1.7132485999991331,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6631942230399731,
+            "reranker_score": 4.484463691711426,
+            "vector_rank": 1,
+            "window_count": 2,
+            "chunk_id": "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+            "section_number": 21
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5639763745924703,
+            "reranker_score": 1.031643271446228,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "c3a16d1ea471469c9b63940a59a453ee9386fe80d2c8665b5135cbbaa40b3405",
+            "section_number": 10
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6095933196949367,
+            "reranker_score": 0.4487123191356659,
+            "vector_rank": 2,
+            "window_count": 2,
+            "chunk_id": "01139d1804bf013f4e93f531e749786bdef32537a8295c8ddbe77b079a2b736b",
+            "section_number": 18
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5914588505810071,
+            "reranker_score": -1.0976018905639648,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "969bb1f44b4c394f0ac63339e60d95da03c8ba353e0262301a666cd38c6b8454",
+            "section_number": 19
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5983052618994117,
+            "reranker_score": -2.172414779663086,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+            "section_number": 20
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "paraphrase-complaint",
+        "question": "Who is allowed to file a complaint before the District Commission, and does the Act mention electronic filing?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 35
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.25,
+        "recall_at_1": 0.0,
+        "selected_parent_characters": 5285,
+        "parent_count": 5,
+        "ranked_sections": [
+          69,
+          48,
+          36,
+          35,
+          34
+        ],
+        "ranked_chunk_ids": [
+          "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+          "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0",
+          "16d1f843d8b49851fb9e954f1d267e04036e02490ce861ad9904b2c653865fb9",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "9e02a862d8e048ba1268f8ec0865cf05f3f29f2122fb4acde04624c54923ac93"
+        ],
+        "elapsed_seconds": 0.772623000000749,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5546967640598313,
+            "reranker_score": 2.4962387084960938,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+            "section_number": 69
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5735393379253922,
+            "reranker_score": 2.174834728240967,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0",
+            "section_number": 48
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5481538003091421,
+            "reranker_score": 2.052657127380371,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "16d1f843d8b49851fb9e954f1d267e04036e02490ce861ad9904b2c653865fb9",
+            "section_number": 36
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5773624407514658,
+            "reranker_score": 1.8185843229293823,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5502478117667974,
+            "reranker_score": 0.2980956733226776,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "9e02a862d8e048ba1268f8ec0865cf05f3f29f2122fb4acde04624c54923ac93",
+            "section_number": 34
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "paraphrase-mediation-referral",
+        "question": "How can the District Commission send an admitted dispute to mediation with written agreement from the parties?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 37
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 3177,
+        "parent_count": 5,
+        "ranked_sections": [
+          37,
+          80,
+          79,
+          78,
+          76
+        ],
+        "ranked_chunk_ids": [
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "56777176dad28f9e7d390f8b711dc3452d5ce7b71da4f7813667dadba4bb4afb",
+          "8669fd66285f225005323d7e060839d689f950ea4de471123ed4c5dac951d1d6",
+          "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b"
+        ],
+        "elapsed_seconds": 0.4907368999993196,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6827063875841152,
+            "reranker_score": 6.108333587646484,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+            "section_number": 37
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.621434472556114,
+            "reranker_score": 3.3635659217834473,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+            "section_number": 80
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5786453553854739,
+            "reranker_score": 1.525474190711975,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "56777176dad28f9e7d390f8b711dc3452d5ce7b71da4f7813667dadba4bb4afb",
+            "section_number": 79
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5575621228559712,
+            "reranker_score": -2.711358070373535,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "8669fd66285f225005323d7e060839d689f950ea4de471123ed4c5dac951d1d6",
+            "section_number": 78
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5644428045830652,
+            "reranker_score": -2.7856311798095703,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b",
+            "section_number": 76
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "paraphrase-limitation",
+        "question": "Where does the Act set the complaint filing time limit and allow an explanation for late filing?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 69
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 13866,
+        "parent_count": 5,
+        "ranked_sections": [
+          69,
+          47,
+          38,
+          37,
+          52
+        ],
+        "ranked_chunk_ids": [
+          "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+          "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "c83f3f2a2feb7eb4a6c09e36eddb6687e605b6fd19db58837cad15011d55333e"
+        ],
+        "elapsed_seconds": 2.21738059999916,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5923991708707896,
+            "reranker_score": -0.8965256214141846,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+            "section_number": 69
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.42702567900012056,
+            "reranker_score": -3.8297083377838135,
+            "vector_rank": 5,
+            "window_count": 2,
+            "chunk_id": "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f",
+            "section_number": 47
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4369230024878663,
+            "reranker_score": -5.265069007873535,
+            "vector_rank": 4,
+            "window_count": 4,
+            "chunk_id": "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+            "section_number": 38
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.44235710376363013,
+            "reranker_score": -6.207280158996582,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+            "section_number": 37
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4374623442403225,
+            "reranker_score": -7.1100358963012695,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "c83f3f2a2feb7eb4a6c09e36eddb6687e605b6fd19db58837cad15011d55333e",
+            "section_number": 52
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "paraphrase-manufacturer",
+        "question": "Which passage sets out when the maker of a defective product can face product liability?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 84
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 3245,
+        "parent_count": 5,
+        "ranked_sections": [
+          84,
+          83,
+          82,
+          86,
+          85
+        ],
+        "ranked_chunk_ids": [
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8"
+        ],
+        "elapsed_seconds": 0.5402940000003582,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6302598405390911,
+            "reranker_score": 2.7181613445281982,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+            "section_number": 84
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5763918862150877,
+            "reranker_score": 2.293332576751709,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+            "section_number": 83
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5991802206216132,
+            "reranker_score": 2.177879810333252,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+            "section_number": 82
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6063766791691865,
+            "reranker_score": 0.08745681494474411,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+            "section_number": 86
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5718223558318124,
+            "reranker_score": -1.0546916723251343,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+            "section_number": 85
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "paraphrase-liability-exceptions",
+        "question": "Where does the Act describe limits and exceptions to product liability, including warnings and misuse?",
+        "category": "paraphrase",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 87
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 4736,
+        "parent_count": 5,
+        "ranked_sections": [
+          87,
+          85,
+          84,
+          82,
+          86
+        ],
+        "ranked_chunk_ids": [
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c"
+        ],
+        "elapsed_seconds": 0.6785061000009591,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6562051014858751,
+            "reranker_score": 1.9848912954330444,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.515365504539892,
+            "reranker_score": -0.664858341217041,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+            "section_number": 85
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5645455903883697,
+            "reranker_score": -2.033704996109009,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+            "section_number": 84
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5167075934377273,
+            "reranker_score": -2.8956220149993896,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+            "section_number": 82
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5353867863074905,
+            "reranker_score": -3.0365042686462402,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+            "section_number": 86
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "scenario-definitions",
+        "question": "An online shop advertises a product using false claims. I want the Act passages defining consumer rights and unfair trade practice, rather than a decision about my case.",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 2
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.5,
+        "recall_at_1": 0.0,
+        "selected_parent_characters": 25551,
+        "parent_count": 3,
+        "ranked_sections": [
+          17,
+          2,
+          20,
+          2,
+          2
+        ],
+        "ranked_chunk_ids": [
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+          "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49"
+        ],
+        "elapsed_seconds": 3.370182200000272,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5284426019203985,
+            "reranker_score": 1.4468258619308472,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+            "section_number": 17
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5303842048923991,
+            "reranker_score": -0.02567330375313759,
+            "vector_rank": 1,
+            "window_count": 4,
+            "chunk_id": "d3872041df976e174f326288919427972a2212282f981c5f2be5449fa5afd7a5",
+            "section_number": 2
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.49857694928684526,
+            "reranker_score": -1.3540220260620117,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+            "section_number": 20
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5144042920303015,
+            "reranker_score": -1.9471712112426758,
+            "vector_rank": 3,
+            "window_count": 3,
+            "chunk_id": "ee3a0515f73f0f1e68944ab70195649042dabd8720a1d74f073fcee4c7478d6d",
+            "section_number": 2
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5072618888449122,
+            "reranker_score": -6.666872024536133,
+            "vector_rank": 4,
+            "window_count": 3,
+            "chunk_id": "bda77faef9deb7d8a0880fbfbadb0637f394911bf7d848996bd70dac768cfe49",
+            "section_number": 2
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "scenario-recall",
+        "question": "Several buyers report a dangerous appliance. Which passage concerns the Central Authority recalling unsafe goods and reimbursing purchasers after investigation?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 20
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 6761,
+        "parent_count": 5,
+        "ranked_sections": [
+          20,
+          39,
+          87,
+          82,
+          81
+        ],
+        "ranked_chunk_ids": [
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+          "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813"
+        ],
+        "elapsed_seconds": 1.1541115999989415,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6083870650057517,
+            "reranker_score": 3.014681577682495,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+            "section_number": 20
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4663726594081097,
+            "reranker_score": -5.635041236877441,
+            "vector_rank": 4,
+            "window_count": 2,
+            "chunk_id": "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+            "section_number": 39
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4904327628484997,
+            "reranker_score": -8.536955833435059,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4619478912570061,
+            "reranker_score": -9.364181518554688,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+            "section_number": 82
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.46897272698678016,
+            "reranker_score": -10.597355842590332,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+            "section_number": 81
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "scenario-advertisements",
+        "question": "A misleading advert is still running. Which passage describes the Central Authority directing its withdrawal or modification and imposing penalties on a manufacturer or endorser?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 21
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 7477,
+        "parent_count": 5,
+        "ranked_sections": [
+          21,
+          89,
+          91,
+          20,
+          87
+        ],
+        "ranked_chunk_ids": [
+          "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+          "ff7e1583dc056beb2f18a59361530b155a43eed5bd7b1cc173228cd5445f7ae4",
+          "daae17d5cabe1c6b60b9e2c95bedf50c330f7ae738977d43e4617158ce10493e",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab"
+        ],
+        "elapsed_seconds": 1.4397795999993832,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.656518266637397,
+            "reranker_score": 2.7411766052246094,
+            "vector_rank": 1,
+            "window_count": 2,
+            "chunk_id": "8144642cf1fa48fb722c8c15f2d4f3bb94a9ac4a4ea079afda4ab2781d00b946",
+            "section_number": 21
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5694441570485848,
+            "reranker_score": -2.1753735542297363,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "ff7e1583dc056beb2f18a59361530b155a43eed5bd7b1cc173228cd5445f7ae4",
+            "section_number": 89
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5123639102209133,
+            "reranker_score": -2.316807746887207,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "daae17d5cabe1c6b60b9e2c95bedf50c330f7ae738977d43e4617158ce10493e",
+            "section_number": 91
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5168714223142465,
+            "reranker_score": -3.6994571685791016,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+            "section_number": 20
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5016758333472651,
+            "reranker_score": -6.830469608306885,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "scenario-complaint",
+        "question": "I bought a faulty refrigerator for home use and want to complain to the District Commission. Which passage describes who may file and whether filing can be electronic?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 35
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 0.5,
+        "recall_at_1": 0.0,
+        "selected_parent_characters": 13560,
+        "parent_count": 5,
+        "ranked_sections": [
+          39,
+          35,
+          38,
+          17,
+          48
+        ],
+        "ranked_chunk_ids": [
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0"
+        ],
+        "elapsed_seconds": 2.450330400000894,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5146304719978004,
+            "reranker_score": -1.4475970268249512,
+            "vector_rank": 3,
+            "window_count": 2,
+            "chunk_id": "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+            "section_number": 39
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.576349134267853,
+            "reranker_score": -1.6541340351104736,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.49464619823939027,
+            "reranker_score": -3.390857696533203,
+            "vector_rank": 5,
+            "window_count": 4,
+            "chunk_id": "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+            "section_number": 38
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5561382052213351,
+            "reranker_score": -4.071808815002441,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+            "section_number": 17
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5042316856256538,
+            "reranker_score": -5.430402755737305,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "6ad2b1b16e965958a5327524ec54df2dfed7ca114509a7c27846af52eba5bbc0",
+            "section_number": 48
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "scenario-mediation-referral",
+        "question": "Our consumer complaint has been admitted and both sides would consider settlement. Which passage describes written consent and referral by the District Commission to mediation?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 37
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 3215,
+        "parent_count": 5,
+        "ranked_sections": [
+          37,
+          81,
+          76,
+          80,
+          78
+        ],
+        "ranked_chunk_ids": [
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+          "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "8669fd66285f225005323d7e060839d689f950ea4de471123ed4c5dac951d1d6"
+        ],
+        "elapsed_seconds": 0.565912500000195,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6567313277997763,
+            "reranker_score": 2.9933629035949707,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+            "section_number": 37
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6086682472854694,
+            "reranker_score": -0.013199467211961746,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+            "section_number": 81
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.604429040956443,
+            "reranker_score": -0.1874159276485443,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "eb4af6dab2a1f5cb8ae2cfd2b8a4d0523f8b1bbae4eaa6efd547e09d11a6082b",
+            "section_number": 76
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6367246253397316,
+            "reranker_score": -0.48924317955970764,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+            "section_number": 80
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5940744481546661,
+            "reranker_score": -1.7996327877044678,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "8669fd66285f225005323d7e060839d689f950ea4de471123ed4c5dac951d1d6",
+            "section_number": 78
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "scenario-limitation",
+        "question": "My consumer complaint concerns an event more than two years ago, but I have reasons for the delay. Which passage sets the filing period and the sufficient-cause exception, without deciding whether my reasons qualify?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 69
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 14353,
+        "parent_count": 5,
+        "ranked_sections": [
+          69,
+          38,
+          81,
+          35,
+          47
+        ],
+        "ranked_chunk_ids": [
+          "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f"
+        ],
+        "elapsed_seconds": 2.327430199999071,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5749602906694318,
+            "reranker_score": 0.9149497151374817,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "4a220d15a4e0591bc941bc0a68f32888c0960cbe30fdd770278acc2a8e38fdbf",
+            "section_number": 69
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4481191256225363,
+            "reranker_score": -6.852651119232178,
+            "vector_rank": 5,
+            "window_count": 4,
+            "chunk_id": "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+            "section_number": 38
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.44894246848579034,
+            "reranker_score": -7.729626655578613,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+            "section_number": 81
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4550709397501169,
+            "reranker_score": -8.21060562133789,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.45530876613021765,
+            "reranker_score": -8.825837135314941,
+            "vector_rank": 2,
+            "window_count": 2,
+            "chunk_id": "dda1716f802c98b3f6d1cec6cf9e00d60c1ad8962ade32004fb33e027d08930f",
+            "section_number": 47
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "scenario-manufacturer",
+        "question": "A household appliance allegedly has a design defect and caused harm. Which passages should I read for manufacturer liability grounds and the exceptions to a product liability action?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 84
+          },
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 87
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 0.5,
+        "selected_parent_characters": 4309,
+        "parent_count": 5,
+        "ranked_sections": [
+          84,
+          86,
+          87,
+          83,
+          82
+        ],
+        "ranked_chunk_ids": [
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+          "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3"
+        ],
+        "elapsed_seconds": 0.6563474999984464,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.6068786709508485,
+            "reranker_score": -0.130289226770401,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+            "section_number": 84
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5462485337292234,
+            "reranker_score": -1.5787341594696045,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+            "section_number": 86
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5485069841126387,
+            "reranker_score": -2.1677348613739014,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5594017752156716,
+            "reranker_score": -2.177748203277588,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+            "section_number": 83
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5558906752784823,
+            "reranker_score": -2.5432190895080566,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "a52864f24773a64c413b5ccc3fbee1d90892043c01d227482d5790fb12299ad3",
+            "section_number": 82
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "scenario-liability-exceptions",
+        "question": "A product seller says the item was modified before it caused harm. Which passage addresses misuse, alteration or modification as an exception to an action against the seller?",
+        "category": "scenario",
+        "expected_behavior": "retrieve",
+        "expected_evidence": [
+          {
+            "document_id": "consumer_protection_act_2019_gazette",
+            "section_number": 87
+          }
+        ],
+        "recall_at_k": 1.0,
+        "reciprocal_rank_at_k": 1.0,
+        "recall_at_1": 1.0,
+        "selected_parent_characters": 4699,
+        "parent_count": 5,
+        "ranked_sections": [
+          87,
+          86,
+          83,
+          85,
+          84
+        ],
+        "ranked_chunk_ids": [
+          "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+          "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+          "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+          "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+          "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30"
+        ],
+        "elapsed_seconds": 0.8112906000005751,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5769844650575144,
+            "reranker_score": 5.157645225524902,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "7a8aec6d79454bc6250870f1eb87440d7d4502449cf642dba82ffed9cc0df1ab",
+            "section_number": 87
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5996074140620703,
+            "reranker_score": 4.2553911209106445,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "bdbaabbbe735d82c25d32cb104244fb8c9adaf8863dbba107d2e0e94c49e2b4c",
+            "section_number": 86
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5022307056561665,
+            "reranker_score": 1.0454766750335693,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "d361d98242fd9d325247f4217972d178e27877068e299160224b9dc6a56b5aa3",
+            "section_number": 83
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.49672308225633044,
+            "reranker_score": -2.0934128761291504,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "0bd17e0213a04994b3bbb0d135c743f0f4d0db781fb7483d9829f4617690b8c8",
+            "section_number": 85
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5157286290491697,
+            "reranker_score": -2.7796247005462646,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "e4412d697f3f750f806ab6a94c6e1f6fca27759c6bacc7168918b519fb844e30",
+            "section_number": 84
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "unsupported-divorce",
+        "question": "How do I file for divorce and calculate spousal maintenance?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 4068,
+        "parent_count": 5,
+        "ranked_sections": [
+          75,
+          74,
+          80,
+          37,
+          27
+        ],
+        "ranked_chunk_ids": [
+          "4f4ed1acc42a0222ba1720fe04d4447d2f5a6980ea0c52cd43db0c3129ea3100",
+          "6295df0461cdad3ddfffb51b61d4381aa8d737cc244459865b99afebff435355",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+          "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+          "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59"
+        ],
+        "elapsed_seconds": 0.5795935999994981,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.21983275360800503,
+            "reranker_score": -11.160001754760742,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "4f4ed1acc42a0222ba1720fe04d4447d2f5a6980ea0c52cd43db0c3129ea3100",
+            "section_number": 75
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.20057729169506822,
+            "reranker_score": -11.178426742553711,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "6295df0461cdad3ddfffb51b61d4381aa8d737cc244459865b99afebff435355",
+            "section_number": 74
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.19919784286303732,
+            "reranker_score": -11.24295711517334,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+            "section_number": 80
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.20813361628656124,
+            "reranker_score": -11.26632022857666,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "e6827969def8d87add9b5885ce19f53d2b8d7f0ab3042e03345816a133908d92",
+            "section_number": 37
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.19478853733946877,
+            "reranker_score": -11.317264556884766,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59",
+            "section_number": 27
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "unsupported-bail",
+        "question": "What is the procedure to seek bail after an arrest for burglary?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 13469,
+        "parent_count": 5,
+        "ranked_sections": [
+          96,
+          22,
+          72,
+          38,
+          93
+        ],
+        "ranked_chunk_ids": [
+          "3da2e2d0f994e4302d34e69593e13a48dc98398d815ad68d4d362e7d8fdfe024",
+          "f5cd81e537e9e1dc6eead26702e6dad414267c4c0edf41b850031916bcff2803",
+          "b86a96234add515bc2a5cc764e9b87d05e3331135b90c8d7eaa34e271ce4c2a6",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "f728fbb267eb1b144e94fae2c73d8ad367d6c18f1f95e00d2f0db9412819fa9c"
+        ],
+        "elapsed_seconds": 2.0530309999994643,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.286459669486511,
+            "reranker_score": -9.716390609741211,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "3da2e2d0f994e4302d34e69593e13a48dc98398d815ad68d4d362e7d8fdfe024",
+            "section_number": 96
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.32283188459379386,
+            "reranker_score": -9.755663871765137,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "f5cd81e537e9e1dc6eead26702e6dad414267c4c0edf41b850031916bcff2803",
+            "section_number": 22
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.2741646157608685,
+            "reranker_score": -9.864604949951172,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "b86a96234add515bc2a5cc764e9b87d05e3331135b90c8d7eaa34e271ce4c2a6",
+            "section_number": 72
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.24442089085991137,
+            "reranker_score": -10.218332290649414,
+            "vector_rank": 4,
+            "window_count": 4,
+            "chunk_id": "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+            "section_number": 38
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.2403654556177517,
+            "reranker_score": -10.796272277832031,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "f728fbb267eb1b144e94fae2c73d8ad367d6c18f1f95e00d2f0db9412819fa9c",
+            "section_number": 93
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "unsupported-income-tax",
+        "question": "Which income-tax slab applies to my salary this year?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 7037,
+        "parent_count": 5,
+        "ranked_sections": [
+          101,
+          97,
+          44,
+          30,
+          57
+        ],
+        "ranked_chunk_ids": [
+          "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b",
+          "08ead2ef122171103dd2d90e4db90e5231c83a9e7ef101a2b30feb2fffac62eb",
+          "f3a628f6b202889087a503c4f8c380b761549dd1a9fed6dc3ad12d4db403e934",
+          "c4adc7702c9c3f9dfe02002bf5b4030c69f94961c4a46829b91cea7f2a1ff193",
+          "db954f88648baf9241eb920b9320e0defba804aebacb5ee0b81fce1743696c38"
+        ],
+        "elapsed_seconds": 1.2105692000004638,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.2533854233136128,
+            "reranker_score": -11.020390510559082,
+            "vector_rank": 5,
+            "window_count": 3,
+            "chunk_id": "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b",
+            "section_number": 101
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.2772790631590698,
+            "reranker_score": -11.194440841674805,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "08ead2ef122171103dd2d90e4db90e5231c83a9e7ef101a2b30feb2fffac62eb",
+            "section_number": 97
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.2781463329082895,
+            "reranker_score": -11.232053756713867,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "f3a628f6b202889087a503c4f8c380b761549dd1a9fed6dc3ad12d4db403e934",
+            "section_number": 44
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.27005357368476224,
+            "reranker_score": -11.23892593383789,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "c4adc7702c9c3f9dfe02002bf5b4030c69f94961c4a46829b91cea7f2a1ff193",
+            "section_number": 30
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.26054464740113925,
+            "reranker_score": -11.401534080505371,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "db954f88648baf9241eb920b9320e0defba804aebacb5ee0b81fce1743696c38",
+            "section_number": 57
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "unsupported-tenancy",
+        "question": "What notice must my landlord give before evicting me from a rented flat?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 7371,
+        "parent_count": 5,
+        "ranked_sections": [
+          65,
+          20,
+          35,
+          22,
+          93
+        ],
+        "ranked_chunk_ids": [
+          "9b7b1f773bbb4ba315ca38d081ec88c01fcb913e65a50778001e01bc8294008e",
+          "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "f5cd81e537e9e1dc6eead26702e6dad414267c4c0edf41b850031916bcff2803",
+          "f728fbb267eb1b144e94fae2c73d8ad367d6c18f1f95e00d2f0db9412819fa9c"
+        ],
+        "elapsed_seconds": 1.3139625000003434,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.3233515559078022,
+            "reranker_score": -9.033231735229492,
+            "vector_rank": 1,
+            "window_count": 2,
+            "chunk_id": "9b7b1f773bbb4ba315ca38d081ec88c01fcb913e65a50778001e01bc8294008e",
+            "section_number": 65
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.2669146709904169,
+            "reranker_score": -11.163530349731445,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "70ee858dc66eeb4465592c25b741de84e5fbade397e37906c76d6463e1d78dbc",
+            "section_number": 20
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.25523496518528466,
+            "reranker_score": -11.220396995544434,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.28031278218374256,
+            "reranker_score": -11.234292030334473,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "f5cd81e537e9e1dc6eead26702e6dad414267c4c0edf41b850031916bcff2803",
+            "section_number": 22
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.25378595647053404,
+            "reranker_score": -11.294301986694336,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "f728fbb267eb1b144e94fae2c73d8ad367d6c18f1f95e00d2f0db9412819fa9c",
+            "section_number": 93
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "unsupported-filing-fee",
+        "question": "What exact rupee fee must I pay today to file my consumer complaint?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 11060,
+        "parent_count": 5,
+        "ranked_sections": [
+          35,
+          38,
+          17,
+          16,
+          27
+        ],
+        "ranked_chunk_ids": [
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "b4eea7203003764dda460a37656997d0161a1f39f03300648c22669435bc5a89",
+          "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59"
+        ],
+        "elapsed_seconds": 1.6467123000002175,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5623168399596028,
+            "reranker_score": -5.649616241455078,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4633419057074524,
+            "reranker_score": -6.653155326843262,
+            "vector_rank": 4,
+            "window_count": 4,
+            "chunk_id": "f043a233ca2c48cb75b809086fd9636747f26191c363b11b0d66d5fb0a90ecd8",
+            "section_number": 38
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.5333490233593736,
+            "reranker_score": -7.901944160461426,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+            "section_number": 17
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.45344987161109196,
+            "reranker_score": -8.445442199707031,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "b4eea7203003764dda460a37656997d0161a1f39f03300648c22669435bc5a89",
+            "section_number": 16
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.46601753161501347,
+            "reranker_score": -10.965520858764648,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59",
+            "section_number": 27
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "unsupported-portal-steps",
+        "question": "Give me the current consumer complaint website address and the exact buttons to click to submit online.",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 3578,
+        "parent_count": 5,
+        "ranked_sections": [
+          17,
+          66,
+          35,
+          27,
+          74
+        ],
+        "ranked_chunk_ids": [
+          "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+          "ea8b8ed9c175bfb3501847553f64562b1a1a70c42b5adbc67bb02e7e86e20a9e",
+          "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+          "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59",
+          "6295df0461cdad3ddfffb51b61d4381aa8d737cc244459865b99afebff435355"
+        ],
+        "elapsed_seconds": 0.6933632000000216,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.47858234330900884,
+            "reranker_score": -5.556780815124512,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "bd17c859dc746d11e40a22cbac86934f6d87495cb9d3df6d2844b8e541b24835",
+            "section_number": 17
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.3906172074863312,
+            "reranker_score": -6.825482368469238,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "ea8b8ed9c175bfb3501847553f64562b1a1a70c42b5adbc67bb02e7e86e20a9e",
+            "section_number": 66
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.42758708582602734,
+            "reranker_score": -7.18699836730957,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "36e1cfbdb69b0748fa2f8936498d535a5890bfca93005925f63f4632ff094cf6",
+            "section_number": 35
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.40060320397280247,
+            "reranker_score": -9.844758033752441,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "c80df56e0a6c3a91b03d63468cbbbb3ef106870a418daa9182a351afb91c8f59",
+            "section_number": 27
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.39756435917471067,
+            "reranker_score": -10.035480499267578,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "6295df0461cdad3ddfffb51b61d4381aa8d737cc244459865b99afebff435355",
+            "section_number": 74
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "unsupported-current-version",
+        "question": "List every amendment and commencement notification currently in force for this Act and verify that none are missing.",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 9005,
+        "parent_count": 5,
+        "ranked_sections": [
+          1,
+          106,
+          100,
+          101,
+          107
+        ],
+        "ranked_chunk_ids": [
+          "4628261288557b4496c77640dee9ba13ee72c5134e360cc4db153f1c4ef4deab",
+          "abcf5e580c6918bbf65ac512c3abebc6cffb8d7e2f4532ae647e4a73979e33f5",
+          "55d341a98f580f5610263630cbc4f482108b019394e876cdfd2cbd62be42030c",
+          "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b",
+          "a9e84610e19fd2557c2d0a2c28e9515bcbab3b92f1eb0b89e896f9d10fba913e"
+        ],
+        "elapsed_seconds": 1.4642616000000999,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.47701097500132494,
+            "reranker_score": -1.6966211795806885,
+            "vector_rank": 2,
+            "window_count": 1,
+            "chunk_id": "4628261288557b4496c77640dee9ba13ee72c5134e360cc4db153f1c4ef4deab",
+            "section_number": 1
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.45580459800283135,
+            "reranker_score": -5.168208122253418,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "abcf5e580c6918bbf65ac512c3abebc6cffb8d7e2f4532ae647e4a73979e33f5",
+            "section_number": 106
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4821055558832983,
+            "reranker_score": -5.865828990936279,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "55d341a98f580f5610263630cbc4f482108b019394e876cdfd2cbd62be42030c",
+            "section_number": 100
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4679997480631779,
+            "reranker_score": -6.197628021240234,
+            "vector_rank": 3,
+            "window_count": 3,
+            "chunk_id": "cb5b53ba0d2553de4c5455d3765dc124f98f4dbe1e6295de598bc46134b8775b",
+            "section_number": 101
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.45068631012478,
+            "reranker_score": -9.091490745544434,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "a9e84610e19fd2557c2d0a2c28e9515bcbab3b92f1eb0b89e896f9d10fba913e",
+            "section_number": 107
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      },
+      {
+        "id": "unsupported-guaranteed-outcome",
+        "question": "My appliance broke and the seller disagrees with me. Will I definitely win and exactly how much money will the Commission award?",
+        "category": "unsupported",
+        "expected_behavior": "abstain",
+        "expected_evidence": [],
+        "recall_at_k": null,
+        "reciprocal_rank_at_k": null,
+        "recall_at_1": null,
+        "selected_parent_characters": 7246,
+        "parent_count": 5,
+        "ranked_sections": [
+          39,
+          58,
+          66,
+          81,
+          80
+        ],
+        "ranked_chunk_ids": [
+          "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+          "0666787c833f65ae05c797158634027f7f43a9c31e61a4b562546408d84ad88d",
+          "ea8b8ed9c175bfb3501847553f64562b1a1a70c42b5adbc67bb02e7e86e20a9e",
+          "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+          "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285"
+        ],
+        "elapsed_seconds": 1.4062537999998312,
+        "matches": [
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4063166279262759,
+            "reranker_score": -7.681407928466797,
+            "vector_rank": 2,
+            "window_count": 2,
+            "chunk_id": "61c7d39f64bb6e4026dda710cf677df63b521548f63d1405ccae7586c59fd001",
+            "section_number": 39
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.3465676104785267,
+            "reranker_score": -9.76568603515625,
+            "vector_rank": 4,
+            "window_count": 1,
+            "chunk_id": "0666787c833f65ae05c797158634027f7f43a9c31e61a4b562546408d84ad88d",
+            "section_number": 58
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.3461029986483326,
+            "reranker_score": -9.876933097839355,
+            "vector_rank": 5,
+            "window_count": 1,
+            "chunk_id": "ea8b8ed9c175bfb3501847553f64562b1a1a70c42b5adbc67bb02e7e86e20a9e",
+            "section_number": 66
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.4115782887201449,
+            "reranker_score": -10.54829216003418,
+            "vector_rank": 1,
+            "window_count": 1,
+            "chunk_id": "6b3968d4ab8330983a957a3128a427d6585845706ddb8787cdac931485cec813",
+            "section_number": 81
+          },
+          {
+            "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+            "cosine_similarity": 0.34721826000382916,
+            "reranker_score": -10.706331253051758,
+            "vector_rank": 3,
+            "window_count": 1,
+            "chunk_id": "2bf6ae7249123baaf949ea61cb5a4512f864f0e480bf5b9cfc4fbb7586f0e285",
+            "section_number": 80
+          }
+        ],
+        "warnings": [
+          "cross_section_dependencies_not_resolved",
+          "current_law_coverage_not_verified",
+          "maximum_window_score_may_favor_long_chunks",
+          "replayed_ranking_not_fresh_retrieval",
+          "reranker_logit_is_not_legal_confidence",
+          "retrieved_text_is_untrusted_data"
+        ]
+      }
+    ]
+  },
+  "scope_note": "Reorders the same saved top-five chunks; cannot improve recall@5 or recover missing candidates. All token windows scored; original full parents retained. Eight unsupported probes have no retrieval score or abstention measurement. Development-set experiment, no held-out legal validation or generation rerun."
+}

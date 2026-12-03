@@ -873,3 +873,109 @@ misleading. Then inspect the complaint ranking: why can adding a search signal
 reduce recall? Finally, explain why a section-lookup hit is evidence location,
 not proof that this section alone establishes a legal answer. Review this phase's
 regression before adding complexity or changing the default.
+
+
+## M3 Phase B: local cross-encoder experiment
+
+The developer approved testing a reranker instead of first changing keyword
+matching, and requested cleanup of unnecessary code. This experiment reorders
+saved vector candidates; vector-only remains the default. No generation or query
+embedding requests were made.
+
+### Model and data flow
+
+Use `cross-encoder/ms-marco-MiniLM-L6-v2`, pinned to revision
+`233902d25c440f23af6f7d6e94d2946bac0bee0a`, on CPU with two PyTorch threads.
+The [model card](https://huggingface.co/cross-encoder/ms-marco-MiniLM-L6-v2)
+shows the direct Transformers interface used here. This passage relevance model
+was trained on MS MARCO, not validated for Indian law. A cross-encoder reads the
+query and candidate together; unlike vector search it performs a separate model
+computation for each pair. See the [retrieve-and-rerank guide](https://www.sbert.net/examples/sentence_transformer/applications/retrieve_rerank/README.html).
+
+1. `load_evaluation_replays` validates the question hash, ordered IDs, exact text,
+   snapshot and saved chunk IDs. It supplies the same five candidates per question.
+2. `LocalReranker.score` tokenizes the question with each chunk. Inputs fit 512
+   tokens including special tokens; long passages overflow into windows with a
+   64-token overlap. Questions above 128 tokens fail clearly, without truncation.
+3. Python scores every window in batches of at most eight, using the maximum raw
+   relevance logit as the chunk score. A raw logit is neither a probability nor
+   legal confidence. Maximum aggregation can favor long chunks with more windows.
+4. `rerank` sorts by this score, preserving vector order on ties. Cosine scores,
+   vector ranks and window counts remain separate. Candidate membership and full
+   original parents are preserved; no source text is rewritten for generation.
+5. Shared metric helpers compare both orders against the same provisional labels.
+
+The model is optional (`uv sync --extra reranker`), with CPU PyTorch from its
+explicit package index. The baseline installation and Docker image do not require
+these dependencies. Direct Transformers inference avoids adding a second ranking
+framework. Weights use safetensors and an ignored workspace `.cache/reranker`
+directory. Downloads require an explicit flag; normal runs use cached local files.
+Model requests download public assets; query text is scored locally.
+
+### Measured outcome
+
+[Saved results and timings](../data/processed/consumer_protection_2019.retrieval-reranked.json)
+cover 32 public questions; only the 24 supported questions contribute to metrics.
+The eight unsupported requests do not measure abstention.
+
+| Ranking | Mean section recall@1 | Mean section recall@5 | MRR@5 |
+| --- | ---: | ---: | ---: |
+| Saved vector baseline | 0.81250 | 1.00000 | 0.90417 |
+| Vector plus local reranker | 0.81250 | 1.00000 | 0.89375 |
+
+**No aggregate ranking improvement; keep vector as default.** Three reciprocal
+ranks improve, three regress, and 18 are unchanged. Advertisements and both
+liability-exception examples move from rank two to rank one. The complaint
+paraphrase moves section 35 from rank one to rank four; the scenario complaint
+moves it to rank two. The scenario definition moves section 2 to rank two.
+No claim of a statistically meaningful difference or independent legal accuracy
+is warranted by this small development set. No hyperparameters were tuned on it.
+
+Additional CPU latency per question, including tokenization, window scoring and
+sorting: mean **1.5537s**, median **1.3553s**, maximum **3.9811s**. These are
+incremental reranking measurements, not full pipeline or generation latency.
+Model initialization including the initial download took 97.28s; separate warm-up
+was 0.173s. The report records platform, model revision and package versions.
+Paid model API requests: **zero**. Source parent context volume is unchanged, so
+this experiment does not demonstrate generation token savings.
+
+Recall@5 must stay unchanged when the same five candidates are merely reordered.
+This experiment tests ordering only; it cannot recover missing evidence or establish
+how a deeper candidate pool would perform. A general passage model may rank
+related legal procedure or remedies above the labelled section. This is a possible
+failure mode, not an isolated causal explanation of these results.
+
+### Cleanup, verification and reproduction
+
+Shared scoring (`score_case`, `summarize_rankings`) now lives in
+`backend/retrieval/evaluation.py`; shared replay validation lives in
+`backend/generation/replay.py`. The hybrid evaluator uses these same helpers.
+Duplicated metric and input-validation code was removed rather than introducing
+a generic evaluation framework. Historical reports and existing providers remain.
+
+- Local suite: **217 passed, 11 PostgreSQL tests skipped**, 15.42s.
+- Full suite with real PostgreSQL in Docker: **228 passed**, 30.15s.
+- Tests cover source/candidate preservation, stable ties, scope, duplicate hits,
+  missing parents, nonfinite scores, every overflow window across batch boundaries,
+  overlong questions, mismatched benchmark hashes and model-free preflight.
+- An independent tokenizer audit reconstructed every candidate's complete original
+  token sequence by removing only repeated overlap: **160 pairs, 225 windows**,
+  including 35 pairs needing multiple windows. Stored window counts and candidate
+  identities matched. It made no additional inference calls. Long-input tokenizer
+  warnings during reconstruction concern the unsliced audit sequence; the actual
+  model received only bounded windows.
+- `git diff --check` passed. No source data, vector rankings or generated answers
+  were overwritten. Human review remains pending before the next phase.
+
+```powershell
+uv sync --extra reranker
+.venv/Scripts/python.exe -m scripts.evaluate_reranker
+# First measured run: download pinned public assets, then infer locally.
+.venv/Scripts/python.exe -m scripts.evaluate_reranker --run --allow-provisional --download-model --output data/processed/new-reranker-report.json
+# Later runs: omit --download-model and choose another new output filename.
+```
+
+Learning exercise: explain why reranking five unchanged candidates cannot improve
+recall@5 but can change MRR. Compare the complaint paraphrase before and after:
+its reciprocal rank falls from 1 to 0.25. Then explain why taking the maximum over
+many windows could favor a long section even when only one passage is relevant.

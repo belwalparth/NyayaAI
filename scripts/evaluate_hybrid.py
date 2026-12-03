@@ -6,38 +6,18 @@ from hashlib import sha256
 import json
 import os
 from pathlib import Path
-from statistics import mean
 import uuid
 
 import psycopg
 from psycopg import sql
 from psycopg.conninfo import conninfo_to_dict
 
-from backend.generation.replay import load_replay
+from backend.generation.answers import GenerationError
+from backend.generation.replay import load_evaluation_replays
 from backend.retrieval.corpus import RetrievalError, load_corpus
 from backend.retrieval.database import connect_database, initialize_database, import_corpus
-from backend.retrieval.evaluation import load_questions, score_ranking, summarize_results
+from backend.retrieval.evaluation import score_case, summarize_rankings
 from backend.retrieval.hybrid import RRF_K, fuse_rankings, lookup_sections, search_keywords
-
-
-def score_case(question: dict, chunks: list[dict], parents: tuple[dict, ...]) -> dict:
-    expected = {(t["document_id"], t["section_number"]) for t in question["expected_evidence"]}
-    ranked = [(c["source"]["document_id"], c["section_number"]) for c in chunks]
-    metrics = score_ranking(expected, ranked) if expected else {"recall_at_k": None, "reciprocal_rank_at_k": None}
-    return {"id": question["id"], "question": question["question"], "category": question.get("category", "baseline"),
-            "expected_behavior": question.get("expected_behavior", "retrieve"),
-            "expected_evidence": question["expected_evidence"], **metrics,
-            "recall_at_1": score_ranking(expected, ranked[:1])["recall_at_k"] if expected else None,
-            "selected_parent_characters": sum(len(p["text"]) for p in parents),
-            "parent_count": len(parents), "ranked_sections": [c["section_number"] for c in chunks],
-            "ranked_chunk_ids": [c["chunk_id"] for c in chunks]}
-
-
-def summarize(rows: list[dict]) -> dict:
-    scored = [r for r in rows if r["expected_behavior"] == "retrieve"]
-    return {**summarize_results(rows),
-            "mean_recall_at_1": mean(r["recall_at_1"] for r in scored) if scored else None,
-            "mean_supported_parent_characters": mean(r["selected_parent_characters"] for r in scored) if scored else None}
 
 
 def main() -> None:
@@ -53,18 +33,7 @@ def main() -> None:
         if args.output and (args.output.exists() or not args.output.parent.is_dir()):
             raise RetrievalError("Output must be a new file in an existing directory.")
         corpus = load_corpus(Path(base + ".pages.jsonl"), Path(base + ".sections.jsonl"), Path(base + ".chunks.jsonl"))
-        questions = load_questions(args.questions)
-        saved = json.loads(args.report.read_text(encoding="utf-8"))
-        if (saved["questions_sha256"] != sha256(args.questions.read_bytes()).hexdigest()
-                or [r["id"] for r in saved["results"]] != [q["id"] for q in questions]):
-            raise RetrievalError("Question hash and ordered IDs must match the saved vector report.")
-        top_k = saved["top_k"]
-        replays = []
-        for question in questions:
-            text, vector = load_replay(args.report, question["id"], corpus, top_k=top_k)
-            if text != question["question"]:
-                raise RetrievalError("Saved and labelled question text differ.")
-            replays.append(vector)
+        questions, top_k, replays = load_evaluation_replays(args.questions, args.report, corpus)
         if not args.run:
             print(json.dumps({"questions": len(questions), "top_k": top_k,
                               "preflight_passed": True, "paid_api_calls": False, "database_queries": False}))
@@ -110,8 +79,8 @@ def main() -> None:
                   "top_k": top_k, "candidate_depth_per_ranker": top_k, "rrf_k": RRF_K,
                   "paid_api_calls": False, "query_embedding_requests": 0, "generation_requests": 0,
                   "labels_provisional": any(q["label_status"] == "provisional" for q in questions),
-                  "not_legal_validation": True, "summaries": {name: summarize(result) for name, result in rows.items()},
-                  "by_category": {name: {c: summarize([r for r in result if r["category"] == c])
+                  "not_legal_validation": True, "summaries": {name: summarize_rankings(result) for name, result in rows.items()},
+                  "by_category": {name: {c: summarize_rankings([r for r in result if r["category"] == c])
                                         for c in sorted({r["category"] for r in result})} for name, result in rows.items()},
                   "direct_section_probes": probes, "results": rows,
                   "scope_note": "Saved vector top-k only, local PostgreSQL keyword top-k and equal-weight RRF. No deeper vector candidates, fresh semantic evaluation or legal validation. Eight unsupported requests are unscored retrieval probes, not abstention successes. Explicit section probes are separate from the original 32 questions."}
@@ -122,7 +91,7 @@ def main() -> None:
         print(json.dumps({k: v for k, v in report.items() if k not in {"results", "by_category"}}, indent=2))
     except psycopg.Error as exc:
         parser.exit(1, f"Local PostgreSQL evaluation failed (SQLSTATE {exc.sqlstate}); credentials are not printed.\n")
-    except (RetrievalError, OSError, ValueError, KeyError, TypeError) as exc:
+    except (RetrievalError, GenerationError, OSError, ValueError, KeyError, TypeError) as exc:
         parser.exit(1, f"Hybrid evaluation failed: {exc}\n")
 
 

@@ -2,6 +2,7 @@
 
 import json
 from pathlib import Path
+from statistics import mean
 
 from backend.retrieval.corpus import RetrievalError
 
@@ -58,3 +59,23 @@ def summarize_results(results: list[dict]) -> dict:
         "mrr_at_k": sum(row["reciprocal_rank_at_k"] for row in scored) / len(scored) if scored else None,
         "abstention_accuracy": None,
     }
+
+
+def score_case(question: dict, chunks: list[dict], parents: tuple[dict, ...]) -> dict:
+    expected = {(t["document_id"], t["section_number"]) for t in question["expected_evidence"]}
+    ranked = [(c["source"]["document_id"], c["section_number"]) for c in chunks]
+    metrics = score_ranking(expected, ranked) if expected else {"recall_at_k": None, "reciprocal_rank_at_k": None}
+    return {"id": question["id"], "question": question["question"], "category": question.get("category", "baseline"),
+            "expected_behavior": question.get("expected_behavior", "retrieve"),
+            "expected_evidence": question["expected_evidence"], **metrics,
+            "recall_at_1": score_ranking(expected, ranked[:1])["recall_at_k"] if expected else None,
+            "selected_parent_characters": sum(len(p["text"]) for p in parents),
+            "parent_count": len(parents), "ranked_sections": [c["section_number"] for c in chunks],
+            "ranked_chunk_ids": [c["chunk_id"] for c in chunks]}
+
+
+def summarize_rankings(rows: list[dict]) -> dict:
+    scored = [r for r in rows if r["expected_behavior"] == "retrieve"]
+    return {**summarize_results(rows),
+            "mean_recall_at_1": mean(r["recall_at_1"] for r in scored) if scored else None,
+            "mean_supported_parent_characters": mean(r["selected_parent_characters"] for r in scored) if scored else None}
