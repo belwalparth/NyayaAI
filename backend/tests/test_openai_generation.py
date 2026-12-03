@@ -80,6 +80,7 @@ def test_openai_preflight_needs_no_credentials_or_client(monkeypatch, capsys):
     report = json.loads(output[output.index("\n{\n") + 1:])
     assert report["paid_api_calls"] is False
     assert report["attempted_cases"] == 0
+    assert len(report["cases"]) == 4  # New explicit safety probes do not expand default paid runs.
     assert all(row["preflight_passed"] for row in report["cases"])
 
 
