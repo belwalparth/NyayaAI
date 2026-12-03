@@ -1255,6 +1255,8 @@ Stop the web services with `docker compose --profile web stop frontend api
 history_cleanup`; do not remove the database volume just to stop the app.
 
 Google sign-in uses Better Auth 1.7.29 with the existing PostgreSQL connection.
+The developer chose to configure Google OAuth during deployment. Local guest-mode review can proceed now; the local steps below are optional development instructions. At deployment, register the final HTTPS domain/callback and verify the real sign-in/history flow before enabling those features.
+
 To enable the real Google flow:
 
 1. Create a Google Cloud OAuth web client with only the identity/profile/email
