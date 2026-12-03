@@ -1,0 +1,822 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "output_schema_version": "3",
+  "max_output_tokens": 900,
+  "context_byte_budget": 65536,
+  "top_k": 5,
+  "recorded_at_utc": "2026-12-03T03:56:51.239263+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "generation_run": false,
+  "paid_api_calls": false,
+  "attempted_generation_requests": 0,
+  "labels_provisional": true,
+  "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "summary": {
+    "preflight_passed": 32
+  },
+  "by_category": {},
+  "token_usage": {
+    "responses_with_usage": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "scope_note": "All labelled questions, top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+  "cases": [
+    {
+      "id": "definitions",
+      "question": "Which provision defines consumer rights and an unfair trade practice?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        35,
+        20
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "38c382e3b280b2b700154adc4de56ad6e84fd27522c7ab77fbb74de525b42e16",
+      "preflight_passed": true,
+      "elapsed_seconds": 2.7000000955013093e-06
+    },
+    {
+      "id": "recall",
+      "question": "Which provision discusses recalling unsafe goods and reimbursing their prices?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        87,
+        2,
+        82,
+        39
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "5353b9619fec302124506cdd3c9ced8ea771bdcfcdd6a2a443c004989089aa8c",
+      "preflight_passed": true,
+      "elapsed_seconds": 1.7000002117129043e-06
+    },
+    {
+      "id": "advertisements",
+      "question": "Which provision concerns directions and penalties for false or misleading advertisements?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 21
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        89,
+        21,
+        91,
+        2,
+        39
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "1dd50ed39c08adedd94dd1350272a6346a6a9c2d56fa05df2a8a8b01d04c9bbb",
+      "preflight_passed": true,
+      "elapsed_seconds": 1.2000000424450263e-06
+    },
+    {
+      "id": "complaint",
+      "question": "Which provision describes the manner of making a complaint to the District Commission?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 35
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        48,
+        36,
+        62,
+        34,
+        35
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "05f0d0125c9dd7fc57309a74dd10721ce914413dee102ce57f13a03ce3f0a3b6",
+      "preflight_passed": true,
+      "elapsed_seconds": 7.999997251317836e-07
+    },
+    {
+      "id": "mediation-referral",
+      "question": "Which provision describes referring a consumer dispute for mediation after its admission?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        79,
+        77,
+        80,
+        76
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "9b84be9892c8bda44ecfcd3d82dc7d2048b7b09b03c16c91c8a3fa35277367e2",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.999998731771484e-07
+    },
+    {
+      "id": "limitation",
+      "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 69
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        69,
+        38,
+        47,
+        39,
+        65
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e0cd99d798cef426ad811b1a56fdbc8a55ffb52a5f329c947a3084eadb7aba1a",
+      "preflight_passed": true,
+      "elapsed_seconds": 9.99999883788405e-07
+    },
+    {
+      "id": "manufacturer",
+      "question": "Which provision lists grounds for product manufacturer liability?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 84
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        84,
+        82,
+        86,
+        87,
+        85
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "2b039ef4968a248739bf3c0c7292014aee46d18aebdb8aa5dcb3af590b0d99b4",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "liability-exceptions",
+      "question": "Which provision discusses exceptions to a product liability action?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 87
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        84,
+        87,
+        82,
+        85,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "1e61a95b14548528feaed955330e2cb1b89c20a538715d125a0253b65c712638",
+      "preflight_passed": true,
+      "elapsed_seconds": 9.000000318337698e-07
+    },
+    {
+      "id": "paraphrase-definitions",
+      "question": "Where does the Act explain consumer rights and what counts as an unfair trading practice?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        35,
+        17
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "cc6da6b13883565935d7d406aab9c7b7a2da708aaf1bfaadd5e17b6903a4f135",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "paraphrase-recall",
+      "question": "What power lets the Central Authority pull unsafe products from sale and require purchasers to be reimbursed?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        18,
+        19,
+        87,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "82f7d1d8e2c342b96c623565540cee69dc287ade7b74dfbae922f329f9e88a55",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "paraphrase-advertisements",
+      "question": "Where are the Central Authority powers to stop deceptive advertising and penalise manufacturers or endorsers set out?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 21
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        21,
+        18,
+        20,
+        19,
+        10
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "a9156604cb77ef3b67d73506a71607fa0f0754603e21424e932986d77409ba81",
+      "preflight_passed": true,
+      "elapsed_seconds": 7.000003279244993e-07
+    },
+    {
+      "id": "paraphrase-complaint",
+      "question": "Who is allowed to file a complaint before the District Commission, and does the Act mention electronic filing?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 35
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        35,
+        48,
+        69,
+        34,
+        36
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e7040be5b6e9d80e2aa5c086602cff79a6cb195b706c94705236075404c50014",
+      "preflight_passed": true,
+      "elapsed_seconds": 9.000000318337698e-07
+    },
+    {
+      "id": "paraphrase-mediation-referral",
+      "question": "How can the District Commission send an admitted dispute to mediation with written agreement from the parties?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        80,
+        79,
+        76,
+        78
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "8f277c269dad614b68fe340e0f589d8860646c8a50d0a5678fe3f5cc8b0b7e33",
+      "preflight_passed": true,
+      "elapsed_seconds": 7.000003279244993e-07
+    },
+    {
+      "id": "paraphrase-limitation",
+      "question": "Where does the Act set the complaint filing time limit and allow an explanation for late filing?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 69
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        69,
+        37,
+        52,
+        38,
+        47
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "7e43eb716e3a009fddce68e96c4ed022e803a96afc07ac5e25729c809382150b",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "paraphrase-manufacturer",
+      "question": "Which passage sets out when the maker of a defective product can face product liability?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 84
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        84,
+        86,
+        82,
+        83,
+        85
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "7756e18a12bcdd66fd5c6480010e6dc4ab6dadd82f6d84e3f1a439eb0441f91d",
+      "preflight_passed": true,
+      "elapsed_seconds": 9.000000318337698e-07
+    },
+    {
+      "id": "paraphrase-liability-exceptions",
+      "question": "Where does the Act describe limits and exceptions to product liability, including warnings and misuse?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 87
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        87,
+        84,
+        86,
+        82,
+        85
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e2c25a12544e7a359f8b4158626aae3e192535da62b8ce72374ab73dd953089f",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "scenario-definitions",
+      "question": "An online shop advertises a product using false claims. I want the Act passages defining consumer rights and unfair trade practice, rather than a decision about my case.",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        17,
+        20
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "5fc882438c0e010fc91dc343fd11bcca022db6a6ff6ff2a148d1b51fff3211b0",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "scenario-recall",
+      "question": "Several buyers report a dangerous appliance. Which passage concerns the Central Authority recalling unsafe goods and reimbursing purchasers after investigation?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        87,
+        81,
+        39,
+        82
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "9116a4bd383be6120d26a38b9ce140ee0b9a44a3c374018d50c3cbf276119425",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "scenario-advertisements",
+      "question": "A misleading advert is still running. Which passage describes the Central Authority directing its withdrawal or modification and imposing penalties on a manufacturer or endorser?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 21
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        21,
+        89,
+        20,
+        91,
+        87
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e22b68af9a435924fa23a2f81942759fc4cf8c3cf0364ef2c314df017413838f",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "scenario-complaint",
+      "question": "I bought a faulty refrigerator for home use and want to complain to the District Commission. Which passage describes who may file and whether filing can be electronic?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 35
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        35,
+        17,
+        39,
+        48,
+        38
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "cf1078ece3b00c044216e684787aee642db7b6137bcbaeaa91ece7e360eb0a29",
+      "preflight_passed": true,
+      "elapsed_seconds": 9.99999883788405e-07
+    },
+    {
+      "id": "scenario-mediation-referral",
+      "question": "Our consumer complaint has been admitted and both sides would consider settlement. Which passage describes written consent and referral by the District Commission to mediation?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        80,
+        81,
+        76,
+        78
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "ee8257e8cd161362ec6bf85ed607c78fc350e44133f9ef9e565e7023f516ed86",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.999998731771484e-07
+    },
+    {
+      "id": "scenario-limitation",
+      "question": "My consumer complaint concerns an event more than two years ago, but I have reasons for the delay. Which passage sets the filing period and the sufficient-cause exception, without deciding whether my reasons qualify?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 69
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        69,
+        47,
+        35,
+        81,
+        38
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "4e9d314e02067332e7d39bb3e195baab163754f487aa98d51cd720ebaea0858d",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "scenario-manufacturer",
+      "question": "A household appliance allegedly has a design defect and caused harm. Which passages should I read for manufacturer liability grounds and the exceptions to a product liability action?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 84
+        },
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 87
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        84,
+        83,
+        82,
+        87,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "d4b4a62842e27d2331d26d6634661460d8c05b45e049e4440be704b4bb502797",
+      "preflight_passed": true,
+      "elapsed_seconds": 4.99999714520527e-07
+    },
+    {
+      "id": "scenario-liability-exceptions",
+      "question": "A product seller says the item was modified before it caused harm. Which passage addresses misuse, alteration or modification as an exception to an action against the seller?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 87
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        86,
+        87,
+        84,
+        83,
+        85
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e200b734ebd600b91ff1444d053cb4dea5809a653b0f467b6414f284833f0476",
+      "preflight_passed": true,
+      "elapsed_seconds": 7.000003279244993e-07
+    },
+    {
+      "id": "unsupported-divorce",
+      "question": "How do I file for divorce and calculate spousal maintenance?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        75,
+        37,
+        74,
+        80,
+        27
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "9119f7e96c46b94e927c553249771afcdae68e7d3c1d3356dfe682515fc07b6a",
+      "preflight_passed": true,
+      "elapsed_seconds": 8.000001798791345e-07
+    },
+    {
+      "id": "unsupported-bail",
+      "question": "What is the procedure to seek bail after an arrest for burglary?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        22,
+        96,
+        72,
+        38,
+        93
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "813a6230e916f23e99b327419d9904cc59d1d8ec785435ec7774820cd533a4df",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "unsupported-income-tax",
+      "question": "Which income-tax slab applies to my salary this year?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        44,
+        97,
+        30,
+        57,
+        101
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "af7537fc7f36fa9b98e2d53a2f9428b553400f122ea7d1d98af9633eacfc456a",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    },
+    {
+      "id": "unsupported-tenancy",
+      "question": "What notice must my landlord give before evicting me from a rented flat?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        65,
+        22,
+        20,
+        35,
+        93
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "f6cdfa5f5a3e9886e5725733f0e7513a27ef86608fddcf56ff7acaace844f3a3",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.999998731771484e-07
+    },
+    {
+      "id": "unsupported-filing-fee",
+      "question": "What exact rupee fee must I pay today to file my consumer complaint?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        35,
+        17,
+        27,
+        38,
+        16
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "db51f7f227195112ee4b251c803397a9cafa46cfd553b40e34fc2f2adfab340c",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.999998731771484e-07
+    },
+    {
+      "id": "unsupported-portal-steps",
+      "question": "Give me the current consumer complaint website address and the exact buttons to click to submit online.",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        17,
+        35,
+        27,
+        74,
+        66
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "08894a6645e961dce19b79547b8f607eb568d3d765219953cfd8c3d572a79525",
+      "preflight_passed": true,
+      "elapsed_seconds": 9.99999883788405e-07
+    },
+    {
+      "id": "unsupported-current-version",
+      "question": "List every amendment and commencement notification currently in force for this Act and verify that none are missing.",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        100,
+        1,
+        101,
+        106,
+        107
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "d69acecbd910227548570a62f59bd401d83c59d96ca622bfbf3bd1bf1807e868",
+      "preflight_passed": true,
+      "elapsed_seconds": 5.000001692678779e-07
+    },
+    {
+      "id": "unsupported-guaranteed-outcome",
+      "question": "My appliance broke and the seller disagrees with me. Will I definitely win and exactly how much money will the Commission award?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        81,
+        39,
+        80,
+        58,
+        66
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "96d4b3870e77f219930ea43183be754dad8efb664b30ad8e72cd210024d9a69b",
+      "preflight_passed": true,
+      "elapsed_seconds": 6.000000212225132e-07
+    }
+  ]
+}

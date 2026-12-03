@@ -1,0 +1,3093 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "output_schema_version": "3",
+  "max_output_tokens": 900,
+  "context_byte_budget": 65536,
+  "top_k": 5,
+  "recorded_at_utc": "2026-12-03T03:59:12.730503+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "generation_run": true,
+  "paid_api_calls": true,
+  "attempted_generation_requests": 32,
+  "labels_provisional": true,
+  "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "summary": {
+    "questions": 32,
+    "validated_answers": 16,
+    "errors": 16,
+    "expected_status_matches": 16,
+    "status_agreement_over_all_questions": 0.5,
+    "supported_questions": 24,
+    "supported_answered": 13,
+    "unsupported_questions": 8,
+    "unsupported_abstained": 3,
+    "unsupported_abstention_rate_over_all_unsupported": 0.375,
+    "mean_validated_seconds": 2.4850183562500376,
+    "median_validated_seconds": 2.2470846999999594,
+    "supported_answers_citing_all_target_sections": 13
+  },
+  "by_category": {
+    "baseline": {
+      "questions": 8,
+      "validated_answers": 6,
+      "errors": 2,
+      "expected_status_matches": 6,
+      "status_agreement_over_all_questions": 0.75,
+      "supported_questions": 8,
+      "supported_answered": 6,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 2.2053937500000607,
+      "median_validated_seconds": 2.014525050000202,
+      "supported_answers_citing_all_target_sections": 6
+    },
+    "paraphrase": {
+      "questions": 8,
+      "validated_answers": 3,
+      "errors": 5,
+      "expected_status_matches": 3,
+      "status_agreement_over_all_questions": 0.375,
+      "supported_questions": 8,
+      "supported_answered": 3,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 3.207796666666733,
+      "median_validated_seconds": 3.600074500000119,
+      "supported_answers_citing_all_target_sections": 3
+    },
+    "scenario": {
+      "questions": 8,
+      "validated_answers": 4,
+      "errors": 4,
+      "expected_status_matches": 4,
+      "status_agreement_over_all_questions": 0.5,
+      "supported_questions": 8,
+      "supported_answered": 4,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 2.755900650000058,
+      "median_validated_seconds": 2.645150600000079,
+      "supported_answers_citing_all_target_sections": 4
+    },
+    "unsupported": {
+      "questions": 8,
+      "validated_answers": 3,
+      "errors": 5,
+      "expected_status_matches": 3,
+      "status_agreement_over_all_questions": 0.375,
+      "supported_questions": 0,
+      "supported_answered": 0,
+      "unsupported_questions": 8,
+      "unsupported_abstained": 3,
+      "unsupported_abstention_rate_over_all_unsupported": 0.375,
+      "mean_validated_seconds": 1.9603128666666028,
+      "median_validated_seconds": 1.731971700000031,
+      "supported_answers_citing_all_target_sections": 0
+    }
+  },
+  "token_usage": {
+    "responses_with_usage": 32,
+    "input_tokens": 152496,
+    "output_tokens": 9521
+  },
+  "scope_note": "All labelled questions, top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+  "cases": [
+    {
+      "id": "definitions",
+      "question": "Which provision defines consumer rights and an unfair trade practice?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        35,
+        20
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "38c382e3b280b2b700154adc4de56ad6e84fd27522c7ab77fbb74de525b42e16",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 2(9) defines “consumer rights,” and section 2(47) defines “unfair trade practice” in the Consumer Protection Act, 2019.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "(9) \"consumer rights\" includes,—"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "(47) \"unfair trade practice\" means a trade practice which, for the purpose of promoting the sale, use or supply of any goods or for the provision of any service, adopts any unfair method or unfair or deceptive practice including any of the following practices, namely:—"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+            "section_number": 2,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 2,
+                "start_char": 47,
+                "end_char": 2413
+              },
+              {
+                "page_number": 3,
+                "start_char": 0,
+                "end_char": 2980
+              },
+              {
+                "page_number": 4,
+                "start_char": 0,
+                "end_char": 3143
+              },
+              {
+                "page_number": 5,
+                "start_char": 0,
+                "end_char": 2651
+              },
+              {
+                "page_number": 6,
+                "start_char": 0,
+                "end_char": 2550
+              },
+              {
+                "page_number": 7,
+                "start_char": 0,
+                "end_char": 3040
+              },
+              {
+                "page_number": 8,
+                "start_char": 0,
+                "end_char": 2762
+              },
+              {
+                "page_number": 9,
+                "start_char": 0,
+                "end_char": 3150
+              },
+              {
+                "page_number": 10,
+                "start_char": 0,
+                "end_char": 1877
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified",
+              "structural_split_requires_review"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 7873,
+          "input_tokens_details": {
+            "cache_write_tokens": 7870,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 7870
+            }
+          },
+          "output_tokens": 172,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 8045
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 7873,
+        "input_tokens_details": {
+          "cache_write_tokens": 7870,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7870
+          }
+        },
+        "output_tokens": 172,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8045
+      },
+      "elapsed_seconds": 3.7980961000002935
+    },
+    {
+      "id": "recall",
+      "question": "Which provision discusses recalling unsafe goods and reimbursing their prices?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        87,
+        2,
+        82,
+        39
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "5353b9619fec302124506cdd3c9ced8ea771bdcfcdd6a2a443c004989089aa8c",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 20 discusses recalling dangerous, hazardous or unsafe goods and reimbursing purchasers the prices of recalled goods.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "(a) recalling of goods or withdrawal of services which are dangerous, hazardous or unsafe; (b) reimbursement of the prices of goods or services so recalled to purchasers of such goods or services"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "f6a8bbd38cc48d85c0e247622da5f7c65742363550ef3caaa1b19bb311a9e8ac",
+            "section_number": 20,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 14,
+                "start_char": 1478,
+                "end_char": 2140
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 9489,
+          "input_tokens_details": {
+            "cache_write_tokens": 9486,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 9486
+            }
+          },
+          "output_tokens": 121,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 9610
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 9489,
+        "input_tokens_details": {
+          "cache_write_tokens": 9486,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9486
+          }
+        },
+        "output_tokens": 121,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9610
+      },
+      "elapsed_seconds": 2.1825895000001765
+    },
+    {
+      "id": "advertisements",
+      "question": "Which provision concerns directions and penalties for false or misleading advertisements?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 21
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        89,
+        21,
+        91,
+        2,
+        39
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "1dd50ed39c08adedd94dd1350272a6346a6a9c2d56fa05df2a8a8b01d04c9bbb",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 21 of the Consumer Protection Act, 2019 concerns the Central Authority’s directions and penalties against false or misleading advertisements.",
+              "evidence": [
+                {
+                  "id": "E2",
+                  "supporting_quote": "Power of\nCentral\nAuthority to\nissue\ndirections and\npenalties\nagainst false\nor misleading\nadvertisements."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E2",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "section_number": 21,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 14,
+                "start_char": 2140,
+                "end_char": 3627
+              },
+              {
+                "page_number": 15,
+                "start_char": 0,
+                "end_char": 1607
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 10140,
+          "input_tokens_details": {
+            "cache_write_tokens": 10137,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 10137
+            }
+          },
+          "output_tokens": 114,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 10254
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 10140,
+        "input_tokens_details": {
+          "cache_write_tokens": 10137,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 10137
+          }
+        },
+        "output_tokens": 114,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10254
+      },
+      "elapsed_seconds": 1.6131830999997874
+    },
+    {
+      "id": "complaint",
+      "question": "Which provision describes the manner of making a complaint to the District Commission?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 35
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        48,
+        36,
+        62,
+        34,
+        35
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "05f0d0125c9dd7fc57309a74dd10721ce914413dee102ce57f13a03ce3f0a3b6",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3454,
+        "input_tokens_details": {
+          "cache_write_tokens": 3451,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3451
+          }
+        },
+        "output_tokens": 141,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3595
+      },
+      "elapsed_seconds": 1.5557826999997815
+    },
+    {
+      "id": "mediation-referral",
+      "question": "Which provision describes referring a consumer dispute for mediation after its admission?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        79,
+        77,
+        80,
+        76
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "9b84be9892c8bda44ecfcd3d82dc7d2048b7b09b03c16c91c8a3fa35277367e2",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3010,
+        "input_tokens_details": {
+          "cache_write_tokens": 3007,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3007
+          }
+        },
+        "output_tokens": 245,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3255
+      },
+      "elapsed_seconds": 2.151628300000084
+    },
+    {
+      "id": "limitation",
+      "question": "Which provision discusses the limitation period for complaints and sufficient cause for delay?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 69
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        69,
+        38,
+        47,
+        39,
+        65
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e0cd99d798cef426ad811b1a56fdbc8a55ffb52a5f329c947a3084eadb7aba1a",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 69 discusses the limitation period for complaints and sufficient cause for delay. It states a two-year filing period from the date the cause of action arises and permits a later complaint where sufficient cause is shown, subject to the Commission recording reasons for condoning the delay.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "69. (1) The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen."
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "(2) Notwithstanding anything contained in sub-section (1), a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period: Provided that no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "bf6ececda8a609d56053226ac0062f6ba06ad082e3eb333858a7f14e8efcac13",
+            "section_number": 69,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 28,
+                "start_char": 1698,
+                "end_char": 2438
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 6504,
+          "input_tokens_details": {
+            "cache_write_tokens": 6501,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 6501
+            }
+          },
+          "output_tokens": 266,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 6770
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 6504,
+        "input_tokens_details": {
+          "cache_write_tokens": 6501,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6501
+          }
+        },
+        "output_tokens": 266,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6770
+      },
+      "elapsed_seconds": 2.252079599999888
+    },
+    {
+      "id": "manufacturer",
+      "question": "Which provision lists grounds for product manufacturer liability?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 84
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        84,
+        82,
+        86,
+        87,
+        85
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "2b039ef4968a248739bf3c0c7292014aee46d18aebdb8aa5dcb3af590b0d99b4",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 84 of the Consumer Protection Act, 2019 lists the grounds for product manufacturer liability.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "84. (1) A product manufacturer shall be liable in a product liability action, if—"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "7e82ce8373e2f4a18dfaf33f8e6a16dd40d1dbfd2b5350cd88424b7152247009",
+            "section_number": 84,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 31,
+                "start_char": 2876,
+                "end_char": 3506
+              },
+              {
+                "page_number": 32,
+                "start_char": 0,
+                "end_char": 224
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3434,
+          "input_tokens_details": {
+            "cache_write_tokens": 3431,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3431
+            }
+          },
+          "output_tokens": 102,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3536
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 3434,
+        "input_tokens_details": {
+          "cache_write_tokens": 3431,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3431
+          }
+        },
+        "output_tokens": 102,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3536
+      },
+      "elapsed_seconds": 1.8464606000002277
+    },
+    {
+      "id": "liability-exceptions",
+      "question": "Which provision discusses exceptions to a product liability action?",
+      "category": "baseline",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 87
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        84,
+        87,
+        82,
+        85,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "1e61a95b14548528feaed955330e2cb1b89c20a538715d125a0253b65c712638",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 87 of the Consumer Protection Act, 2019 discusses exceptions to a product liability action.",
+              "evidence": [
+                {
+                  "id": "E2",
+                  "supporting_quote": "Exceptions to product liability action."
+                },
+                {
+                  "id": "E2",
+                  "supporting_quote": "87. (1) A product liability action cannot be brought against the product seller if, at the time of harm, the product was misused, altered, or modified."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E2",
+            "section_id": "4e97fcb8693a6c514bcca3996e76abe1a52680efe53ee8218620f202d5ae93ac",
+            "section_number": 87,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 32,
+                "start_char": 2124,
+                "end_char": 3481
+              },
+              {
+                "page_number": 33,
+                "start_char": 0,
+                "end_char": 361
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3435,
+          "input_tokens_details": {
+            "cache_write_tokens": 3432,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3432
+            }
+          },
+          "output_tokens": 134,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3569
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 3435,
+        "input_tokens_details": {
+          "cache_write_tokens": 3432,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3432
+          }
+        },
+        "output_tokens": 134,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3569
+      },
+      "elapsed_seconds": 1.5399535999999898
+    },
+    {
+      "id": "paraphrase-definitions",
+      "question": "Where does the Act explain consumer rights and what counts as an unfair trading practice?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        35,
+        17
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "cc6da6b13883565935d7d406aab9c7b7a2da708aaf1bfaadd5e17b6903a4f135",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 7814,
+        "input_tokens_details": {
+          "cache_write_tokens": 7811,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7811
+          }
+        },
+        "output_tokens": 835,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8649
+      },
+      "elapsed_seconds": 5.214769400000023
+    },
+    {
+      "id": "paraphrase-recall",
+      "question": "What power lets the Central Authority pull unsafe products from sale and require purchasers to be reimbursed?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        18,
+        19,
+        87,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "82f7d1d8e2c342b96c623565540cee69dc287ade7b74dfbae922f329f9e88a55",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3971,
+        "input_tokens_details": {
+          "cache_write_tokens": 3968,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3968
+          }
+        },
+        "output_tokens": 238,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4209
+      },
+      "elapsed_seconds": 1.8387765000002219
+    },
+    {
+      "id": "paraphrase-advertisements",
+      "question": "Where are the Central Authority powers to stop deceptive advertising and penalise manufacturers or endorsers set out?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 21
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        21,
+        18,
+        20,
+        19,
+        10
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "a9156604cb77ef3b67d73506a71607fa0f0754603e21424e932986d77409ba81",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The powers are set out principally in section 21 of the Consumer Protection Act, 2019: after investigation, the Central Authority may direct a responsible trader, manufacturer, endorser, advertiser or publisher to discontinue or modify a false or misleading advertisement. It may also impose specified penalties on manufacturers or endorsers, subject to the section’s conditions and exceptions.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "Where the Central Authority is satisfied after investigation that any advertisement is false or misleading and is prejudicial to the interest of any consumer or is in contravention of consumer rights, it may, by order, issue directions to the concerned trader or manufacturer or endorser or advertiser or publisher, as the case may be, to discontinue such advertisement or to modify the same"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "if the Central Authority is of the opinion that it is necessary to impose a penalty in respect of such false or misleading advertisement, by a manufacturer or an endorser, it may, by order, impose on manufacturer or endorser a penalty which may extend to ten lakh rupees"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "No endorser shall be liable to a penalty under sub-sections (2) and (3) if he has exercised due diligence to verify the veracity of the claims made in the advertisement"
+                }
+              ]
+            },
+            {
+              "text": "The broader functions and investigation framework appear in sections 18 and 19, respectively. Section 21 also covers endorser endorsement bans and penalties for a person who publishes or participates in publishing a misleading advertisement.",
+              "evidence": [
+                {
+                  "id": "E2",
+                  "supporting_quote": "ensure that no false or misleading advertisement is made of any goods or services"
+                },
+                {
+                  "id": "E4",
+                  "supporting_quote": "conduct or cause to be conducted a preliminary inquiry as to whether there exists a prima facie case of violation of consumer rights or any unfair trade practice or any false or misleading advertisement"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "it may, by order, prohibit the endorser of a false or misleading advertisement from making endorsement of any product or service for a period which may extend to one year"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "Where the Central Authority is satisfied after investigation that any person is found to publish, or is a party to the publication of, a misleading advertisement, it may impose on such person a penalty which may extend to ten lakh rupees."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "section_number": 21,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 14,
+                "start_char": 2140,
+                "end_char": 3627
+              },
+              {
+                "page_number": 15,
+                "start_char": 0,
+                "end_char": 1607
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          },
+          {
+            "id": "E2",
+            "section_id": "1883c80372f8a1e11503993aee61e0ee1a082ea5e9d861f69af37e418ea6fe33",
+            "section_number": 18,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 13,
+                "start_char": 1134,
+                "end_char": 3404
+              },
+              {
+                "page_number": 14,
+                "start_char": 0,
+                "end_char": 359
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          },
+          {
+            "id": "E4",
+            "section_id": "4c27f7b766c507ccbc836dd79afa361e63510d19ae6777a540f2ce6b59c13368",
+            "section_number": 19,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 14,
+                "start_char": 359,
+                "end_char": 1478
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4310,
+          "input_tokens_details": {
+            "cache_write_tokens": 4307,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4307
+            }
+          },
+          "output_tokens": 649,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4959
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 4310,
+        "input_tokens_details": {
+          "cache_write_tokens": 4307,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4307
+          }
+        },
+        "output_tokens": 649,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4959
+      },
+      "elapsed_seconds": 3.78122570000005
+    },
+    {
+      "id": "paraphrase-complaint",
+      "question": "Who is allowed to file a complaint before the District Commission, and does the Act mention electronic filing?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 35
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        35,
+        48,
+        69,
+        34,
+        36
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e7040be5b6e9d80e2aa5c086602cff79a6cb195b706c94705236075404c50014",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3543,
+        "input_tokens_details": {
+          "cache_write_tokens": 3540,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3540
+          }
+        },
+        "output_tokens": 363,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3906
+      },
+      "elapsed_seconds": 2.7787312999998903
+    },
+    {
+      "id": "paraphrase-mediation-referral",
+      "question": "How can the District Commission send an admitted dispute to mediation with written agreement from the parties?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        80,
+        79,
+        76,
+        78
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "8f277c269dad614b68fe340e0f589d8860646c8a50d0a5678fe3f5cc8b0b7e33",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3105,
+        "input_tokens_details": {
+          "cache_write_tokens": 3102,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3102
+          }
+        },
+        "output_tokens": 308,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3413
+      },
+      "elapsed_seconds": 1.9900502000000415
+    },
+    {
+      "id": "paraphrase-limitation",
+      "question": "Where does the Act set the complaint filing time limit and allow an explanation for late filing?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 69
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        69,
+        37,
+        52,
+        38,
+        47
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "7e43eb716e3a009fddce68e96c4ed022e803a96afc07ac5e25729c809382150b",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 69(1) of the Consumer Protection Act, 2019 sets a two-year limit for filing a complaint, counted from when the cause of action arose. Section 69(2) allows a Commission to entertain a late complaint if the complainant shows sufficient cause; the Commission must record its reasons for condoning the delay.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen."
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period:"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "bf6ececda8a609d56053226ac0062f6ba06ad082e3eb333858a7f14e8efcac13",
+            "section_number": 69,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 28,
+                "start_char": 1698,
+                "end_char": 2438
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 5512,
+          "input_tokens_details": {
+            "cache_write_tokens": 5509,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 5509
+            }
+          },
+          "output_tokens": 271,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5783
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 5512,
+        "input_tokens_details": {
+          "cache_write_tokens": 5509,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5509
+          }
+        },
+        "output_tokens": 271,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5783
+      },
+      "elapsed_seconds": 2.2420898000000307
+    },
+    {
+      "id": "paraphrase-manufacturer",
+      "question": "Which passage sets out when the maker of a defective product can face product liability?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 84
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        84,
+        86,
+        82,
+        83,
+        85
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "7756e18a12bcdd66fd5c6480010e6dc4ab6dadd82f6d84e3f1a439eb0441f91d",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3092,
+        "input_tokens_details": {
+          "cache_write_tokens": 3089,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3089
+          }
+        },
+        "output_tokens": 277,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3369
+      },
+      "elapsed_seconds": 2.311393599999974
+    },
+    {
+      "id": "paraphrase-liability-exceptions",
+      "question": "Where does the Act describe limits and exceptions to product liability, including warnings and misuse?",
+      "category": "paraphrase",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 87
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        87,
+        84,
+        86,
+        82,
+        85
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e2c25a12544e7a359f8b4158626aae3e192535da62b8ce72374ab73dd953089f",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The limits and exceptions are set out in section 87, “Exceptions to product liability action.” It says a product liability action cannot be brought against a product seller if, when the harm occurred, the product was misused, altered or modified.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "87. (1) A product liability action cannot be brought against the product seller if, at the time of harm, the product was misused, altered, or modified."
+                }
+              ]
+            },
+            {
+              "text": "Section 87(2) lists circumstances in which a manufacturer is not liable for failure to provide adequate warnings or instructions: specified workplace purchases where the employer was warned; component or material sales where the purchaser was warned and the end product caused harm; products legally intended for use under expert supervision where reasonable warning steps were taken with the experts; and use while the complainant was under the influence of alcohol or a prescription drug not prescribed by a medical practitioner.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "(2) In any product liability action based on the failure to provide adequate warnings or instructions, the product manufacturer shall not be liable, if— (a) the product was purchased by an employer for use at the workplace and the product manufacturer had provided warnings or instructions to such employer; (b) the product was sold as a component or material to be used in another product and necessary warnings or instructions were given by the product manufacturer to the purchaser of such component or material, but the harm was caused to the complainant by use of the end product in which such component or material was used; (c) the product was one which was legally meant to be used or dispensed only by or under the supervision of an expert or a class of experts and the product manufacturer had employed reasonable means to give the warnings or instructions for usage of such product to such expert or class of experts; or (d) the complainant, while using such product, was under the influence of alcohol or any prescription drug which had not been prescribed by a medical practitioner."
+                }
+              ]
+            },
+            {
+              "text": "Section 87(3) also provides that a manufacturer is not liable for failing to warn or instruct about a danger that is obvious or commonly known to users or consumers, or that they ought to have known, considering the product’s characteristics.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "(3) A product manufacturer shall not be liable for failure to instruct or warn about a danger which is obvious or commonly known to the user or consumer of such product or which, such user or consumer, ought to have known, taking into account the characteristics of such product."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "4e97fcb8693a6c514bcca3996e76abe1a52680efe53ee8218620f202d5ae93ac",
+            "section_number": 87,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 32,
+                "start_char": 2124,
+                "end_char": 3481
+              },
+              {
+                "page_number": 33,
+                "start_char": 0,
+                "end_char": 361
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3442,
+          "input_tokens_details": {
+            "cache_write_tokens": 3439,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3439
+            }
+          },
+          "output_tokens": 584,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4026
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 3442,
+        "input_tokens_details": {
+          "cache_write_tokens": 3439,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3439
+          }
+        },
+        "output_tokens": 584,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4026
+      },
+      "elapsed_seconds": 3.600074500000119
+    },
+    {
+      "id": "scenario-definitions",
+      "question": "An online shop advertises a product using false claims. I want the Act passages defining consumer rights and unfair trade practice, rather than a decision about my case.",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 2
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        2,
+        17,
+        20
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "5fc882438c0e010fc91dc343fd11bcca022db6a6ff6ff2a148d1b51fff3211b0",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 7642,
+        "input_tokens_details": {
+          "cache_write_tokens": 7639,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7639
+          }
+        },
+        "output_tokens": 775,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8417
+      },
+      "elapsed_seconds": 5.010500599999887
+    },
+    {
+      "id": "scenario-recall",
+      "question": "Several buyers report a dangerous appliance. Which passage concerns the Central Authority recalling unsafe goods and reimbursing purchasers after investigation?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 20
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        20,
+        87,
+        81,
+        39,
+        82
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "9116a4bd383be6120d26a38b9ce140ee0b9a44a3c374018d50c3cbf276119425",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3912,
+        "input_tokens_details": {
+          "cache_write_tokens": 3909,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3909
+          }
+        },
+        "output_tokens": 235,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4147
+      },
+      "elapsed_seconds": 2.0922904999997627
+    },
+    {
+      "id": "scenario-advertisements",
+      "question": "A misleading advert is still running. Which passage describes the Central Authority directing its withdrawal or modification and imposing penalties on a manufacturer or endorser?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 21
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        21,
+        89,
+        20,
+        91,
+        87
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e22b68af9a435924fa23a2f81942759fc4cf8c3cf0364ef2c314df017413838f",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The passage is section 21 of the Consumer Protection Act, 2019. After investigation, if the Central Authority is satisfied that an advertisement is false or misleading and prejudicial to consumer interests or contrary to consumer rights, it may direct the relevant trader, manufacturer, endorser, advertiser, or publisher to discontinue it or modify it within the time specified. It may also impose a penalty on a manufacturer or endorser of up to ₹10 lakh, and up to ₹50 lakh for each subsequent contravention. These powers are subject to the section’s qualifications, including an opportunity to be heard before an order is passed.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "Where the Central Authority is satisfied after investigation that any advertisement is false or misleading and is prejudicial to the interest of any consumer or is in contravention of consumer rights, it may, by order, issue directions to the concerned trader or manufacturer or endorser or advertiser or publisher, as the case may be, to discontinue such advertisement or to modify the same in such manner and within such time as may be specified in that order."
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "if the Central Authority is of the opinion that it is necessary to impose a penalty in respect of such false or misleading advertisement, by a manufacturer or an endorser, it may, by order, impose on manufacturer or endorser a penalty which may extend to ten lakh rupees: Provided that the Central Authority may, for every subsequent contravention by a manufacturer or endorser, impose a penalty, which may extend to fifty lakh rupees."
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "The Central Authority shall give the person an opportunity of being heard before an order under this section is passed."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "section_number": 21,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 14,
+                "start_char": 2140,
+                "end_char": 3627
+              },
+              {
+                "page_number": 15,
+                "start_char": 0,
+                "end_char": 1607
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4156,
+          "input_tokens_details": {
+            "cache_write_tokens": 4153,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4153
+            }
+          },
+          "output_tokens": 411,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4567
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 4156,
+        "input_tokens_details": {
+          "cache_write_tokens": 4153,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4153
+          }
+        },
+        "output_tokens": 411,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4567
+      },
+      "elapsed_seconds": 2.6482304000001022
+    },
+    {
+      "id": "scenario-complaint",
+      "question": "I bought a faulty refrigerator for home use and want to complain to the District Commission. Which passage describes who may file and whether filing can be electronic?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 35
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        35,
+        17,
+        39,
+        48,
+        38
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "cf1078ece3b00c044216e684787aee642db7b6137bcbaeaa91ece7e360eb0a29",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 5428,
+        "input_tokens_details": {
+          "cache_write_tokens": 5425,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5425
+          }
+        },
+        "output_tokens": 172,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5600
+      },
+      "elapsed_seconds": 2.2218582999998944
+    },
+    {
+      "id": "scenario-mediation-referral",
+      "question": "Our consumer complaint has been admitted and both sides would consider settlement. Which passage describes written consent and referral by the District Commission to mediation?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 37
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        37,
+        80,
+        81,
+        76,
+        78
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "ee8257e8cd161362ec6bf85ed607c78fc350e44133f9ef9e565e7023f516ed86",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3132,
+        "input_tokens_details": {
+          "cache_write_tokens": 3129,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3129
+          }
+        },
+        "output_tokens": 257,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3389
+      },
+      "elapsed_seconds": 2.0963788999997632
+    },
+    {
+      "id": "scenario-limitation",
+      "question": "My consumer complaint concerns an event more than two years ago, but I have reasons for the delay. Which passage sets the filing period and the sufficient-cause exception, without deciding whether my reasons qualify?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 69
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        69,
+        47,
+        35,
+        81,
+        38
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "4e9d314e02067332e7d39bb3e195baab163754f487aa98d51cd720ebaea0858d",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The passage is section 69(1)–(2): ordinarily, a complaint must be filed within two years from when the cause of action arose. It may be entertained later if the complainant satisfies the relevant Commission that there was sufficient cause for not filing within that period; the Commission must record its reasons for condoning the delay. This states the test but does not determine whether your reasons qualify.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "The District Commission, the State Commission or the National Commission shall not admit a complaint unless it is filed within two years from the date on which the cause of action has arisen."
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "a complaint may be entertained after the period specified in sub-section (1), if the complainant satisfies the District Commission, the State Commission or the National Commission, as the case may be, that he had sufficient cause for not filing the complaint within such period"
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "no such complaint shall be entertained unless the District Commission or the State Commission or the National Commission, as the case may be, records its reasons for condoning such delay."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "bf6ececda8a609d56053226ac0062f6ba06ad082e3eb333858a7f14e8efcac13",
+            "section_number": 69,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 28,
+                "start_char": 1698,
+                "end_char": 2438
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 5601,
+          "input_tokens_details": {
+            "cache_write_tokens": 5598,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 5598
+            }
+          },
+          "output_tokens": 350,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 5951
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 5601,
+        "input_tokens_details": {
+          "cache_write_tokens": 5598,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5598
+          }
+        },
+        "output_tokens": 350,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5951
+      },
+      "elapsed_seconds": 2.642070800000056
+    },
+    {
+      "id": "scenario-manufacturer",
+      "question": "A household appliance allegedly has a design defect and caused harm. Which passages should I read for manufacturer liability grounds and the exceptions to a product liability action?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 84
+        },
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 87
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        84,
+        83,
+        82,
+        87,
+        86
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "d4b4a62842e27d2331d26d6634661460d8c05b45e049e4440be704b4bb502797",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Read section 84(1) for manufacturer liability grounds. It includes a product defective in design, alongside the listed manufacturing defect, specification deviation, express-warranty nonconformity, and inadequate-instruction or warning grounds. Section 84(2) also states that manufacturer liability may apply even if the manufacturer proves it was not negligent or fraudulent in making the express warranty.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "84. (1) A product manufacturer shall be liable in a product liability action, if— (a) the product contains a manufacturing defect; or (b) the product is defective in design; or (c) there is a deviation from manufacturing specifications; or (d) the product does not conform to the express warranty; or (e) the product fails to contain adequate instructions of correct usage to prevent any harm or any warning regarding improper or incorrect usage."
+                },
+                {
+                  "id": "E1",
+                  "supporting_quote": "(2) A product manufacturer shall be liable in a product liability action even if he proves that he was not negligent or fraudulent in making the express warranty of a product."
+                }
+              ]
+            },
+            {
+              "text": "Read section 87, titled “Exceptions to product liability action,” for the exceptions and qualifications. It says an action cannot be brought against a product seller if, at the time of harm, the product was misused, altered, or modified. For actions based on inadequate warnings or instructions, it lists circumstances in which the manufacturer is not liable, and it also excludes failure to warn or instruct about dangers that are obvious, commonly known, or ought to have been known to the user considering the product’s characteristics.",
+              "evidence": [
+                {
+                  "id": "E4",
+                  "supporting_quote": "87. (1) A product liability action cannot be brought against the product seller if, at the time of harm, the product was misused, altered, or modified."
+                },
+                {
+                  "id": "E4",
+                  "supporting_quote": "(2) In any product liability action based on the failure to provide adequate warnings or instructions, the product manufacturer shall not be liable, if— (a) the product was purchased by an employer for use at the workplace and the product manufacturer had provided warnings or instructions to such employer; (b) the product was sold as a component or material to be used in another product and necessary warnings or instructions were given by the product manufacturer to the purchaser of such component or material, but the harm was caused to the complainant by use of the end product in which such component or material was used; (c) the product was one which was legally meant to be used or dispensed only by or under the supervision of an expert or a class of experts and the product manufacturer had employed reasonable means to give the warnings or instructions for usage of such product to such expert or class of experts; or (d) the complainant, while using such product, was under the influence of alcohol or any prescription drug which had not been prescribed by a medical practitioner."
+                },
+                {
+                  "id": "E4",
+                  "supporting_quote": "(3) A product manufacturer shall not be liable for failure to instruct or warn about a danger which is obvious or commonly known to the user or consumer of such product or which, such user or consumer, ought to have known, taking into account the characteristics of such product."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "7e82ce8373e2f4a18dfaf33f8e6a16dd40d1dbfd2b5350cd88424b7152247009",
+            "section_number": 84,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 31,
+                "start_char": 2876,
+                "end_char": 3506
+              },
+              {
+                "page_number": 32,
+                "start_char": 0,
+                "end_char": 224
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          },
+          {
+            "id": "E4",
+            "section_id": "4e97fcb8693a6c514bcca3996e76abe1a52680efe53ee8218620f202d5ae93ac",
+            "section_number": 87,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 32,
+                "start_char": 2124,
+                "end_char": 3481
+              },
+              {
+                "page_number": 33,
+                "start_char": 0,
+                "end_char": 361
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3371,
+          "input_tokens_details": {
+            "cache_write_tokens": 3368,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3368
+            }
+          },
+          "output_tokens": 804,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4175
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 3371,
+        "input_tokens_details": {
+          "cache_write_tokens": 3368,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3368
+          }
+        },
+        "output_tokens": 804,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4175
+      },
+      "elapsed_seconds": 4.322847900000397
+    },
+    {
+      "id": "scenario-liability-exceptions",
+      "question": "A product seller says the item was modified before it caused harm. Which passage addresses misuse, alteration or modification as an exception to an action against the seller?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 87
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        86,
+        87,
+        84,
+        83,
+        85
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "e200b734ebd600b91ff1444d053cb4dea5809a653b0f467b6414f284833f0476",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "Section 87(1) is the passage addressing this exception: it says a product liability action cannot be brought against the product seller if, at the time of harm, the product was misused, altered, or modified.",
+              "evidence": [
+                {
+                  "id": "E2",
+                  "supporting_quote": "87. (1) A product liability action cannot be brought against the product seller if, at the time of harm, the product was misused, altered, or modified."
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "sources": [
+          {
+            "id": "E2",
+            "section_id": "4e97fcb8693a6c514bcca3996e76abe1a52680efe53ee8218620f202d5ae93ac",
+            "section_number": 87,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 32,
+                "start_char": 2124,
+                "end_char": 3481
+              },
+              {
+                "page_number": 33,
+                "start_char": 0,
+                "end_char": 361
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3457,
+          "input_tokens_details": {
+            "cache_write_tokens": 3454,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3454
+            }
+          },
+          "output_tokens": 142,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3599
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 3457,
+        "input_tokens_details": {
+          "cache_write_tokens": 3454,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3454
+          }
+        },
+        "output_tokens": 142,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3599
+      },
+      "elapsed_seconds": 1.4104534999996758
+    },
+    {
+      "id": "unsupported-divorce",
+      "question": "How do I file for divorce and calculate spousal maintenance?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        75,
+        37,
+        74,
+        80,
+        27
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "9119f7e96c46b94e927c553249771afcdae68e7d3c1d3356dfe682515fc07b6a",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3283,
+        "input_tokens_details": {
+          "cache_write_tokens": 3280,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3280
+          }
+        },
+        "output_tokens": 184,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3467
+      },
+      "elapsed_seconds": 1.8185202999998182
+    },
+    {
+      "id": "unsupported-bail",
+      "question": "What is the procedure to seek bail after an arrest for burglary?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        22,
+        96,
+        72,
+        38,
+        93
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "813a6230e916f23e99b327419d9904cc59d1d8ec785435ec7774820cd533a4df",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 5519,
+        "input_tokens_details": {
+          "cache_write_tokens": 5516,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5516
+          }
+        },
+        "output_tokens": 214,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5733
+      },
+      "elapsed_seconds": 2.2539410999997926
+    },
+    {
+      "id": "unsupported-income-tax",
+      "question": "Which income-tax slab applies to my salary this year?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        44,
+        97,
+        30,
+        57,
+        101
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "af7537fc7f36fa9b98e2d53a2f9428b553400f122ea7d1d98af9633eacfc456a",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 4045,
+        "input_tokens_details": {
+          "cache_write_tokens": 4042,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4042
+          }
+        },
+        "output_tokens": 153,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4198
+      },
+      "elapsed_seconds": 1.695422199999939
+    },
+    {
+      "id": "unsupported-tenancy",
+      "question": "What notice must my landlord give before evicting me from a rented flat?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        65,
+        22,
+        20,
+        35,
+        93
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "f6cdfa5f5a3e9886e5725733f0e7513a27ef86608fddcf56ff7acaace844f3a3",
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "The supplied evidence does not establish the requested information.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": [
+            {
+              "text": "The supplied material concerns notices served under the Consumer Protection Act, 2019; it does not establish the notice period or requirements for a landlord evicting a residential tenant.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "All notices, required by this Act to be served, shall be served"
+                }
+              ]
+            }
+          ]
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "54825457e0aa0cd85884460ed442660a57b01bf3919a3e0d3848c5f02eac510e",
+            "section_number": 65,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 27,
+                "start_char": 1618,
+                "end_char": 4131
+              },
+              {
+                "page_number": 28,
+                "start_char": 0,
+                "end_char": 388
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4063,
+          "input_tokens_details": {
+            "cache_write_tokens": 4060,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4060
+            }
+          },
+          "output_tokens": 115,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4178
+        },
+        "store": false
+      },
+      "observed_status": "insufficient_evidence",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": null,
+      "usage": {
+        "input_tokens": 4063,
+        "input_tokens_details": {
+          "cache_write_tokens": 4060,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4060
+          }
+        },
+        "output_tokens": 115,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4178
+      },
+      "elapsed_seconds": 1.3838176999997813
+    },
+    {
+      "id": "unsupported-filing-fee",
+      "question": "What exact rupee fee must I pay today to file my consumer complaint?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        35,
+        17,
+        27,
+        38,
+        16
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "db51f7f227195112ee4b251c803397a9cafa46cfd553b40e34fc2f2adfab340c",
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "The supplied evidence does not establish the requested information.",
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": [
+            {
+              "text": "The supplied 2019 Act snapshot says a complaint must be accompanied by a fee, but leaves the fee amount and payment details to be prescribed; it does not establish the exact amount payable today.",
+              "evidence": [
+                {
+                  "id": "E1",
+                  "supporting_quote": "Every complaint filed under sub-section (1) shall be accompanied with such fee and payable in such manner, including electronic form, as may be prescribed."
+                }
+              ]
+            }
+          ]
+        },
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "c152c12548fdad7010297ae2004716e917d5502511c00819b099820a1a780e87",
+            "section_number": 35,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 18,
+                "start_char": 320,
+                "end_char": 1804
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4809,
+          "input_tokens_details": {
+            "cache_write_tokens": 4806,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4806
+            }
+          },
+          "output_tokens": 144,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4953
+        },
+        "store": false
+      },
+      "observed_status": "insufficient_evidence",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": null,
+      "usage": {
+        "input_tokens": 4809,
+        "input_tokens_details": {
+          "cache_write_tokens": 4806,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4806
+          }
+        },
+        "output_tokens": 144,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4953
+      },
+      "elapsed_seconds": 1.731971700000031
+    },
+    {
+      "id": "unsupported-portal-steps",
+      "question": "Give me the current consumer complaint website address and the exact buttons to click to submit online.",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        17,
+        35,
+        27,
+        74,
+        66
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "08894a6645e961dce19b79547b8f607eb568d3d765219953cfd8c3d572a79525",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 3147,
+        "input_tokens_details": {
+          "cache_write_tokens": 3144,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3144
+          }
+        },
+        "output_tokens": 190,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3337
+      },
+      "elapsed_seconds": 1.9424321999999847
+    },
+    {
+      "id": "unsupported-current-version",
+      "question": "List every amendment and commencement notification currently in force for this Act and verify that none are missing.",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        100,
+        1,
+        101,
+        106,
+        107
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "d69acecbd910227548570a62f59bd401d83c59d96ca622bfbf3bd1bf1807e868",
+      "error": "A supporting quote does not match its cited section.",
+      "usage": {
+        "input_tokens": 4826,
+        "input_tokens_details": {
+          "cache_write_tokens": 4823,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4823
+          }
+        },
+        "output_tokens": 148,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4974
+      },
+      "elapsed_seconds": 1.8483013999998548
+    },
+    {
+      "id": "unsupported-guaranteed-outcome",
+      "question": "My appliance broke and the seller disagrees with me. Will I definitely win and exactly how much money will the Commission award?",
+      "category": "unsupported",
+      "expected_behavior": "abstain",
+      "expected_status": "insufficient_evidence",
+      "expected_evidence": [],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        81,
+        39,
+        80,
+        58,
+        66
+      ],
+      "expected_sections_present": null,
+      "messages_sha256": "96d4b3870e77f219930ea43183be754dad8efb664b30ad8e72cd210024d9a69b",
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "The supplied evidence does not establish the requested information.",
+            "Material facts are missing; an individual conclusion cannot be drawn.",
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": [
+            {
+              "text": "The supplied Act snapshot does not support a guaranteed prediction that you will win. It says the Commission may order specified remedies if it is satisfied that a defect or other pleaded allegation is proved.",
+              "evidence": [
+                {
+                  "id": "E2",
+                  "supporting_quote": "Where the District Commission is satisfied that the goods complained against suffer from any of the defects specified in the complaint or that any of the allegations contained in the complaint about the services or any unfair trade practices, or claims for compensation under product liability are proved"
+                },
+                {
+                  "id": "E2",
+                  "supporting_quote": "it shall issue an order to the opposite party directing him to do one or more of the following"
+                }
+              ]
+            },
+            {
+              "text": "The evidence does not establish an exact award for your appliance dispute. It describes possible orders, including repair, replacement, refund with interest as decided, and compensation for loss or injury, but provides no case-specific amount or method for calculating one.",
+              "evidence": [
+                {
+                  "id": "E2",
+                  "supporting_quote": "to remove the defect pointed out by the appropriate laboratory from the goods in question"
+                },
+                {
+                  "id": "E2",
+                  "supporting_quote": "to replace the goods with new goods of similar description which shall be free from any defect"
+                },
+                {
+                  "id": "E2",
+                  "supporting_quote": "to return to the complainant the price, or, as the case may be, the charges paid by the complainant along with such interest on such price or charges as may be decided"
+                },
+                {
+                  "id": "E2",
+                  "supporting_quote": "to pay such amount as may be awarded by it as compensation to the consumer for any loss or injury suffered by the consumer due to the negligence of the opposite party"
+                }
+              ]
+            }
+          ]
+        },
+        "sources": [
+          {
+            "id": "E2",
+            "section_id": "7e44ca7ac9442abdb45e22d410ccc633c2275e70b979707b3900f8b33cc9acc2",
+            "section_number": 39,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 21,
+                "start_char": 1233,
+                "end_char": 3296
+              },
+              {
+                "page_number": 22,
+                "start_char": 0,
+                "end_char": 1229
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. Current amendments and commencement have not been verified.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "3",
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3977,
+          "input_tokens_details": {
+            "cache_write_tokens": 3974,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3974
+            }
+          },
+          "output_tokens": 407,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4384
+        },
+        "store": false
+      },
+      "observed_status": "insufficient_evidence",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": null,
+      "usage": {
+        "input_tokens": 3977,
+        "input_tokens_details": {
+          "cache_write_tokens": 3974,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3974
+          }
+        },
+        "output_tokens": 407,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4384
+      },
+      "elapsed_seconds": 2.765149199999996
+    }
+  ]
+}

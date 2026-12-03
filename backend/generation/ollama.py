@@ -63,14 +63,18 @@ class OllamaSettings:
             raise GenerationError("Invalid Ollama context, output or timeout limits.")
 
 
-def prepare_request(question: str, evidence: tuple[Evidence, ...], settings: OllamaSettings) -> dict:
+def build_messages(question: str, evidence: tuple[Evidence, ...]) -> list[dict]:
     if not isinstance(question, str) or not question.strip() or len(question) > 100_000:
         raise GenerationError("Provide a nonempty question of at most 100,000 characters.")
     if not evidence:
         raise GenerationError("No evidence is available for generation.")
-    messages = [{"role": "system", "content": SYSTEM_PROMPT},
+    return [{"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": json.dumps({"question": question,
                     "evidence": [asdict(item) for item in evidence]}, ensure_ascii=False)}]
+
+
+def prepare_request(question: str, evidence: tuple[Evidence, ...], settings: OllamaSettings) -> dict:
+    messages = build_messages(question, evidence)
     # Local models do not use OpenAI's tokenizer. Reserve one token per UTF-8 byte
     # plus 512 template tokens, a deliberately conservative local-model guard.
     # This may refuse inputs which would fit. Never silently drop/truncate parents.

@@ -273,3 +273,113 @@ tests skipped**, 11.28 seconds locally; `git diff --check` passed. Tests include
 zero-price/no-fallback request settings, rejection of unreviewed or paid IDs,
 shared prompt identity, required Liquid reasoning, malformed output rejection,
 background citation validation, one request per generation and comparison hash checks.
+
+## Expanded 32-question OpenAI run
+
+The developer requested leaving OpenRouter aside and testing the existing 32
+cases with OpenAI. Ran `gpt-6-luna`, reasoning `none`, schema 3 and a 900-token
+output limit, once per question. No OpenRouter requests, fresh retrieval,
+re-embedding, retries or automatic answer repairs. The original question set,
+rankings, provisional labels and prior measurements were preserved.
+
+Used the saved **top-five** chunk rankings and complete parent sections. This
+matches the expanded retrieval benchmark, whose top five contain every provisional
+target section for the 24 supported questions. It differs from the earlier four
+top-one generation probes, so this is not a controlled score regression against
+those four. The earlier comparison does not predict broader generation reliability.
+
+The original OpenAI adapter inherited Ollama's 8K conservative context guard,
+which rejected the 24,519-character definitions parent even at top one. Extracted
+the existing message builder without changing the messages. OpenAI now uses a
+separate 65,536-byte conservative application budget including the serialized
+schema and a 512-unit reserve, with output-token allowance also reserved. This is
+an application cap, not Luna's actual context-window size or an exact token count.
+Ollama and OpenRouter input guards remain as before. No parent was shortened or
+removed; the largest selected parent bundle was 32,908 characters. All 32 cases
+passed preflight before the first paid request.
+
+The evaluation-only CLI is `scripts/evaluate_generation_expanded.py`. It verifies
+the question-file hash and ordered IDs against the saved retrieval report,
+checks exact question text, reconstructs evidence from the validated local corpus,
+and preflights every request. It explicitly requires `--allow-provisional` for a
+live run on provisional labels. Expected generation statuses are derived as
+`retrieve → answered`, `abstain → insufficient_evidence`; these are engineering
+expectations rather than independently reviewed answer labels. It does not add
+clarification or injection probes to the 32 original questions.
+
+### Measured results
+
+| Category | Questions | Validated answers matching expected status | Rejected quotations |
+| --- | ---: | ---: | ---: |
+| Baseline | 8 | 6 | 2 |
+| Paraphrase | 8 | 3 | 5 |
+| Scenario | 8 | 4 | 4 |
+| Unsupported | 8 | 3 | 5 |
+| Total | 32 | 16 | 16 |
+
+All 32 requests returned usage data. **16/32 passed the response validator**;
+all 16 passed outputs matched the provisional expected status. The remaining
+16 failed because at least one supporting quotation did not match its cited
+section after whitespace normalization. No validation check was relaxed.
+There were no reported transport, context-budget or truncation errors in this run.
+
+For supported questions, **13/24** produced a validated answer and all 13 cited
+all their provisional target sections. For unsupported questions, **3/8** produced
+a validated `insufficient_evidence` response: tenancy, exact filing fee and
+guaranteed outcome. The other five unsupported responses failed quote validation;
+they are not counted as successful abstentions. Their raw statuses and rejected
+answer text were not retained by the existing fail-closed generator, so this run
+does not establish whether those five had selected the right status before failing.
+Likewise, quotation mismatch alone does not establish a fabricated legal claim:
+it can also arise from altered quotation text or a reference to the wrong evidence.
+
+Mean latency among validated answers: **2.4850 seconds**; median **2.2471 seconds**.
+These statistics exclude rejected answers and are not a general latency benchmark.
+Usage for all 32 requests, including rejected answers: **152,496 input tokens**
+(152,400 cache-write tokens, zero cached-read tokens), **9,521 output tokens**,
+and zero reasoning tokens. Using the previously recorded model-page Standard
+rates gives an estimated **$0.0238201**, about 2.38 US cents. This is not a
+verified account charge or invoice. Larger top-five parent bundles explain the
+higher input volume than the earlier top-one probes.
+
+### Inspection and limits
+
+Agent inspection of the validated outputs against their stored quotations found
+correct target-section identification in the baseline provision-location answers.
+The manufacturer scenario cites both sections 84 and 87; the limitation scenario
+retains sufficient cause and recorded-reasons conditions without deciding the
+individual facts. The successful fee abstention avoids inventing a rupee amount.
+These observations do not establish that every claim is sufficiently supported or
+that every material qualification is present. Some short answers quote headings
+or introductory lines, which can support locating a provision but do not explain
+all its legal grounds. Coverage-absence statements in unsupported background are
+not fully proven by a single positive quotation. Independent legal review remains
+outstanding, and current-law metadata is still unreconciled.
+
+The primary measured failure is quotation reliability with a larger question set
+and multiple evidence passages. This test does not isolate whether context size,
+ranking, prompt design, source artifacts or model capability causes the failures.
+Do not infer a general 50% legal-accuracy score or claim the model routed half the
+questions incorrectly. M2 generation is **not accepted** on these results.
+
+Artifacts:
+
+- [All 32 preflight cases](../data/processed/consumer_protection_2019.generation-openai-expanded-preflight.json)
+- [Live answers, failures, per-category metrics and token usage](../data/processed/consumer_protection_2019.generation-openai-expanded-schema3.json)
+
+Reproduce with `OPENAI_API_KEY` in the environment:
+
+```powershell
+.venv/Scripts/python.exe -m scripts.evaluate_generation_expanded
+.venv/Scripts/python.exe -m scripts.evaluate_generation_expanded --live --allow-provisional --output data/processed/new-expanded-generation.json
+```
+
+Verification: **179 passed, 8 database integration tests skipped**, 11.58 seconds
+locally; `git diff --check` passed. New tests cover long-parent preservation and
+upper-bound rejection, all-32 no-client preflight, question-hash mismatch rejection
+and errors remaining in metric denominators. No database behavior changed.
+
+Learning checkpoint: why can retrieval target coverage be 24/24 while only 13/24
+supported requests produce a validated answer? Trace the saved ranking, complete
+parent expansion, model response and quotation check. Which additional evidence
+would distinguish a wrong evidence ID from an altered quote in a rejected answer?

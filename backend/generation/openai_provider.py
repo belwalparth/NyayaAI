@@ -1,14 +1,18 @@
 """Small, explicit OpenAI adapter sharing the local prompt and answer validator."""
 
 from dataclasses import dataclass
+import json
 
 from openai import OpenAI, OpenAIError
 
 from backend.generation.answers import ANSWER_SCHEMA, Evidence, GenerationError, display_result, validate_answer
-from backend.generation.ollama import OUTPUT_SCHEMA_VERSION, OllamaSettings, prepare_request
+from backend.generation.ollama import OUTPUT_SCHEMA_VERSION, build_messages
 
 
 DEFAULT_OPENAI_MODEL = "gpt-6-luna"
+# Conservative byte-based application cap, well below Luna's context capacity.
+# Unlike the local model's 8K budget, this admits complete long legal sections.
+OPENAI_CONTEXT_BYTE_BUDGET = 65_536
 
 
 @dataclass(frozen=True)
@@ -26,11 +30,13 @@ class OpenAISettings:
 
 
 def prepare_openai_request(question: str, evidence: tuple[Evidence, ...], settings: OpenAISettings) -> dict:
-    # Preserve exactly the comparison's prompt, evidence and conservative input guard.
-    shared = prepare_request(question, evidence, OllamaSettings(num_predict=settings.max_output_tokens))
+    messages = build_messages(question, evidence)
+    bound = len(json.dumps({"messages": messages, "schema": ANSWER_SCHEMA}, ensure_ascii=False).encode("utf-8")) + 512
+    if bound + settings.max_output_tokens > OPENAI_CONTEXT_BYTE_BUDGET:
+        raise GenerationError("Full evidence exceeds the conservative OpenAI context budget; parents were not truncated.")
     # OpenAI disallows root anyOf. Status invariants remain enforced locally by
     # validate_answer; record this grammar difference rather than changing Qwen.
-    return {"model": settings.model, "input": shared["messages"], "store": False,
+    return {"model": settings.model, "input": messages, "store": False,
             "reasoning": {"effort": "none"}, "max_output_tokens": settings.max_output_tokens,
             "text": {"format": {"type": "json_schema", "name": "legal_answer",
                                 "strict": True, "schema": ANSWER_SCHEMA}}}

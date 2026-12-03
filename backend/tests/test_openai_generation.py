@@ -1,6 +1,7 @@
 """Offline provider boundary checks; never call the API."""
 
 import json
+from dataclasses import replace
 from types import SimpleNamespace
 
 import pytest
@@ -23,6 +24,16 @@ def test_openai_preserves_prompt_and_full_evidence(evidence):
     assert payload["store"] is False
     assert payload["max_output_tokens"] == 900
     assert payload["reasoning"] == {"effort": "none"}
+
+
+def test_openai_long_parents_are_preserved_with_a_bounded_input_budget(evidence):
+    large = (replace(evidence[0], text="x" * 25_000),)
+    payload = prepare_openai_request("Test?", large, OpenAISettings())
+    assert json.loads(payload["input"][1]["content"])["evidence"][0]["text"] == large[0].text
+    with pytest.raises(GenerationError, match="context budget"):
+        prepare_request("Test?", large, OllamaSettings())
+    with pytest.raises(GenerationError, match="OpenAI context budget"):
+        prepare_openai_request("Test?", (replace(evidence[0], text="x" * 70_000),), OpenAISettings())
 
 
 @pytest.mark.parametrize("kind", ["valid", "unknown-citation", "wrong-quote", "bad-status", "incomplete", "refusal"])
