@@ -16,6 +16,7 @@ from backend.retrieval.database import (
 from backend.retrieval.embeddings import EmbeddingSpec
 from backend.retrieval.indexing import index_missing
 from backend.retrieval.search import search_exact
+from backend.retrieval.hybrid import lookup_sections, search_hybrid, search_keywords
 
 
 pytestmark = pytest.mark.integration
@@ -161,3 +162,36 @@ def test_identical_text_in_new_snapshot_reuses_vectors_without_calls(connection,
             pytest.fail("Identical text must reuse the matching provider/model cache")
     assert index_missing(connection, second.corpus_id, TEST_SPEC, NoRequestsAllowed()) == 0
     assert missing_embeddings(connection, second.corpus_id, TEST_SPEC) == []
+
+
+def test_keyword_search_stemming_stopwords_and_snapshot_scope(connection, retrieval_corpus):
+    import_corpus(connection, retrieval_corpus)
+    hits = search_keywords(connection, [retrieval_corpus.corpus_id], "definitions goods")
+    assert hits and any(h.chunk["section_number"] == 2 for h in hits)
+    assert all(h.corpus_id == retrieval_corpus.corpus_id for h in hits)
+    assert search_keywords(connection, ["unknown-snapshot"], "goods") == ()
+    assert search_keywords(connection, [retrieval_corpus.corpus_id], "the and of") == ()
+    assert search_keywords(connection, [retrieval_corpus.corpus_id], "'; DROP TABLE sections; -- goods")
+    assert connection.execute("SELECT count(*) FROM sections").fetchone()[0] > 0
+
+
+def test_explicit_lookup_needs_no_embeddings_and_reports_missing_sections(connection, retrieval_corpus):
+    import_corpus(connection, retrieval_corpus)
+    result = search_hybrid(connection, [retrieval_corpus.corpus_id], TEST_SPEC, "Explain section 2(1)")
+    assert result.retrieval_mode == "section_lookup"
+    assert [p["text"] for p in result.parent_sections] == [s.text for s in retrieval_corpus.sections if s.section_number == 2]
+    assert len(result.matches) == 1 and result.matches[0].rrf_score is None
+    missing = lookup_sections(connection, [retrieval_corpus.corpus_id], "sections 2 and 9999")
+    assert missing.missing_sections == (9999,)
+    assert "requested_section_not_found" in missing.warnings
+    assert not lookup_sections(connection, ["unknown-snapshot"], "section 2").matches
+
+
+def test_hybrid_live_sql_preserves_source_and_score_meanings(connection, retrieval_corpus):
+    embed_fixture(connection, retrieval_corpus)
+    result = search_hybrid(connection, [retrieval_corpus.corpus_id], TEST_SPEC, "fictional goods definition", vector(1))
+    assert result.matches and result.retrieval_mode == "hybrid_rrf"
+    assert all(m.rrf_score > 0 for m in result.matches)
+    expected = {s.section_id: s.text for s in retrieval_corpus.sections}
+    assert all(p["text"] == expected[p["section_id"]] for p in result.parent_sections)
+    assert "rrf_score_is_not_cosine_or_legal_confidence" in result.warnings

@@ -1,4 +1,4 @@
-# M2 Phase A: embeddings and exact retrieval — guided walkthrough
+# M2/M3 retrieval — guided walkthrough
 
 The developer approved the implementation and dependencies, initially deferring
 live indexing. On 2026-12-02, the developer explicitly approved live indexing and
@@ -746,3 +746,130 @@ References: [OpenAI embeddings](https://developers.openai.com/api/docs/guides/em
 [pgvector exact search](https://github.com/pgvector/pgvector),
 [pgvector Psycopg adapter](https://github.com/pgvector/pgvector-python), and
 [Psycopg transactions](https://www.psycopg.org/psycopg3/docs/basic/transactions.html).
+
+## M3 Phase A: keywords, section lookup and RRF
+
+The developer approved this phase after accepting the M2 engineering checkpoint.
+Implemented an optional retrieval path, not a new default. No new dependencies,
+search service, stored-vector changes, source edits, persistent schema changes or
+generation changes. With 110 chunks, PostgreSQL can compute text-search vectors
+at query time for this first measurement; an index is deferred until justified.
+
+### Code and data flow
+
+`backend/retrieval/hybrid.py` contains the new logic:
+
+1. `explicit_sections()` recognizes expressions such as `section 35`, `section
+   69(2)` and `sections 84 and 87`. Bare numbers in dates, prices or counts are
+   not section references. Unsupported ranges and section zero are rejected
+   rather than silently converted into a different request.
+2. `lookup_sections()` uses parameterized SQL and the explicitly selected corpus
+   snapshots. It returns one representative chunk per matching parent plus the
+   **complete parent text**. A subsection reference currently selects its whole
+   parent section; this is not subsection-level parsing. Unknown sections are
+   reported as missing, with no silent semantic fallback. Multiple selected
+   sources sharing a section number and top-k truncation produce warnings.
+   This route requires neither embeddings nor an OpenAI key.
+3. `search_keywords()` tokenizes question words, combines them with OR and passes
+   them to PostgreSQL's English `websearch_to_tsquery`. PostgreSQL removes stop
+   words and stems terms. It ranks matching existing chunks with `ts_rank_cd`,
+   normalization 34 (document length and score normalization). No user-supplied
+   SQL or raw query operators are executed. These are English lexical heuristics,
+   not BM25 or a learned relevance score. See PostgreSQL's
+   [query and ranking controls](https://www.postgresql.org/docs/17/textsearch-controls.html)
+   and [text-search functions](https://www.postgresql.org/docs/17/functions-textsearch.html).
+4. `fuse_rankings()` combines the two ordered chunk lists. For each distinct
+   `(corpus_id, chunk_id)`, it sums `1 / (60 + rank)` for lists containing that
+   chunk. Duplicate entries cannot add another vote. Equal scores use corpus/chunk
+   IDs for deterministic ordering. The fixed rank constant follows the original
+   [RRF paper](https://cormack.uwaterloo.ca/cormack/cormacksigir09-rrf.pdf); its
+   reported benefits do not guarantee gains on this dataset.
+5. `search_hybrid()` uses direct lookup when the query explicitly names a section;
+   otherwise it runs existing exact vector search plus keyword search and fuses
+   their top-k candidates. Each returned match exposes cosine similarity,
+   keyword score, individual ranks and RRF score as distinct values. The fused
+   score is neither cosine similarity nor legal confidence. Source metadata,
+   warnings and full parents are preserved.
+
+`scripts/search_corpus.py` adds `--retrieval hybrid`; `vector` remains the default.
+Direct section requests stay local. Other hybrid requests still need the same one
+query embedding as vector search; rank fusion itself adds no model call. This CLI
+returns evidence only, and generation is not switched to hybrid automatically.
+The library functions remain usable separately for explicit lookups or keyword
+inspection. No production query text is persisted by these functions.
+
+### Actual zero-API evaluation
+
+`scripts/evaluate_hybrid.py` compares saved vector top-five rankings with keyword
+top-five rankings computed on real local PostgreSQL, then equal-weight RRF over
+their union. It validates the question-file hash, ordered IDs, question text and
+corpus through the existing replay loader. It imports validated evidence into a
+script-generated disposable schema and removes only that schema afterwards.
+There are no query embeddings or generation requests, and development corpus
+tables are not rewritten. Scores reflect vector candidates already saved at five;
+the experiment cannot say what deeper semantic candidate lists would achieve.
+
+Measured on 24 provisionally supported questions; the other eight requests remain
+unscored retrieval probes. Retrieval does not measure abstention or claim support.
+
+| Ranking | Mean section recall@1 | Mean section recall@5 | MRR@5 |
+| --- | ---: | ---: | ---: |
+| Saved vector baseline | 0.81250 | 1.00000 | 0.90417 |
+| PostgreSQL keyword | 0.12500 | 0.58333 | 0.28264 |
+| Equal-weight RRF | 0.45833 | 0.95833 | 0.62986 |
+
+**Hybrid regressed and is not promoted to the default.** In the complaint question,
+section 35 was at vector rank five and drops outside the hybrid top five. For the
+advertisement question, section 21 improves from vector rank two to hybrid rank
+one, but that isolated gain does not offset the broader losses. Broad OR matching,
+common domain words, length normalization, shallow candidates and equal weighting
+are possible contributors; this run does not isolate their causal effects. No
+weights were tuned against these labels to claim an independent improvement.
+
+Mean complete-parent characters for supported questions were 11,590.625 for
+vector, 4,267.083 for keyword and 8,372.625 for hybrid. The lower context volume is
+not evidence of a safe token-cost reduction: keyword/hybrid also lose relevant
+sections. Generation, real token cost and answer quality were not measured here.
+
+Four additional direct-lookup probes passed: section 35, section 69(2), sections
+84 and 87, and missing section 9999. Whole parents are unchanged. These are
+functional lookup probes, separate from the original 32-question semantic benchmark.
+
+Results: [rankings, category metrics and direct probes](../data/processed/consumer_protection_2019.retrieval-hybrid-replay.json).
+Incremental model API requests/cost for this evaluation: **zero / $0**.
+
+Reproduce (Docker Desktop and the existing local database service must be running):
+
+```powershell
+.venv/Scripts/python.exe -m scripts.evaluate_hybrid
+docker compose run --rm --no-deps backend python -m scripts.evaluate_hybrid --run --allow-provisional --output data/processed/new-hybrid-report.json
+```
+
+Use a new output filename. The `--run` flag enables only local database work;
+`--allow-provisional` acknowledges the unreviewed labels. No `.env` values or keys
+are printed. Docker was initially stopped during implementation and was started
+along with the existing repository database service. The first comparison caught
+tuple/list differences between dataclass artifacts and PostgreSQL JSON; comparison
+now normalizes JSON representations while still rejecting changed source text.
+
+### Verification and review checkpoint
+
+- Local suite: **209 passed, 11 PostgreSQL tests skipped**, 14.46 seconds.
+- Full suite with real local PostgreSQL in Docker: **220 passed**, 25.74 seconds.
+  This includes the 11 database tests, including new SQL keyword, direct lookup
+  without embeddings and hybrid source-preservation tests. Pytest's cache plugin
+  was disabled for the final run because the source mounts are read-only.
+- Tests cover explicit references, no accidental numeric matching, unsupported
+  ranges, missing sections, SQL metacharacters, stop words, scope isolation,
+  duplicate votes, exact RRF arithmetic, empty-keyword fallback, deterministic
+  ranking, source consistency and no-API preflight/direct CLI routing.
+- `git diff --check` passed. No generation benchmark was rerun and no M2 result
+  was overwritten. Cross-encoder reranking, HNSW and default promotion remain
+  outside this implementation checkpoint.
+
+Learning exercises: compute the fused scores for A at vector rank 1 only and B at
+vector rank 2 plus keyword rank 1. Explain why combining their raw scores would be
+misleading. Then inspect the complaint ranking: why can adding a search signal
+reduce recall? Finally, explain why a section-lookup hit is evidence location,
+not proof that this section alone establishes a legal answer. Review this phase's
+regression before adding complexity or changing the default.
