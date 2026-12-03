@@ -573,3 +573,99 @@ Learning exercise: select a real passage ID but deliberately change the claim to
 an unsupported conclusion in an offline test. Explain why exact extraction passes
 while semantic support is still unverified. Then trace the selected ID through
 `SourceSpan`, the section-relative slice and the trusted source-link renderer.
+
+## Full 32-question source-span run
+
+The developer explicitly requested one more complete 32-case run with the refined
+source-span approach. Ran the unchanged schema-4 implementation once per question,
+using Luna with reasoning `none`, the 900-token output limit, saved top-five
+rankings and complete parent context. No OpenRouter, fresh embeddings, retries,
+second-model judging or runtime code changes. All 32 passed offline preflight
+before the paid run. Public diagnostic capture was enabled for this fixed,
+hash-verified set; no rejected responses occurred.
+
+### Actual results
+
+| Category | Questions | Validated responses matching expected status | Errors |
+| --- | ---: | ---: | ---: |
+| Baseline | 8 | 8 | 0 |
+| Paraphrase | 8 | 8 | 0 |
+| Scenario | 8 | 8 | 0 |
+| Unsupported | 8 | 8 | 0 |
+| Total | 32 | 32 | 0 |
+
+All **24 supported questions were answered**, with all provisional target sections
+cited, and all **8 unsupported requests returned validated insufficient-evidence
+responses**. The original schema-3 run produced 16 validated outputs; its report
+remains unchanged. This is a comparison between implementations with different
+model-facing citation contracts, not a controlled measure of the model's legal
+accuracy. Expected statuses are still derived from provisional retrieval labels.
+
+Mean elapsed time: **1.8588 seconds**; median: **1.7579 seconds**. All 32 requests
+returned usage data. Input: **170,636 tokens**, including **155,637 cache-write**
+and **14,903 cached-read** tokens. Output: **5,445 tokens**, zero reasoning tokens.
+Using the previously recorded Standard input/cache/output rates gives an estimate
+of **$0.022335755**, about **2.23 US cents**, not a verified billing charge.
+
+Relative to the earlier schema-3 run, input increased from 152,496 to 170,636 tokens
+because passages and allowed-ID lists add labels/schema content; output decreased
+from 9,521 to 5,445 because the model selects IDs rather than reproducing quotes.
+The source context was deliberately retained, not optimized for input cost.
+Caching differs between runs, so these costs and timings do not establish a general
+cost or speed improvement. No further paid calls were made after this measurement.
+
+### Exact-source audit and a remaining support gap
+
+An offline audit reconstructed each question's evidence from the validated corpus
+and saved rankings. It checked all **62 extracted quotations** against the exact
+section-relative slices, verified selected passage metadata and trusted source
+metadata, and reapplied the existing answer validator. All checks passed. Question,
+corpus and retrieval-report hashes match the original expanded run.
+
+Agent inspection also found a substantive citation-support gap:
+
+- **`paraphrase-definitions`, claim 2:** the claim explains unfair trade practice
+  and lists later examples/qualifications about gifts and prizes, safety standards,
+  hoarding, spurious goods, receipts/refunds, confidential consumer information
+  and a 30-day provision. Its five selected passages stop within section 2(47)(ii),
+  before those later clauses. The selected text supports the definition and some
+  early examples, but not the entire long claim.
+
+This does not establish that the extra statements are fabricated: the full source
+section was supplied to the model. It establishes that **the selected citations
+do not fully cover what the claim says**. Correct section coverage and exact
+quotation extraction cannot detect that semantic gap. This is at least one issue
+found during inspection, not an independently validated count of every support
+error in the dataset. No 31/32 or 32/32 legal-correctness score is justified.
+
+Other inspected responses identify the expected provisions and retain qualifications
+in the mediation/limitation scenarios. Most unsupported responses abstain without
+background; current-version and guaranteed-outcome responses include cited context.
+Those observations are snapshot inspection only, not independent legal validation.
+The corpus still has current-amendment and commencement gaps. This 32-case set
+does not add dedicated clarification or source-injection probes for schema 4.
+
+M2 remains open for claim-support and safety review. Do not weaken citation checks
+or automatically rerun cases to replace this recorded outcome.
+
+Artifacts:
+
+- [32-case schema-4 preflight](../data/processed/consumer_protection_2019.generation-openai-expanded-spans-preflight.json)
+- [All answers, statuses, source spans and usage](../data/processed/consumer_protection_2019.generation-openai-expanded-spans.json)
+- [Complete source-slice audit, comparison and support finding](../data/processed/consumer_protection_2019.generation-openai-expanded-spans-review.json)
+
+No runtime code changed for this evaluation. Verification was the completed
+32-case preflight/live run plus the offline 62-quotation audit and
+`git diff --check`. The implementation suite was last run in the preceding
+checkpoint: **198 passed, 8 database integration tests skipped**; it was not rerun
+or represented as a new test result here.
+
+Learning checkpoint: why can an answer cite the correct Act section, contain
+only exact source quotations, and still say more than its selected passages
+support? Inspect the second paraphrase-definitions claim alongside its five spans.
+
+After this run, the developer accepted the M2 engineering checkpoint as sufficient
+to move forward. The claim-support finding remains open for reliability work;
+this human progression decision does not establish independent legal correctness
+or approve public release. M3 implementation remains subject to the milestone
+approach/approval workflow recorded in the plan.

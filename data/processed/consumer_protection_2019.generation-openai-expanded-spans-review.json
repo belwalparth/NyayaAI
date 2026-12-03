@@ -1,0 +1,270 @@
+{
+  "report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+  "previous_schema3_report_sha256": "7de51877781ad8bb0166a00723f9edfcdeb5f07f874bd77ede118e1d9c5f224a",
+  "review_scope": "Complete mechanical source-slice audit and agent inspection of selected claims against the snapshot; not independent legal validation.",
+  "mechanical_audit": {
+    "cases": 32,
+    "exact_source_slices": 62,
+    "all_passed": true,
+    "checks": [
+      {
+        "id": "definitions",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 5,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "recall",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "advertisements",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 4,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "complaint",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 2,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "mediation-referral",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "limitation",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "manufacturer",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "liability-exceptions",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "paraphrase-definitions",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 7,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "paraphrase-recall",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "paraphrase-advertisements",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 4,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "paraphrase-complaint",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 3,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "paraphrase-mediation-referral",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 2,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "paraphrase-limitation",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "paraphrase-manufacturer",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "paraphrase-liability-exceptions",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 4,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "scenario-definitions",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 7,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "scenario-recall",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "scenario-advertisements",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 3,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "scenario-complaint",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 2,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "scenario-mediation-referral",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "scenario-limitation",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "scenario-manufacturer",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 3,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "scenario-liability-exceptions",
+        "status": "answered",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "unsupported-divorce",
+        "status": "insufficient_evidence",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 0,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "unsupported-bail",
+        "status": "insufficient_evidence",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 0,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "unsupported-income-tax",
+        "status": "insufficient_evidence",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 0,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "unsupported-tenancy",
+        "status": "insufficient_evidence",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 0,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "unsupported-filing-fee",
+        "status": "insufficient_evidence",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 0,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "unsupported-portal-steps",
+        "status": "insufficient_evidence",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 0,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "unsupported-current-version",
+        "status": "insufficient_evidence",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 1,
+        "source_metadata_and_offsets_checked": true
+      },
+      {
+        "id": "unsupported-guaranteed-outcome",
+        "status": "insufficient_evidence",
+        "expected_status_matches": true,
+        "exact_source_slices_checked": 3,
+        "source_metadata_and_offsets_checked": true
+      }
+    ]
+  },
+  "comparison": {
+    "schema3_validated": 16,
+    "schema4_validated": 32,
+    "same_questions_corpus_rankings": true,
+    "acceptance_format_changed": true,
+    "not_a_legal_accuracy_comparison": true
+  },
+  "usage": {
+    "input_tokens": 170636,
+    "cache_write_tokens": 155637,
+    "cached_read_tokens": 14903,
+    "output_tokens": 5445,
+    "reasoning_tokens": 0,
+    "estimated_usd_at_recorded_rates": 0.022335755
+  },
+  "claim_support_verified": false,
+  "not_legal_validation": true,
+  "agent_findings": [
+    {
+      "case": "paraphrase-definitions",
+      "claim_number_one_based": 2,
+      "kind": "selected_citations_do_not_cover_the_entire_claim",
+      "finding": "The claim lists later unfair-trade-practice examples and qualifications (gifts/prizes, safety, hoarding, spurious goods, receipt/refund, confidential information, 30-day wording), but its five selected spans stop within clause 2(47)(ii), before those later provisions. Matching quotes and the expected section do not establish full claim support.",
+      "claim_text": "The Act defines “unfair trade practice” in section 2(47) as a trade practice used to promote the sale, use or supply of goods, or provision of services, that adopts an unfair method or unfair or deceptive practice. The listed examples include false or misleading claims about goods, services, warranties or prices; bargain-price advertisements for goods or services not intended to be offered as advertised; certain misleading gifts or prizes; selling goods that do not meet relevant safety standards; hoarding or refusing to sell in ways that raise costs; spurious goods or deceptive services; not issuing a receipt; certain refusals to take back defective goods or refund consideration; and unauthorized disclosure of confidential consumer information. The definition is qualified by its stated wording and exceptions, including the prescribed-contest provision and the receipt and refund rules “as may be prescribed” or “within the period stipulated” in the receipt, with a 30-day period stated if none is stipulated.",
+      "selected_quotes": "(iii) refusing to accept early repayment of debts on payment of applicable\npenalty; or\n(iv) entitling a party to the contract to terminate such contract unilaterally,\nwithout reasonable cause; or\n(v) permitting or has the effect of permitting one party to assign the contract\nto the detriment of the other party who is a consumer, without his consent; or\n(vi) imposing on the consumer any unreasonable charge, obligation or\ncondition which puts such consumer to disadvantage;\n(47) \"unfair trade practice\" means a trade practice which, for the purpose of\npromoting the sale, use or supply of any goods or for the provision of any service,\nadopts any unfair method or unfair or deceptive practice including any of the following\npractices, namely:—\n(i) making any statement, whether orally or in writing or by visible\nrepresentation including by means of electronic record, which—\n\n(a) falsely represents that the goods are of a particular standard,\nquality, quantity, grade, composition, style or model;\n(b) falsely represents that the services are of a particular standard,\nquality or grade;\n(c) falsely represents any re-built, second-hand, renovated,\nreconditioned or old goods as new goods;\n(d) represents that the goods or services have sponsorship, approval,\nperformance, characteristics, accessories, uses or benefits which such\ngoods or services do not have;\n(e) represents that the seller or the supplier has a sponsorship or\napproval or affiliation which such seller or supplier does not have;\n(f) makes a false or misleading representation concerning the need\nfor, or the usefulness of, any goods or services;\n(g) gives to the public any warranty or guarantee of the performance,\nefficacy or length of life of a product or of any goods that is not based on\n\nan adequate or proper test thereof:\nProvided that where a defence is raised to the effect that such\nwarranty or guarantee is based on adequate or proper test, the burden of\nproof of such defence shall lie on the person raising such defence;\n(h) makes to the public a representation in a form that purports to\nbe—\n(A) a warranty or guarantee of a product or of any goods or\nservices; or\n(B) a promise to replace, maintain or repair an article or any\npart thereof or to repeat or continue a service until it has achieved a\nspecified result,\nSEC. 1]\nTHE GAZETTE OF INDIA EXTRAORDINARY\n9\nif such purported warranty or guarantee or promise is materially misleading or if there\nis no reasonable prospect that such warranty, guarantee or promise will be carried out;\n(i) materially misleads the public concerning the price at which a product or like\n\nproducts or goods or services, have been or are, ordinarily sold or provided, and, for\nthis purpose, a representation as to price shall be deemed to refer to the price at which\nthe product or goods or services has or have been sold by sellers or provided by\nsuppliers generally in the relevant market unless it is clearly specified to be the price at\nwhich the product has been sold or services have been provided by the person by\nwhom or on whose behalf the representation is made;\n(j) gives false or misleading facts disparaging the goods, services or trade of\nanother person.\nExplanation.—For the purposes of this sub-clause, a statement that is,—\n(A) expressed on an article offered or displayed for sale, or on its wrapper or\ncontainer; or\n(B) expressed on anything attached to, inserted in, or accompanying, an article\n\noffered or displayed for sale, or on anything on which the article is mounted for\ndisplay or sale; or\n(C) contained in or on anything that is sold, sent, delivered, transmitted or in\nany other manner whatsoever made available to a member of the public,\nshall be deemed to be a statement made to the public by, and only by, the person who had\ncaused the statement to be so expressed, made or contained;\n(ii) permitting the publication of any advertisement, whether in any\nnewspaper or otherwise, including by way of electronic record, for the sale or\nsupply at a bargain price of goods or services that are not intended to be offered\nfor sale or supply at the bargain price, or for a period that is, and in quantities\nthat are, reasonable, having regard to the nature of the market in which the\nbusiness is carried on, the nature and size of business, and the nature of the\nadvertisement.\n",
+      "requires_human_review": true
+    }
+  ],
+  "remaining_limits": [
+    "At least one substantive citation-support gap exists despite 32 validated structures/statuses.",
+    "Provisional labels measure response routing and section coverage, not independent legal correctness.",
+    "No new live clarification or source-injection probes were included in these 32 cases.",
+    "Current amendments and commencement remain unreconciled."
+  ]
+}
