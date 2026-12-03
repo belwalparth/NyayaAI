@@ -8,7 +8,7 @@ from backend.generation.answers import ANSWER_SCHEMA, Evidence, GenerationError,
 from backend.generation.ollama import build_messages
 
 
-SPAN_PROMPT_VERSION = "3"
+SPAN_PROMPT_VERSION = "4"
 
 
 SPAN_SYSTEM_PROMPT = """You provide cautious Indian legal awareness from supplied source passages.
@@ -21,6 +21,9 @@ never summarize a long definition or catalogue using citations covering only par
 For broad questions, identify the relevant provision and give a few supported examples,
 labelled as examples, rather than an exhaustive list. Before returning JSON, remove or
 narrow any clause unsupported by its own selected passages; preserve qualifications.
+For powers, penalties and liability exceptions, retain material prerequisites, defenses
+and procedural safeguards and cite their passages. If these cannot fit, give a narrower
+provision locator rather than an unqualified summary.
 Python copies the exact source quotations;
 do not generate quotation text, offsets, URLs or new IDs. Read the full parent context
 across its passages; passage boundaries are mechanical, not independent legal units.

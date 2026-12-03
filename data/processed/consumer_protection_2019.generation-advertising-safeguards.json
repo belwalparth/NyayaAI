@@ -1,0 +1,266 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "reasoning_effort": "none",
+  "output_schema_version": "4",
+  "max_output_tokens": 900,
+  "prompt_version": "4",
+  "presentation_version": "2",
+  "quotation_audit_included": true,
+  "context_byte_budget": 65536,
+  "top_k": 5,
+  "recorded_at_utc": "2026-12-03T12:55:51.494567+00:00",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "questions_sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb",
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "generation_run": true,
+  "paid_api_calls": true,
+  "rejected_output_diagnostics": true,
+  "attempted_generation_requests": 1,
+  "labels_provisional": true,
+  "expected_status_note": "answered/insufficient_evidence derived from provisional retrieve/abstain labels; not reviewed answer labels.",
+  "not_legal_validation": true,
+  "claim_support_verified": false,
+  "summary": {
+    "questions": 1,
+    "validated_answers": 1,
+    "errors": 0,
+    "expected_status_matches": 1,
+    "status_agreement_over_all_questions": 1.0,
+    "supported_questions": 1,
+    "supported_answered": 1,
+    "unsupported_questions": 0,
+    "unsupported_abstained": 0,
+    "unsupported_abstention_rate_over_all_unsupported": null,
+    "mean_validated_seconds": 3.2886343709997163,
+    "median_validated_seconds": 3.2886343709997163,
+    "supported_answers_citing_all_target_sections": 1
+  },
+  "by_category": {
+    "scenario": {
+      "questions": 1,
+      "validated_answers": 1,
+      "errors": 0,
+      "expected_status_matches": 1,
+      "status_agreement_over_all_questions": 1.0,
+      "supported_questions": 1,
+      "supported_answered": 1,
+      "unsupported_questions": 0,
+      "unsupported_abstained": 0,
+      "unsupported_abstention_rate_over_all_unsupported": null,
+      "mean_validated_seconds": 3.2886343709997163,
+      "median_validated_seconds": 3.2886343709997163,
+      "supported_answers_citing_all_target_sections": 1
+    }
+  },
+  "token_usage": {
+    "responses_with_usage": 1,
+    "input_tokens": 4731,
+    "output_tokens": 229
+  },
+  "scope_note": "Selected public diagnostic cases; top-5 replay with full parents. Errors count against status agreement and abstention; citation matching and target coverage do not prove claim support. No additional clarification or injection cases added.",
+  "cases": [
+    {
+      "id": "scenario-advertisements",
+      "question": "A misleading advert is still running. Which passage describes the Central Authority directing its withdrawal or modification and imposing penalties on a manufacturer or endorser?",
+      "category": "scenario",
+      "expected_behavior": "retrieve",
+      "expected_status": "answered",
+      "expected_evidence": [
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "section_number": 21
+        }
+      ],
+      "label_status": "provisional",
+      "top_k": 5,
+      "supplied_sections": [
+        21,
+        89,
+        20,
+        91,
+        87
+      ],
+      "expected_sections_present": true,
+      "messages_sha256": "d2180d213ba5e69756d7489574017b181b3d7d78bcf22b3fdc6ee9d18b290e67",
+      "result": {
+        "answer": {
+          "status": "answered",
+          "claims": [
+            {
+              "text": "The relevant passage is section 21(1)–(2): after investigation, if the Central Authority is satisfied that an advertisement is false or misleading and prejudicial to consumers’ interests or contrary to consumer rights, it may direct the relevant trader, manufacturer, endorser, advertiser, or publisher to discontinue or modify it. It may also impose a penalty on a manufacturer or endorser of up to ₹10 lakh, and up to ₹50 lakh for each subsequent contravention.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            },
+            {
+              "text": "Before making an order under section 21, the Central Authority must give the person an opportunity to be heard.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "Only the supplied source snapshot was considered.",
+            "Legal information, not definitive legal advice."
+          ],
+          "background": []
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "section_number": 21,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 14,
+                "start_char": 2140,
+                "end_char": 3627
+              },
+              {
+                "page_number": 15,
+                "start_char": 0,
+                "end_char": 1607
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "The relevant passage is section 21(1)–(2): after investigation, if the Central Authority is satisfied that an advertisement is false or misleading and prejudicial to consumers’ interests or contrary to consumer rights, it may direct the relevant trader, manufacturer, endorser, advertiser, or publisher to discontinue or modify it. It may also impose a penalty on a manufacturer or endorser of up to ₹10 lakh, and up to ₹50 lakh for each subsequent contravention.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "21. (1) Where the Central Authority is satisfied after investigation that any\nadvertisement is false or misleading and is prejudicial to the interest of any consumer or is in\ncontravention of consumer rights, it may, by order, issue directions to the concerned trader\nor manufacturer or endorser or advertiser or publisher, as the case may be, to discontinue\nsuch advertisement or to modify the same in such manner and within such time as may be\nspecified in that order.\n(2) Notwithstanding the order passed under sub-section (1), if the Central Authority\nis of the opinion that it is necessary to impose a penalty in respect of such false or misleading\nadvertisement, by a manufacturer or an endorser, it may, by order, impose on manufacturer or\nendorser a penalty which may extend to ten lakh rupees:\nProvided that the Central Authority may, for every subsequent contravention by a\n"
+                  },
+                  {
+                    "id": "E1",
+                    "supporting_quote": "manufacturer or endorser, impose a penalty, which may extend to fifty lakh rupees.\n(3) Notwithstanding any order under sub-sections (1) and (2), where the Central\nAuthority deems it necessary, it may, by order, prohibit the endorser of a false or misleading\nadvertisement from making endorsement of any product or service for a period which may\nextend to one year:\nPower of\nCentral\nAuthority to\nrefer matter\nfor\ninvestigation\nor to other\nRegulator.\nPower of\nCentral\nAuthority to\nrecall goods,\netc.\nPower of\nCentral\nAuthority to\nissue\ndirections and\npenalties\nagainst false\nor misleading\nadvertisements.\nSEC. 1]\nTHE GAZETTE OF INDIA EXTRAORDINARY\n15\nProvided that the Central Authority may, for every subsequent contravention, prohibit\nsuch endorser from making endorsement in respect of any product or service for a period\nwhich may extend to three years.\n"
+                  }
+                ]
+              },
+              {
+                "text": "Before making an order under section 21, the Central Authority must give the person an opportunity to be heard.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "(7) While determining the penalty under this section, regard shall be had to the\nfollowing, namely:—\n(a) the population and the area impacted or affected by such offence;\n(b) the frequency and duration of such offence;\n(c) the vulnerability of the class of persons likely to be adversely affected by\nsuch offence; and\n(d) the gross revenue from the sales effected by virtue of such offence.\n(8) The Central Authority shall give the person an opportunity of being heard before\nan order under this section is passed.\n"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Current amendments and commencement have not been verified.",
+              "Only the supplied source snapshot was considered.",
+              "Legal information, not definitive legal advice."
+            ],
+            "background": []
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "4",
+        "citation_spans": [
+          {
+            "span_id": "fae0df723ee9:0",
+            "evidence_id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "start_char": 0,
+            "end_char": 884
+          },
+          {
+            "span_id": "fae0df723ee9:884",
+            "evidence_id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "start_char": 884,
+            "end_char": 1740
+          },
+          {
+            "span_id": "fae0df723ee9:2579",
+            "evidence_id": "E1",
+            "section_id": "fae0df723ee9a63f1a8b8293ea3c35195c963d200f0fe80f1416931f70c24fda",
+            "start_char": 2579,
+            "end_char": 3094
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 4731,
+          "input_tokens_details": {
+            "cache_write_tokens": 4728,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 4728
+            }
+          },
+          "output_tokens": 229,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 4960
+        },
+        "store": false
+      },
+      "observed_status": "answered",
+      "status_matches_expectation": true,
+      "all_expected_sections_cited": true,
+      "usage": {
+        "input_tokens": 4731,
+        "input_tokens_details": {
+          "cache_write_tokens": 4728,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4728
+          }
+        },
+        "output_tokens": 229,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4960
+      },
+      "elapsed_seconds": 3.2886343709997163
+    }
+  ]
+}

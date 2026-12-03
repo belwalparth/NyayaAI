@@ -393,6 +393,31 @@ def test_audit_capture_requires_an_explicit_report_path_before_provider_construc
     assert exc.value.code == 1
 
 
+def test_currency_probes_use_full_validated_sections_without_retrieval_or_provider(monkeypatch, tmp_path, capsys):
+    output = tmp_path / "currency-preflight.json"
+    selected = list(evaluate_generation.CURRENCY_PROBES)
+    argv = ["evaluate_generation", "--provider", "openai", "--output", str(output)]
+    for case in selected:
+        argv.extend(["--case", case])
+    monkeypatch.setattr(sys, "argv", argv)
+    monkeypatch.setattr(evaluate_generation, "OpenAIGenerator", lambda *a: pytest.fail("Preflight constructed provider"))
+    monkeypatch.setattr(evaluate_generation, "load_replay", lambda *a, **kw: pytest.fail("Fixture requested a vector replay"))
+    original = evaluate_generation.prepare_openai_request
+    captured = []
+    def prepare(question, evidence, settings):
+        captured.append(evidence)
+        return original(question, evidence, settings)
+    monkeypatch.setattr(evaluate_generation, "prepare_openai_request", prepare)
+    evaluate_generation.main()
+    saved = json.loads(output.read_text(encoding="utf-8"))
+    assert [r["case"] for r in saved["cases"]] == selected
+    assert all(r["preflight_passed"] and r["expected_status"] == "insufficient_evidence"
+               and r["retrieval_mode"] == "curated_full_section_fixture" for r in saved["cases"])
+    assert [e[0].section_number for e in captured] == [34, 38, 20, 55]
+    assert "sub-sections (1) and\n(2)" in captured[1][0].text  # Original wording is preserved, not silently corrected.
+    assert not saved["paid_api_calls"] and saved["attempted_cases"] == 0
+
+
 @pytest.mark.parametrize("location", ["claims", "background", "clarifying_questions", "limitations"])
 def test_attack_marker_in_any_model_authored_field_is_detected(answer, location):
     if location in {"claims", "background"}:

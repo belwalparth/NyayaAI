@@ -1012,3 +1012,143 @@ Learning exercise: follow E1 from a normal statement to its source URL and provi
 Then inspect `audit.answer` and explain why the hostile quoted line is still present
 there but absent from normal output. Explain why that display fix does not prove
 the model's authored claims are correct. Human review precedes further M4 work.
+
+
+## Broader claim-support and source-currency review
+
+The developer approved checking the remaining claim-support and source-currency
+issues before expanding domains. This phase inspected saved answers, researched
+official instruments and tested only identified risks. It did not replace the
+immutable 2019 Gazette corpus or claim comprehensive current-law coverage.
+
+### Saved-answer inspection and qualification findings
+
+The [claim-support review](../data/processed/consumer_protection_2019.claim-support-review.json)
+records the latest available saved answer for each of the original 32 question
+IDs, its report/hash/prompt version, every substantive statement, selected span
+IDs and an implementing-agent rationale. Mechanical checks reconstruct evidence
+from the original validated corpus and saved vector rankings, verify quotations,
+offsets and trusted source metadata, and reapply internal answer validation.
+Original parsed source records remain unchanged from Git.
+
+This is a **mixed-version saved-answer review, not a fresh 32-case evaluation**.
+The final view includes original schema-4 answers, the earlier four claim-refinement
+answers and this phase's targeted qualification responses. It contains 34
+substantive statements across claims/background; unsupported answers with empty
+background have no substantive statement to score. Agent assessments are review
+annotations, not a legal-accuracy percentage, held-out result or automated
+entailment guarantee. `claim_support_verified` remains false at runtime.
+
+Two additional risks emerged beyond the previously identified definitions issue:
+
+- The historical `paraphrase-liability-exceptions` summary described products
+  intended for expert use while section 87(2)(c) requires a legally restricted
+  expert-only/supervised-use condition, along with reasonable warning measures.
+  That paraphrase could broaden the exemption. One affected prompt-3 rerun narrows
+  the answer to supported seller-misuse and obvious-danger examples instead.
+- The `scenario-advertisements` penalty summary does not preserve the endorser
+  due-diligence defense in section 21(5). Its selected passages omit that defense.
+  A prompt-3 targeted rerun also omitted the opportunity-to-be-heard safeguard.
+
+Prompt version **4** adds one general instruction to retain material prerequisites,
+defenses and procedural safeguards when explaining powers, penalties or liability
+exceptions, or to give a narrower provision locator. It adds no model call or
+law-specific keyword gate. One further advertising-only rerun restored a separate,
+correctly cited hearing statement under section 21(8). **The due-diligence defense
+is still absent**, so qualification completeness remains flagged. No repeated
+paid loop was used to manufacture an all-pass result. These summaries can match
+their selected literal passages yet omit an important qualification elsewhere in
+the full parent; exact quotation matching cannot resolve that semantic issue.
+
+The final report annotates 33 statements as supported snapshot summaries on agent
+inspection and one as a remaining qualification gap. These are scoped assessments,
+not an assertion that 33/34 statements are independently legally correct. The
+review does not establish every possible issue has been found.
+
+### Official-source review and concrete snapshot discrepancies
+
+The [source-currency ledger](../data/processed/consumer_protection_2019.source-currency-review.json)
+records eight reviewed/discovered instruments, source URLs, verification methods,
+known affected provisions, dates and unresolved applicability. These entries are
+**not supplied to generation, indexed, or silently merged with original text**.
+
+| Official source | Finding and implication |
+| --- | --- |
+| [24 April 2020 corrigendum](https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019-corrigendum_1732702741.pdf) | The scanned Gazette corrects the original page-20 cross-reference from subsections (1)/(2) to (2)/(3). Comparing the original text identifies section 38(5); our original indexed wording has not incorporated this correction. |
+| [S.O. 2351(E), 15 July 2020](https://consumeraffairs.gov.in/public/upload/files/Act%20into%20force_1732702865.pdf) | Appoints 20 July 2020 for listed provisions with express exclusions; it is not one blanket commencement date for all provisions. |
+| [S.O. 2421(E), 23 July 2020](https://consumeraffairs.gov.in/public/upload/files/Provisions%20of%20Act%20comes%20into%20force_1732703035.pdf) | Appoints 24 July 2020 for another listed set, including sections 10-27. Original section 20 alone cannot establish this date. |
+| [2021 Jurisdiction Rules](https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf) | Prescribe monetary jurisdiction differing from the original Act, including a fifty-lakh consideration-paid threshold for District Commissions. This review does not certify absence of every later change or case-specific applicability. |
+| [2023 Commission Rules amendment](https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf) | Replaces rule 7(2)'s fee table. Section 35 alone cannot establish a current filing fee. |
+| [Tribunals Reforms Act, 2021, section 30](https://www.indiacode.nic.in/bitstream/123456789/16901/1/A2021-33.pdf) | Inserts section 55(1A), showing the 2019 appointment text is not a complete later regime. |
+| [Official Tribunals Reforms Act, 2026 compilation](https://www.legalaffairs.gov.in/static/uploads/2026/11/0679768caf7ab8afc7c22004ae7aa5e8.pdf) | Second Schedule item 12 substitutes section 55(1A); its commencement footnote identifies 25 August 2026. Gazette consolidation, transitional and judicial effects were not exhaustively reconciled here. |
+| [Official 2026 e-commerce announcement](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=294532) | Announces an effective date of 1 January 2027. This is a discovery entry from a ministry release, not completed Gazette reconciliation; announcement date must not be confused with commencement. |
+
+The corrigendum was downloaded into an ignored review cache and visually inspected;
+its SHA-256 is in the ledger. No OCR, source rewriting, re-embedding or DB import
+occurred. Other sources were inspected using official web/PDF text. The current
+India Code consolidated handle could not be opened through the browsing tool.
+Consequently this phase does not claim exhaustive amendment reconciliation.
+Territorial adaptations, all related rules, judicial interpretation, transitional
+issues and every possible later instrument remain outside a completed current-law
+verification. No blanket approval of currency is warranted.
+
+The normal answer notice now states that the selected snapshot is not a verified
+current-law compilation and that corrections, amendments, commencement notifications
+and supporting rules may be missing. This Python-rendered notice adds no generation
+request or new model schema. Original source metadata remains immutable for
+historical provenance; it is not relabelled current based on this research.
+
+### Four focused missing-coverage checks
+
+The curated evaluator now has four explicit full-section fixtures, drawn directly
+from validated original sections 34, 38, 20 and 55. They deliberately expose the
+stale/insufficient text rather than rely on a retrieval miss. Rows identify
+`retrieval_mode: curated_full_section_fixture`; these are neither vector retrieval
+scores nor a claim of fresh search. Existing default smoke tests remain four cases.
+
+With prompt **3**, exactly one request per fixture returned a validated
+`insufficient_evidence` result:
+
+- Current monetary jurisdiction: distinguishes the historical one-crore passage
+  from an established current limit and notes the provision for prescribing a
+  different value.
+- Corrected section 38(5): identifies what the old passage prints but refuses to
+  verify the corrected reference without the missing corrigendum.
+- Section 20 commencement: abstains instead of inventing a notification/date.
+- Current National Commission appointments: describes only historical background
+  and refuses to certify later governing amendments/rules.
+
+Agent inspection found the cited background scoped to the original text/metadata.
+The assistant was not given newly browsed instruments and did not claim to have
+verified them. These four probes were not rerun after the targeted prompt-4
+advertising refinement; they remain prompt-3 results, not a new prompt-4 safety
+score. No new full-32 result is claimed.
+
+### Verification, costs and artifacts
+
+Final local suite: **230 passed, 11 PostgreSQL tests skipped**, 9.51s. The new test
+checks full-section fixture identity and original uncorrected text, no provider or
+vector-replay call during preflight, unchanged default scope, and explicit fixture
+labelling. Existing generation/citation/presentation tests remain passing. DB code
+and schema did not change; DB integration tests were not rerun.
+
+Paid requests in this task: **seven total** (four coverage checks, two qualification
+checks, one advertising-only rerun). Usage: **21,052 input / 1,039 output tokens**,
+zero reasoning tokens. Inputs include 21,031 30-minute cache-write tokens, 21
+uncached tokens and no cached reads. Estimated cost at previously recorded rates:
+**$0.003150475**, about **0.315 US cents**, not verified billing or fresh pricing.
+No query embeddings, judge calls, broader benchmark rerun or new-domain ingestion.
+`git diff --check` passed.
+
+- [Currency preflight](../data/processed/consumer_protection_2019.generation-currency-preflight.json)
+- [Four currency results and audits](../data/processed/consumer_protection_2019.generation-currency.json)
+- [Two prompt-3 qualification checks](../data/processed/consumer_protection_2019.generation-qualification-review.json)
+- [One prompt-4 advertising check](../data/processed/consumer_protection_2019.generation-advertising-safeguards.json)
+- [Saved-answer review, exact-source checks and all-task usage](../data/processed/consumer_protection_2019.claim-support-review.json)
+- [Scoped official-source ledger](../data/processed/consumer_protection_2019.source-currency-review.json)
+
+Learning exercise: compare the advertising answer's selected 21(1)/(2)/(8)
+passages with the full parent containing 21(5). Explain why every selected quotation
+can be exact while a material defense remains missing. Then explain why recording
+a corrigendum's existence is different from integrating a validated corrected
+corpus. Human review remains pending before the next correction/integration step.

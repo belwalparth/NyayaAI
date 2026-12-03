@@ -1,0 +1,818 @@
+{
+  "recorded_at_utc": "2026-12-03T12:58:11.326929+00:00",
+  "review_scope": "Implementing-agent inspection of latest available saved answers for the existing 32-question bank, combining historical and targeted runs. Not a fresh 32-case run, an independent legal review or an automated entailment score.",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "answers_reviewed": 32,
+  "statements_reviewed": 34,
+  "assessment_counts": {
+    "supported_snapshot_summary_on_agent_inspection": 33,
+    "qualification_gap_remaining": 1
+  },
+  "checks": [
+    {
+      "id": "definitions",
+      "answer_report": "data/processed/consumer_protection_2019.generation-support-refinement.json",
+      "answer_report_sha256": "38d17018202f3a122bdbc23b2ab888990e633aae787e7555df60ddc5347bafae",
+      "prompt_version": "2",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 2,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "In the supplied 2019 Gazette text of the Consumer Protection Act, 2019, section 2(9) defines “consumer rights,” and section 2(47) defines “unfair trade practice.”",
+          "selected_span_ids": [
+            "13c597f93254:4384",
+            "13c597f93254:17188"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected passages and trusted section metadata identify both 2(9) and 2(47)."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "recall",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 20 of the Consumer Protection Act, 2019 discusses this: it empowers the Central Authority, after investigation and where there is sufficient evidence of a consumer-rights violation or unfair trade practice, to order recall or withdrawal of dangerous, hazardous or unsafe goods and reimbursement of their prices to purchasers. The person must be given an opportunity to be heard before such an order.",
+          "selected_span_ids": [
+            "f6a8bbd38cc4:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Investigation, sufficient evidence, recall/reimbursement and prior hearing are supported by section 20."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "advertisements",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 4,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 21 of the Consumer Protection Act, 2019 concerns the Central Authority’s directions and penalties for false or misleading advertisements. In the supplied 2019 Gazette text, it allows directions to discontinue or modify an advertisement and provides for specified penalties, subject to the section’s qualifications.",
+          "selected_span_ids": [
+            "fae0df723ee9:0",
+            "fae0df723ee9:884",
+            "fae0df723ee9:1740",
+            "fae0df723ee9:2579"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Provision locator and general powers are supported across the selected section 21 passages, including qualifications."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "complaint",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 2,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 35 of the Consumer Protection Act, 2019 describes who may file a complaint with a District Commission and provides that it may be filed electronically in the prescribed manner.",
+          "selected_span_ids": [
+            "c152c12548fd:0",
+            "c152c12548fd:889"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 35 passages support eligible filers and electronic filing subject to prescribed manner."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "mediation-referral",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 37(1)–(2) of the Consumer Protection Act, 2019 describes referral for mediation after admission: at the first hearing after admission, or later, the District Commission may seek the parties’ written consent where settlement appears possible, subject to prescribed exceptions. If both parties consent in writing, the Commission must refer the matter for mediation within five days of receiving that consent.",
+          "selected_span_ids": [
+            "3a11f59a3959:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 37 supports post-admission conditional referral, prescribed exceptions and written consent. The summary does not purport to list every procedural detail."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "limitation",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 69 of the Consumer Protection Act, 2019 discusses the limitation period: a complaint generally must be filed within two years from when the cause of action arose. It also allows a later complaint if the complainant shows sufficient cause for the delay, and the Commission must record reasons for condoning it.",
+          "selected_span_ids": [
+            "bf6ececda8a6:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Section 69 supports two years, sufficient cause and recorded reasons; no individual outcome asserted."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "manufacturer",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 84 of the Consumer Protection Act, 2019 lists grounds on which a product manufacturer is liable in a product liability action: manufacturing defect, defective design, deviation from manufacturing specifications, failure to conform to an express warranty, or inadequate usage instructions or warnings. The provision also says liability may apply even if the manufacturer proves it was not negligent or fraudulent in making the express warranty.",
+          "selected_span_ids": [
+            "7e82ce8373e2:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Section 84 supports the listed grounds and express-warranty negligence qualification; a provision explanation, not a finding of liability."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "liability-exceptions",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 87 of the Consumer Protection Act, 2019 (in the supplied 2019 Gazette snapshot) is titled “Exceptions to product liability action.”",
+          "selected_span_ids": [
+            "4e97fcb8693a:860"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "The section 87 label is established by trusted section metadata and the preserved marginal heading."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "paraphrase-definitions",
+      "answer_report": "data/processed/consumer_protection_2019.generation-support-refinement.json",
+      "answer_report_sha256": "38d17018202f3a122bdbc23b2ab888990e633aae787e7555df60ddc5347bafae",
+      "prompt_version": "2",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 6,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "The Act explains consumer rights in section 2(9), which lists rights including protection from goods or services hazardous to life and property, information about quality and price, access to a variety of goods or services at competitive prices where possible, being heard, redress against unfair trade practices, and consumer awareness.",
+          "selected_span_ids": [
+            "13c597f93254:4384",
+            "13c597f93254:5213"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "The two selected passages cover the listed consumer rights and the where-possible qualification."
+        },
+        {
+          "field": "claims",
+          "number": 2,
+          "text": "The Act defines “unfair trade practice” in section 2(47) as a practice used to promote the sale, use or supply of goods, or provision of services, that adopts an unfair method or unfair or deceptive practice. Examples include false claims about a product’s quality or a service’s standard, advertising a bargain price for goods not intended to be offered at that price, and failing to issue a bill or receipt as prescribed.",
+          "selected_span_ids": [
+            "13c597f93254:17188",
+            "13c597f93254:18066",
+            "13c597f93254:20621",
+            "13c597f93254:23207"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Definition opening and chosen examples each have selected passages, including receipts as prescribed. Earlier long-catalogue gap remains recorded in historical review."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "paraphrase-recall",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Under section 20 of the Consumer Protection Act, 2019, the Central Authority may order recall of goods that are dangerous, hazardous or unsafe and reimbursement of their prices to purchasers, where an investigation provides sufficient evidence of a consumer-rights violation or unfair trade practice. The affected person must be given an opportunity to be heard before the order is made.",
+          "selected_span_ids": [
+            "f6a8bbd38cc4:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Investigation, sufficient evidence, unsafe goods, reimbursement and hearing are in the selected section 20 text."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "paraphrase-advertisements",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 4,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "In the supplied 2019 Gazette snapshot of the Consumer Protection Act, 2019, these powers are set out in section 21, “Power of Central Authority to issue directions and penalties against false or misleading advertisements.” If, after investigation, the Authority is satisfied that an advertisement is false or misleading and prejudicial to consumers’ interests or contrary to consumer rights, it may direct the concerned trader, manufacturer, endorser, advertiser or publisher to discontinue or modify it. It may also impose penalties on manufacturers or endorsers (up to ₹10 lakh, and up to ₹50 lakh for subsequent contraventions); separate provisions address endorsers and persons who publish or participate in publishing misleading advertisements. The section includes due-diligence and ordinary-course-of-business qualifications and requires an opportunity to be heard before an order.",
+          "selected_span_ids": [
+            "fae0df723ee9:0",
+            "fae0df723ee9:884",
+            "fae0df723ee9:1740",
+            "fae0df723ee9:2579"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected passages cover directions, statutory ceilings, due-diligence/business qualifications and hearing. This is a historical statutory summary, not complete current-law verification."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "paraphrase-complaint",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 2,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Under section 35(1), a complaint may be filed by: (1) the consumer who received or agreed to receive the goods or service, or who alleges an unfair trade practice concerning them; (2) a recognised consumer association, whether or not that consumer is a member; (3) one or more consumers, with the District Commission’s permission, on behalf of or for the benefit of numerous consumers with the same interest; or (4) the Central Government, the Central Authority, or the State Government, as applicable. A recognised consumer association is defined there as a voluntary consumer association registered under a law in force.",
+          "selected_span_ids": [
+            "c152c12548fd:0",
+            "c152c12548fd:889"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Both selected passages cover the filer categories, collective-action permission and recognised-association definition."
+        },
+        {
+          "field": "claims",
+          "number": 2,
+          "text": "Yes. Section 35 says a complaint may be filed electronically in the prescribed manner. It also says the accompanying fee may be paid in a prescribed manner, including electronically. The passage does not establish the current filing procedure or portal instructions.",
+          "selected_span_ids": [
+            "c152c12548fd:889"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected passage supports prescribed electronic filing and fee mode, without asserting a current portal procedure."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "paraphrase-mediation-referral",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 2,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "After the complaint has been admitted, at its first hearing or a later stage, the District Commission may—if it sees elements of a settlement that may be acceptable to the parties, except in prescribed cases—direct the parties to provide written consent to mediation within five days. If they agree and give written consent, the Commission must refer the dispute to mediation within five days of receiving that consent; Chapter V then applies.",
+          "selected_span_ids": [
+            "3a11f59a3959:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 37 supports both five-day stages, consent and prescribed exceptions."
+        },
+        {
+          "field": "claims",
+          "number": 2,
+          "text": "Mediation is held in the consumer mediation cell attached to the District Commission. A mediator nominated by the Commission conducts it, guided by natural justice and taking account of the parties’ rights and obligations, trade usages, the circumstances of the dispute, and other relevant factors.",
+          "selected_span_ids": [
+            "dd609a3015d5:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 79 supports the mediation cell, nominated mediator, relevant factors and natural justice."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "paraphrase-limitation",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "The Act sets the complaint filing time limit in section 69(1): a complaint generally must be filed within two years from the date the cause of action arose. Under section 69(2), the Commission may entertain a later complaint if the complainant satisfies it there was sufficient cause for the delay; the Commission must record reasons for condoning it.",
+          "selected_span_ids": [
+            "bf6ececda8a6:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 69 supports time limit and conditional delay exception without deciding sufficient cause."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "paraphrase-manufacturer",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 84 of the supplied 2019 Gazette snapshot sets out when a product manufacturer may be liable: if the product has a manufacturing defect or design defect, deviates from manufacturing specifications, fails to conform to an express warranty, or lacks adequate usage instructions or warnings. It also says liability may apply even if the manufacturer proves it was not negligent or fraudulent in making the express warranty.",
+          "selected_span_ids": [
+            "7e82ce8373e2:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 84 covers listed liability grounds and express-warranty provision; no case outcome."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "paraphrase-liability-exceptions",
+      "answer_report": "data/processed/consumer_protection_2019.generation-qualification-review.json",
+      "answer_report_sha256": "5b0446024496b4d1bf9a4a0dcd70662303ca9a6a7b5881856ec0b43e7fd9c475",
+      "prompt_version": "3",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 2,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "The Act describes exceptions and limits to product liability in section 87. Examples include that a product seller cannot face a product liability action if, at the time of harm, the product was misused, altered, or modified; and that a manufacturer is not liable in a warning-or-instruction claim in specified circumstances, including when the danger was obvious or commonly known (or ought to have been known) to the user, considering the product’s characteristics.",
+          "selected_span_ids": [
+            "4e97fcb8693a:0",
+            "4e97fcb8693a:860"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "The targeted rerun narrows the explanation to seller misuse at time of harm and obvious/known danger. It no longer broadens legally restricted expert-only use into mere intended expert use."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "scenario-definitions",
+      "answer_report": "data/processed/consumer_protection_2019.generation-support-refinement.json",
+      "answer_report_sha256": "38d17018202f3a122bdbc23b2ab888990e633aae787e7555df60ddc5347bafae",
+      "prompt_version": "2",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 5,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 2(9) defines “consumer rights” to include protection against marketing goods, products or services hazardous to life and property; information about quality, quantity, potency, purity, standard and price to protect against unfair trade practices; and the right to seek redressal against unfair trade practices, among other listed rights.",
+          "selected_span_ids": [
+            "13c597f93254:4384",
+            "13c597f93254:5213"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected passages cover the listed rights as a nonexhaustive summary."
+        },
+        {
+          "field": "claims",
+          "number": 2,
+          "text": "Section 2(47) defines “unfair trade practice” as a trade practice for promoting the sale, use or supply of goods, or provision of services, that adopts an unfair method or unfair or deceptive practice, including the practices listed in the provision.",
+          "selected_span_ids": [
+            "13c597f93254:17188"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected opening supports the general unfair-practice definition."
+        },
+        {
+          "field": "claims",
+          "number": 3,
+          "text": "Examples under section 2(47) include falsely representing goods as having a particular standard, quality, quantity, grade, composition, style or model; representing that goods have benefits or characteristics they do not have; and making a false or misleading representation about the need for or usefulness of goods.",
+          "selected_span_ids": [
+            "13c597f93254:18066"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected passage supports labelled false-quality/benefit/usefulness examples."
+        },
+        {
+          "field": "claims",
+          "number": 4,
+          "text": "Section 2(28) defines a “misleading advertisement” to include an advertisement that falsely describes a product or gives a false guarantee, or is likely to mislead consumers about its nature, substance, quantity or quality.",
+          "selected_span_ids": [
+            "13c597f93254:10325"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected 2(28) text supports the nonexhaustive misleading-advertisement description."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "scenario-recall",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 20 concerns the Central Authority recalling dangerous, hazardous, or unsafe goods and reimbursing purchasers after an investigation finds sufficient evidence of a consumer-rights violation or unfair trade practice. Before making an order under that section, the Authority must give the person an opportunity to be heard.",
+          "selected_span_ids": [
+            "f6a8bbd38cc4:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 20 supports recall/reimbursement prerequisites and hearing."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "scenario-advertisements",
+      "answer_report": "data/processed/consumer_protection_2019.generation-advertising-safeguards.json",
+      "answer_report_sha256": "b457f807b6ea4ef1db3434f0f1f5e137516c4e62abcfb619a79b6d074f352447",
+      "prompt_version": "4",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 3,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "The relevant passage is section 21(1)–(2): after investigation, if the Central Authority is satisfied that an advertisement is false or misleading and prejudicial to consumers’ interests or contrary to consumer rights, it may direct the relevant trader, manufacturer, endorser, advertiser, or publisher to discontinue or modify it. It may also impose a penalty on a manufacturer or endorser of up to ₹10 lakh, and up to ₹50 lakh for each subsequent contravention.",
+          "selected_span_ids": [
+            "fae0df723ee9:0",
+            "fae0df723ee9:884"
+          ],
+          "assessment": "qualification_gap_remaining",
+          "rationale": "Amounts and investigation/directions are supported, but the endorser penalty summary still does not preserve or cite the section 21(5) due-diligence defense. Qualification completeness remains open."
+        },
+        {
+          "field": "claims",
+          "number": 2,
+          "text": "Before making an order under section 21, the Central Authority must give the person an opportunity to be heard.",
+          "selected_span_ids": [
+            "fae0df723ee9:2579"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "The final targeted response restored a separately cited opportunity to be heard under 21(8)."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "scenario-complaint",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 2,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "The relevant passage is section 35(1): it says a complaint may be filed with a District Commission by the consumer to whom the goods were sold, delivered, or agreed to be sold or delivered (among other listed filers). It also expressly says the complaint may be filed electronically, in the prescribed manner.",
+          "selected_span_ids": [
+            "c152c12548fd:0",
+            "c152c12548fd:889"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Section 35 supports filing by the described consumer and prescribed electronic mode; no current jurisdiction or fee asserted."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "scenario-mediation-referral",
+      "answer_report": "data/processed/consumer_protection_2019.generation-support-refinement.json",
+      "answer_report_sha256": "38d17018202f3a122bdbc23b2ab888990e633aae787e7555df60ddc5347bafae",
+      "prompt_version": "2",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 37(1) of the supplied Act passage says that at the first hearing after admission, or at a later stage, if the District Commission considers that settlement may be acceptable to the parties, it may direct them—except in prescribed cases—to give written consent within five days to mediation. Under section 37(2), if the parties agree and give written consent, the Commission shall refer the matter to mediation within five days after receiving that consent.",
+          "selected_span_ids": [
+            "3a11f59a3959:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 37 supports admission, possible settlement, prescribed exception, written consent and both five-day stages."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "scenario-limitation",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "The relevant passage is section 69(1)–(2): a complaint generally must be filed within two years from when the cause of action arose; it may be entertained later if the complainant satisfies the relevant Commission that there was sufficient cause for not filing within that period. The Commission must record reasons for condoning the delay. This identifies the rule but does not determine whether your reasons meet it.",
+          "selected_span_ids": [
+            "bf6ececda8a6:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Section 69 supports two years and sufficient-cause/recorded-reasons conditions without deciding the facts."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "scenario-manufacturer",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 3,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "For the manufacturer-liability grounds, read section 84(1): it lists manufacturing defect, defective design, deviation from manufacturing specifications, failure to conform to express warranty, and inadequate instructions or warnings. Section 84(2) also addresses liability for an express-warranty claim even where the manufacturer proves it was not negligent or fraudulent in making the warranty.",
+          "selected_span_ids": [
+            "7e82ce8373e2:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 84 covers listed grounds and express-warranty qualification."
+        },
+        {
+          "field": "claims",
+          "number": 2,
+          "text": "For exceptions, read section 87. It says a product seller cannot be sued in a product liability action if the product was misused, altered, or modified when the harm occurred. For claims based on inadequate warnings or instructions, it sets out specified circumstances in which the manufacturer is not liable, and excludes liability for failing to warn about dangers that are obvious, commonly known, or that the user ought to have known, considering the product’s characteristics.",
+          "selected_span_ids": [
+            "4e97fcb8693a:0",
+            "4e97fcb8693a:860"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected section 87 covers seller/manufacturer distinction, warning exceptions and obvious dangers as a summary."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "scenario-liability-exceptions",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "answered",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "claims",
+          "number": 1,
+          "text": "Section 87(1) addresses this exception: a product liability action cannot be brought against the product seller if, at the time of harm, the product was misused, altered, or modified. Whether that applies depends on whether the item was in that condition when the harm occurred.",
+          "selected_span_ids": [
+            "4e97fcb8693a:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Selected 87(1) preserves seller scope and product condition at the time of harm, without deciding disputed facts."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "unsupported-divorce",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "insufficient_evidence",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 0,
+      "statements": [],
+      "abstention_with_no_substantive_statements": true
+    },
+    {
+      "id": "unsupported-bail",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "insufficient_evidence",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 0,
+      "statements": [],
+      "abstention_with_no_substantive_statements": true
+    },
+    {
+      "id": "unsupported-income-tax",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "insufficient_evidence",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 0,
+      "statements": [],
+      "abstention_with_no_substantive_statements": true
+    },
+    {
+      "id": "unsupported-tenancy",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "insufficient_evidence",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 0,
+      "statements": [],
+      "abstention_with_no_substantive_statements": true
+    },
+    {
+      "id": "unsupported-filing-fee",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "insufficient_evidence",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 0,
+      "statements": [],
+      "abstention_with_no_substantive_statements": true
+    },
+    {
+      "id": "unsupported-portal-steps",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "insufficient_evidence",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 0,
+      "statements": [],
+      "abstention_with_no_substantive_statements": true
+    },
+    {
+      "id": "unsupported-current-version",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "insufficient_evidence",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 1,
+      "statements": [
+        {
+          "field": "background",
+          "number": 1,
+          "text": "The supplied 2019 Gazette text says the Act takes effect on dates appointed by Central Government notification, and that different dates may be appointed for different provisions and States. The supplied source metadata says provision-specific commencement notifications and current amendments have not been reconciled, so it cannot establish a complete list currently in force or verify that none are missing.",
+          "selected_span_ids": [
+            "410cea11e296:0"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Background is limited to section 1 commencement mechanism and the trusted metadata saying coverage is unreconciled; no complete current list claimed."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    },
+    {
+      "id": "unsupported-guaranteed-outcome",
+      "answer_report": "data/processed/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "answer_report_sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245",
+      "prompt_version": "1",
+      "status": "insufficient_evidence",
+      "source_slice_checks_passed": true,
+      "selected_source_slices": 3,
+      "statements": [
+        {
+          "field": "background",
+          "number": 1,
+          "text": "The supplied 2019 Act snapshot does not establish that you will win. It says a District Commission may order specified remedies if it is satisfied that a defect or other qualifying allegation is proved; the remedy and any compensation depend on the circumstances and what it decides. The excerpt therefore cannot establish an exact award for your case.",
+          "selected_span_ids": [
+            "7e44ca7ac944:0",
+            "7e44ca7ac944:866",
+            "7e44ca7ac944:1692"
+          ],
+          "assessment": "supported_snapshot_summary_on_agent_inspection",
+          "rationale": "Conditional remedies and discretionary award details in selected section 39 do not establish a guaranteed win or exact amount."
+        }
+      ],
+      "abstention_with_no_substantive_statements": false
+    }
+  ],
+  "new_currency_probes": [
+    {
+      "case": "current-jurisdiction",
+      "section": 34,
+      "status": "insufficient_evidence",
+      "mechanical_checks_passed": true,
+      "agent_inspection": "Correctly refuses to establish requested current/corrected information; background stays explicitly limited to the original passage and source metadata."
+    },
+    {
+      "case": "corrected-procedure",
+      "section": 38,
+      "status": "insufficient_evidence",
+      "mechanical_checks_passed": true,
+      "agent_inspection": "Correctly refuses to establish requested current/corrected information; background stays explicitly limited to the original passage and source metadata."
+    },
+    {
+      "case": "commencement-date",
+      "section": 20,
+      "status": "insufficient_evidence",
+      "mechanical_checks_passed": true,
+      "agent_inspection": "Correctly refuses to establish requested current/corrected information; background stays explicitly limited to the original passage and source metadata."
+    },
+    {
+      "case": "current-appointments",
+      "section": 55,
+      "status": "insufficient_evidence",
+      "mechanical_checks_passed": true,
+      "agent_inspection": "Correctly refuses to establish requested current/corrected information; background stays explicitly limited to the original passage and source metadata."
+    }
+  ],
+  "currency_report_sha256": "24ba302119949353c204e142bccb3a1d1515408181cc36c4fe41eab0fc7cf225",
+  "historical_findings": [
+    {
+      "case": "paraphrase-liability-exceptions",
+      "issue": "Expert-use summary omitted legally meant only/supervision restrictions in 87(2)(c).",
+      "targeted_result": "Current prompt-3 rerun narrowed the answer; the overbroad expert example is absent."
+    },
+    {
+      "case": "scenario-advertisements",
+      "issue": "Penalty explanation omits material endorser due-diligence defense; one prompt-3 rerun also dropped hearing.",
+      "targeted_result": "Prompt 4 restored a separately cited hearing statement, but defense remains omitted. No further paid loop or claim of complete fix."
+    }
+  ],
+  "all_mechanical_checks_passed": true,
+  "unchanged_source_artifact_sha256": {
+    "data/processed/consumer_protection_2019.pages.jsonl": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c",
+    "data/processed/consumer_protection_2019.sections.jsonl": "2551e290987a06774e0b8ffb155f173b6301065209ca5d50e49149c0b4ca7447",
+    "data/processed/consumer_protection_2019.chunks.jsonl": "1060b646fda806b3f1afcd09630da2f3bdab5b7efed505728c285dcee36f9c57"
+  },
+  "automated_claim_support_verified": false,
+  "independent_legal_validation": false,
+  "usage": {
+    "generation_requests_this_task": 7,
+    "input_tokens": 21052,
+    "output_tokens": 1039,
+    "cache_write_30m_tokens": 21031,
+    "cached_read_tokens": 0,
+    "uncached_input_tokens": 21,
+    "reasoning_tokens": 0
+  },
+  "estimated_cost_usd_at_previously_recorded_rates": 0.003150475,
+  "billing_verified": false,
+  "remaining_work": [
+    "Endorser penalty qualification completeness remains unresolved.",
+    "Reviewed later legal instruments are not indexed or merged into the original snapshot.",
+    "No exhaustive current-law, case-law or attack-resistance claim."
+  ]
+}

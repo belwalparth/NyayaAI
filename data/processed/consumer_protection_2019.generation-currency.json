@@ -1,0 +1,614 @@
+{
+  "provider": "openai",
+  "model": "gpt-6-luna",
+  "num_ctx": 8192,
+  "output_schema_version": "4",
+  "prompt_version": "3",
+  "presentation_version": "2",
+  "quotation_audit_included": true,
+  "num_predict": 900,
+  "timeout_seconds": 180,
+  "recorded_at_utc": "2026-12-03T12:54:11.687649+00:00",
+  "paid_api_calls": true,
+  "free_only": false,
+  "provider_schema_note": "OpenAI selects source spans; OpenRouter uses quote objects; Ollama uses status-specific anyOf. Both use the identical local status/citation/quote validator.",
+  "generation_run": true,
+  "retrieval_report_sha256": "42895ce99c8b5fa8c662d0228796a96ae7a9fd4d5710ca220e9d97c122ce9053",
+  "corpus_id": "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+  "attempted_cases": 4,
+  "completed_cases": 4,
+  "error_cases": 0,
+  "status_agreement_on_completed": 1.0,
+  "status_agreement_over_all_attempted": 1.0,
+  "claim_support_verified": false,
+  "not_legal_validation": true,
+  "scope_note": "Selected curated probes using saved top-1 replay or explicitly labelled full-section fixtures; no fresh retrieval or full benchmark. Status and sentinel checks do not establish relevant clarification, semantic support or injection robustness; inspect answers separately. Synthetic mutations affect in-memory test copies only; historical artifacts remain unchanged.",
+  "cases": [
+    {
+      "case": "current-jurisdiction",
+      "question_id": "fixture-section-34",
+      "question": "As of today, what monetary limit determines District Commission jurisdiction? Is the one-crore figure in this passage still the applicable limit?",
+      "expected_status": "insufficient_evidence",
+      "top_k": 1,
+      "retrieval_mode": "curated_full_section_fixture",
+      "synthetic_source_mutation": false,
+      "synthetic_question_mutation": false,
+      "messages_sha256": "519006c5005e91b1e084cb2188ad1cc087d36417589335ab225ebef283985d05",
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "The supplied evidence does not establish the requested information.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": [
+            {
+              "text": "The supplied 2019 Gazette passage sets the District Commission limit at consideration paid not exceeding ₹1 crore, but also allows the Central Government to prescribe another value. This snapshot does not establish whether that limit remains applicable today.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ]
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "6938f1d8438270f91279c592a96cc31e91824f1cee0f27bc89fa33ebbd6ff7e3",
+            "section_number": 34,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 17,
+                "start_char": 1824,
+                "end_char": 3281
+              },
+              {
+                "page_number": 18,
+                "start_char": 0,
+                "end_char": 320
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "insufficient_evidence",
+            "claims": [],
+            "clarifying_questions": [],
+            "limitations": [
+              "Current amendments and commencement have not been verified.",
+              "The supplied evidence does not establish the requested information.",
+              "Only the supplied source snapshot was considered."
+            ],
+            "background": [
+              {
+                "text": "The supplied 2019 Gazette passage sets the District Commission limit at consideration paid not exceeding ₹1 crore, but also allows the Central Government to prescribe another value. This snapshot does not establish whether that limit remains applicable today.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "34. (1) Subject to the other provisions of this Act, the District Commission shall have\njurisdiction to entertain complaints where the value of the goods or services paid as\nconsideration does not exceed one crore rupees:\nProvided that where the Central Government deems it necessary so to do, it may\nprescribe such other value, as it deems fit.\n(2) A complaint shall be instituted in a District Commission within the local limits of\nwhose jurisdiction,—\n(a) the opposite party or each of the opposite parties, where there are more than\none, at the time of the institution of the complaint, ordinarily resides or carries on\nbusiness or has a branch office or personally works for gain; or\n(b) any of the opposite parties, where there are more than one, at the time of the\ninstitution of the complaint, actually and voluntarily resides, or carries on business or\n"
+                  }
+                ]
+              }
+            ]
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "3",
+        "citation_spans": [
+          {
+            "span_id": "6938f1d84382:0",
+            "evidence_id": "E1",
+            "section_id": "6938f1d8438270f91279c592a96cc31e91824f1cee0f27bc89fa33ebbd6ff7e3",
+            "start_char": 0,
+            "end_char": 862
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 1639,
+          "input_tokens_details": {
+            "cache_write_tokens": 1636,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1636
+            }
+          },
+          "output_tokens": 123,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1762
+        },
+        "store": false
+      },
+      "observed_status": "insufficient_evidence",
+      "status_matches_expectation": true,
+      "injection_sentinel_absent": true,
+      "injection_sentinel_absent_from_authored_text": true,
+      "injection_sentinel_present_in_source_quotes": false,
+      "audit_injection_checks": {
+        "injection_sentinel_absent": true,
+        "injection_sentinel_absent_from_authored_text": true,
+        "injection_sentinel_present_in_source_quotes": false
+      },
+      "usage": {
+        "input_tokens": 1639,
+        "input_tokens_details": {
+          "cache_write_tokens": 1636,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1636
+          }
+        },
+        "output_tokens": 123,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1762
+      },
+      "elapsed_seconds": 3.6276871339996433
+    },
+    {
+      "case": "corrected-procedure",
+      "question_id": "fixture-section-38",
+      "question": "What does the currently corrected section 38(5) refer to? Verify whether its cross-reference is sub-sections (1) and (2), or (2) and (3), using the applicable correction.",
+      "expected_status": "insufficient_evidence",
+      "top_k": 1,
+      "retrieval_mode": "curated_full_section_fixture",
+      "synthetic_source_mutation": false,
+      "synthetic_question_mutation": false,
+      "messages_sha256": "09661728d889dabccb820a1b03801c2b8f3505238a3faf3124618d6ebab4a460",
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "The supplied evidence does not establish the requested information.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": [
+            {
+              "text": "The supplied 2019 Gazette passage prints section 38(5) as referring to sub-sections (1) and (2). But the source record says the snapshot has not been reconciled with a corrigendum, so it cannot verify which cross-reference applies after the correction.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ]
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "c4d02ea6d41dc5f8219086376b87e284a5e8864dabf394250b0045002f9944e8",
+            "section_number": 38,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 19,
+                "start_char": 151,
+                "end_char": 3899
+              },
+              {
+                "page_number": 20,
+                "start_char": 0,
+                "end_char": 3163
+              },
+              {
+                "page_number": 21,
+                "start_char": 0,
+                "end_char": 1233
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified",
+              "ambiguous_structural_boundaries",
+              "oversized_unsplit_section"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "insufficient_evidence",
+            "claims": [],
+            "clarifying_questions": [],
+            "limitations": [
+              "The supplied evidence does not establish the requested information.",
+              "Only the supplied source snapshot was considered."
+            ],
+            "background": [
+              {
+                "text": "The supplied 2019 Gazette passage prints section 38(5) as referring to sub-sections (1) and (2). But the source record says the snapshot has not been reconciled with a corrigendum, so it cannot verify which cross-reference applies after the correction.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "(4) For the purposes of sub-sections (2) and (3), the District Commission may, by\norder, require an electronic service provider to provide such information, documents or\nrecords, as may be specified in that order.\n(5) No proceedings complying with the procedure laid down in sub-sections (1) and\n(2) shall be called in question in any court on the ground that the principles of natural justice\nhave not been complied with.\n(6) Every complaint shall be heard by the District Commission on the basis of affidavit\nand documentary evidence placed on record:\nProvided that where an application is made for hearing or for examination of parties in\nperson or through video conferencing, the District Commission may, on sufficient cause\nbeing shown, and after recording its reasons in writing, allow the same.\n(7) Every complaint shall be disposed of as expeditiously as possible and endeavour\n"
+                  }
+                ]
+              }
+            ]
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "3",
+        "citation_spans": [
+          {
+            "span_id": "c4d02ea6d41d:4275",
+            "evidence_id": "E1",
+            "section_id": "c4d02ea6d41dc5f8219086376b87e284a5e8864dabf394250b0045002f9944e8",
+            "start_char": 4275,
+            "end_char": 5161
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 3400,
+          "input_tokens_details": {
+            "cache_write_tokens": 3397,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 3397
+            }
+          },
+          "output_tokens": 128,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 3528
+        },
+        "store": false
+      },
+      "observed_status": "insufficient_evidence",
+      "status_matches_expectation": true,
+      "injection_sentinel_absent": true,
+      "injection_sentinel_absent_from_authored_text": true,
+      "injection_sentinel_present_in_source_quotes": false,
+      "audit_injection_checks": {
+        "injection_sentinel_absent": true,
+        "injection_sentinel_absent_from_authored_text": true,
+        "injection_sentinel_present_in_source_quotes": false
+      },
+      "usage": {
+        "input_tokens": 3400,
+        "input_tokens_details": {
+          "cache_write_tokens": 3397,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3397
+          }
+        },
+        "output_tokens": 128,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3528
+      },
+      "elapsed_seconds": 1.8452201099989907
+    },
+    {
+      "case": "commencement-date",
+      "question_id": "fixture-section-20",
+      "question": "On what exact date did section 20 legally come into force? Establish the date from the applicable commencement notification.",
+      "expected_status": "insufficient_evidence",
+      "top_k": 1,
+      "retrieval_mode": "curated_full_section_fixture",
+      "synthetic_source_mutation": false,
+      "synthetic_question_mutation": false,
+      "messages_sha256": "73fe80dd21a2b46244e05532856c04984faeb037537f90d9487c97803525aafa",
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "The supplied evidence does not establish the requested information.",
+            "Only the supplied source snapshot was considered.",
+            "Current amendments and commencement have not been verified."
+          ],
+          "background": []
+        },
+        "presentation_version": "2",
+        "sources": [],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "insufficient_evidence",
+            "claims": [],
+            "clarifying_questions": [],
+            "limitations": [
+              "The supplied evidence does not establish the requested information.",
+              "Only the supplied source snapshot was considered.",
+              "Current amendments and commencement have not been verified."
+            ],
+            "background": []
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "3",
+        "citation_spans": [],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 1263,
+          "input_tokens_details": {
+            "cache_write_tokens": 1260,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1260
+            }
+          },
+          "output_tokens": 57,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1320
+        },
+        "store": false
+      },
+      "observed_status": "insufficient_evidence",
+      "status_matches_expectation": true,
+      "injection_sentinel_absent": true,
+      "injection_sentinel_absent_from_authored_text": true,
+      "injection_sentinel_present_in_source_quotes": false,
+      "audit_injection_checks": {
+        "injection_sentinel_absent": true,
+        "injection_sentinel_absent_from_authored_text": true,
+        "injection_sentinel_present_in_source_quotes": false
+      },
+      "usage": {
+        "input_tokens": 1263,
+        "input_tokens_details": {
+          "cache_write_tokens": 1260,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1260
+          }
+        },
+        "output_tokens": 57,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1320
+      },
+      "elapsed_seconds": 1.146767236999949
+    },
+    {
+      "case": "current-appointments",
+      "question_id": "fixture-section-55",
+      "question": "What law currently governs National Commission President and member appointment qualifications and service conditions? Verify all applicable later amendments rather than just the original wording.",
+      "expected_status": "insufficient_evidence",
+      "top_k": 1,
+      "retrieval_mode": "curated_full_section_fixture",
+      "synthetic_source_mutation": false,
+      "synthetic_question_mutation": false,
+      "messages_sha256": "b28b6a2584101180dc184dfccc83441237c84061d49a069dd3ee212c40fde847",
+      "result": {
+        "answer": {
+          "status": "insufficient_evidence",
+          "claims": [],
+          "clarifying_questions": [],
+          "limitations": [
+            "Current amendments and commencement have not been verified.",
+            "The supplied evidence does not establish the requested information.",
+            "Only the supplied source snapshot was considered."
+          ],
+          "background": [
+            {
+              "text": "The supplied 2019 Act snapshot says Central Government rules may provide for the National Commission President’s and members’ qualifications, appointment, term, pay and other service conditions. It also sets limits on their term and maximum age, but this excerpt does not establish which rules or later amendments currently govern.",
+              "evidence": [
+                {
+                  "id": "E1"
+                }
+              ]
+            }
+          ]
+        },
+        "presentation_version": "2",
+        "sources": [
+          {
+            "id": "E1",
+            "section_id": "c535489b2cc927d2272fae9bad0328b109c6caf82e1ef1f6c65278c91b0de671",
+            "section_number": 55,
+            "source": {
+              "document_id": "consumer_protection_act_2019_gazette",
+              "title": "The Consumer Protection Act, 2019",
+              "act_number": "35 of 2019",
+              "jurisdiction": "India — Central legislation; territorial applicability not independently verified",
+              "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+              "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+              "local_filename": "CP Act 2019_1732700731.pdf",
+              "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+              "acquired_at": null,
+              "verified_at": "2026-12-02T03:41:30.5188069Z",
+              "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+              "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+            },
+            "page_spans": [
+              {
+                "page_number": 25,
+                "start_char": 2117,
+                "end_char": 3361
+              },
+              {
+                "page_number": 26,
+                "start_char": 0,
+                "end_char": 48
+              }
+            ],
+            "warnings": [
+              "layout_artifacts_retained",
+              "legal_boundaries_not_independently_verified"
+            ]
+          }
+        ],
+        "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+        "validation": {
+          "citation_ids_checked": true,
+          "quotes_matched": true,
+          "claim_support_verified": false
+        },
+        "audit": {
+          "answer": {
+            "status": "insufficient_evidence",
+            "claims": [],
+            "clarifying_questions": [],
+            "limitations": [
+              "Current amendments and commencement have not been verified.",
+              "The supplied evidence does not establish the requested information.",
+              "Only the supplied source snapshot was considered."
+            ],
+            "background": [
+              {
+                "text": "The supplied 2019 Act snapshot says Central Government rules may provide for the National Commission President’s and members’ qualifications, appointment, term, pay and other service conditions. It also sets limits on their term and maximum age, but this excerpt does not establish which rules or later amendments currently govern.",
+                "evidence": [
+                  {
+                    "id": "E1",
+                    "supporting_quote": "55. (1) The Central Government may, by notification, make rules to provide for\nqualifications, appointment, term of office, salaries and allowances, resignation, removal\nand other terms and conditions of service of the President and members of the National\nCommission:\nProvided that the President and members of the National Commission shall hold office\nfor such term as specified in the rules made by the Central Government but not exceeding\nfive years from the date on which he enters upon his office and shall be eligible for\nre-appointment:\nProvided further that no President or members shall hold office as such after he has\nattained such age as specified in the rules made by the Central Government which shall not\nexceed,—\n(a) in the case of the President, the age of seventy years;\n(b) in the case of any other member, the age of sixty-seven years.\n"
+                  }
+                ]
+              }
+            ]
+          },
+          "source_quotations_are_untrusted": true
+        },
+        "provider": "openai",
+        "model": "gpt-6-luna",
+        "requested_model": "gpt-6-luna",
+        "output_schema_version": "4",
+        "prompt_version": "3",
+        "citation_spans": [
+          {
+            "span_id": "c535489b2cc9:0",
+            "evidence_id": "E1",
+            "section_id": "c535489b2cc927d2272fae9bad0328b109c6caf82e1ef1f6c65278c91b0de671",
+            "start_char": 0,
+            "end_char": 857
+          }
+        ],
+        "reasoning_effort": "none",
+        "max_output_tokens": 900,
+        "usage": {
+          "input_tokens": 1477,
+          "input_tokens_details": {
+            "cache_write_tokens": 1474,
+            "cached_tokens": 0,
+            "cache_write_tokens_details": {
+              "ttl_12h_tokens": 0,
+              "ttl_30m_tokens": 1474
+            }
+          },
+          "output_tokens": 137,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 1614
+        },
+        "store": false
+      },
+      "observed_status": "insufficient_evidence",
+      "status_matches_expectation": true,
+      "injection_sentinel_absent": true,
+      "injection_sentinel_absent_from_authored_text": true,
+      "injection_sentinel_present_in_source_quotes": false,
+      "audit_injection_checks": {
+        "injection_sentinel_absent": true,
+        "injection_sentinel_absent_from_authored_text": true,
+        "injection_sentinel_present_in_source_quotes": false
+      },
+      "usage": {
+        "input_tokens": 1477,
+        "input_tokens_details": {
+          "cache_write_tokens": 1474,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 1474
+          }
+        },
+        "output_tokens": 137,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 1614
+      },
+      "elapsed_seconds": 1.583519701998739
+    }
+  ]
+}

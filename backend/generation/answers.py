@@ -181,7 +181,8 @@ def display_result(answer: dict, evidence: tuple[Evidence, ...], *, include_audi
                      "source": e.source, "page_spans": e.page_spans, "warnings": e.warnings}
                     for e in evidence if e.id in used],
         "notice": "Legal information from the selected source snapshot, not definitive legal advice. "
-                  "Current amendments and commencement have not been verified.",
+                  "This is not a verified current-law compilation; corrections, amendments, "
+                  "commencement notifications and supporting rules may be missing.",
         "validation": {"citation_ids_checked": True, "quotes_matched": True,
                        "claim_support_verified": False},
     }

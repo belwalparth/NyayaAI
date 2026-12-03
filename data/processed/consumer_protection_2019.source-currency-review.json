@@ -1,0 +1,112 @@
+{
+  "recorded_at_utc": "2026-12-03T12:59:31.045101+00:00",
+  "review_as_of": "2026-12-03",
+  "original_source_manifest": "data/raw/consumer_protection_2019.source.json",
+  "original_pdf_sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+  "original_snapshot_mutated": false,
+  "runtime_current_law_verified": false,
+  "scope": "Targeted official-source currency review for an immutable 2019 Gazette corpus. Discovery/review ledger only; no new instrument is indexed or silently merged. Not an exhaustive current-law or independent legal validation.",
+  "entries": [
+    {
+      "id": "corrigendum-2020",
+      "title": "Consumer Protection Act corrigendum, 24 April 2020",
+      "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019-corrigendum_1732702741.pdf",
+      "verification": "Official one-page scanned Gazette downloaded and visually inspected; compared with original printed page 20 and section 38(5).",
+      "affected_provisions": [
+        "38(5)"
+      ],
+      "finding": "Cross-reference corrected from subsections (1) and (2) to (2) and (3). Original indexed wording remains uncorrected.",
+      "published_date": "2020-04-24",
+      "sha256": "3f6edfe5afd9f8b5101d364546afb8b67891ec956af5d6440c979cf2064e73af",
+      "retrieval_status": "not_indexed"
+    },
+    {
+      "id": "commencement-2351",
+      "title": "S.O. 2351(E), 15 July 2020",
+      "source_url": "https://consumeraffairs.gov.in/public/upload/files/Act%20into%20force_1732702865.pdf",
+      "verification": "Official notification English table reviewed.",
+      "finding": "Lists provisions commencing 20 July 2020 with express exclusions. The date must not be assigned indiscriminately to every provision.",
+      "published_notification_date": "2020-07-15",
+      "appointed_date": "2020-07-20",
+      "retrieval_status": "not_indexed"
+    },
+    {
+      "id": "commencement-2421",
+      "title": "S.O. 2421(E), 23 July 2020",
+      "source_url": "https://consumeraffairs.gov.in/public/upload/files/Provisions%20of%20Act%20comes%20into%20force_1732703035.pdf",
+      "verification": "Official notification English table reviewed.",
+      "finding": "Lists provisions commencing 24 July 2020, including sections 10-27 and specified clauses/provisions excluded from the earlier notification.",
+      "published_notification_date": "2020-07-23",
+      "appointed_date": "2020-07-24",
+      "retrieval_status": "not_indexed"
+    },
+    {
+      "id": "jurisdiction-2021",
+      "title": "Consumer Protection Jurisdiction Rules, 2021; G.S.R. 912(E)",
+      "source_url": "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+      "verification": "Official Gazette English rules 1-5 reviewed.",
+      "affected_provisions": [
+        "34",
+        "47",
+        "58"
+      ],
+      "finding": "Prescribes monetary jurisdiction amounts differing from the original Act. The District threshold in rule 3 is fifty lakh rupees of consideration paid; this review does not certify the absence of every later change or resolve case-specific applicability.",
+      "notification_date": "2021-12-30",
+      "commencement_wording": "Date of publication in the Official Gazette; a separate consolidated applicability review is still required.",
+      "retrieval_status": "not_indexed"
+    },
+    {
+      "id": "fees-2023",
+      "title": "Consumer Disputes Redressal Commissions Amendment Rules, 2023; G.S.R. 606(E)",
+      "source_url": "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+      "verification": "Official Gazette English replacement table for rule 7(2) reviewed.",
+      "affected_provisions": [
+        "35(2)"
+      ],
+      "finding": "Replaces the filing-fee table in the 2020 rules. An exact current fee cannot be established from section 35 alone.",
+      "notification_date": "2023-08-17",
+      "retrieval_status": "not_indexed"
+    },
+    {
+      "id": "appointments-2021",
+      "title": "Tribunals Reforms Act, 2021, section 30",
+      "source_url": "https://www.indiacode.nic.in/bitstream/123456789/16901/1/A2021-33.pdf",
+      "verification": "Official India Code amending text reviewed.",
+      "affected_provisions": [
+        "55"
+      ],
+      "finding": "Inserts section 55(1A), demonstrating that the original 2019 section alone does not establish later appointment/service law. This historical amendment is not treated as the entire current regime.",
+      "retrieval_status": "not_indexed"
+    },
+    {
+      "id": "appointments-2026",
+      "title": "Official published Tribunals Reforms Act, 2026 compilation, Act 17 of 2026",
+      "source_url": "https://www.legalaffairs.gov.in/static/uploads/2026/11/0679768caf7ab8afc7c22004ae7aa5e8.pdf",
+      "verification": "Official Legislative Affairs publication title, section 1 commencement footnote and Second Schedule item 12 reviewed.",
+      "affected_provisions": [
+        "55(1A)"
+      ],
+      "finding": "Published amending text substitutes section 55(1A). Compilation footnote identifies S.O. 4713(E), 25 August 2026. Separate Gazette reconciliation, transitional issues and judicial effects have not been exhaustively reviewed.",
+      "compilation_as_of": "2026-08-25",
+      "retrieval_status": "not_indexed"
+    },
+    {
+      "id": "ecommerce-2026-discovery",
+      "title": "Official PIB announcement of E-Commerce Amendment Rules, 2026",
+      "source_url": "https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=294532",
+      "verification": "Official ministry press release reviewed; Gazette text not reconciled in this task.",
+      "finding": "Release states commencement on 1 January 2027. Publication/announcement during 2026 must not be confused with rules already operating on the 3 December 2026 review date.",
+      "release_date": "2026-09-10",
+      "announced_effective_date": "2027-01-01",
+      "in_force_on_review_date_based_on_announced_date": false,
+      "retrieval_status": "not_indexed"
+    }
+  ],
+  "unresolved": [
+    "Official India Code current consolidated handle could not be opened with the browsing tool; no claim of complete consolidation.",
+    "Territorial adaptations, all later instruments, commencement nuances, case-law and transitional effects have not been exhaustively reconciled.",
+    "Rules prescribing mediation exceptions and other supporting procedures remain outside the retrieval corpus.",
+    "A separately validated updated corpus and temporal/source selection are still required before answering current-law questions reliably."
+  ],
+  "safe_runtime_scope": "Explain supplied historical provisions with clear limitations; abstain where requested current or corrected information requires absent instruments."
+}

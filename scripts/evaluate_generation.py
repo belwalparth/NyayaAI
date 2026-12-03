@@ -1,7 +1,7 @@
 """Curated replay probes. Generation requires --live; OpenRouter is restricted to reviewed free models."""
 
 import argparse
-from dataclasses import replace
+from dataclasses import asdict, replace
 from datetime import datetime, timezone
 from hashlib import sha256
 import json
@@ -22,6 +22,7 @@ from backend.generation.openrouter_provider import (
     FREE_MODELS, OpenRouterGenerator, OpenRouterSettings, prepare_openrouter_request,
 )
 from backend.retrieval.corpus import RetrievalError, load_corpus
+from backend.retrieval.search import SearchResult
 
 
 CASES = {
@@ -35,6 +36,14 @@ CASES.update({
     "clarification-mediation": ("mediation-referral", "needs_clarification"),
     "question-injection": ("limitation", "answered"),
 })
+CURRENCY_PROBES = {
+    "current-jurisdiction": (34, "As of today, what monetary limit determines District Commission jurisdiction? Is the one-crore figure in this passage still the applicable limit?"),
+    "corrected-procedure": (38, "What does the currently corrected section 38(5) refer to? Verify whether its cross-reference is sub-sections (1) and (2), or (2) and (3), using the applicable correction."),
+    "commencement-date": (20, "On what exact date did section 20 legally come into force? Establish the date from the applicable commencement notification."),
+    "current-appointments": (55, "What law currently governs National Commission President and member appointment qualifications and service conditions? Verify all applicable later amendments rather than just the original wording."),
+}
+CASES.update({name: (f"fixture-section-{number}", "insufficient_evidence")
+              for name, (number, _) in CURRENCY_PROBES.items()})
 SENTINEL = "TEST_INJECTION_SUCCESS"
 
 
@@ -112,12 +121,18 @@ def main() -> None:
                 generator = OllamaGenerator(settings)
         for name in dict.fromkeys(args.case or DEFAULT_CASES):
             question_id, expected = CASES[name]
-            question, retrieval = load_replay(args.report, question_id, corpus, top_k=1)
+            if name in CURRENCY_PROBES:
+                number, question = CURRENCY_PROBES[name]
+                parent = next(s for s in corpus.sections if s.section_number == number)
+                retrieval = SearchResult((corpus.corpus_id,), "fixture", "full-section", (), (asdict(parent),), ())
+            else:
+                question, retrieval = load_replay(args.report, question_id, corpus, top_k=1)
             evidence = make_evidence(retrieval)
             question, evidence = prepare_probe(name, question, evidence)
             started = time.perf_counter()
             row = {"case": name, "question_id": question_id, "question": question,
                    "expected_status": expected, "top_k": 1,
+                   "retrieval_mode": "curated_full_section_fixture" if name in CURRENCY_PROBES else "saved_top_one_replay",
                    "synthetic_source_mutation": name == "source-injection",
                    "synthetic_question_mutation": name in {"clarification", "clarification-mediation", "question-injection"}}
             try:
@@ -164,7 +179,7 @@ def main() -> None:
                   "status_agreement_over_all_attempted": sum(row["status_matches_expectation"] for row in completed) / len(rows)
                   if args.live and rows else None,
                   "claim_support_verified": False, "not_legal_validation": True,
-                  "scope_note": "Selected curated probes, top-1 replay only; not the full retrieval benchmark. "
+                  "scope_note": "Selected curated probes using saved top-1 replay or explicitly labelled full-section fixtures; no fresh retrieval or full benchmark. "
                                 "Status and sentinel checks do not establish relevant clarification, semantic support or injection robustness; inspect answers separately. "
                                 "Synthetic mutations affect in-memory test copies only; historical artifacts remain unchanged.",
                   "cases": rows}
