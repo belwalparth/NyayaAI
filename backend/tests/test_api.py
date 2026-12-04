@@ -17,6 +17,8 @@ from backend.api.service import AnswerService, ServiceUnavailable
 from backend.generation.answers import Evidence, GenerationError, LIMITATION_NOTICES, display_result
 from backend.retrieval.corpus import RetrievalError
 from backend.retrieval.embeddings import EmbeddingSpec
+from backend.retrieval.collections import LegalCollection
+from backend.retrieval.collections import TopicUnavailable
 from backend.tests.test_retrieval_database import connection, embed_fixture, TEST_SPEC, vector
 
 
@@ -222,9 +224,20 @@ def test_response_projection_fails_closed(public_result, mutation):
 def test_missing_configuration_does_not_load_corpus_or_construct_clients(monkeypatch):
     monkeypatch.delenv("DATABASE_URL", raising=False)
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
-    monkeypatch.setattr("backend.api.service.consumer_collection", lambda: pytest.fail("No setup work"))
+    monkeypatch.setattr("backend.api.service.reviewed_collections", lambda: pytest.fail("No setup work"))
     with pytest.raises(ServiceUnavailable):
         AnswerService().answer(QuestionRequest(question="Test?"))
+
+
+def test_unavailable_topic_never_constructs_paid_clients(monkeypatch):
+    monkeypatch.setenv("DATABASE_URL", "fixture-only")
+    monkeypatch.setenv("OPENAI_API_KEY", "fake-test-key")
+    monkeypatch.setattr("backend.api.service.OpenAIEmbedder", lambda *a: pytest.fail("No paid work"))
+    with pytest.raises(TopicUnavailable):
+        AnswerService().answer(QuestionRequest(question="Test?", topic="criminal"))
+    with TestClient(app_for(StubService(TopicUnavailable()))) as client:
+        response = client.post("/api/questions", json={"question": "Test?", "topic": "criminal"})
+    assert response.status_code == 422 and response.json()["error"]["code"] == "topic_unavailable"
 
 
 @pytest.mark.integration
@@ -267,7 +280,7 @@ def test_api_through_postgres_and_real_source_span_validator(connection, retriev
 
     monkeypatch.setenv("DATABASE_URL", "test-fixture-only")
     monkeypatch.setenv("OPENAI_API_KEY", "fake-test-key")
-    monkeypatch.setattr("backend.api.service.consumer_collection", lambda: (retrieval_corpus, ()))
+    monkeypatch.setattr("backend.api.service.reviewed_collections", lambda: (LegalCollection("consumer", (retrieval_corpus,)),))
     monkeypatch.setattr("backend.api.service.connect_database", test_connection)
     monkeypatch.setattr("backend.api.service.EmbeddingSpec", lambda **kw: TEST_SPEC)
     monkeypatch.setattr("backend.api.service.OpenAIEmbedder", FakeEmbedder)

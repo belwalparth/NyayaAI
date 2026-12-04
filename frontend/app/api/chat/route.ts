@@ -27,7 +27,11 @@ export async function POST(request: Request) {
       store = new HistoryStore();
       userId = user.id;
       // Ignore caller-supplied history for stored chats. Identity comes only from the session.
-      messages = await store.checkCapacity(userId, input.conversationId);
+      messages = await store.checkCapacity(
+        userId,
+        input.conversationId,
+        input.topic,
+      );
     } else if (input.conversationId) {
       return error(
         "Start a new temporary chat or enable saving to resume this conversation.",
@@ -49,6 +53,7 @@ export async function POST(request: Request) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         question: input.question,
+        topic: input.topic,
         history: context.history,
       }),
       signal: AbortSignal.timeout(95000),
@@ -74,6 +79,7 @@ export async function POST(request: Request) {
           input.conversationId,
           input.question,
           result,
+          input.topic,
         );
       } catch {
         saveError = true;

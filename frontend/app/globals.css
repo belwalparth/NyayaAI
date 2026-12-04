@@ -163,7 +163,8 @@ em {
   min-height: calc(100svh - 100px);
   color: var(--paper);
   isolation: isolate;
-  background: radial-gradient(ellipse at 88% 15%, #62756055, transparent 58%),
+  background:
+    radial-gradient(ellipse at 88% 15%, #62756055, transparent 58%),
     linear-gradient(115deg, #142b35, #294746);
 }
 .hero::before {
@@ -171,7 +172,8 @@ em {
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: linear-gradient(90deg, #142b35e8 10%, #142b3570 55%, transparent),
+  background:
+    linear-gradient(90deg, #142b35e8 10%, #142b3570 55%, transparent),
     repeating-linear-gradient(0deg, #ffffff03 0 1px, transparent 1px 5px);
 }
 .hero-content {
@@ -316,7 +318,9 @@ h1 {
   border-radius: 50%;
   right: -160px;
   top: -100px;
-  box-shadow: 0 0 0 65px #ffffff03, 0 0 0 130px #ffffff02;
+  box-shadow:
+    0 0 0 65px #ffffff03,
+    0 0 0 130px #ffffff02;
   pointer-events: none;
 }
 .theme-transition {
@@ -329,8 +333,14 @@ h1 {
   pointer-events: none;
 }
 @keyframes preamble-arrive {
-  from { opacity: 0; transform: translateY(25px) rotate(-8deg); }
-  to { opacity: 0.17; transform: translateY(0) rotate(-8deg); }
+  from {
+    opacity: 0;
+    transform: translateY(25px) rotate(-8deg);
+  }
+  to {
+    opacity: 0.17;
+    transform: translateY(0) rotate(-8deg);
+  }
 }
 .principles-strip {
   display: flex;
@@ -629,12 +639,32 @@ h1 {
   padding: 12px 25px;
   border-bottom: 1px solid var(--line);
 }
-.scope-tag {
-  font-size: 0.75rem;
-  color: #516346;
-  background: #e8ecdf;
-  padding: 3px 9px;
+.topic-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+}
+.topic-picker select {
+  max-width: min(220px, 45vw);
+  appearance: none;
+  border: 1px solid #bcc7b6;
   border-radius: 3px;
+  padding: 6px 28px 6px 9px;
+  font: inherit;
+  color: var(--ink);
+  background:
+    linear-gradient(45deg, transparent 50%, #516346 50%) right 13px center / 5px
+      5px no-repeat,
+    linear-gradient(135deg, #516346 50%, transparent 50%) right 8px center / 5px
+      5px no-repeat,
+    #eef0e8;
+}
+.topic-hint {
+  padding: 8px 25px;
+  font-size: 0.875rem;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
 }
 .chat-toolbar button {
   display: flex;

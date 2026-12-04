@@ -1,5 +1,25 @@
 import { z } from "zod";
 
+export const topicSchema = z.enum([
+  "auto",
+  "consumer",
+  "motor_traffic",
+  "basic_rights",
+  "rental",
+  "criminal",
+]);
+export type Topic = z.infer<typeof topicSchema>;
+export const topicCatalogSchema = z.object({
+  topics: z.array(
+    z.object({
+      id: topicSchema,
+      label: z.string(),
+      available: z.boolean(),
+      document_count: z.number().int().nonnegative(),
+    }),
+  ),
+});
+
 export const messageSchema = z
   .object({
     role: z.enum(["user", "assistant"]),
@@ -10,6 +30,7 @@ export type Message = z.infer<typeof messageSchema>;
 export const chatRequestSchema = z
   .object({
     question: z.string().trim().min(1).max(2000),
+    topic: topicSchema.default("auto"),
     history: z.array(messageSchema).max(50).default([]),
     saveHistory: z.boolean().default(false),
     conversationId: z.uuid().nullable().default(null),

@@ -57,6 +57,26 @@ test(
         answer,
       );
       assert.equal((await store.load("owner-a", id))?.length, 2);
+      assert.equal((await store.load("owner-a", id))?.[0].topic, "auto");
+      await assert.rejects(store.checkCapacity("owner-a", id, "consumer"));
+      await assert.rejects(
+        store.save("owner-a", id, "Changed scope", answer, "consumer"),
+      );
+      const manualId = await store.save(
+        "owner-a",
+        null,
+        "Manual topic",
+        answer,
+        "consumer",
+      );
+      assert.equal(
+        (await store.load("owner-a", manualId))?.[0].topic,
+        "consumer",
+      );
+      assert.equal(
+        (await store.checkCapacity("owner-a", manualId, "consumer")).length,
+        2,
+      );
       assert.equal(await store.load("owner-b", id), null);
       await assert.rejects(
         store.save("owner-b", id, "Forbidden write", answer),

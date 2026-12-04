@@ -1338,3 +1338,60 @@ Learning exercise: trace a saved follow-up through `sessionUser`,
 validator. Explain why the browser cannot choose an owner, why expiring a saved
 message also removes it from future context, and why displaying a past answer does
 not verify it against current law.
+
+## Automatic document retrieval and optional topic selection
+
+The chat now defaults to **Automatic**, which searches every collection registered
+by the server as approved. A manual topic choice restricts that candidate set;
+it does not ask the user to identify an Act or section. Only Consumer rights is
+currently active, comprising the original Act and six supporting documents.
+Motor/traffic, basic rights, rental and criminal laws remain labelled coming soon.
+No new-domain legal documents were ingested in this change.
+
+`backend/retrieval/collections.py` keeps the small registration list explicit.
+`select_collections()` chooses all available bundles for `auto`, or one named
+bundle for a manual choice. `search_collections()` passes their corpus IDs into
+the existing exact vector search: one query embedding and one global top-five
+ranking, followed by at most one generation call. There is no LLM classifier,
+keyword router, parallel model fan-out, or extra query embedding per topic.
+An unavailable topic fails before provider clients are constructed.
+
+After ranking, compare every parent with its registered source record. When a
+mixed result contains Consumer material, apply its existing supporting-source
+links only within that Consumer bundle, then merge its parents back with the
+other retrieved parents. Historical wording is not overwritten. Other domains
+need their own reviewed source/dependency treatment when they are introduced.
+Source/version metadata and the existing warnings remain explicit: similarity is
+not legal confidence, and complete current-law coverage is not verified. Ranking
+across collections is not semantic legal verification.
+
+The API accepts a bounded `topic` value, default `auto`; clients cannot submit
+arbitrary corpus IDs or paths. The backend coverage endpoint publishes the
+available/planned topic catalogue without model or database calls. The Next.js
+coverage route exposes the validated topic catalogue to the selector. Planned
+options are disabled, and switching topic starts a fresh conversation while
+keeping the unsent draft. The earlier suggested-question clearing and question-
+anchored scrolling behaviour is retained.
+
+Saved conversations now have a topic column. Run the existing explicit
+`npm run db:migrate` command to add it; old chats default to `auto`. Loading a
+saved chat restores its stored topic, and both the pre-request capacity check and
+transactional save reject changing the scope of an existing saved conversation.
+Identity still comes from the verified session. Message retention stays seven
+days; topic selection does not extend it. Google setup remains deferred to the
+approved deployment checkpoint.
+
+Verification: 290 backend tests passed with PostgreSQL and eight frontend tests
+passed in Docker. Synthetic two-collection vectors prove that Automatic can rank
+across bundles, a manual choice excludes other bundles, and only one query
+embedding is issued. Tests also check unregistered topics, altered source
+records, preserved Consumer links and saved-topic mismatch rejection. Frontend
+build/type/lint passed. Browser-only fixtures checked Auto/manual submission,
+draft preservation, cleared old chat context and mobile width; no paid calls or
+new full benchmark were needed. Real cross-domain quality remains to be measured
+after actual documents are curated and indexed.
+
+Learning exercise: follow the same question through `select_collections()` with
+`auto` and `consumer`. Identify which corpus IDs enter SQL and why changing the
+candidate set can change the answer without changing the generation prompt or
+adding another model request.

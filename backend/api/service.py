@@ -3,11 +3,12 @@
 import os
 import logging
 
-from backend.answering import answer_question, consumer_collection, retrieve_question
+from backend.answering import answer_question
 from backend.api.contracts import QuestionRequest, QuestionResponse, public_response
 from backend.generation.openai_provider import OpenAIGenerator, OpenAISettings
 from backend.retrieval.database import connect_database, register_types
 from backend.retrieval.embeddings import EmbeddingSpec, OpenAIEmbedder, token_counts
+from backend.retrieval.collections import TOPICS, reviewed_collections, select_collections, search_collections
 
 
 class ServiceUnavailable(Exception):
@@ -19,8 +20,7 @@ class AnswerService:
         url, key = os.environ.get("DATABASE_URL", ""), os.environ.get("OPENAI_API_KEY", "")
         if not url.strip() or not key.strip():
             raise ServiceUnavailable()
-        original, updates = consumer_collection()
-        corpora = [original.corpus_id, *(c.corpus_id for c in updates)]
+        selected = select_collections(request.topic, reviewed_collections())
         spec = EmbeddingSpec(model=os.environ.get("EMBEDDING_MODEL", "text-embedding-3-small"))
         settings = OpenAISettings(model=os.environ.get("OPENAI_GENERATION_MODEL", "gpt-6-luna"),
                                   timeout_seconds=45)
@@ -30,8 +30,7 @@ class AnswerService:
         try:
             with connect_database(url) as connection:
                 register_types(connection)
-                result = retrieve_question(request.retrieval_query(), connection, corpora, spec, embedder,
-                                           original=original, updates=updates)
+                result = search_collections(request.retrieval_query(), connection, selected, spec, embedder)
             generated = answer_question(request.generation_question(), result, generator)
             response = public_response(generated)
             usage = generated.get("usage") or {}
@@ -48,15 +47,19 @@ class AnswerService:
 
 
 def coverage() -> dict:
-    original, updates = consumer_collection()
+    collections = reviewed_collections()
+    active = {c.topic: c for c in collections}
     return {
-        "active_domains": ["consumer"], "planned_domains": ["motor_traffic", "basic_rights", "rental"],
+        "active_domains": list(active), "planned_domains": [t for t in TOPICS if t not in active],
+        "topics": [{"id": topic, "label": label, "available": topic in active,
+                    "document_count": len(active[topic].corpora) if topic in active else 0}
+                   for topic, label in TOPICS.items()],
         "current_law_complete": False,
-        "notice": "Selected national Consumer Act sources only; amendments, judgments and territorial "
+        "notice": "Selected reviewed national legal sources only; amendments, judgments and territorial "
                   "or transitional applicability may be missing. Legal information, not definitive legal advice.",
         "documents": [{"document_id": source.document_id, "title": source.title,
                        "url": source.source_url, "version_status": source.version_status,
                        "effective_date_status": source.effective_date_status,
                        "verified_at": source.verified_at}
-                      for c in (original, *updates) for source in [c.sections[0].source]],
+                      for collection in collections for c in collection.corpora for source in [c.sections[0].source]],
     }

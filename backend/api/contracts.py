@@ -7,6 +7,8 @@ from urllib.parse import urlsplit
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 import tiktoken
 
+from backend.retrieval.collections import Topic
+
 
 class StrictModel(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True, str_strip_whitespace=True)
@@ -22,6 +24,7 @@ class HistoryMessage(StrictModel):
 
 class QuestionRequest(StrictModel):
     question: Text
+    topic: Topic = "auto"
     history: Annotated[list[HistoryMessage], Field(max_length=10)] = Field(default_factory=list)
 
     @model_validator(mode="after")

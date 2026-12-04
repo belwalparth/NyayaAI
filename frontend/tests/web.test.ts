@@ -187,14 +187,21 @@ test("chat proxy forwards only active context, validates output and never retrie
     assert.equal(received.length, 1);
     assert.deepEqual(Object.keys(received[0] as object), [
       "question",
+      "topic",
       "history",
     ]);
+    assert.equal((received[0] as { topic: string }).topic, "auto");
+    const manual = await POST(
+      request({ question: "Only this topic?", topic: "consumer" }),
+    );
+    assert.equal(manual.status, 200);
+    assert.equal((received[1] as { topic: string }).topic, "consumer");
     code = 503;
     const failed = await POST(
       request({ question: "Try another fictional question?" }),
     );
     assert.equal(failed.status, 503);
-    assert.equal(received.length, 2);
+    assert.equal(received.length, 3);
     assert.equal((await failed.text()).includes("private internal"), false);
   } finally {
     await new Promise<void>((resolve) => server.close(() => resolve()));

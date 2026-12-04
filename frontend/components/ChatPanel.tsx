@@ -2,7 +2,14 @@
 
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createAuthClient } from "better-auth/react";
-import { answerSchema, answerText, type Turn } from "@/lib/contracts";
+import {
+  answerSchema,
+  answerText,
+  topicSchema,
+  topicCatalogSchema,
+  type Topic,
+  type Turn,
+} from "@/lib/contracts";
 import AnswerView from "./AnswerView";
 import Icon from "./Icon";
 
@@ -28,6 +35,10 @@ export default function ChatPanel({
   const pendingRef = useRef(false);
   const untouchedPreset = useRef(Boolean(prompt));
   const [question, setQuestion] = useState(prompt);
+  const [topic, setTopic] = useState<Topic>("auto");
+  const [topics, setTopics] = useState<
+    { id: Topic; label: string; available: boolean }[]
+  >([]);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [identity, setIdentity] = useState<Identity>({
     configured: false,
@@ -57,6 +68,13 @@ export default function ChatPanel({
         if (active) setIdentity(data);
       })
       .catch(() => {});
+    fetch("/api/coverage", { cache: "no-store" })
+      .then((r) => r.json())
+      .then((data) => {
+        const parsed = topicCatalogSchema.safeParse(data);
+        if (active && parsed.success) setTopics(parsed.data.topics);
+      })
+      .catch(() => {});
     return () => {
       active = false;
       controller.current?.abort();
@@ -76,7 +94,8 @@ export default function ChatPanel({
     // Keep the question and start of its answer visible, rather than the answer's end.
     container.scrollTop +=
       latestTurn.current.getBoundingClientRect().top -
-      container.getBoundingClientRect().top - 12;
+      container.getBoundingClientRect().top -
+      12;
   }, [turns]);
 
   function reset() {
@@ -120,6 +139,7 @@ export default function ChatPanel({
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           question: asked,
+          topic,
           history,
           saveHistory,
           conversationId,
@@ -215,6 +235,7 @@ export default function ChatPanel({
         });
       if (current !== version.current) return;
       setTurns(loaded);
+      setTopic(topicSchema.parse(data.messages[0]?.topic ?? "auto"));
       setConversationId(id);
       setSaveHistory(true);
       setShowSaved(false);
@@ -274,11 +295,40 @@ export default function ChatPanel({
         </button>
       </div>
       <div className="chat-toolbar">
-        <span className="scope-tag">Consumer rights</span>
+        <label className="topic-picker" htmlFor="topic">
+          Topic
+          <select
+            id="topic"
+            value={topic}
+            disabled={pending}
+            onChange={(event) => {
+              const draft = question;
+              const preset = untouchedPreset.current;
+              reset();
+              setQuestion(draft);
+              untouchedPreset.current = preset;
+              setTopic(topicSchema.parse(event.target.value));
+            }}
+          >
+            <option value="auto">Automatic</option>
+            {topics.map((item) => (
+              <option key={item.id} value={item.id} disabled={!item.available}>
+                {item.label}
+                {item.available ? "" : " (coming soon)"}
+              </option>
+            ))}
+          </select>
+        </label>
         <button onClick={reset}>
           <Icon name="plus" size={16} /> New question
         </button>
       </div>
+      <p className="topic-hint">
+        {topic === "auto"
+          ? "Automatic searches all available collections."
+          : "Searches only this topic’s reviewed sources."}{" "}
+        Changing topic starts a new chat.
+      </p>
       <div
         ref={conversation}
         className="chat-scroll"

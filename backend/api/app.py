@@ -25,6 +25,7 @@ from backend.api.contracts import QuestionRequest, QuestionResponse
 from backend.api.service import AnswerService, ServiceUnavailable, coverage
 from backend.generation.answers import GenerationError
 from backend.retrieval.corpus import RetrievalError
+from backend.retrieval.collections import TopicUnavailable
 
 
 @dataclass(frozen=True)
@@ -210,6 +211,8 @@ def create_app(*, settings: APISettings | None = None, service=None) -> FastAPI:
             return failure(504, "answer_timeout", "The answer timed out. No automatic retry was made.")
         except ServiceUnavailable:
             return failure(503, "not_configured", "The assistant is not configured yet.")
+        except TopicUnavailable:
+            return failure(422, "topic_unavailable", "This topic has no reviewed sources yet. Choose Automatic or an available topic.")
         except (RetrievalError, psycopg.Error, OSError):
             return failure(503, "sources_unavailable", "The selected sources could not be retrieved.")
         except GenerationError:
