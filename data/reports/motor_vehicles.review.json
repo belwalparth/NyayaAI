@@ -1,0 +1,622 @@
+{
+  "source_preparation": {
+    "reviewed_at": "2026-12-04T04:43:09.750961+00:00",
+    "stage": "page_extraction_only",
+    "approved_for_retrieval": false,
+    "paid_requests": 0,
+    "documents": [
+      {
+        "document_id": "motor_vehicles_1988_historical",
+        "source_manifest": "data/raw/motor_vehicles_1988_historical.source.json",
+        "pages_artifact": "data/processed/motor_vehicles_1988_historical.pages.jsonl",
+        "pdf_sha256": "1515b622862fc1057f34b02f71e86bb2e37dd412005c2ab536c903e2b5ac2127",
+        "pages_sha256": "d422c0e7c6024a3becc84fdbdd5c53364d09fae03e5cbea9543ebfd0e5db3c16",
+        "page_count": 111,
+        "page_status_counts": {
+          "text_extracted": 104,
+          "sparse_text": 7
+        },
+        "pages_with_warnings": [
+          {
+            "page": 101,
+            "warnings": [
+              "Fewer than 40 non-whitespace characters; inspect for partial extraction."
+            ]
+          },
+          {
+            "page": 103,
+            "warnings": [
+              "Fewer than 40 non-whitespace characters; inspect for partial extraction."
+            ]
+          },
+          {
+            "page": 105,
+            "warnings": [
+              "Fewer than 40 non-whitespace characters; inspect for partial extraction."
+            ]
+          },
+          {
+            "page": 106,
+            "warnings": [
+              "Fewer than 40 non-whitespace characters; inspect for partial extraction."
+            ]
+          },
+          {
+            "page": 107,
+            "warnings": [
+              "Fewer than 40 non-whitespace characters; inspect for partial extraction."
+            ]
+          },
+          {
+            "page": 108,
+            "warnings": [
+              "Fewer than 40 non-whitespace characters; inspect for partial extraction."
+            ]
+          },
+          {
+            "page": 109,
+            "warnings": [
+              "Fewer than 40 non-whitespace characters; inspect for partial extraction."
+            ]
+          }
+        ],
+        "heading_candidates": 550,
+        "duplicate_heading_labels": [
+          "1",
+          "10",
+          "100",
+          "101",
+          "102",
+          "103",
+          "104",
+          "105",
+          "106",
+          "107",
+          "108",
+          "109",
+          "11",
+          "110",
+          "111",
+          "112",
+          "113",
+          "114",
+          "115",
+          "116",
+          "117",
+          "118",
+          "119",
+          "12",
+          "120",
+          "121",
+          "122",
+          "123",
+          "124",
+          "125",
+          "126",
+          "127",
+          "128",
+          "129",
+          "13",
+          "130",
+          "131",
+          "132",
+          "133",
+          "134",
+          "135",
+          "136",
+          "137",
+          "138",
+          "139",
+          "14",
+          "140",
+          "141",
+          "142",
+          "143",
+          "144",
+          "145",
+          "146",
+          "147",
+          "148",
+          "149",
+          "15",
+          "150",
+          "151",
+          "152",
+          "153",
+          "154",
+          "155",
+          "156",
+          "157",
+          "158",
+          "159",
+          "16",
+          "160",
+          "161",
+          "162",
+          "163",
+          "163B",
+          "164",
+          "165",
+          "166",
+          "167",
+          "168",
+          "169",
+          "17",
+          "170",
+          "171",
+          "172",
+          "173",
+          "174",
+          "175",
+          "176",
+          "177",
+          "178",
+          "179",
+          "18",
+          "180",
+          "181",
+          "182",
+          "183",
+          "184",
+          "185",
+          "186",
+          "187",
+          "188",
+          "189",
+          "19",
+          "190",
+          "191",
+          "192A",
+          "193",
+          "194",
+          "195",
+          "196",
+          "197",
+          "198",
+          "199",
+          "2",
+          "20",
+          "200",
+          "201",
+          "202",
+          "203",
+          "204",
+          "205",
+          "206",
+          "207",
+          "208",
+          "209",
+          "21",
+          "210",
+          "211",
+          "212",
+          "213",
+          "214",
+          "215",
+          "216",
+          "217",
+          "22",
+          "23",
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "3",
+          "30",
+          "31",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "4",
+          "40",
+          "41",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "48",
+          "49",
+          "5",
+          "50",
+          "51",
+          "53",
+          "54",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "6",
+          "60",
+          "61",
+          "62",
+          "63",
+          "64",
+          "65",
+          "66",
+          "67",
+          "68",
+          "69",
+          "7",
+          "70",
+          "71",
+          "72",
+          "73",
+          "74",
+          "75",
+          "76",
+          "77",
+          "78",
+          "79",
+          "8",
+          "80",
+          "81",
+          "82",
+          "83",
+          "84",
+          "85",
+          "86",
+          "87",
+          "88",
+          "89",
+          "9",
+          "90",
+          "91",
+          "92",
+          "93",
+          "94",
+          "95",
+          "96",
+          "97",
+          "98",
+          "99"
+        ],
+        "lettered_heading_labels": [
+          "163A",
+          "163B",
+          "182A",
+          "192A",
+          "217A",
+          "2A"
+        ],
+        "heading_candidates_are_legal_boundaries": false
+      },
+      {
+        "document_id": "motor_vehicles_amendment_2019",
+        "source_manifest": "data/raw/motor_vehicles_amendment_2019.source.json",
+        "pages_artifact": "data/processed/motor_vehicles_amendment_2019.pages.jsonl",
+        "pdf_sha256": "488b7fc7b2051f4583501e6c06de8afb75a65a1de4f003cd8979f93c066b2b8d",
+        "pages_sha256": "6ce13ca2362fbf2e7ed34a0685cf41fb143724fd27c4377aa75e781a7edd0e1a",
+        "page_count": 45,
+        "page_status_counts": {
+          "text_extracted": 45
+        },
+        "pages_with_warnings": [],
+        "heading_candidates": 131,
+        "duplicate_heading_labels": [],
+        "lettered_heading_labels": [
+          "110B",
+          "164A",
+          "164B",
+          "164C",
+          "164D",
+          "194B",
+          "194C",
+          "194D",
+          "194F",
+          "199B",
+          "210B",
+          "210C",
+          "210D",
+          "215B",
+          "215C",
+          "215D",
+          "62B",
+          "66B"
+        ],
+        "heading_candidates_are_legal_boundaries": false
+      }
+    ],
+    "remaining_requirements": [
+      "Verify the exact provenance of the manually downloaded 2019 amendment PDF.",
+      "Review applicable later amendments and provision-specific commencement; the old Act plus the 2019 amendment is not a current consolidation.",
+      "Add a reviewed provision-label profile preserving lettered sections and excluding TOC/footnote/marginal numbering.",
+      "Inspect extraction warnings against rendered pages before selecting evidence.",
+      "Do not enable motor_traffic until supported provisions, dates, extraction and focused evaluations are accepted."
+    ]
+  },
+  "provision_parsing": {
+    "version": "motor-review-1",
+    "approved_for_retrieval": false,
+    "human_review_accepted": true,
+    "independent_legal_review_complete": false,
+    "paid_requests": 0,
+    "documents": [
+      {
+        "document_id": "motor_vehicles_1988_historical",
+        "units": 225,
+        "unit_counts": {
+          "front_matter": 1,
+          "section": 223,
+          "back_matter": 1
+        },
+        "sections_touching_sparse_or_warned_pages": [],
+        "samples": [
+          {
+            "label": "1",
+            "pages": [
+              8
+            ],
+            "start": "1. Short title, extent and commencement.—(1) This Act may be called the Motor Vehicles Act,\n1988.\n(2) It extends to the whole of India.\n(3) It shall come into force on such date1as",
+            "unit_id": "9a48ac4ea291e079537b23188fceb9bf92727d96e0b3c1af55b7632c38ee7c97"
+          },
+          {
+            "label": "2A",
+            "pages": [
+              11
+            ],
+            "start": "2[2A. e-cart and e-rickshaw.—(1) Save as otherwise provided in the proviso to sub-section (1) of\nsection 7 and sub-section (10) of section 9, the provisions of this Act shall apply",
+            "unit_id": "73984d11400f54099b80173417394b03b9c12752b84e1717fb78439777d9b1fe"
+          },
+          {
+            "label": "51",
+            "pages": [
+              32,
+              33,
+              34
+            ],
+            "start": "51. Special provisions regarding motor vehicle subject to hire-purchase agreement, etc.—(1)\nWhere an application for registration of a motor vehicle which is held under a hire-purc",
+            "unit_id": "a73e7a5c7508fe4e05b6e44d8c4ea5c42bcf6d6a9cce6e06f267879e08d0b00e"
+          },
+          {
+            "label": "63",
+            "pages": [
+              38
+            ],
+            "start": "63. Maintenance of State Registers of Motor Vehicles.—(1) Each State Government shall maintain\nin such form as may be prescribed by the Central Government a register to be known as",
+            "unit_id": "636af853fbb5c4a20c1d75bf2e834e9efb483ee02a552db6b83a5ccf7d5c93d8"
+          },
+          {
+            "label": "65",
+            "pages": [
+              39,
+              40
+            ],
+            "start": "65. Power of State Government to make rules.—(1) A State Government may make rules for the\npurpose of carrying into effect the provisions of this Chapter other than the matters spe",
+            "unit_id": "ae54c2e9c0281118dc9fe0a3accc8c6d3b9782426e785478748dd3957a93fc2c"
+          },
+          {
+            "label": "163A",
+            "pages": [
+              83
+            ],
+            "start": "1[163A. Special provisions as to payment of compensation on structured formula basis.—\n(1) Notwithstanding anything contained in this Act or in any other law for the time being in ",
+            "unit_id": "ced6f5d37c21fcfbb51b718183ec829728fa5c845d204256019cba6322f6baeb"
+          },
+          {
+            "label": "185",
+            "pages": [
+              89
+            ],
+            "start": "185. Driving by a drunken person or by a person under the influence of drugs.—Whoever, while\ndriving, or attempting to drive, a motor vehicle,—\n1[(a) has, in his blood, alcohol exc",
+            "unit_id": "a0f74d68f9ab775738aa505219b568e3983e540f4190f12c2653aee6da2d1840"
+          },
+          {
+            "label": "217A",
+            "pages": [
+              99
+            ],
+            "start": "1[217A. Renewal of permits, driving licences and registration granted under the Motor Vehicles\nAct, 1939.—Notwithstanding the repeal by sub-section (1) of section 217 of the enactm",
+            "unit_id": "377a784a4c85ad5279c20d7e23648b180beac04f198dd67608d1b01fc4d63d71"
+          }
+        ]
+      },
+      {
+        "document_id": "motor_vehicles_amendment_2019",
+        "units": 95,
+        "unit_counts": {
+          "front_matter": 1,
+          "section": 93,
+          "back_matter": 1
+        },
+        "sections_touching_sparse_or_warned_pages": [],
+        "samples": [
+          {
+            "label": "1",
+            "pages": [
+              1
+            ],
+            "start": "1. (1) This Act may be called the Motor Vehicles (Amendment) Act, 2019.\n(2) It shall come into force on such date as the Central Government may, by notification\nin the Official Gaz",
+            "unit_id": "255325234a0043787fa74d6aecd0570b0b278ea17905b326dda800f94fa35005"
+          },
+          {
+            "label": "51",
+            "pages": [
+              18,
+              19,
+              20,
+              21,
+              22,
+              23,
+              24,
+              25,
+              26,
+              27,
+              28,
+              29,
+              30,
+              31
+            ],
+            "start": "51. For Chapter XI of the principal Act, the following Chapter shall be substituted,\nnamely:—\nInsertion of\nnew section\n136A.\nElectronic\nmonitoring\nand\nenforcement\nof road safety.\nA",
+            "unit_id": "2cd3198fff31981197c7e78aac67d2eaa5e231e4054bca0ff2139850427c7a92"
+          },
+          {
+            "label": "63",
+            "pages": [
+              33
+            ],
+            "start": "63. In section 181 of the principal Act, for the words \"which may extend to five hundred\nrupees\", the words “of five thousand rupees” shall be substituted.\n",
+            "unit_id": "25e23f031ae3895a42553db3ed0086875cae1f870d5d9b31d9748560d231d963"
+          },
+          {
+            "label": "65",
+            "pages": [
+              33
+            ],
+            "start": "65. For section 182A of the principal Act, the following sections shall be substituted,\nnamely:—\n“182A. (1) Whoever, being a manufacturer, importer or dealer of motor vehicles,\nsel",
+            "unit_id": "3e95977024281c53f093dbc99429d1d692561f836816a4810e42e4b5d6284725"
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Not a current consolidation; commencement and later amendments unverified.",
+      "Footnotes, page headers and marginal text remain inside source slices.",
+      "Profiles checked by agent; independent legal/human boundary review outstanding.",
+      "Amendment targets are cross-references, not applied legal changes."
+    ],
+    "amendment_links": 93,
+    "operation_counts": {
+      "commencement": 1,
+      "amend": 65,
+      "insert_after": 16,
+      "substitute": 7,
+      "omit": 4
+    }
+  },
+  "source_currency": {
+    "reviewed_at": "2026-12-04T05:50:48.604660+00:00",
+    "stage": "limited_source_currency_review",
+    "parsing_human_review_accepted": true,
+    "independent_legal_review_complete": false,
+    "approved_for_retrieval": false,
+    "paid_requests": 0,
+    "references": {
+      "gazette_2019": "https://egazette.gov.in/WriteReadData/2019/210413.pdf",
+      "commencement_2019": "https://cgtransport.gov.in/GadgetPDF_File/28082019_S.O.%203110%28E%29%20dated%2028%20august%202019%20regarding%20implementation%20of%20certain%20sections%20of%20Motor%20Vehicles%20%28Amendment%29%20Act%2C%202019.pdf",
+      "commencement_2021": "https://morth.nic.in/sites/default/files/notifications_document/SO%201433%28E%29%2031st%20march%202021%20Implementations%20of%20sections%20of%20MV%20Act%202019.pdf",
+      "commencement_2022": "https://morth.gov.in/sites/default/files/notifications_document/4-SO%20859%28E%29%2025%20Feb%202022%20Implementation%20of%20Section%2050-57.pdf",
+      "jan_vishwas_2023": "https://www.pci.gov.in/media/documents/19-1_circular_25102023.pdf",
+      "commencement_2026": "https://morth.gov.in/backend/documents/uploaded/S%20O%204100%20dated%2024072026.pdf",
+      "current_consolidation_candidate": "https://indiacode.gov.in/server/api/core/bitstreams/031fe0a8-b3a6-4da2-b130-ec2e870fe4f2/content"
+    },
+    "provenance_checks": [
+      {
+        "document_id": "motor_vehicles_amendment_2019",
+        "result": "Exact local bytes match official Gazette download",
+        "source_url": "https://egazette.gov.in/WriteReadData/2019/210413.pdf",
+        "local_file": "data/raw/Motor Vehicles (Amendment) Act, 2019.pdf",
+        "sha256": "488b7fc7b2051f4583501e6c06de8afb75a65a1de4f003cd8979f93c066b2b8d",
+        "bytes": 1250015,
+        "pages": 45,
+        "note": "Resolves the provenance question in the earlier preparation snapshot. It does not establish current consolidation or commencement for every provision."
+      }
+    ],
+    "commencement_findings": [
+      {
+        "notification": "S.O. 3110(E)",
+        "notification_date": "2019-08-28",
+        "appointed_date": "2019-09-01",
+        "applies_to": "Only the listed sections/clauses of Act 32 of 2019, including sections 58 through 73",
+        "source": "commencement_2019",
+        "evidence_level": "Official Gazette mirror PDF text inspected via web; not yet pinned as local evidence",
+        "physical_pages": [
+          2,
+          3
+        ]
+      },
+      {
+        "notification": "S.O. 1433(E)",
+        "notification_date": "2021-03-31",
+        "appointed_date": "2021-04-01",
+        "applies_to": "Only the listed sections/clauses of Act 32 of 2019; includes section 13",
+        "source": "commencement_2021",
+        "evidence_level": "Official PDF search-index excerpt inspected; complete local PDF not acquired"
+      },
+      {
+        "notification": "S.O. 859(E)",
+        "notification_date": "2022-02-25",
+        "appointed_date": "2022-04-01",
+        "applies_to": "Sections 50 through 57 and section 93 of Act 32 of 2019",
+        "source": "commencement_2022",
+        "evidence_level": "Official PDF search-index excerpt inspected; local download timed out"
+      },
+      {
+        "notification": "S.O. 4100(E)",
+        "notification_date": "2026-07-24",
+        "appointed_date": "2026-08-15",
+        "applies_to": "Schedule serial 51 relating to Motor Vehicles Act in Jan Vishwas Act 8 of 2026; not a blanket date for the Motor Act",
+        "source": "commencement_2026",
+        "evidence_level": "Official PDF search-index excerpt inspected; local download timed out"
+      }
+    ],
+    "sample_cross_references": [
+      {
+        "amendment_act": "32 of 2019",
+        "amendment_section": "63",
+        "principal_target": "181",
+        "appointed_date": "2019-09-01",
+        "source": "commencement_2019"
+      },
+      {
+        "amendment_act": "32 of 2019",
+        "amendment_section": "65",
+        "principal_target": "182A (replacement text includes 182A and 182B)",
+        "appointed_date": "2019-09-01",
+        "source": "commencement_2019"
+      },
+      {
+        "amendment_act": "32 of 2019",
+        "amendment_section": "13",
+        "principal_target": "26",
+        "appointed_date": "2021-04-01",
+        "source": "commencement_2021"
+      },
+      {
+        "amendment_act": "32 of 2019",
+        "amendment_section": "51",
+        "principal_target": "Chapter XI",
+        "appointed_date": "2022-04-01",
+        "source": "commencement_2022"
+      }
+    ],
+    "later_amendment_findings": [
+      {
+        "act": "Jan Vishwas (Amendment of Provisions) Act, 2023",
+        "act_number": "18 of 2023",
+        "source": "jan_vishwas_2023",
+        "location": "Schedule serial 26; printed Gazette pages 48-49 (physical PDF pages 49-50)",
+        "principal_sections": [
+          "192A",
+          "200",
+          "215"
+        ],
+        "inspection": "Official PDF text inspected via web; specific commencement not verified in this review"
+      },
+      {
+        "act": "Jan Vishwas (Amendment of Provisions) Act, 2026",
+        "act_number": "8 of 2026",
+        "source": "current_consolidation_candidate",
+        "inspection": "Listed in official India Code consolidation search excerpt; full amended text not acquired or reconciled"
+      }
+    ],
+    "gaps": [
+      "Complete provision/clause-specific commencement coverage for the 93 amendment sections remains unverified; the four findings are not an exhaustive notification list.",
+      "The local historical Act plus the 2019 amendment lacks the identified 2023 and 2026 changes. No current-law approval follows from completing parsing.",
+      "Official India Code consolidation candidate is labelled as on 15 August 2026 but its download returned HTTP 401. This is a candidate snapshot, not verified coverage through today.",
+      "The 2023 changes require their own commencement check. The full 2026 amending text and effects require verification.",
+      "Notifications inspected on the web are review references, not checksum-pinned retrieval evidence. Runtime amendment links intentionally retain null effective_from.",
+      "Central rules, state-specific enforcement, schedules with sparse extraction and case-law interpretation are outside the reviewed evidence set."
+    ],
+    "decision": "Do not enable Motor answers or apply a blanket effective date. Preserve original snapshots; use this ledger for the next evidence-curation milestone."
+  }
+}

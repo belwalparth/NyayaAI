@@ -102,7 +102,7 @@ def test_all_overflow_windows_are_scored_including_tail_across_batches():
 
 def test_benchmark_hash_mismatch_fails_before_model_load(tmp_path, monkeypatch):
     report = json.loads(evaluate_reranker.Path(
-        "data/processed/consumer_protection_2019.retrieval-expanded.json").read_text(encoding="utf-8"))
+        "data/reports/consumer_protection_2019.retrieval-expanded.json").read_text(encoding="utf-8"))
     report["questions_sha256"] = "wrong"
     path = tmp_path / "report.json"
     path.write_text(json.dumps(report), encoding="utf-8")

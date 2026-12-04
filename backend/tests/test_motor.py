@@ -116,3 +116,23 @@ def test_incomplete_amendment_and_unrecognised_instruction_are_rejected(actual):
     altered = tuple(replace(u, text="2. Unknown action. This needs review.")
                     if u.provision_label == "2" else u for u in units)
     with pytest.raises(ChunkingError): amendment_links(altered)
+
+
+def test_preparation_preserves_source_reviews_when_refreshing_parsing(tmp_path, monkeypatch):
+    from scripts import prepare_motor
+
+    original_root = prepare_motor.ROOT
+    for path in original_root.glob("motor_vehicles*.pages.jsonl"):
+        (tmp_path / path.name).write_bytes(path.read_bytes())
+    saved = json.loads(prepare_motor.REVIEW.read_text(encoding="utf-8"))
+    saved["provision_parsing"] = {"stale": True}
+    report = tmp_path / "review.json"
+    report.write_text(json.dumps(saved), encoding="utf-8")
+    monkeypatch.setattr(prepare_motor, "ROOT", tmp_path)
+    monkeypatch.setattr(prepare_motor, "REVIEW", report)
+    result = prepare_motor.prepare()
+    refreshed = json.loads(report.read_text(encoding="utf-8"))
+    assert refreshed["source_preparation"] == saved["source_preparation"]
+    assert refreshed["source_currency"] == saved["source_currency"]
+    assert refreshed["provision_parsing"] == result
+    assert result["amendment_links"] == 93

@@ -10,14 +10,14 @@ is deferred to M5. No Kubernetes components or unrelated services are introduced
 - Docker Desktop running with Linux containers, or Docker Engine on Linux.
 - Docker Compose 2.30 or newer (`env_file` raw format support).
 - Run commands below from the repository root.
-- `data/raw` and `data/processed` must exist. Compose deliberately fails if a
+- `data/raw`, `data/processed` and `data/reports` must exist. Compose deliberately fails if a
   bind-mount source directory is missing instead of silently creating it.
 - Keep the original PDF and its source manifest together in `data/raw`.
 
 For a fresh checkout without data directories:
 
 ```powershell
-New-Item -ItemType Directory -Force data/raw, data/processed
+New-Item -ItemType Directory -Force data/raw, data/processed, data/reports
 ```
 
 Place the official PDF and verified source manifest in `data/raw` before ingestion.
@@ -86,6 +86,7 @@ Compose supplies these mounts at runtime:
 | `scripts` | `/app/scripts` | Read-only; local code edits remain visible |
 | `data/raw` | `/app/data/raw` | Read-only, including the provenance manifest |
 | `data/processed` | `/app/data/processed` | Read/write; output persists on the host |
+| `data/reports` | `/app/data/reports` | Read/write; public evaluation and review reports |
 
 Phase A needs no secrets. When needed later, put values in the ignored local
 `.env` file: Compose injects them as runtime environment variables, including

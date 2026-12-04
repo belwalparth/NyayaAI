@@ -27,7 +27,7 @@ def test_all_32_cases_preflight_without_provider_client(monkeypatch, tmp_path, c
 def test_mismatched_question_hash_is_rejected_before_generation(tmp_path):
     base = "data/processed/consumer_protection_2019"
     corpus = load_corpus(Path(base + ".pages.jsonl"), Path(base + ".sections.jsonl"), Path(base + ".chunks.jsonl"))
-    report = json.loads(Path(base + ".retrieval-expanded.json").read_text(encoding="utf-8"))
+    report = json.loads(Path("data/reports/consumer_protection_2019.retrieval-expanded.json").read_text(encoding="utf-8"))
     report["questions_sha256"] = "tampered"
     path = tmp_path / "report.json"
     path.write_text(json.dumps(report), encoding="utf-8")

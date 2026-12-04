@@ -22,7 +22,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     base = "data/processed/consumer_protection_2019"
     parser.add_argument("--questions", type=Path, default=Path(base + ".questions-expanded.jsonl"))
-    parser.add_argument("--report", type=Path, default=Path(base + ".retrieval-expanded.json"))
+    parser.add_argument("--report", type=Path, default=Path("data/reports/consumer_protection_2019.retrieval-expanded.json"))
     parser.add_argument("--output", type=Path)
     parser.add_argument("--run", action="store_true")
     parser.add_argument("--allow-provisional", action="store_true")

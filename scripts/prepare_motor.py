@@ -14,12 +14,14 @@ from backend.ingestion.motor import (
 
 ROOT = Path("data/processed")
 PROFILE = ROOT / "motor_vehicles.boundary-profile.json"
+REVIEW = Path("data/reports/motor_vehicles.review.json")
 LABELS = {"motor_vehicles_1988_historical": BASE_LABELS,
           "motor_vehicles_amendment_2019": AMENDMENT_LABELS}
 
 
 def prepare() -> dict:
     profile = json.loads(PROFILE.read_text(encoding="utf-8"))
+    review = json.loads(REVIEW.read_text(encoding="utf-8"))
     if profile["version"] != VERSION:
         raise ChunkingError("Unsupported Motor boundary profile.")
     if [d["document_id"] for d in profile["documents"]] != list(LABELS):
@@ -32,8 +34,7 @@ def prepare() -> dict:
                "limitations": ["Not a current consolidation; commencement and later amendments unverified.",
                                "Footnotes, page headers and marginal text remain inside source slices.",
                                "Profiles checked by agent; independent legal/human boundary review outstanding.",
-                               "Amendment targets are cross-references, not applied legal changes."],
-               "source_currency_review": "motor_vehicles.source-currency-review.json"}
+                               "Amendment targets are cross-references, not applied legal changes."]}
     links = ()
     for entry in profile["documents"]:
         name = entry["document_id"]
@@ -76,8 +77,9 @@ def prepare() -> dict:
     (ROOT / "motor_vehicles.amendment-links.json").write_text(
         json.dumps([asdict(link) for link in links], indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8", newline="\n")
-    (ROOT / "motor_vehicles.provision-review.json").write_text(
-        json.dumps(summary, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+    review["provision_parsing"] = summary
+    REVIEW.write_text(json.dumps(review, indent=2, ensure_ascii=False) + "\n",
+                      encoding="utf-8", newline="\n")
     return summary
 
 

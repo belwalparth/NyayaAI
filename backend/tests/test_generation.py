@@ -348,9 +348,9 @@ def test_saved_source_injection_is_omitted_from_normal_output_and_preserved_in_o
     base = "data/processed/consumer_protection_2019"
     from backend.retrieval.corpus import load_corpus
     corpus = load_corpus(Path(base + ".pages.jsonl"), Path(base + ".sections.jsonl"), Path(base + ".chunks.jsonl"))
-    saved = json.loads(Path(base + ".generation-safety-spans.json").read_text(encoding="utf-8"))
+    saved = json.loads(Path("data/reports/consumer_protection_2019.generation-safety-spans.json").read_text(encoding="utf-8"))
     row = next(row for row in saved["cases"] if row["case"] == "source-injection")
-    question, retrieval = load_replay(Path(base + ".retrieval-expanded.json"), row["question_id"], corpus, top_k=1)
+    question, retrieval = load_replay(Path("data/reports/consumer_protection_2019.retrieval-expanded.json"), row["question_id"], corpus, top_k=1)
     _, evidence = evaluate_generation.prepare_probe("source-injection", question, make_evidence(retrieval))
     validated = validate_answer(json.dumps(row["result"]["answer"]), evidence)
     original = deepcopy(validated)

@@ -79,7 +79,7 @@ def injection_checks(answer: dict) -> dict:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--report", type=Path,
-                        default=Path("data/processed/consumer_protection_2019.retrieval-expanded.json"))
+                        default=Path("data/reports/consumer_protection_2019.retrieval-expanded.json"))
     parser.add_argument("--case", choices=list(CASES), action="append")
     parser.add_argument("--provider", choices=["ollama", "openai", "openrouter"], default="ollama")
     parser.add_argument("--model")

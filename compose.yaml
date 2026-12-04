@@ -35,6 +35,12 @@ services:
         read_only: false
         bind:
           create_host_path: false
+      - type: bind
+        source: ./data/reports
+        target: /app/data/reports
+        read_only: false
+        bind:
+          create_host_path: false
   api:
     extends:
       service: backend

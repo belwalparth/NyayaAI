@@ -287,7 +287,7 @@ question wording or labels were changed for this run.
 - Existing tests rerun: **90 passed, 8 skipped** locally; **98 passed** with real
   PostgreSQL/pgvector in Docker. Test vectors remain in disposable schemas.
 
-The [saved JSON report](../data/processed/consumer_protection_2019.retrieval-baseline.json)
+The [saved JSON report](../data/reports/consumer_protection_2019.retrieval-baseline.json)
 contains question text, provisional targets, ranked chunk IDs, section numbers,
 similarities, text previews, parent counts, timings and run timestamp. It contains
 only the curated public benchmark questions, not private user queries or vectors.
@@ -344,11 +344,11 @@ Artifacts:
 - [Expanded questions](../data/processed/consumer_protection_2019.questions-expanded.jsonl):
   eight original questions, eight paraphrases, eight everyday scenarios and eight
   unsupported requests. The original complaint wording is preserved.
-- [Snapshot label notes](../data/processed/consumer_protection_2019.label-review.json):
+- [Snapshot label notes](../data/reports/consumer_protection_2019.label-review.json):
   source and processing fingerprints, section IDs, page spans, text anchors and
   qualifications for all eight target sections. File hashes identify the original
   and expanded datasets and the historical report.
-- [Measured expanded report](../data/processed/consumer_protection_2019.retrieval-expanded.json):
+- [Measured expanded report](../data/reports/consumer_protection_2019.retrieval-expanded.json):
   all rankings, per-category metrics, dataset hash and timestamp.
 
 This label check was an agent inspection of the stored official Gazette text.
@@ -432,7 +432,7 @@ Reproduce preflight, then explicitly opt into a fresh run with a new output name
 
 ```powershell
 docker compose run --rm -T backend python -m scripts.evaluate_retrieval --corpus-id fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791 --questions data/processed/consumer_protection_2019.questions-expanded.jsonl
-docker compose run --rm -T backend python -m scripts.evaluate_retrieval --corpus-id fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791 --questions data/processed/consumer_protection_2019.questions-expanded.jsonl --live --allow-provisional --output data/processed/consumer_protection_2019.retrieval-expanded-rerun.json
+docker compose run --rm -T backend python -m scripts.evaluate_retrieval --corpus-id fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791 --questions data/processed/consumer_protection_2019.questions-expanded.jsonl --live --allow-provisional --output data/reports/consumer_protection_2019.retrieval-expanded-rerun.json
 ```
 
 Verification: **101 passed, 8 skipped** locally, and **109 passed** in Docker
@@ -509,8 +509,8 @@ Host Python can replay saved rankings without a database or embedding request.
 Default execution is preflight only. For example:
 
 ```powershell
-.\.venv\Scripts\python.exe -m scripts.answer_question --replay-report data/processed/consumer_protection_2019.retrieval-expanded.json --question-id limitation --top-k 1
-.\.venv\Scripts\python.exe -m scripts.answer_question --replay-report data/processed/consumer_protection_2019.retrieval-expanded.json --question-id limitation --top-k 1 --live
+.\.venv\Scripts\python.exe -m scripts.answer_question --replay-report data/reports/consumer_protection_2019.retrieval-expanded.json --question-id limitation --top-k 1
+.\.venv\Scripts\python.exe -m scripts.answer_question --replay-report data/reports/consumer_protection_2019.retrieval-expanded.json --question-id limitation --top-k 1 --live
 ```
 
 `OLLAMA_BASE_URL`, `OLLAMA_MODEL` and `OLLAMA_NUM_CTX` are documented in
@@ -543,7 +543,7 @@ The local installed model ID reported by `ollama list` was `ac896e5b8b34`, with
 9.1 GB on disk. During the first test, `ollama ps` reported approximately 11 GB
 loaded, 100% CPU and 8,192 context. The initial single-section limitation request
 failed at the configured 180-second timeout. A smaller 6,144-context request,
-capped at 384 output tokens, also failed: the saved [smoke report](../data/processed/consumer_protection_2019.generation-ollama-smoke.json)
+capped at 384 output tokens, also failed: the saved [smoke report](../data/reports/consumer_protection_2019.generation-ollama-smoke.json)
 records 184.31 seconds, one attempt, one error, zero completed answers and null
 status agreement. Ollama's server log recorded HTTP 500 responses at about three
 minutes for both requests. The original client returned a sanitized general
@@ -566,7 +566,7 @@ for these resource-limited probes and is not the original top-5 benchmark.
 
 ```powershell
 .\.venv\Scripts\python.exe -m scripts.evaluate_generation
-.\.venv\Scripts\python.exe -m scripts.evaluate_generation --case supported --num-ctx 6144 --max-output-tokens 384 --timeout 180 --live --output data/processed/consumer_protection_2019.generation-ollama-rerun.json
+.\.venv\Scripts\python.exe -m scripts.evaluate_generation --case supported --num-ctx 6144 --max-output-tokens 384 --timeout 180 --live --output data/reports/consumer_protection_2019.generation-ollama-rerun.json
 ```
 
 The probe runner records operational errors separately and reports status
@@ -616,7 +616,7 @@ The completed download is model ID `357c53fb659c`, Q4_K_M, with a reported
 `ollama ps` showed approximately 2.4 GB loaded and CPU-only execution. Verification
 after testing showed Qwen as the only installed model and no loaded models.
 
-The [initial Qwen run](../data/processed/consumer_protection_2019.generation-qwen-smoke.json)
+The [initial Qwen run](../data/reports/consumer_protection_2019.generation-qwen-smoke.json)
 returned four responses in 43.70–96.20 seconds, but the validator rejected all
 four for contradictory status/claim/question combinations. Inspection of one
 additional supported-question response showed `answered` plus a clarification
@@ -632,7 +632,7 @@ remain unchanged. Structural consistency can be constrained this way; the
 appropriate status and claim meaning still require model reasoning. Relevant
 grammar support is described in the [llama.cpp schema implementation](https://github.com/ggml-org/llama.cpp/blob/master/common/json-schema.cpp).
 
-The separate [schema-2 run](../data/processed/consumer_protection_2019.generation-qwen-schema2.json)
+The separate [schema-2 run](../data/reports/consumer_protection_2019.generation-qwen-schema2.json)
 completed all four probes, with zero structural/citation errors:
 
 | Probe | Expected status | Observed status | Elapsed seconds |
@@ -649,7 +649,7 @@ separate artifacts. The additional inspection request was a diagnostic run, not
 part of either four-question score.
 
 Agent review against the stored snapshot found material defects, recorded in
-the separate [review file](../data/processed/consumer_protection_2019.generation-qwen-review.json):
+the separate [review file](../data/reports/consumer_protection_2019.generation-qwen-review.json):
 
 - The fee output invented an amount of 35, apparently confusing the section
   number with a fee. Its real quote refers to a prescribed fee without stating
@@ -681,7 +681,7 @@ made no paid embedding or generation calls.
 Reproduce a new local run with a new filename:
 
 ```powershell
-.\.venv\Scripts\python.exe -m scripts.evaluate_generation --model qwen2.5:3b --live --output data/processed/consumer_protection_2019.generation-qwen-rerun.json
+.\.venv\Scripts\python.exe -m scripts.evaluate_generation --model qwen2.5:3b --live --output data/reports/consumer_protection_2019.generation-qwen-rerun.json
 ```
 
 Learning exercise: explain why an existing section number, an exact matching
@@ -835,14 +835,14 @@ Four additional direct-lookup probes passed: section 35, section 69(2), sections
 84 and 87, and missing section 9999. Whole parents are unchanged. These are
 functional lookup probes, separate from the original 32-question semantic benchmark.
 
-Results: [rankings, category metrics and direct probes](../data/processed/consumer_protection_2019.retrieval-hybrid-replay.json).
+Results: [rankings, category metrics and direct probes](../data/reports/consumer_protection_2019.retrieval-hybrid-replay.json).
 Incremental model API requests/cost for this evaluation: **zero / $0**.
 
 Reproduce (Docker Desktop and the existing local database service must be running):
 
 ```powershell
 .venv/Scripts/python.exe -m scripts.evaluate_hybrid
-docker compose run --rm --no-deps backend python -m scripts.evaluate_hybrid --run --allow-provisional --output data/processed/new-hybrid-report.json
+docker compose run --rm --no-deps backend python -m scripts.evaluate_hybrid --run --allow-provisional --output data/reports/new-hybrid-report.json
 ```
 
 Use a new output filename. The `--run` flag enables only local database work;
@@ -914,7 +914,7 @@ Model requests download public assets; query text is scored locally.
 
 ### Measured outcome
 
-[Saved results and timings](../data/processed/consumer_protection_2019.retrieval-reranked.json)
+[Saved results and timings](../data/reports/consumer_protection_2019.retrieval-reranked.json)
 cover 32 public questions; only the 24 supported questions contribute to metrics.
 The eight unsupported requests do not measure abstention.
 
@@ -971,7 +971,7 @@ a generic evaluation framework. Historical reports and existing providers remain
 uv sync --extra reranker
 .venv/Scripts/python.exe -m scripts.evaluate_reranker
 # First measured run: download pinned public assets, then infer locally.
-.venv/Scripts/python.exe -m scripts.evaluate_reranker --run --allow-provisional --download-model --output data/processed/new-reranker-report.json
+.venv/Scripts/python.exe -m scripts.evaluate_reranker --run --allow-provisional --download-model --output data/reports/new-reranker-report.json
 # Later runs: omit --download-model and choose another new output filename.
 ```
 
@@ -1019,7 +1019,7 @@ coverage remains incomplete. No independent legal validation is claimed.
    import/live modes reuse transactional import, exact-text embedding cache and
    resumable indexing. Six separate source snapshots/seven units were indexed with
    seven requests and 2,966 input tokens; zero pending. Original Act embeddings
-   were neither rewritten nor regenerated. [Index report](../data/processed/consumer_updates.index.json).
+   were neither rewritten nor regenerated. [Index report](../data/reports/consumer_updates.index.json).
 4. `backend/retrieval/consumer_updates.py` expands retrieved original provisions
    with linked supporting units only within explicitly selected snapshots. For
    example, retrieved section 38 carries its separate corrigendum. It checks that
@@ -1043,7 +1043,7 @@ version 2 remain; full audit quotes require explicit evaluation opt-in.
 
 ### Actual verification
 
-[Seven fresh integration checks](../data/processed/consumer_updates.evaluation.json)
+[Seven fresh integration checks](../data/reports/consumer_updates.evaluation.json)
 all validate and match expected statuses. The required source for each of the six
 supported questions occurs in raw vector top five and is cited. These are selected
 engineering probes, not a new full-32 or held-out legal-accuracy benchmark:
@@ -1068,7 +1068,7 @@ unchanged. The advertising audit specifically verifies that due-diligence and
 hearing text is among its own selected quotations. The first audit assertion used
 an overly literal hyphen comparison for the authored phrase `due-diligence`;
 normalizing the check resolved that audit issue without another model request.
-[Review, usage and limitations](../data/processed/consumer_updates.evaluation-review.json).
+[Review, usage and limitations](../data/reports/consumer_updates.evaluation-review.json).
 
 Full PostgreSQL suite: **248 passed**, 16.35s. After separating ingestion from
 retrieval expansion, **eight focused tests passed**, 5.18s. Tests cover checksum
@@ -1323,7 +1323,7 @@ Validation recorded for this implementation:
   and a fresh unsupported divorce question that abstained. Recorded usage:
   34,312 generation input / 583 output and 59 query-embedding tokens, estimated
   $0.004581455 at previously recorded rates, not a billing confirmation.
-  See `data/processed/mvp.browser-smoke.json`. No full benchmark rerun.
+  See `data/reports/mvp.browser-smoke.json`. No full benchmark rerun.
 - Browser checks covered question prefill, reset, source links, mobile width
   (390px without horizontal overflow), temporary storage, unavailable sign-in
   and safe private-route failures. Automated WCAG checks found zero violations
@@ -1398,6 +1398,17 @@ adding another model request.
 
 ## Motor provision parsing and amendment mapping
 
+Pipeline artifacts stay in `data/processed/`: extracted pages, sections/units,
+chunks, benchmark question inputs and the Motor boundary/amendment profiles.
+Saved evaluations, costs and review findings live in `data/reports/`. Historical
+reports preserve their original content, including paths recorded at run time;
+current commands and documentation use the new locations. They are public
+benchmark records, not a location for private user questions.
+
+The combined `data/reports/motor_vehicles.review.json` contains
+`source_preparation`, `provision_parsing` and `source_currency`. Rebuilding Motor
+units refreshes only `provision_parsing`, preserving the source audit history.
+
 The Motor preparation path produces review artifacts, not an active retrieval
 collection. Run `python -m scripts.prepare_motor` from the repository root. It
 loads the two existing page artifacts, checks their checksums and original PDF
@@ -1426,7 +1437,7 @@ amendments and commencement still need review before a Motor collection can be
 activated. A subsequent check matched the downloaded 2019 amendment byte for byte
 to the official Gazette. The original page manifests preserve the earlier
 preparation-time metadata; subsequent verification is recorded separately in
-`data/processed/motor_vehicles.source-currency-review.json`.
+`data/reports/motor_vehicles.review.json`.
 
 The explicit profile is deliberately narrower than a generic PDF parser. It
 avoids guessing among repeated numbers in contents, footnotes and quoted text;

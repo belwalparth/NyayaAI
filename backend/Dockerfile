@@ -20,8 +20,8 @@ RUN uv sync --locked --group dev --no-install-project --no-cache \
     && /opt/venv/bin/python -c "import tiktoken; tiktoken.get_encoding('cl100k_base')" \
     && groupadd --gid 10001 nyaya \
     && useradd --uid 10001 --gid nyaya --create-home nyaya \
-    && mkdir -p /app/data/raw /app/data/processed \
-    && chown nyaya:nyaya /app/data/processed
+    && mkdir -p /app/data/raw /app/data/processed /app/data/reports \
+    && chown nyaya:nyaya /app/data/processed /app/data/reports
 
 # Explicit copies plus .dockerignore keep local credentials and data out of layers.
 COPY backend/ ./backend/

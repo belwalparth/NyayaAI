@@ -27,7 +27,7 @@ def test_expanded_benchmark_preserves_baseline_and_every_source_anchor():
         assert all(new[key] == value for key, value in old.items())
     sections = {row["section_id"]: row for row in map(json.loads,
                 (DATA / "consumer_protection_2019.sections.jsonl").read_text(encoding="utf-8").splitlines())}
-    audit = json.loads((DATA / "consumer_protection_2019.label-review.json").read_text(encoding="utf-8"))
+    audit = json.loads((DATA.parent / "reports" / "consumer_protection_2019.label-review.json").read_text(encoding="utf-8"))
     targets = set()
     for review in audit["section_reviews"]:
         section = sections[review["section_id"]]

@@ -15,7 +15,7 @@ def check_image() -> None:
                                          or path.suffix in {".pdf", ".jsonl", ".pem", ".key"})]
     if unexpected:
         raise RuntimeError(f"Unexpected private/data files in image: {unexpected}")
-    if set((app / "data").rglob("*")) != {app / "data/raw", app / "data/processed"}:
+    if set((app / "data").rglob("*")) != {app / "data/raw", app / "data/processed", app / "data/reports"}:
         raise RuntimeError("Image data directories must be empty.")
     if "NYAYAAI_CONTAINER_CHECK" in os.environ:
         raise RuntimeError("Runtime-only marker must not exist in image environment.")
@@ -39,9 +39,15 @@ def check_mounts(expect_marker: bool) -> None:
         probe.seek(0)
         if probe.read() != "processed mount write check":
             raise RuntimeError("Processed mount read/write check failed.")
+    with tempfile.NamedTemporaryFile(dir=Path("/app/data/reports"), prefix=".nyaya-report-probe-", mode="w+") as probe:
+        probe.write("reports mount write check")
+        probe.flush()
+        probe.seek(0)
+        if probe.read() != "reports mount write check":
+            raise RuntimeError("Reports mount read/write check failed.")
     if expect_marker and os.environ.get("NYAYAAI_CONTAINER_CHECK") != "runtime-only-check":
         raise RuntimeError("Runtime environment injection check failed.")
-    print("PASS: raw rejects writes; processed allows reads/writes; probe files cleaned up")
+    print("PASS: raw rejects writes; processed/reports allow reads/writes; probe files cleaned up")
     if expect_marker:
         print("PASS: runtime environment marker received (no secret values printed)")
 

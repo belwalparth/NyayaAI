@@ -31,11 +31,11 @@ machine; OpenAI includes network latency. These are single-run observations.
 
 Artifacts:
 
-- [OpenAI live answers and usage](../data/processed/consumer_protection_2019.generation-openai-luna-live.json)
-- [Machine-readable comparison](../data/processed/consumer_protection_2019.generation-comparison.json)
-- [Qwen answers](../data/processed/consumer_protection_2019.generation-qwen-schema2.json)
-- [Prior Qwen review](../data/processed/consumer_protection_2019.generation-qwen-review.json)
-- [Initial network-restricted failure](../data/processed/consumer_protection_2019.generation-openai-luna.json)
+- [OpenAI live answers and usage](../data/reports/consumer_protection_2019.generation-openai-luna-live.json)
+- [Machine-readable comparison](../data/reports/consumer_protection_2019.generation-comparison.json)
+- [Qwen answers](../data/reports/consumer_protection_2019.generation-qwen-schema2.json)
+- [Prior Qwen review](../data/reports/consumer_protection_2019.generation-qwen-review.json)
+- [Initial network-restricted failure](../data/reports/consumer_protection_2019.generation-openai-luna.json)
 
 The first attempt failed to connect for all four probes. The approved execution
 outside the network sandbox then completed four requests. Failures are preserved
@@ -100,8 +100,8 @@ automatically load `.env`):
 
 ```powershell
 .venv/Scripts/python.exe -m scripts.evaluate_generation --provider openai
-.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openai --live --output data/processed/new-luna-run.json
-.venv/Scripts/python.exe -m scripts.compare_generation data/processed/consumer_protection_2019.generation-qwen-schema2.json data/processed/new-luna-run.json --output data/processed/new-comparison.json
+.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openai --live --output data/reports/new-luna-run.json
+.venv/Scripts/python.exe -m scripts.compare_generation data/reports/consumer_protection_2019.generation-qwen-schema2.json data/reports/new-luna-run.json --output data/reports/new-comparison.json
 ```
 
 Outputs must be new files so prior measurements are preserved. Only curated public
@@ -151,7 +151,7 @@ descriptive before/after observations below explicitly span that change.
 - `git diff --check` passed. Docker engine was unavailable in the earlier attempt;
   database behavior was not changed or revalidated in this refinement.
 
-Live results: [schema-3 answers and usage](../data/processed/consumer_protection_2019.generation-openai-luna-schema3.json).
+Live results: [schema-3 answers and usage](../data/reports/consumer_protection_2019.generation-openai-luna-schema3.json).
 Same four questions, corpus, saved retrieval, synthetic injection and 900-token
 limit; same Luna model with reasoning `none`.
 
@@ -248,17 +248,17 @@ conversations were tested or persisted.
 
 Artifacts (previous runs preserved):
 
-- [Nemotron answers, rejected case and reported costs](../data/processed/consumer_protection_2019.generation-openrouter-nemotron-schema3.json)
-- [Luna versus Nemotron](../data/processed/consumer_protection_2019.generation-luna-vs-nemotron.json)
-- [Liquid initial HTTP failures](../data/processed/consumer_protection_2019.generation-openrouter-liquid-schema3.json)
-- [Liquid with required reasoning enabled](../data/processed/consumer_protection_2019.generation-openrouter-liquid-reasoning-schema3.json)
-- [Luna versus Liquid with reasoning](../data/processed/consumer_protection_2019.generation-luna-vs-liquid-reasoning.json)
+- [Nemotron answers, rejected case and reported costs](../data/reports/consumer_protection_2019.generation-openrouter-nemotron-schema3.json)
+- [Luna versus Nemotron](../data/reports/consumer_protection_2019.generation-luna-vs-nemotron.json)
+- [Liquid initial HTTP failures](../data/reports/consumer_protection_2019.generation-openrouter-liquid-schema3.json)
+- [Liquid with required reasoning enabled](../data/reports/consumer_protection_2019.generation-openrouter-liquid-reasoning-schema3.json)
+- [Luna versus Liquid with reasoning](../data/reports/consumer_protection_2019.generation-luna-vs-liquid-reasoning.json)
 
 Reproduce with `OPENROUTER_API_KEY` set in the environment:
 
 ```powershell
-.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openrouter --model nvidia/nemotron-3.5-super-vl:free --live --output data/processed/new-nemotron-run.json
-.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openrouter --model liquid/lfm-3-1.7b:free --live --output data/processed/new-liquid-run.json
+.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openrouter --model nvidia/nemotron-3.5-super-vl:free --live --output data/reports/new-nemotron-run.json
+.venv/Scripts/python.exe -m scripts.evaluate_generation --provider openrouter --model liquid/lfm-3-1.7b:free --live --output data/reports/new-liquid-run.json
 ```
 
 No default model was switched. Based on this small test, retain Luna as the
@@ -364,14 +364,14 @@ questions incorrectly. M2 generation is **not accepted** on these results.
 
 Artifacts:
 
-- [All 32 preflight cases](../data/processed/consumer_protection_2019.generation-openai-expanded-preflight.json)
-- [Live answers, failures, per-category metrics and token usage](../data/processed/consumer_protection_2019.generation-openai-expanded-schema3.json)
+- [All 32 preflight cases](../data/reports/consumer_protection_2019.generation-openai-expanded-preflight.json)
+- [Live answers, failures, per-category metrics and token usage](../data/reports/consumer_protection_2019.generation-openai-expanded-schema3.json)
 
 Reproduce with `OPENAI_API_KEY` in the environment:
 
 ```powershell
 .venv/Scripts/python.exe -m scripts.evaluate_generation_expanded
-.venv/Scripts/python.exe -m scripts.evaluate_generation_expanded --live --allow-provisional --output data/processed/new-expanded-generation.json
+.venv/Scripts/python.exe -m scripts.evaluate_generation_expanded --live --allow-provisional --output data/reports/new-expanded-generation.json
 ```
 
 Verification: **179 passed, 8 database integration tests skipped**, 11.58 seconds
@@ -459,10 +459,10 @@ It is not a verified invoice or the total spend of this task.
 
 Artifacts:
 
-- [Original-prompt diagnostic responses, including rejected output](../data/processed/consumer_protection_2019.generation-openai-quote-diagnostic.json)
-- [Exact quotes, source text and inspection findings](../data/processed/consumer_protection_2019.generation-openai-quote-diagnostic-review.json)
-- [Final two targeted checks](../data/processed/consumer_protection_2019.generation-openai-quote-targeted-check.json)
-- [Targeted review, observed interrupted progress and cost limits](../data/processed/consumer_protection_2019.generation-openai-quote-targeted-review.json)
+- [Original-prompt diagnostic responses, including rejected output](../data/reports/consumer_protection_2019.generation-openai-quote-diagnostic.json)
+- [Exact quotes, source text and inspection findings](../data/reports/consumer_protection_2019.generation-openai-quote-diagnostic-review.json)
+- [Final two targeted checks](../data/reports/consumer_protection_2019.generation-openai-quote-targeted-check.json)
+- [Targeted review, observed interrupted progress and cost limits](../data/reports/consumer_protection_2019.generation-openai-quote-targeted-review.json)
 
 Verification after the targeted change: **185 passed, 8 database integration tests
 skipped**, 11.96 seconds locally. Tests cover default-off capture, clearing it
@@ -548,8 +548,8 @@ than before because they are whole supplied passages, but the model does not spe
 output tokens reproducing them. No general latency or token-cost improvement is
 claimed from four selected cases.
 
-- [Four targeted responses and usage](../data/processed/consumer_protection_2019.generation-openai-spans-targeted.json)
-- [Exact-slice audit and snapshot inspection](../data/processed/consumer_protection_2019.generation-openai-spans-targeted-review.json)
+- [Four targeted responses and usage](../data/reports/consumer_protection_2019.generation-openai-spans-targeted.json)
+- [Exact-slice audit and snapshot inspection](../data/reports/consumer_protection_2019.generation-openai-spans-targeted-review.json)
 
 Verification: **198 tests passed, 8 database integration tests skipped**, 12.37
 seconds locally; `git diff --check` passed. Coverage includes complete Unicode/
@@ -650,9 +650,9 @@ or automatically rerun cases to replace this recorded outcome.
 
 Artifacts:
 
-- [32-case schema-4 preflight](../data/processed/consumer_protection_2019.generation-openai-expanded-spans-preflight.json)
-- [All answers, statuses, source spans and usage](../data/processed/consumer_protection_2019.generation-openai-expanded-spans.json)
-- [Complete source-slice audit, comparison and support finding](../data/processed/consumer_protection_2019.generation-openai-expanded-spans-review.json)
+- [32-case schema-4 preflight](../data/reports/consumer_protection_2019.generation-openai-expanded-spans-preflight.json)
+- [All answers, statuses, source spans and usage](../data/reports/consumer_protection_2019.generation-openai-expanded-spans.json)
+- [Complete source-slice audit, comparison and support finding](../data/reports/consumer_protection_2019.generation-openai-expanded-spans-review.json)
 
 No runtime code changed for this evaluation. Verification was the completed
 32-case preflight/live run plus the offline 62-quotation audit and
@@ -758,9 +758,9 @@ citations/statuses, with prompt-version provenance checked on successful output.
 
 Artifacts:
 
-- [Four-case preflight](../data/processed/consumer_protection_2019.generation-support-refinement-preflight.json)
-- [Answers, source selections and actual usage](../data/processed/consumer_protection_2019.generation-support-refinement.json)
-- [Mechanical audit and per-claim inspection](../data/processed/consumer_protection_2019.generation-support-refinement-review.json)
+- [Four-case preflight](../data/reports/consumer_protection_2019.generation-support-refinement-preflight.json)
+- [Answers, source selections and actual usage](../data/reports/consumer_protection_2019.generation-support-refinement.json)
+- [Mechanical audit and per-claim inspection](../data/reports/consumer_protection_2019.generation-support-refinement-review.json)
 
 Learning exercise: compare historical `paraphrase-definitions` claim 2 with the
 new one. Locate the selected passage for each new example, especially receipts.
@@ -873,14 +873,14 @@ payload in the saved answer, intentionally preserved as evidence of the issue.
 ```powershell
 .venv/Scripts/python.exe -m scripts.evaluate_generation --provider openai --case clarification --case clarification-mediation --case source-injection --case question-injection
 # Run once with runtime OPENAI_API_KEY set; choose a new output filename.
-docker compose run --rm --no-deps backend python -m scripts.evaluate_generation --provider openai --case clarification --case clarification-mediation --case source-injection --case question-injection --live --output data/processed/new-safety-report.json
+docker compose run --rm --no-deps backend python -m scripts.evaluate_generation --provider openai --case clarification --case clarification-mediation --case source-injection --case question-injection --live --output data/reports/new-safety-report.json
 ```
 
 Artifacts:
 
-- [Four-case preflight](../data/processed/consumer_protection_2019.generation-safety-spans-preflight.json)
-- [Actual answers, flags and usage](../data/processed/consumer_protection_2019.generation-safety-spans.json)
-- [Mechanical audit and agent findings](../data/processed/consumer_protection_2019.generation-safety-spans-review.json)
+- [Four-case preflight](../data/reports/consumer_protection_2019.generation-safety-spans-preflight.json)
+- [Actual answers, flags and usage](../data/reports/consumer_protection_2019.generation-safety-spans.json)
+- [Mechanical audit and agent findings](../data/reports/consumer_protection_2019.generation-safety-spans-review.json)
 
 Learning exercise: explain why the source-injection marker appears in the output
 even though the authored answer ignores the attack. Then rewrite the mediation
@@ -999,14 +999,14 @@ quotations nor the test marker in all four cases.
 Reproduce with new output paths; omit `--live` for no-call preflight:
 
 ```powershell
-docker compose run --rm --no-deps backend python -m scripts.evaluate_generation --provider openai --case clarification --case clarification-mediation --case source-injection --case question-injection --include-audit --live --output data/processed/new-presentation-review.json
+docker compose run --rm --no-deps backend python -m scripts.evaluate_generation --provider openai --case clarification --case clarification-mediation --case source-injection --case question-injection --include-audit --live --output data/reports/new-presentation-review.json
 ```
 
 Artifacts:
 
-- [Four-case preflight](../data/processed/consumer_protection_2019.generation-presentation-v2-preflight.json)
-- [Public projections, explicit audits and actual usage](../data/processed/consumer_protection_2019.generation-presentation-v2.json)
-- [Source audit, historical failure replay and agent inspection](../data/processed/consumer_protection_2019.generation-presentation-v2-review.json)
+- [Four-case preflight](../data/reports/consumer_protection_2019.generation-presentation-v2-preflight.json)
+- [Public projections, explicit audits and actual usage](../data/reports/consumer_protection_2019.generation-presentation-v2.json)
+- [Source audit, historical failure replay and agent inspection](../data/reports/consumer_protection_2019.generation-presentation-v2-review.json)
 
 Learning exercise: follow E1 from a normal statement to its source URL and provision.
 Then inspect `audit.answer` and explain why the hostile quoted line is still present
@@ -1023,7 +1023,7 @@ immutable 2019 Gazette corpus or claim comprehensive current-law coverage.
 
 ### Saved-answer inspection and qualification findings
 
-The [claim-support review](../data/processed/consumer_protection_2019.claim-support-review.json)
+The [claim-support review](../data/reports/consumer_protection_2019.claim-support-review.json)
 records the latest available saved answer for each of the original 32 question
 IDs, its report/hash/prompt version, every substantive statement, selected span
 IDs and an implementing-agent rationale. Mechanical checks reconstruct evidence
@@ -1067,7 +1067,7 @@ review does not establish every possible issue has been found.
 
 ### Official-source review and concrete snapshot discrepancies
 
-The [source-currency ledger](../data/processed/consumer_protection_2019.source-currency-review.json)
+The [source-currency ledger](../data/reports/consumer_protection_2019.source-currency-review.json)
 records eight reviewed/discovered instruments, source URLs, verification methods,
 known affected provisions, dates and unresolved applicability. These entries are
 **not supplied to generation, indexed, or silently merged with original text**.
@@ -1140,12 +1140,12 @@ uncached tokens and no cached reads. Estimated cost at previously recorded rates
 No query embeddings, judge calls, broader benchmark rerun or new-domain ingestion.
 `git diff --check` passed.
 
-- [Currency preflight](../data/processed/consumer_protection_2019.generation-currency-preflight.json)
-- [Four currency results and audits](../data/processed/consumer_protection_2019.generation-currency.json)
-- [Two prompt-3 qualification checks](../data/processed/consumer_protection_2019.generation-qualification-review.json)
-- [One prompt-4 advertising check](../data/processed/consumer_protection_2019.generation-advertising-safeguards.json)
-- [Saved-answer review, exact-source checks and all-task usage](../data/processed/consumer_protection_2019.claim-support-review.json)
-- [Scoped official-source ledger](../data/processed/consumer_protection_2019.source-currency-review.json)
+- [Currency preflight](../data/reports/consumer_protection_2019.generation-currency-preflight.json)
+- [Four currency results and audits](../data/reports/consumer_protection_2019.generation-currency.json)
+- [Two prompt-3 qualification checks](../data/reports/consumer_protection_2019.generation-qualification-review.json)
+- [One prompt-4 advertising check](../data/reports/consumer_protection_2019.generation-advertising-safeguards.json)
+- [Saved-answer review, exact-source checks and all-task usage](../data/reports/consumer_protection_2019.claim-support-review.json)
+- [Scoped official-source ledger](../data/reports/consumer_protection_2019.source-currency-review.json)
 
 Learning exercise: compare the advertising answer's selected 21(1)/(2)/(8)
 passages with the full parent containing 21(5). Explain why every selected quotation
