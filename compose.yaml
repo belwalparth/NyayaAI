@@ -63,6 +63,7 @@ services:
       - "127.0.0.1:3000:3000"
     environment:
       BACKEND_URL: http://api:8000
+      API_PROXY_SECRET: ${API_PROXY_SECRET:-}
       AUTH_DATABASE_URL: ${AUTH_DATABASE_URL:-}
       BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:-}
       BETTER_AUTH_URL: ${BETTER_AUTH_URL:-http://localhost:3000}

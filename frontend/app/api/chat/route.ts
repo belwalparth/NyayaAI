@@ -3,6 +3,7 @@ import { answerSchema, chatRequestSchema } from "@/lib/contracts";
 import { sessionContext } from "@/lib/context";
 import { HistoryStore } from "@/lib/history";
 import { boundedJSON, error, json, sameOrigin } from "@/lib/http";
+import { QuestionLimiter, questionSubject } from "@/lib/question-limit";
 
 export const runtime = "nodejs";
 export async function POST(request: Request) {
@@ -19,16 +20,15 @@ export async function POST(request: Request) {
   }
   try {
     let store: HistoryStore | null = null;
-    let userId: string | null = null;
+    const user = await sessionUser(request.headers);
+    const userId = user?.id ?? null;
     let messages = input.history;
     if (input.saveHistory) {
-      const user = await sessionUser(request.headers);
       if (!user) return error("Sign in with Google before saving a chat.", 401);
       store = new HistoryStore();
-      userId = user.id;
       // Ignore caller-supplied history for stored chats. Identity comes only from the session.
       messages = await store.checkCapacity(
-        userId,
+        user.id,
         input.conversationId,
         input.topic,
       );
@@ -47,10 +47,25 @@ export async function POST(request: Request) {
         422,
       );
     }
+    const proxySecret = process.env.API_PROXY_SECRET;
+    if (process.env.NODE_ENV === "production" && !proxySecret)
+      throw new Error("The backend proxy is not configured.");
+    const quota = await new QuestionLimiter().admit(questionSubject(request.headers, userId));
+    if (!quota.allowed) {
+      const limited = error(
+        `You have reached the limit of 10 questions per 30 minutes. Try again in about ${Math.ceil(quota.retryAfter / 60)} minutes.`,
+        429,
+      );
+      limited.headers.set("Retry-After", String(quota.retryAfter));
+      return limited;
+    }
     const base = process.env.BACKEND_URL ?? "http://127.0.0.1:8000";
     const response = await fetch(new URL("/api/questions", base), {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
+      headers: {
+        "Content-Type": "application/json",
+        ...(proxySecret ? { "x-nyaya-proxy-key": proxySecret } : {}),
+      },
       body: JSON.stringify({
         question: input.question,
         topic: input.topic,

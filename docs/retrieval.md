@@ -1396,6 +1396,48 @@ Learning exercise: follow the same question through `select_collections()` with
 candidate set can change the answer without changing the generation prompt or
 adding another model request.
 
+## Question limits before deployment
+
+The chat proxy admits ten submissions per 30-minute window, starting with the
+first admitted question. `sessionUser()` supplies the account ID for both saved
+and temporary chats. Guests on Vercel use its platform-set
+[`x-vercel-forwarded-for` header](https://vercel.com/docs/headers/request-headers#x-vercel-forwarded-for),
+not a caller-supplied user ID or arbitrary forwarded header. Other production
+hosts refuse guest requests until a trusted IP adapter is provided. Local
+development guests share one bucket. Guests sharing an IP share its allowance.
+
+`frontend/lib/question-limit.ts` HMAC-hashes this identity with the existing auth
+secret. One PostgreSQL upsert creates, increments or resets the counter under a
+row lock, so concurrent app instances share the same allowance. Denied requests
+do not extend the window. Admitted attempts count even if the backend later
+fails; malformed requests are rejected before admission. This is a fixed window,
+not a rolling-window or billing system. The response includes HTTP 429,
+`Retry-After` and a readable wait message; the UI retains the draft without
+retrying. Counter/database failures return a safe error before model work.
+
+Run `npm run db:migrate` for the small counter table. The existing hourly cleanup
+also deletes expired counters; expiration is enforced on admission even before
+physical cleanup. Counters contain only a keyed hash, count and reset time, with
+no question text or raw address. Seven-day message retention is unchanged.
+
+Public deployment must set the same server-only `API_PROXY_SECRET` on Next.js
+and FastAPI, preventing callers from bypassing the quota through the Python
+question endpoint. The local configuration helper generates it safely. The
+production frontend refuses questions when that secret is absent, and the
+backend enforces it when configured. Its existing peer/concurrency guard remains
+a separate local protection. Verify both deployed services' configuration;
+frontend protection alone does not secure an exposed backend.
+
+Verification: 11 frontend tests passed with real disposable PostgreSQL, including
+exactly ten successful admissions from twenty concurrent attempts, identity
+isolation, expiry and cleanup. Route fixtures prove that denial/storage failure
+does not call the backend. Thirty-six focused backend/setup tests passed (two DB
+tests skipped locally); TypeScript, ESLint and the production build pass. A
+browser 429 fixture confirmed the displayed wait message and preserved draft.
+The refreshed local homepage returns 200 and uncredentialed Python questions
+return 401. No paid calls. Real Google sign-in and deployed edge-IP handling are
+still deployment checks.
+
 ## Motor provision parsing and amendment mapping
 
 Pipeline artifacts stay in `data/processed/`: extracted pages, sections/units,

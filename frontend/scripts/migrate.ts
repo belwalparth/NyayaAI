@@ -2,6 +2,7 @@ import { getMigrations } from "better-auth/db/migration";
 import { createAuth } from "../lib/auth";
 import { database, closeDatabase } from "../lib/database";
 import { HISTORY_SCHEMA } from "../lib/history";
+import { QUESTION_LIMIT_SCHEMA } from "../lib/question-limit";
 
 try {
   if (!process.env.BETTER_AUTH_SECRET || !process.env.BETTER_AUTH_URL)
@@ -10,8 +11,9 @@ try {
   const { runMigrations } = await getMigrations(createAuth().options);
   await runMigrations();
   await database().query(HISTORY_SCHEMA);
+  await database().query(QUESTION_LIMIT_SCHEMA);
   console.log(
-    "Authentication and seven-day history tables are ready; legal corpus tables were not changed.",
+    "Authentication, seven-day history and question limits are ready; legal corpus tables were not changed.",
   );
 } catch {
   console.error(

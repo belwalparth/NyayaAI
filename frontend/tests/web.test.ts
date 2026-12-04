@@ -1,10 +1,11 @@
 import assert from "node:assert/strict";
-import { after, test } from "node:test";
+import { after, mock, test } from "node:test";
 import { createServer } from "node:http";
 import { answerSchema, type Answer, type Message } from "../lib/contracts";
 import { sessionContext } from "../lib/context";
 import { boundedJSON, sameOrigin } from "../lib/http";
 import { POST } from "../app/api/chat/route";
+import { QuestionLimiter } from "../lib/question-limit";
 import {
   GET as historyGET,
   DELETE as historyDELETE,
@@ -155,9 +156,15 @@ test("routes refuse cross-origin writes, private field injection and unauthentic
 });
 
 test("chat proxy forwards only active context, validates output and never retries", async () => {
+  const limit = mock.method(QuestionLimiter.prototype, "admit", async () => ({ allowed: true, retryAfter: 1800 }));
+  const previousSecret = process.env.BETTER_AUTH_SECRET;
+  const previousProxySecret = process.env.API_PROXY_SECRET;
+  process.env.BETTER_AUTH_SECRET = "test-only-quota-secret";
+  process.env.API_PROXY_SECRET = "test-only-proxy-secret";
   const received: unknown[] = [];
   let code = 200;
   const server = createServer(async (req, res) => {
+    assert.equal(req.headers["x-nyaya-proxy-key"], "test-only-proxy-secret");
     let raw = "";
     for await (const part of req) raw += part;
     received.push(JSON.parse(raw));
@@ -204,8 +211,37 @@ test("chat proxy forwards only active context, validates output and never retrie
     assert.equal(received.length, 3);
     assert.equal((await failed.text()).includes("private internal"), false);
   } finally {
+    limit.mock.restore();
+    if (previousSecret === undefined) delete process.env.BETTER_AUTH_SECRET;
+    else process.env.BETTER_AUTH_SECRET = previousSecret;
+    if (previousProxySecret === undefined) delete process.env.API_PROXY_SECRET;
+    else process.env.API_PROXY_SECRET = previousProxySecret;
     await new Promise<void>((resolve) => server.close(() => resolve()));
     delete process.env.BACKEND_URL;
+  }
+});
+
+test("exhausted quotas and counter failures stop before the backend request", async () => {
+  const previousSecret = process.env.BETTER_AUTH_SECRET;
+  process.env.BETTER_AUTH_SECRET = "test-only-quota-secret";
+  const limit = mock.method(QuestionLimiter.prototype, "admit", async () => ({ allowed: false, retryAfter: 1200 }));
+  const backend = mock.method(globalThis, "fetch", async () => { throw new Error("Backend must not be called"); });
+  try {
+    const response = await POST(request({ question: "Fictional question?" }));
+    assert.equal(response.status, 429);
+    assert.equal(response.headers.get("Retry-After"), "1200");
+    assert.match((await response.json()).error, /10 questions per 30 minutes/);
+    assert.equal(backend.mock.callCount(), 0);
+    limit.mock.mockImplementation(async () => { throw new Error("private database error"); });
+    const failed = await POST(request({ question: "Fictional question?" }));
+    assert.equal(failed.status, 503);
+    assert.equal((await failed.text()).includes("private database"), false);
+    assert.equal(backend.mock.callCount(), 0);
+  } finally {
+    limit.mock.restore();
+    backend.mock.restore();
+    if (previousSecret === undefined) delete process.env.BETTER_AUTH_SECRET;
+    else process.env.BETTER_AUTH_SECRET = previousSecret;
   }
 });
 

@@ -63,6 +63,19 @@ def test_health_and_curated_coverage_need_no_database_or_model(monkeypatch):
     assert not service.calls
 
 
+def test_proxy_secret_blocks_direct_questions_before_model_work(monkeypatch, public_result):
+    monkeypatch.setenv("API_PROXY_SECRET", "test-only-proxy-secret")
+    service = StubService(public_response(public_result))
+    with TestClient(app_for(service)) as client:
+        for headers in ({}, {"x-nyaya-proxy-key": "wrong"}):
+            response = client.post("/api/questions", json={"question": "Fictional question?"}, headers=headers)
+            assert response.status_code == 401
+        assert not service.calls
+        assert client.post("/api/questions", json={"question": "Fictional question?"},
+                           headers={"x-nyaya-proxy-key": "test-only-proxy-secret"}).status_code == 200
+    assert len(service.calls) == 1
+
+
 @pytest.mark.parametrize("status", ["answered", "needs_clarification", "insufficient_evidence"])
 def test_public_answer_states_keep_citations_but_not_private_internals(public_result, status):
     if status != "answered":

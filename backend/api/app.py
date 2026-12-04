@@ -150,6 +150,7 @@ def create_app(*, settings: APISettings | None = None, service=None) -> FastAPI:
     service = service or AnswerService()
     slots = BoundedSemaphore(settings.max_concurrent)
     limiter = RateLimit(settings.requests_per_minute)
+    proxy_secret = os.environ.get("API_PROXY_SECRET", "")
 
     @asynccontextmanager
     async def lifespan(app):
@@ -188,6 +189,10 @@ def create_app(*, settings: APISettings | None = None, service=None) -> FastAPI:
 
     @app.post("/api/questions", response_model=QuestionResponse)
     async def question(payload: QuestionRequest, request: Request):
+        if proxy_secret and not secrets.compare_digest(
+            request.headers.get("x-nyaya-proxy-key", "").encode("utf-8"), proxy_secret.encode("utf-8")
+        ):
+            return failure(401, "proxy_required", "Submit questions through the app.")
         # Ignore X-Forwarded-For from callers. Uvicorn proxy trust must remain disabled locally.
         peer = request.client.host if request.client else "unknown"
         if not limiter.admit(peer):
