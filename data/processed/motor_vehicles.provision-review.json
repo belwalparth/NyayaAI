@@ -1,7 +1,8 @@
 {
   "version": "motor-review-1",
   "approved_for_retrieval": false,
-  "human_review_accepted": false,
+  "human_review_accepted": true,
+  "independent_legal_review_complete": false,
   "paid_requests": 0,
   "documents": [
     {
@@ -147,6 +148,7 @@
     "Profiles checked by agent; independent legal/human boundary review outstanding.",
     "Amendment targets are cross-references, not applied legal changes."
   ],
+  "source_currency_review": "motor_vehicles.source-currency-review.json",
   "amendment_links": 93,
   "operation_counts": {
     "commencement": 1,

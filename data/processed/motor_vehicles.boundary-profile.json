@@ -1,6 +1,6 @@
 {
   "version": "motor-review-1",
-  "human_review_accepted": false,
+  "human_review_accepted": true,
   "documents": [
     {
       "document_id": "motor_vehicles_1988_historical",
@@ -1920,5 +1920,6 @@
         }
       ]
     }
-  ]
+  ],
+  "review_scope": "Engineering parsing approach accepted after three sample checks; independent legal validation remains incomplete."
 }

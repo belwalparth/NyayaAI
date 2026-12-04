@@ -26,11 +26,14 @@ def prepare() -> dict:
         raise ChunkingError("Motor profile must contain exactly the two expected documents.")
     outputs = []
     summary = {"version": VERSION, "approved_for_retrieval": False,
-               "human_review_accepted": False, "paid_requests": 0, "documents": [],
+               "human_review_accepted": profile["human_review_accepted"],
+               "independent_legal_review_complete": False,
+               "paid_requests": 0, "documents": [],
                "limitations": ["Not a current consolidation; commencement and later amendments unverified.",
                                "Footnotes, page headers and marginal text remain inside source slices.",
                                "Profiles checked by agent; independent legal/human boundary review outstanding.",
-                               "Amendment targets are cross-references, not applied legal changes."]}
+                               "Amendment targets are cross-references, not applied legal changes."],
+               "source_currency_review": "motor_vehicles.source-currency-review.json"}
     links = ()
     for entry in profile["documents"]:
         name = entry["document_id"]

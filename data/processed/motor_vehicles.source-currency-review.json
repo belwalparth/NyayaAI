@@ -1,0 +1,126 @@
+{
+  "reviewed_at": "2026-12-04T05:50:48.604660+00:00",
+  "stage": "limited_source_currency_review",
+  "parsing_human_review_accepted": true,
+  "independent_legal_review_complete": false,
+  "approved_for_retrieval": false,
+  "paid_requests": 0,
+  "references": {
+    "gazette_2019": "https://egazette.gov.in/WriteReadData/2019/210413.pdf",
+    "commencement_2019": "https://cgtransport.gov.in/GadgetPDF_File/28082019_S.O.%203110%28E%29%20dated%2028%20august%202019%20regarding%20implementation%20of%20certain%20sections%20of%20Motor%20Vehicles%20%28Amendment%29%20Act%2C%202019.pdf",
+    "commencement_2021": "https://morth.nic.in/sites/default/files/notifications_document/SO%201433%28E%29%2031st%20march%202021%20Implementations%20of%20sections%20of%20MV%20Act%202019.pdf",
+    "commencement_2022": "https://morth.gov.in/sites/default/files/notifications_document/4-SO%20859%28E%29%2025%20Feb%202022%20Implementation%20of%20Section%2050-57.pdf",
+    "jan_vishwas_2023": "https://www.pci.gov.in/media/documents/19-1_circular_25102023.pdf",
+    "commencement_2026": "https://morth.gov.in/backend/documents/uploaded/S%20O%204100%20dated%2024072026.pdf",
+    "current_consolidation_candidate": "https://indiacode.gov.in/server/api/core/bitstreams/031fe0a8-b3a6-4da2-b130-ec2e870fe4f2/content"
+  },
+  "provenance_checks": [
+    {
+      "document_id": "motor_vehicles_amendment_2019",
+      "result": "Exact local bytes match official Gazette download",
+      "source_url": "https://egazette.gov.in/WriteReadData/2019/210413.pdf",
+      "local_file": "data/raw/Motor Vehicles (Amendment) Act, 2019.pdf",
+      "sha256": "488b7fc7b2051f4583501e6c06de8afb75a65a1de4f003cd8979f93c066b2b8d",
+      "bytes": 1250015,
+      "pages": 45,
+      "note": "Resolves the provenance question in the earlier preparation snapshot. It does not establish current consolidation or commencement for every provision."
+    }
+  ],
+  "commencement_findings": [
+    {
+      "notification": "S.O. 3110(E)",
+      "notification_date": "2019-08-28",
+      "appointed_date": "2019-09-01",
+      "applies_to": "Only the listed sections/clauses of Act 32 of 2019, including sections 58 through 73",
+      "source": "commencement_2019",
+      "evidence_level": "Official Gazette mirror PDF text inspected via web; not yet pinned as local evidence",
+      "physical_pages": [
+        2,
+        3
+      ]
+    },
+    {
+      "notification": "S.O. 1433(E)",
+      "notification_date": "2021-03-31",
+      "appointed_date": "2021-04-01",
+      "applies_to": "Only the listed sections/clauses of Act 32 of 2019; includes section 13",
+      "source": "commencement_2021",
+      "evidence_level": "Official PDF search-index excerpt inspected; complete local PDF not acquired"
+    },
+    {
+      "notification": "S.O. 859(E)",
+      "notification_date": "2022-02-25",
+      "appointed_date": "2022-04-01",
+      "applies_to": "Sections 50 through 57 and section 93 of Act 32 of 2019",
+      "source": "commencement_2022",
+      "evidence_level": "Official PDF search-index excerpt inspected; local download timed out"
+    },
+    {
+      "notification": "S.O. 4100(E)",
+      "notification_date": "2026-07-24",
+      "appointed_date": "2026-08-15",
+      "applies_to": "Schedule serial 51 relating to Motor Vehicles Act in Jan Vishwas Act 8 of 2026; not a blanket date for the Motor Act",
+      "source": "commencement_2026",
+      "evidence_level": "Official PDF search-index excerpt inspected; local download timed out"
+    }
+  ],
+  "sample_cross_references": [
+    {
+      "amendment_act": "32 of 2019",
+      "amendment_section": "63",
+      "principal_target": "181",
+      "appointed_date": "2019-09-01",
+      "source": "commencement_2019"
+    },
+    {
+      "amendment_act": "32 of 2019",
+      "amendment_section": "65",
+      "principal_target": "182A (replacement text includes 182A and 182B)",
+      "appointed_date": "2019-09-01",
+      "source": "commencement_2019"
+    },
+    {
+      "amendment_act": "32 of 2019",
+      "amendment_section": "13",
+      "principal_target": "26",
+      "appointed_date": "2021-04-01",
+      "source": "commencement_2021"
+    },
+    {
+      "amendment_act": "32 of 2019",
+      "amendment_section": "51",
+      "principal_target": "Chapter XI",
+      "appointed_date": "2022-04-01",
+      "source": "commencement_2022"
+    }
+  ],
+  "later_amendment_findings": [
+    {
+      "act": "Jan Vishwas (Amendment of Provisions) Act, 2023",
+      "act_number": "18 of 2023",
+      "source": "jan_vishwas_2023",
+      "location": "Schedule serial 26; printed Gazette pages 48-49 (physical PDF pages 49-50)",
+      "principal_sections": [
+        "192A",
+        "200",
+        "215"
+      ],
+      "inspection": "Official PDF text inspected via web; specific commencement not verified in this review"
+    },
+    {
+      "act": "Jan Vishwas (Amendment of Provisions) Act, 2026",
+      "act_number": "8 of 2026",
+      "source": "current_consolidation_candidate",
+      "inspection": "Listed in official India Code consolidation search excerpt; full amended text not acquired or reconciled"
+    }
+  ],
+  "gaps": [
+    "Complete provision/clause-specific commencement coverage for the 93 amendment sections remains unverified; the four findings are not an exhaustive notification list.",
+    "The local historical Act plus the 2019 amendment lacks the identified 2023 and 2026 changes. No current-law approval follows from completing parsing.",
+    "Official India Code consolidation candidate is labelled as on 15 August 2026 but its download returned HTTP 401. This is a candidate snapshot, not verified coverage through today.",
+    "The 2023 changes require their own commencement check. The full 2026 amending text and effects require verification.",
+    "Notifications inspected on the web are review references, not checksum-pinned retrieval evidence. Runtime amendment links intentionally retain null effective_from.",
+    "Central rules, state-specific enforcement, schedules with sparse extraction and case-law interpretation are outside the reviewed evidence set."
+  ],
+  "decision": "Do not enable Motor answers or apply a blanket effective date. Preserve original snapshots; use this ledger for the next evidence-curation milestone."
+}

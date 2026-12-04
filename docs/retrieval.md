@@ -1422,8 +1422,11 @@ one amendment unit. `amendment_links()` records instruction type and target,
 including chapter/schedule omissions and explicitly checked new labels. It does
 not execute the instruction, infer an effective date or merge legal versions.
 The original Act plus this amendment does not establish current law. Later
-amendments, commencement and the downloaded amendment's provenance still need
-review before a Motor collection can be activated.
+amendments and commencement still need review before a Motor collection can be
+activated. A subsequent check matched the downloaded 2019 amendment byte for byte
+to the official Gazette. The original page manifests preserve the earlier
+preparation-time metadata; subsequent verification is recorded separately in
+`data/processed/motor_vehicles.source-currency-review.json`.
 
 The explicit profile is deliberately narrower than a generic PDF parser. It
 avoids guessing among repeated numbers in contents, footnotes and quoted text;
@@ -1434,7 +1437,8 @@ still activates only Consumer sources.
 
 Verification: 66 focused tests passed. All 316 section units and their front/back
 matter reconstruct the original cleaned pages. Agent visual checks sampled
-historical page 83 and amendment page 33. Human boundary/legal review remains
+historical page 83 and amendment page 33. The developer subsequently accepted
+the engineering parsing approach; independent legal validation remains
 outstanding. This stage used no paid API calls or new dependencies.
 Page serialization now explicitly uses LF; the Motor JSONL Git attributes also
 require LF so pinned checksums are stable across Windows and Linux. Existing
@@ -1446,3 +1450,14 @@ amendment units artifact, then use its page spans to locate the instruction on
 physical PDF page 33. Explain why its target is principal-Act section 181, why
 changing the old section's fine directly would lose version history, and why
 the amending Act's publication date alone cannot establish commencement.
+
+The subsequent currency review records selected notifications with different
+effective dates: September 2019, April 2021 and April 2022. These findings are a
+partial notification audit, not complete date coverage for all 93 instructions.
+It also identifies changes made by the 2023 and 2026 Jan Vishwas Acts. Full PDF
+inspection, official search excerpts and local checksum verification have
+different evidence levels, which the ledger makes explicit. Only the original
+2019 amending PDF's remote provenance has been closed by a byte comparison.
+Web-inspected notifications have not been imported as retrieval evidence; the
+amendment links therefore still retain `effective_from: null`. Motor remains
+disabled while the identified current-law gaps are unresolved.
