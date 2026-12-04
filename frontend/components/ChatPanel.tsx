@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { createAuthClient } from "better-auth/react";
 import { answerSchema, answerText, type Turn } from "@/lib/contracts";
 import AnswerView from "./AnswerView";
@@ -26,6 +26,7 @@ export default function ChatPanel({
   const controller = useRef<AbortController | null>(null);
   const version = useRef(0);
   const pendingRef = useRef(false);
+  const untouchedPreset = useRef(Boolean(prompt));
   const [question, setQuestion] = useState(prompt);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [identity, setIdentity] = useState<Identity>({
@@ -39,13 +40,14 @@ export default function ChatPanel({
   const [conversationId, setConversationId] = useState<string | null>(null);
   const [saved, setSaved] = useState<SavedChat[]>([]);
   const [showSaved, setShowSaved] = useState(false);
-  const end = useRef<HTMLDivElement>(null);
+  const conversation = useRef<HTMLDivElement>(null);
+  const latestTurn = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const node = dialog.current;
     const previous = document.activeElement as HTMLElement | null;
     node?.showModal();
-    input.current?.focus();
+    input.current?.focus({ preventScroll: true });
     const originalOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     let active = true;
@@ -64,27 +66,38 @@ export default function ChatPanel({
     };
   }, []);
 
-  useEffect(() => {
-    end.current?.scrollIntoView({ block: "nearest" });
-  }, [turns, pending]);
+  useLayoutEffect(() => {
+    const container = conversation.current;
+    if (!container) return;
+    if (!latestTurn.current) {
+      container.scrollTop = 0;
+      return;
+    }
+    // Keep the question and start of its answer visible, rather than the answer's end.
+    container.scrollTop +=
+      latestTurn.current.getBoundingClientRect().top -
+      container.getBoundingClientRect().top - 12;
+  }, [turns]);
 
   function reset() {
     version.current++;
     controller.current?.abort();
     pendingRef.current = false;
+    untouchedPreset.current = false;
     setPending(false);
     setTurns([]);
     setQuestion("");
     setConversationId(null);
     setError("");
     setNote("");
-    input.current?.focus();
+    input.current?.focus({ preventScroll: true });
   }
 
   async function submit(event: React.FormEvent) {
     event.preventDefault();
     if (pendingRef.current || !question.trim()) return;
     pendingRef.current = true;
+    untouchedPreset.current = false;
     const current = ++version.current;
     const asked = question.trim();
     const abort = new AbortController();
@@ -136,7 +149,7 @@ export default function ChatPanel({
       if (current === version.current) {
         pendingRef.current = false;
         setPending(false);
-        input.current?.focus();
+        input.current?.focus({ preventScroll: true });
       }
     }
   }
@@ -267,6 +280,7 @@ export default function ChatPanel({
         </button>
       </div>
       <div
+        ref={conversation}
         className="chat-scroll"
         role="region"
         tabIndex={0}
@@ -368,7 +382,11 @@ export default function ChatPanel({
           aria-relevant="additions"
         >
           {turns.map((turn, i) => (
-            <div className="chat-turn" key={i}>
+            <div
+              className="chat-turn"
+              key={i}
+              ref={i === turns.length - 1 ? latestTurn : null}
+            >
               <div className="user-message">
                 <span>You</span>
                 <p>{turn.question}</p>
@@ -399,7 +417,6 @@ export default function ChatPanel({
             to retry.
           </p>
         ) : null}
-        <div ref={end} />
       </div>
       <form className="chat-composer" onSubmit={submit}>
         <label htmlFor="question">Your question</label>
@@ -408,7 +425,16 @@ export default function ChatPanel({
             id="question"
             ref={input}
             value={question}
-            onChange={(e) => setQuestion(e.target.value)}
+            onClick={() => {
+              if (untouchedPreset.current) {
+                untouchedPreset.current = false;
+                setQuestion("");
+              }
+            }}
+            onChange={(e) => {
+              untouchedPreset.current = false;
+              setQuestion(e.target.value);
+            }}
             maxLength={2000}
             rows={3}
             placeholder="Tell me what happened…"

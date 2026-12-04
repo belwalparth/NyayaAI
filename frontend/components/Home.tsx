@@ -82,10 +82,16 @@ export default function Home({
       <main id="main">
         <section className="hero">
           <div className="preamble-watermark" aria-hidden="true">
-            WE, THE PEOPLE
-            <br />
-            OF INDIA
+            <span>WE, THE PEOPLE</span>
+            <span>OF INDIA</span>
+            <div className="preamble-values">
+              <span>Justice.</span>
+              <span>Liberty.</span>
+              <span>Equality.</span>
+              <span>Fraternity.</span>
+            </div>
           </div>
+          <div className="preamble-orbit" aria-hidden="true" />
           <div className="hero-content">
             <div className="eyebrow">
               <span className="little-rule" /> LEGAL AWARENESS. FOR EVERY
@@ -113,24 +119,8 @@ export default function Home({
               <Icon name="shield" size={16} /> Starting with consumer rights in
               India. No account needed to ask.
             </p>
-          </div>
-          <div className="preamble-sheet">
-            <div className="sheet-topline">THE SPIRIT BEHIND NYAYA</div>
-            <div className="sheet-rule" />
-            <p className="preamble-opening">
-              We, the people
-              <br />
-              of India.
-            </p>
-            <div className="preamble-values">
-              <span>Justice.</span>
-              <span>Liberty.</span>
-              <span>Equality.</span>
-              <span>Fraternity.</span>
-            </div>
-            <div className="sheet-rule" />
-            <p className="sheet-caption">Awareness is a place to begin.</p>
             <a
+              className="preamble-source"
               href="https://www.legislative.gov.in/static/uploads/2025/07/359f70a69695affb9d72f8393102bd2e.pdf#page=59"
               target="_blank"
               rel="noopener noreferrer"
@@ -138,6 +128,17 @@ export default function Home({
               Preamble · abridged typographic excerpt
             </a>
           </div>
+          <svg
+            className="theme-transition"
+            viewBox="0 0 1440 220"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path d="M0 60C360 220 720-40 1440 80V220H0Z" fill="#dce4d7" />
+            <path d="M0 100C420 0 840 240 1440 90V220H0Z" fill="#182c35" />
+            <path d="M0 96C420-4 840 236 1440 86" fill="none" stroke="#c4a46a" strokeWidth="2" />
+            <path d="M0 150C500 50 900 230 1440 140V220H0Z" fill="#f8f6f0" />
+          </svg>
         </section>
         <div className="principles-strip">
           <span>
