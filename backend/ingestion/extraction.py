@@ -123,5 +123,5 @@ def write_pages(records: list[PageRecord], output: Path) -> None:
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(
         "".join(json.dumps(asdict(record), ensure_ascii=False) + "\n" for record in records),
-        encoding="utf-8",
+        encoding="utf-8", newline="\n",
     )

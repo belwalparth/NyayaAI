@@ -1,0 +1,1924 @@
+{
+  "version": "motor-review-1",
+  "human_review_accepted": false,
+  "documents": [
+    {
+      "document_id": "motor_vehicles_1988_historical",
+      "pages_file": "motor_vehicles_1988_historical.pages.jsonl",
+      "pages_sha256": "d422c0e7c6024a3becc84fdbdd5c53364d09fae03e5cbea9543ebfd0e5db3c16",
+      "source_sha256": "1515b622862fc1057f34b02f71e86bb2e37dd412005c2ab536c903e2b5ac2127",
+      "expected_pages": 111,
+      "end_page": 99,
+      "end_offset": 1990,
+      "boundaries": [
+        {
+          "label": "1",
+          "page": 8,
+          "offset": 254,
+          "anchor": "1. Short title, extent and commencement.—(1) This Act may be called the Motor Vehicles Act,\n1988.\n(2) It extends to the "
+        },
+        {
+          "label": "2",
+          "page": 8,
+          "offset": 743,
+          "anchor": "2. Definitions.—In this Act, unless the context otherwise requires,—\n(1) “area”, in relation to any provision of this Ac"
+        },
+        {
+          "label": "2A",
+          "page": 11,
+          "offset": 2037,
+          "anchor": "2[2A. e-cart and e-rickshaw.—(1) Save as otherwise provided in the proviso to sub-section (1) of\nsection 7 and sub-secti"
+        },
+        {
+          "label": "3",
+          "page": 11,
+          "offset": 2672,
+          "anchor": "3. Necessity for driving licence.—(1) No person shall drive a motor vehicle in any public place\nunless he holds an effec"
+        },
+        {
+          "label": "4",
+          "page": 12,
+          "offset": 4,
+          "anchor": "4. Age limit in connection with driving of motor vehicles.—(1) No person under the age of\neighteen years shall drive a m"
+        },
+        {
+          "label": "5",
+          "page": 12,
+          "offset": 677,
+          "anchor": "5. Responsibility of owners of motor vehicles for contravention of sections 3 and 4.—No owner\nor person in charge of a m"
+        },
+        {
+          "label": "6",
+          "page": 12,
+          "offset": 927,
+          "anchor": "6. Restrictions on the holding of driving licences.—(1) No person shall, while he holds any driving\nlicence for the time"
+        },
+        {
+          "label": "7",
+          "page": 12,
+          "offset": 1668,
+          "anchor": "7. Restrictions on the granting of learner’s licences for certain vehicles.—2[(1) No person shall\nbe granted a learner's"
+        },
+        {
+          "label": "8",
+          "page": 12,
+          "offset": 2243,
+          "anchor": "8. Grant of learner’s licence.—(1) Any person who is not disqualified under section 4 for driving a\nmotor vehicle and wh"
+        },
+        {
+          "label": "9",
+          "page": 13,
+          "offset": 2238,
+          "anchor": "9. Grant of driving licence—(1) Any person who is not for the time being disqualified for holding or\nobtaining a driving"
+        },
+        {
+          "label": "10",
+          "page": 15,
+          "offset": 199,
+          "anchor": "10. Form and contents of licences to drive.—(1) Every learner’s licence and driving licence, except\na driving licence is"
+        },
+        {
+          "label": "11",
+          "page": 15,
+          "offset": 827,
+          "anchor": "11. Additions to driving licence.—(1) Any person holding a driving licence to drive any class or\ndescription of motor ve"
+        },
+        {
+          "label": "12",
+          "page": 15,
+          "offset": 1752,
+          "anchor": "12. Licensing and regulation of schools or establishments for imparting instruction in driving of\nmotor vehicles.—(1) Th"
+        },
+        {
+          "label": "13",
+          "page": 16,
+          "offset": 2080,
+          "anchor": "13. Extent of effectiveness of licences, to drive motor vehicles.—A learner’s licence or a driving\nlicence issued under "
+        },
+        {
+          "label": "14",
+          "page": 16,
+          "offset": 2246,
+          "anchor": "14. Currency of licences to drive motor vehicles.—(1) A learner’s licence issued under this Act\nshall, subject to the ot"
+        },
+        {
+          "label": "15",
+          "page": 17,
+          "offset": 445,
+          "anchor": "15. Renewal of driving licences.—(1) Any licensing authority may, on application made to it, renew\na driving licence iss"
+        },
+        {
+          "label": "16",
+          "page": 17,
+          "offset": 3017,
+          "anchor": "16. Revocation of driving licence on grounds of disease or disability.—Notwithstanding anything\ncontained in the foregoi"
+        },
+        {
+          "label": "17",
+          "page": 17,
+          "offset": 3787,
+          "anchor": "17. Orders refusing or revoking driving licences and appeals therefrom—(1) Where a licensing\nauthority refuses to issue "
+        },
+        {
+          "label": "18",
+          "page": 18,
+          "offset": 620,
+          "anchor": "18. Driving licences to drive motor vehicles, belonging to the Central Government.—(1) Such\nauthority as may be prescrib"
+        },
+        {
+          "label": "19",
+          "page": 18,
+          "offset": 1695,
+          "anchor": "19. Power of licensing authority to disqualify from holding a driving licence or revoke such\nlicence.—(1) If a licensing"
+        },
+        {
+          "label": "20",
+          "page": 19,
+          "offset": 1159,
+          "anchor": "20. Power of Court to disqualify.—(1) Where a person is convicted of an offence under this Act or\nof an offence in the c"
+        },
+        {
+          "label": "21",
+          "page": 19,
+          "offset": 3786,
+          "anchor": "21. Suspension of driving licence in certain cases.—(1) Where, in relation to a person who had\nbeen previously convicted"
+        },
+        {
+          "label": "22",
+          "page": 20,
+          "offset": 1414,
+          "anchor": "22. Suspension or cancellation of driving licence on conviction.—(1) Without prejudice to the\nprovisions of sub-section "
+        },
+        {
+          "label": "23",
+          "page": 20,
+          "offset": 3744,
+          "anchor": "23. Effect of disqualification order.—(1) A person in respect of whom any disqualification order is\nmade under section 1"
+        },
+        {
+          "label": "24",
+          "page": 21,
+          "offset": 651,
+          "anchor": "24. Endorsement.—(1) The Court or authority making an order of disqualification shall endorse or\ncause to be endorsed up"
+        },
+        {
+          "label": "25",
+          "page": 21,
+          "offset": 2644,
+          "anchor": "25. Transfer of endorsement and issue of driving licence free from endorsement.—(1) An\nendorsement on any driving licenc"
+        },
+        {
+          "label": "26",
+          "page": 22,
+          "offset": 217,
+          "anchor": "26. Maintenance of State Registers of Driving Licences.—(1) Each State Government shall\nmaintain, in such form as may be"
+        },
+        {
+          "label": "27",
+          "page": 22,
+          "offset": 1327,
+          "anchor": "27. Power of Central Government to make rules.—The Central Government may make rules—\n2[(a) specifications relating to e"
+        },
+        {
+          "label": "28",
+          "page": 23,
+          "offset": 990,
+          "anchor": "28. Power of State Government to make rules.—(1) A State Government may make rules for the\npurpose of carrying into effe"
+        },
+        {
+          "label": "29",
+          "page": 23,
+          "offset": 2734,
+          "anchor": "29. Necessity for conductor’s licence.—(1) No person shall act as a conductor of a stage carriage\nunless he holds an eff"
+        },
+        {
+          "label": "30",
+          "page": 24,
+          "offset": 261,
+          "anchor": "30. Grant of conductor’s licence.—(1) Any person who possesses such minimum educational\nqualification as may be prescrib"
+        },
+        {
+          "label": "31",
+          "page": 24,
+          "offset": 1426,
+          "anchor": "31. Disqualifications for the grant of conductor’s licence.—(1) No person under the age of\neighteen years shall hold, or"
+        },
+        {
+          "label": "32",
+          "page": 24,
+          "offset": 1927,
+          "anchor": "32. Revocation of a conductor’s licence on grounds of disease or disability.—A conductor’s\nlicence may at any time be re"
+        },
+        {
+          "label": "33",
+          "page": 24,
+          "offset": 2618,
+          "anchor": "33. Orders refusing, etc., conductor’s licences and appeals therefrom.—(1) Where a licensing\nauthority refuses to issue "
+        },
+        {
+          "label": "34",
+          "page": 24,
+          "offset": 3321,
+          "anchor": "34. Power of licensing authority to disqualify.—(1) If any licensing authority is of opinion that it is\nnecessary to dis"
+        },
+        {
+          "label": "35",
+          "page": 25,
+          "offset": 918,
+          "anchor": "35. Power of Court to disqualify.—(1) Where any person holding a conductor’s licence is convicted\nof an offence under th"
+        },
+        {
+          "label": "36",
+          "page": 25,
+          "offset": 1690,
+          "anchor": "36. Certain provisions of Chapter II to apply to conductor’s licence.—The provisions of\nsub-section (2) of section 6, se"
+        },
+        {
+          "label": "37",
+          "page": 25,
+          "offset": 1994,
+          "anchor": "37. Savings.—If any licence to act as a conductor of a stage carriage (by whatever name called) has\nbeen issued in any S"
+        },
+        {
+          "label": "38",
+          "page": 25,
+          "offset": 2508,
+          "anchor": "38. Power of State Government to make rules.—(1) A State Government may make rules for the\npurpose of carrying into effe"
+        },
+        {
+          "label": "39",
+          "page": 26,
+          "offset": 625,
+          "anchor": "39. Necessity for registration.—No person shall drive any motor vehicle and no owner of a motor\nvehicle shall cause or p"
+        },
+        {
+          "label": "40",
+          "page": 26,
+          "offset": 1220,
+          "anchor": "40. Registration, where to be made.—Subject to the provisions of section 42, section 43 and section\n60, every owner of a"
+        },
+        {
+          "label": "41",
+          "page": 26,
+          "offset": 1523,
+          "anchor": "41. Registration, how to be made.—(1) An application by or on behalf of the owner of a motor\nvehicle for registration sh"
+        },
+        {
+          "label": "42",
+          "page": 27,
+          "offset": 1862,
+          "anchor": "42. Special provision for registration of motor vehicles of diplomatic officers, etc.—(1) Where an\napplication for regis"
+        },
+        {
+          "label": "43",
+          "page": 27,
+          "offset": 3948,
+          "anchor": "43. Temporary registration.—(1) Notwithstanding anything contained in section 40 the owner of a\nmotor vehicle may apply "
+        },
+        {
+          "label": "44",
+          "page": 28,
+          "offset": 1161,
+          "anchor": "44. Production of vehicle at the time of registration.—The registering authority shall before\nproceeding to register a m"
+        },
+        {
+          "label": "45",
+          "page": 28,
+          "offset": 1850,
+          "anchor": "45. Refusal of registration or renewal of the certificate of registration.—The registering authority\nmay, by order, refu"
+        },
+        {
+          "label": "46",
+          "page": 28,
+          "offset": 2839,
+          "anchor": "46. Effectiveness in India of registration.—Subject to the provisions of section 47, a motor vehicle\nregistered in accor"
+        },
+        {
+          "label": "47",
+          "page": 28,
+          "offset": 3182,
+          "anchor": "47. Assignment of new registration mark on removal to another State.—(1) When a motor\nvehicle registered in one State ha"
+        },
+        {
+          "label": "48",
+          "page": 29,
+          "offset": 3272,
+          "anchor": "48. No objection certificate.—(1) The owner of a motor vehicle when applying for the assignment of\na new registration ma"
+        },
+        {
+          "label": "49",
+          "page": 30,
+          "offset": 1755,
+          "anchor": "49. Change of residence or place of business.—(1) If the owner of a motor vehicle ceases to reside\nor have his place of "
+        },
+        {
+          "label": "50",
+          "page": 31,
+          "offset": 4,
+          "anchor": "50. Transfer of ownership.—(1) Where the ownership of any motor vehicle registered under this\nChapter is transferred,—\n("
+        },
+        {
+          "label": "51",
+          "page": 32,
+          "offset": 411,
+          "anchor": "51. Special provisions regarding motor vehicle subject to hire-purchase agreement, etc.—(1)\nWhere an application for reg"
+        },
+        {
+          "label": "52",
+          "page": 34,
+          "offset": 333,
+          "anchor": "1[52. Alteration in motor vehicle.— (1) No owner of a motor vehicle shall so alter the vehicle that\nthe particulars cont"
+        },
+        {
+          "label": "53",
+          "page": 34,
+          "offset": 2835,
+          "anchor": "53. Suspension of registration.—(1) If any registering authority or other prescribed authority has\nreason to believe tha"
+        },
+        {
+          "label": "54",
+          "page": 35,
+          "offset": 1049,
+          "anchor": "54. Cancellation of registration suspended under section 53.—Where the suspension of\nregistration of a vehicle under sec"
+        },
+        {
+          "label": "55",
+          "page": 35,
+          "offset": 1586,
+          "anchor": "55. Cancellation of registration.—(1) If a motor vehicle has been destroyed or has been rendered\npermanently incapable o"
+        },
+        {
+          "label": "56",
+          "page": 36,
+          "offset": 500,
+          "anchor": "56. Certificate of fitness of transport vehicles.—(1) Subject to the provisions of sections 59 and 60,\na transport vehic"
+        },
+        {
+          "label": "57",
+          "page": 36,
+          "offset": 2828,
+          "anchor": "57. Appeals.—2[(1) Any person aggrieved by an order of the registering authority under section\n41, 42, 43, 45, 47, 48, 4"
+        },
+        {
+          "label": "58",
+          "page": 36,
+          "offset": 3333,
+          "anchor": "58. Special provisions in regard to transport vehicles.—(1) The Central Government may, having\nregard to the number, nat"
+        },
+        {
+          "label": "59",
+          "page": 37,
+          "offset": 1648,
+          "anchor": "59. Power to fix the age limit of motor vehicle.—(1) The Central Government may, having regard\nto the public safety, con"
+        },
+        {
+          "label": "60",
+          "page": 37,
+          "offset": 3003,
+          "anchor": "60. Registration of vehicles belonging to the Central Government.—(1) Such authority as the\nCentral Government may, by n"
+        },
+        {
+          "label": "61",
+          "page": 38,
+          "offset": 446,
+          "anchor": "61. Application of Chapter to trailers.—(1) The provisions of this Chapter shall apply to the\nregistration of trailers a"
+        },
+        {
+          "label": "62",
+          "page": 38,
+          "offset": 1090,
+          "anchor": "62. Information regarding stolen and recovered motor vehicles to be furnished by the police to\nthe State Transport Autho"
+        },
+        {
+          "label": "63",
+          "page": 38,
+          "offset": 1772,
+          "anchor": "63. Maintenance of State Registers of Motor Vehicles.—(1) Each State Government shall maintain\nin such form as may be pr"
+        },
+        {
+          "label": "64",
+          "page": 38,
+          "offset": 2690,
+          "anchor": "64. Power of Central Government to make rules.—The Central Government may make rules to\nprovide for all or any of the fo"
+        },
+        {
+          "label": "65",
+          "page": 39,
+          "offset": 2177,
+          "anchor": "65. Power of State Government to make rules.—(1) A State Government may make rules for the\npurpose of carrying into effe"
+        },
+        {
+          "label": "66",
+          "page": 40,
+          "offset": 1336,
+          "anchor": "66. Necessity for permits.—(1) No owner of a motor vehicle shall use or permit the use of the\nvehicle as a transport veh"
+        },
+        {
+          "label": "67",
+          "page": 41,
+          "offset": 2267,
+          "anchor": "67. Power to State Government to control road transport.—(1) A State Government, having\nregard to—\n(a) the advantages of"
+        },
+        {
+          "label": "68",
+          "page": 42,
+          "offset": 1674,
+          "anchor": "68. Transport Authorities.—(1) The State Government shall, by notification in the Official Gazette,\nconstitute for the S"
+        },
+        {
+          "label": "69",
+          "page": 43,
+          "offset": 2505,
+          "anchor": "69. General provision as to applications for permits.—(1) Every application for a permit shall be\nmade to the Regional T"
+        },
+        {
+          "label": "70",
+          "page": 44,
+          "offset": 4,
+          "anchor": "70. Application for stage carriage permit.—(1) An application for a permit in respect of a stage\ncarriage (in this Chapt"
+        },
+        {
+          "label": "71",
+          "page": 44,
+          "offset": 1193,
+          "anchor": "71. Procedure of Regional Transport Authority in considering application for stage carriage\npermit.— (1) A Regional Tran"
+        },
+        {
+          "label": "72",
+          "page": 45,
+          "offset": 662,
+          "anchor": "72. Grant of stage carriage permits.—(1) Subject to the provisions of section 71, a Regional\nTransport Authority may, on"
+        },
+        {
+          "label": "73",
+          "page": 46,
+          "offset": 2488,
+          "anchor": "73. Application for contract carriage permit.—An application for a permit in respect of a contract\ncarriage (in this Cha"
+        },
+        {
+          "label": "74",
+          "page": 46,
+          "offset": 2854,
+          "anchor": "74. Grant of contract carriage permit.—(1) Subject to the provisions of sub-section (3), a Regional\nTransport Authority "
+        },
+        {
+          "label": "75",
+          "page": 48,
+          "offset": 180,
+          "anchor": "75. Scheme for renting of motor cabs.—(1) The Central Government may, by notification in the\nOfficial Gazette, make a sc"
+        },
+        {
+          "label": "76",
+          "page": 48,
+          "offset": 1362,
+          "anchor": "76. Application for private service vehicle permit.—(1) A Regional Transport Authority may, on\nan application made to it"
+        },
+        {
+          "label": "77",
+          "page": 49,
+          "offset": 519,
+          "anchor": "77. Application for goods carriage permit.—An application for a permit to use a motor vehicle for\nthe carriage of goods "
+        },
+        {
+          "label": "78",
+          "page": 49,
+          "offset": 1851,
+          "anchor": "78. Consideration of application for goods carriage permit.—A Regional Transport Authority\nshall, in considering an appl"
+        },
+        {
+          "label": "79",
+          "page": 49,
+          "offset": 2286,
+          "anchor": "79. Grant of goods carriage permit.—(1) A Regional Transport Authority may, on an application\nmade to it under section 7"
+        },
+        {
+          "label": "80",
+          "page": 50,
+          "offset": 892,
+          "anchor": "80. Procedure in applying for and granting permits.—(1) An application for a permit of any kind\nmay be made at any time."
+        },
+        {
+          "label": "81",
+          "page": 51,
+          "offset": 1043,
+          "anchor": "81. Duration and renewal of permits.—(1) A permit other than a temporary permit issued under\nsection 87 or a special per"
+        },
+        {
+          "label": "82",
+          "page": 52,
+          "offset": 168,
+          "anchor": "82. Transfer of permit.—(1) Save as provided in sub-section (2), a permit shall not be transferable\nfrom one person to a"
+        },
+        {
+          "label": "83",
+          "page": 52,
+          "offset": 1625,
+          "anchor": "83. Replacement of vehicles.—The holder of a permit may, with the permission of the authority by\nwhich the permit was gr"
+        },
+        {
+          "label": "84",
+          "page": 52,
+          "offset": 1835,
+          "anchor": "84. General conditions attaching to all permits.—The following shall be conditions of every\npermit—\n(a) that the vehicle"
+        },
+        {
+          "label": "85",
+          "page": 52,
+          "offset": 3215,
+          "anchor": "85. General form of permits.—Every permit issued under this Act shall be complete in itself and\nshall contain all the ne"
+        },
+        {
+          "label": "86",
+          "page": 52,
+          "offset": 3406,
+          "anchor": "86. Cancellation and suspension of permits.—(1) The transport authority which granted a permit\nmay cancel the permit or "
+        },
+        {
+          "label": "87",
+          "page": 53,
+          "offset": 2601,
+          "anchor": "87. Temporary permits.—(1) A Regional Transport Authority and the State Transport Authority\nmay without following the pr"
+        },
+        {
+          "label": "88",
+          "page": 54,
+          "offset": 757,
+          "anchor": "88. Validation of permits for use outside region in which granted.—(1) Except as may be\notherwise prescribed, a permit g"
+        },
+        {
+          "label": "89",
+          "page": 56,
+          "offset": 1920,
+          "anchor": "89. Appeals.—(1) Any person—\n(a) aggrieved by the refusal of the State or a Regional Transport Authority to grant a perm"
+        },
+        {
+          "label": "90",
+          "page": 57,
+          "offset": 1021,
+          "anchor": "90. Revision.—The State Transport Appellate Tribunal may, on an application made to it, call for the\nrecord of any case "
+        },
+        {
+          "label": "91",
+          "page": 57,
+          "offset": 2286,
+          "anchor": "91. Restriction of hours of work of drivers.—1[(1) The hours of work of any person engaged for\noperating a transport veh"
+        },
+        {
+          "label": "92",
+          "page": 57,
+          "offset": 3582,
+          "anchor": "92. Voidance of contracts restrictive of liability.—Any contract for the conveyance of a passenger\nin a stage carriage o"
+        },
+        {
+          "label": "93",
+          "page": 58,
+          "offset": 4,
+          "anchor": "93. Agent or canvasser to obtain licence.—(1) No person shall engage himself—\n(i) as an agent or a canvasser, in the sal"
+        },
+        {
+          "label": "94",
+          "page": 58,
+          "offset": 1730,
+          "anchor": "94. Bar on jurisdiction of Civil Courts.—No Civil Court shall have jurisdiction to entertain any\nquestion relating to th"
+        },
+        {
+          "label": "95",
+          "page": 58,
+          "offset": 2080,
+          "anchor": "95. Power of State Government to make rules as to stage carriages and contract carriages.—(1)\nA State Government may mak"
+        },
+        {
+          "label": "96",
+          "page": 59,
+          "offset": 639,
+          "anchor": "96. Power of State Government to make rules for the purposes of this Chapter.—(1) A State\nGovernment may make rules for "
+        },
+        {
+          "label": "97",
+          "page": 60,
+          "offset": 3111,
+          "anchor": "97. Definition.—In this Chapter, unless the context otherwise requires, “road transport service”\nmeans a service of moto"
+        },
+        {
+          "label": "98",
+          "page": 60,
+          "offset": 3307,
+          "anchor": "98. Chapter to override Chapter V and other laws.—The provisions of this Chapter and the rules\nand orders made thereunde"
+        },
+        {
+          "label": "99",
+          "page": 61,
+          "offset": 4,
+          "anchor": "99. Preparation and publication of proposal regarding road transport service of a State\ntransport undertaking.—1[(1)]Whe"
+        },
+        {
+          "label": "100",
+          "page": 61,
+          "offset": 1601,
+          "anchor": "100. Objection to the proposal.—(1) On the publication of any proposal regarding a scheme in the\nOfficial Gazette and in"
+        },
+        {
+          "label": "101",
+          "page": 61,
+          "offset": 3575,
+          "anchor": "101. Operation of additional services by a State transport undertaking in certain\ncircumstances.— Notwithstanding anythi"
+        },
+        {
+          "label": "102",
+          "page": 62,
+          "offset": 4,
+          "anchor": "102. Cancellation or modification of scheme.—(1) The State Government may, at any time, if it\nconsiders necessary, in th"
+        },
+        {
+          "label": "103",
+          "page": 62,
+          "offset": 894,
+          "anchor": "103. Issue of permits to State transport undertakings.—(1) Where, in pursuance of an approved\nscheme, any State transpor"
+        },
+        {
+          "label": "104",
+          "page": 62,
+          "offset": 2461,
+          "anchor": "104. Restriction on grant of permits in respect of a notified area or notified route.—Where a\nscheme has been published "
+        },
+        {
+          "label": "105",
+          "page": 62,
+          "offset": 3366,
+          "anchor": "105. Principles and method of determining compensation and payment thereof.—(1) Where, in\nexercise of the powers conferr"
+        },
+        {
+          "label": "106",
+          "page": 63,
+          "offset": 2430,
+          "anchor": "106. Disposal of article found in vehicles.—Where any article found in any transport vehicle\noperated by the State trans"
+        },
+        {
+          "label": "107",
+          "page": 63,
+          "offset": 2818,
+          "anchor": "107. Power of State Government to make rules.—(1) The State Government may make rules for\nthe purpose of carrying into e"
+        },
+        {
+          "label": "108",
+          "page": 64,
+          "offset": 361,
+          "anchor": "108. Certain powers of State Government exercisable by the Central Government.—The powers\nconferred on the State Governm"
+        },
+        {
+          "label": "109",
+          "page": 64,
+          "offset": 822,
+          "anchor": "109. General provision regarding construction and maintenance of vehicles.—(1) Every motor\nvehicle shall be so construct"
+        },
+        {
+          "label": "110",
+          "page": 64,
+          "offset": 1524,
+          "anchor": "110. Power of Central Government to make rules.—(1) The Central Government may make rules\nregulating the construction, e"
+        },
+        {
+          "label": "111",
+          "page": 65,
+          "offset": 1022,
+          "anchor": "111. Power of State Government to make rules.—(1) A State Government may make rules\nregulating the construction, equipme"
+        },
+        {
+          "label": "112",
+          "page": 65,
+          "offset": 2249,
+          "anchor": "112. Limits of speed.—(1) No person shall drive a motor vehicle or cause or allow a motor vehicle to\nbe driven in any pu"
+        },
+        {
+          "label": "113",
+          "page": 66,
+          "offset": 734,
+          "anchor": "113. Limits of weight and limitations on use.—(1) The State Government may prescribe the\nconditions for the issue of per"
+        },
+        {
+          "label": "114",
+          "page": 66,
+          "offset": 1827,
+          "anchor": "114. Power to have vehicle weighed.—(1) 2[Any officer of the Motor Vehicles Department\nauthorized in this behalf by the "
+        },
+        {
+          "label": "115",
+          "page": 66,
+          "offset": 3065,
+          "anchor": "115. Power to restrict the use of vehicles.—The State Government or any authority authorised in\nthis behalf by the State"
+        },
+        {
+          "label": "116",
+          "page": 67,
+          "offset": 4,
+          "anchor": "116. Power to erect traffic signs.—(1) (a) The State Government or any authority authorised in this\nbehalf by the State "
+        },
+        {
+          "label": "117",
+          "page": 67,
+          "offset": 3196,
+          "anchor": "117. Parking places and halting stations.—The State Government or any authority authorised in\nthis behalf by the State G"
+        },
+        {
+          "label": "118",
+          "page": 67,
+          "offset": 3678,
+          "anchor": "118. Driving regulations.—The Central Government may, by notification in the Official Gazette,\nmake regulations for the "
+        },
+        {
+          "label": "119",
+          "page": 67,
+          "offset": 3825,
+          "anchor": "119. Duty to obey traffic signs.—(1) Every driver of a motor vehicle shall drive the vehicle in\nconformity with any indi"
+        },
+        {
+          "label": "120",
+          "page": 68,
+          "offset": 162,
+          "anchor": "120. Vehicles with left hand control.—No person shall drive or cause or allow to be driven in any\npublic place any motor"
+        },
+        {
+          "label": "121",
+          "page": 68,
+          "offset": 442,
+          "anchor": "121. Signals and signalling devices.—The driver of a motor vehicle shall make such signals and on\nsuch occasions as may "
+        },
+        {
+          "label": "122",
+          "page": 68,
+          "offset": 1397,
+          "anchor": "122. Leaving vehicle in dangerous position.—No person in charge of a motor vehicle shall cause or\nallow the vehicle or a"
+        },
+        {
+          "label": "123",
+          "page": 68,
+          "offset": 1783,
+          "anchor": "123. Riding on running board, etc.—(1) No person driving or in charge of a motor vehicle shall\ncarry any person or permi"
+        },
+        {
+          "label": "124",
+          "page": 68,
+          "offset": 2100,
+          "anchor": "124. Prohibition against travelling without pass or ticket.—No person shall enter or remain in any\nstage carriage for th"
+        },
+        {
+          "label": "125",
+          "page": 68,
+          "offset": 3054,
+          "anchor": "125. Obstruction of driver.—No person driving a motor vehicle shall allow any person to stand or\nsit or to place anythin"
+        },
+        {
+          "label": "126",
+          "page": 68,
+          "offset": 3260,
+          "anchor": "126. Stationary vehicles.—No person driving or in charge of a motor vehicle shall cause or allow the\nvehicle to remain s"
+        },
+        {
+          "label": "127",
+          "page": 68,
+          "offset": 3689,
+          "anchor": "127. Removal of motor vehicles abandoned or left unattended on a public place.—1[(1) Where\nany motor vehicle is abandone"
+        },
+        {
+          "label": "128",
+          "page": 69,
+          "offset": 785,
+          "anchor": "128. Safety measures for drivers and pillion riders.—(1) No driver of a two-wheeled motor cycle\nshall carry more than on"
+        },
+        {
+          "label": "129",
+          "page": 69,
+          "offset": 1326,
+          "anchor": "129. Wearing of protective headgear.—Every person driving or riding (otherwise than in a side car,\non a motor cycle of a"
+        },
+        {
+          "label": "130",
+          "page": 69,
+          "offset": 2266,
+          "anchor": "130. Duty to produce licence and certificate of registration.—(1) The driver of a motor vehicle in\nany public place shal"
+        },
+        {
+          "label": "131",
+          "page": 70,
+          "offset": 861,
+          "anchor": "131. Duty of the driver to take certain precautions at unguarded railway level crossing.—Every\ndriver of a motor vehicle"
+        },
+        {
+          "label": "132",
+          "page": 70,
+          "offset": 1613,
+          "anchor": "132. Duty of driver to stop in certain cases.—(1) The driver of a motor vehicle shall cause the\nvehicle to stop and rema"
+        },
+        {
+          "label": "133",
+          "page": 70,
+          "offset": 2836,
+          "anchor": "133. Duty of owner of motor vehicle to give information.—The owner of a motor vehicle, the\ndriver or conductor of which "
+        },
+        {
+          "label": "134",
+          "page": 70,
+          "offset": 3279,
+          "anchor": "134. Duty of driver in case of accident and injury to a person.—When any person is injured or any\nproperty of a third pa"
+        },
+        {
+          "label": "135",
+          "page": 71,
+          "offset": 1055,
+          "anchor": "135. Schemes to be framed for the investigation of accident cases and wayside amenities, etc.—\n(1) The State Government "
+        },
+        {
+          "label": "136",
+          "page": 71,
+          "offset": 1599,
+          "anchor": "136. Inspection of vehicle involved in accident.—When any accident occurs in which a motor\nvehicle is involved, any pers"
+        },
+        {
+          "label": "137",
+          "page": 71,
+          "offset": 2246,
+          "anchor": "137. Power of Central Government to make rules.—The Central Government may make rules to\nprovide for all or any of the f"
+        },
+        {
+          "label": "138",
+          "page": 71,
+          "offset": 2618,
+          "anchor": "138. Power of State Government to make rules.—(1) The State Government may make rules for\nthe purpose of carrying into e"
+        },
+        {
+          "label": "139",
+          "page": 72,
+          "offset": 1004,
+          "anchor": "139. Power of Central Government to make rules.—(1) The Central Government may, by\nnotification in the Official Gazette,"
+        },
+        {
+          "label": "140",
+          "page": 73,
+          "offset": 1325,
+          "anchor": "140. Liability to pay compensation in certain cases on the principle of no fault.—(1) Where death\nor permanent disableme"
+        },
+        {
+          "label": "141",
+          "page": 74,
+          "offset": 4,
+          "anchor": "141. Provisions as to other right to claim compensation for death or permanent disablement.—\n(1) The right to claim comp"
+        },
+        {
+          "label": "142",
+          "page": 74,
+          "offset": 1828,
+          "anchor": "142. Permanent disablement.—For the purposes of this Chapter, permanent disablement of a person\nshall be deemed to have "
+        },
+        {
+          "label": "143",
+          "page": 74,
+          "offset": 2373,
+          "anchor": "143. Applicability of Chapter to certain claims under Act 8 of 1923.—The provisions of this\nChapter shall also apply in "
+        },
+        {
+          "label": "144",
+          "page": 74,
+          "offset": 2836,
+          "anchor": "144. Overriding effect.—The provisions of this Chapter shall have effect notwithstanding anything\ncontained in any other"
+        },
+        {
+          "label": "145",
+          "page": 74,
+          "offset": 3093,
+          "anchor": "145. Definitions.—In this Chapter,—\n(a) “authorised insurer” means an insurer for the time being carrying on general ins"
+        },
+        {
+          "label": "146",
+          "page": 75,
+          "offset": 598,
+          "anchor": "146. Necessity for insurance against third party risk.—(1) No person shall use, except as a\npassenger, or cause or allow"
+        },
+        {
+          "label": "147",
+          "page": 75,
+          "offset": 3028,
+          "anchor": "147. Requirements of policies and limits of liability.—(1) In order to comply with the requirements\nof this Chapter, a p"
+        },
+        {
+          "label": "148",
+          "page": 77,
+          "offset": 4,
+          "anchor": "148. Validity of policies of insurance issued in reciprocating countries.—Where, in pursuance of\nan arrangement between "
+        },
+        {
+          "label": "149",
+          "page": 77,
+          "offset": 807,
+          "anchor": "149. Duty of insurers to satisfy judgments and awards against persons insured in respect of\nthird party risks.—(1) If, a"
+        },
+        {
+          "label": "150",
+          "page": 78,
+          "offset": 2830,
+          "anchor": "150. Rights of third parties against insurers on insolvency of the insured.—(1) Where under any\ncontract of insurance ef"
+        },
+        {
+          "label": "151",
+          "page": 79,
+          "offset": 1251,
+          "anchor": "151. Duty to give information as to insurance.—(1) No person against whom a claim is made in\nrespect of any liability re"
+        },
+        {
+          "label": "152",
+          "page": 79,
+          "offset": 4150,
+          "anchor": "152. Settlement between insurers and insured persons.—(1) No settlement made by an insurer in\nrespect of any claim which"
+        },
+        {
+          "label": "153",
+          "page": 80,
+          "offset": 816,
+          "anchor": "153. Saving in respect of sections 150, 151 and 152.—(1) For the purposes of sections 150, 151 and\n152 a reference to “l"
+        },
+        {
+          "label": "154",
+          "page": 80,
+          "offset": 1344,
+          "anchor": "154. Insolvency of insured persons not to affect liability of insured or claims by third parties.—\nWhere a certificate o"
+        },
+        {
+          "label": "155",
+          "page": 80,
+          "offset": 2047,
+          "anchor": "155. Effect of death on certain causes of action.—Notwithstanding anything contained in\nsection 306 of the Indian Succes"
+        },
+        {
+          "label": "156",
+          "page": 80,
+          "offset": 2524,
+          "anchor": "156. Effect of certificate of insurance.—When an insurer has issued a certificate of insurance in\nrespect of a contract "
+        },
+        {
+          "label": "157",
+          "page": 80,
+          "offset": 3583,
+          "anchor": "157. Transfer of certificate of insurance.—(1) Where a person in whose favour the certificate of\ninsurance has been issu"
+        },
+        {
+          "label": "158",
+          "page": 81,
+          "offset": 198,
+          "anchor": "158. Production of certain certificates, licence and permit in certain cases.—(1) Any person\ndriving a motor vehicle in "
+        },
+        {
+          "label": "159",
+          "page": 81,
+          "offset": 3197,
+          "anchor": "159. Production of certificate of Insurance on application for authority to use vehicle.—A State\nGovernment may make rul"
+        },
+        {
+          "label": "160",
+          "page": 82,
+          "offset": 4,
+          "anchor": "160. Duty to furnish particulars of vehicle involved in accident.—A registering authority or the\nofficer in charge of a "
+        },
+        {
+          "label": "161",
+          "page": 82,
+          "offset": 891,
+          "anchor": "161. Special provisions as to compensation in case of hit and run motor accident.—(1) For the\npurposes of this section, "
+        },
+        {
+          "label": "162",
+          "page": 82,
+          "offset": 2589,
+          "anchor": "162. Refund in certain cases of compensation paid under section 161.—(1) The payment of\ncompensation in respect of the d"
+        },
+        {
+          "label": "163",
+          "page": 83,
+          "offset": 488,
+          "anchor": "163. Scheme for payment of compensation in case of hit and run motor accidents.—(1) The\nCentral Government may, by notif"
+        },
+        {
+          "label": "163A",
+          "page": 83,
+          "offset": 2143,
+          "anchor": "1[163A. Special provisions as to payment of compensation on structured formula basis.—\n(1) Notwithstanding anything cont"
+        },
+        {
+          "label": "163B",
+          "page": 83,
+          "offset": 3300,
+          "anchor": "163B. Option to file claim in certain cases.— Where a person is entitled to claim compensation\nunder section 140 and sec"
+        },
+        {
+          "label": "164",
+          "page": 83,
+          "offset": 3510,
+          "anchor": "164. Power of Central Government to make rules.—(1) The Central Government may make rules\nfor the purpose of carrying in"
+        },
+        {
+          "label": "165",
+          "page": 84,
+          "offset": 1212,
+          "anchor": "165. Claims Tribunals.—(1) A State Government may, by notification in the Official Gazette,\nconstitute one or more Motor"
+        },
+        {
+          "label": "166",
+          "page": 84,
+          "offset": 2673,
+          "anchor": "166. Application for compensation.—(1) An application for compensation arising out of an accident\nof the nature specifie"
+        },
+        {
+          "label": "167",
+          "page": 85,
+          "offset": 1340,
+          "anchor": "167. Option regarding claims for compensation in certain cases.—Notwithstanding anything\ncontained in the Workmen’s Comp"
+        },
+        {
+          "label": "168",
+          "page": 85,
+          "offset": 1811,
+          "anchor": "168. Award of the Claims Tribunal.—(1) On receipt of an application for compensation made\nunder section 166, the Claims "
+        },
+        {
+          "label": "169",
+          "page": 85,
+          "offset": 3407,
+          "anchor": "169. Procedure and powers of Claims Tribunals.—(1) In holding any inquiry under section 168,\nthe Claims Tribunal may, su"
+        },
+        {
+          "label": "170",
+          "page": 86,
+          "offset": 434,
+          "anchor": "170. Impleading insurer in certain cases.—Where in the course of any inquiry, the Claims Tribunal\nis satisfied that—\n(a)"
+        },
+        {
+          "label": "171",
+          "page": 86,
+          "offset": 1165,
+          "anchor": "171. Award of interest where any claim is allowed.—Where any Claims Tribunal allows a claim\nfor compensation made under "
+        },
+        {
+          "label": "172",
+          "page": 86,
+          "offset": 1514,
+          "anchor": "172. Award of compensatory costs in certain cases.—(1) Any Claims Tribunal adjudicating upon\nany claim for compensation "
+        },
+        {
+          "label": "173",
+          "page": 86,
+          "offset": 2890,
+          "anchor": "173. Appeals.—(1) Subject to the provisions of sub-section (2), any person aggrieved by an award of\na Claims Tribunal ma"
+        },
+        {
+          "label": "174",
+          "page": 86,
+          "offset": 3754,
+          "anchor": "174. Recovery of money from insurer as arrear of land revenue.—Where any amount is due from\nany person under an award, t"
+        },
+        {
+          "label": "175",
+          "page": 87,
+          "offset": 172,
+          "anchor": "175. Bar on jurisdiction of Civil Courts.—Where any Claims Tribunal has been constituted for any\narea, no Civil Court sh"
+        },
+        {
+          "label": "176",
+          "page": 87,
+          "offset": 622,
+          "anchor": "176. Power of State Government to make rules.—A State Government may make rules for the\npurpose of carrying into effect "
+        },
+        {
+          "label": "177",
+          "page": 87,
+          "offset": 1467,
+          "anchor": "177. General provision for punishment of offences.—Whoever contravenes any provision of this\nAct or of any rule, regulat"
+        },
+        {
+          "label": "178",
+          "page": 87,
+          "offset": 1851,
+          "anchor": "178. Penalty for travelling without pass or ticket and for dereliction of duty on the part of\nconductor and refusal to p"
+        },
+        {
+          "label": "179",
+          "page": 88,
+          "offset": 91,
+          "anchor": "179. Disobedience of orders, obstruction and refusal of information.—(1) Whoever wilfully\ndisobeys any direction lawfull"
+        },
+        {
+          "label": "180",
+          "page": 88,
+          "offset": 970,
+          "anchor": "180. Allowing unauthorised persons to drive vehicles.—Whenever, being the owner or person in\ncharge of a motor vehicle, "
+        },
+        {
+          "label": "181",
+          "page": 88,
+          "offset": 1361,
+          "anchor": "181. Driving vehicles in contravention of section 3 or section 4.—Whoever, drives a motor vehicle\nin contravention of se"
+        },
+        {
+          "label": "182",
+          "page": 88,
+          "offset": 1653,
+          "anchor": "182. Offences relating to licences.—(1) Whoever, being disqualified under this Act for holding or\nobtaining a driving li"
+        },
+        {
+          "label": "182A",
+          "page": 88,
+          "offset": 2953,
+          "anchor": "1[182A. Punishment for offences relating to construction and maintenance of vehicles.—Any\nperson who contravenes the pro"
+        },
+        {
+          "label": "183",
+          "page": 88,
+          "offset": 3201,
+          "anchor": "183. Driving at excessive speed, etc.—(1) Whoever, drives a motor vehicle in contravention of the\nspeed limits referred "
+        },
+        {
+          "label": "184",
+          "page": 89,
+          "offset": 551,
+          "anchor": "184. Driving dangerously.—Whoever, drives a motor vehicle at a speed or in a manner which is\ndangerous to the public, ha"
+        },
+        {
+          "label": "185",
+          "page": 89,
+          "offset": 1317,
+          "anchor": "185. Driving by a drunken person or by a person under the influence of drugs.—Whoever, while\ndriving, or attempting to d"
+        },
+        {
+          "label": "186",
+          "page": 89,
+          "offset": 2374,
+          "anchor": "186. Driving when mentally or phycically unfit to drive.—Whoever drives a motor vehicle in any\npublic place when he is t"
+        },
+        {
+          "label": "187",
+          "page": 89,
+          "offset": 2819,
+          "anchor": "187. Punishment for offences relating to accident.—Whoever fails to comply with the provisions\nof clause (c) of sub-sect"
+        },
+        {
+          "label": "188",
+          "page": 89,
+          "offset": 3401,
+          "anchor": "188. Punishment for abetment of certain offences.—Whoever abets the commission of an offence\nunder section 184, section "
+        },
+        {
+          "label": "189",
+          "page": 89,
+          "offset": 3606,
+          "anchor": "189. Racing and trails of speed.—Whoever without the written consent of the State Government\npermits or takes part in a "
+        },
+        {
+          "label": "190",
+          "page": 89,
+          "offset": 3953,
+          "anchor": "190. Using vehicle in unsafe condition.—(1) Any person who drives or causes or allows to be driven\nin any public place a"
+        },
+        {
+          "label": "191",
+          "page": 90,
+          "offset": 1450,
+          "anchor": "191. Sale of vehicle in or alteration of vehicle to condition contravening this Act.—Whoever\nbeing an importer of or dea"
+        },
+        {
+          "label": "192",
+          "page": 90,
+          "offset": 2284,
+          "anchor": "1[192. Using vehicle without registration.—(1) Whoever drives a motor vehicle or causes or allows\na motor vehicle to be "
+        },
+        {
+          "label": "192A",
+          "page": 90,
+          "offset": 3575,
+          "anchor": "192A. Using vehicle without permit—(1) Whoever drives a motor vehicle or causes or allows a\nmotor vehicle to be used in "
+        },
+        {
+          "label": "193",
+          "page": 91,
+          "offset": 741,
+          "anchor": "193. Punishment of agents and canvassers without proper authority.—Whoever engages himself\nas an agent or canvasser in c"
+        },
+        {
+          "label": "194",
+          "page": 91,
+          "offset": 1189,
+          "anchor": "194. Driving vehicle exceeding permissible weight.—1[(1) Whoever drivers a motor vehicle or\ncauses or allows a motor veh"
+        },
+        {
+          "label": "195",
+          "page": 91,
+          "offset": 1943,
+          "anchor": "195. Imposition of minimum fine under certain circumstances.—(1) Whoever having been\nconvicted of an offence under this "
+        },
+        {
+          "label": "196",
+          "page": 91,
+          "offset": 2650,
+          "anchor": "196. Driving uninsured vehicle.—Whoever drives a motor vehicle or causes or allows a motor\nvehicle to be driven in contr"
+        },
+        {
+          "label": "197",
+          "page": 91,
+          "offset": 2952,
+          "anchor": "197. Taking vehicle without authority.—(1) Whoever takes and drives away any motor vehicle\nwithout having either the con"
+        },
+        {
+          "label": "198",
+          "page": 92,
+          "offset": 4,
+          "anchor": "198. Unauthorised interference with vehicle.—Whoever otherwise than with lawful authority or\nreasonable execuse enters o"
+        },
+        {
+          "label": "199",
+          "page": 92,
+          "offset": 306,
+          "anchor": "199. Offences by companies.—(1) Where an offence under this Act has been committed by a\ncompany, every person who at the"
+        },
+        {
+          "label": "200",
+          "page": 92,
+          "offset": 1680,
+          "anchor": "200. Composition of certain offences.—(1) Any offence whether committed before or after the\ncommencement of this Act pun"
+        },
+        {
+          "label": "201",
+          "page": 92,
+          "offset": 2499,
+          "anchor": "201. Penalty for causing obstruction to free flow of traffic.—(1) Whoever keeps a disabled vehicle\non any public place, "
+        },
+        {
+          "label": "202",
+          "page": 92,
+          "offset": 3294,
+          "anchor": "202. Power to arrest without warrant.—(1) A police officer in uniform may arrest without warrant\nany person who in his p"
+        },
+        {
+          "label": "203",
+          "page": 93,
+          "offset": 393,
+          "anchor": "203. Breath tests.—2[(1) A police officer in uniform or an officer of the Motor Vehicles Department,\nas may be authorise"
+        },
+        {
+          "label": "204",
+          "page": 93,
+          "offset": 3528,
+          "anchor": "204. Laboratory test.—(1) A person, who has been arrested under section 203 may, while at a police\nstation, be required "
+        },
+        {
+          "label": "205",
+          "page": 94,
+          "offset": 1780,
+          "anchor": "205. Presumption of unfitness to drive.—In any proceeding for an offence punishable under section\n185 if it is proved th"
+        },
+        {
+          "label": "206",
+          "page": 94,
+          "offset": 2414,
+          "anchor": "206. Power of police officer to impound document.—(1) Any police officer or other person\nauthorised in this behalf by th"
+        },
+        {
+          "label": "207",
+          "page": 95,
+          "offset": 302,
+          "anchor": "207. Power to detain vehicles used without certificate of registration permit, etc.—(1) Any police\nofficer or other pers"
+        },
+        {
+          "label": "208",
+          "page": 95,
+          "offset": 1880,
+          "anchor": "208. Summary disposal of cases.—(1) The Court taking cognizance of any offence (other than an\noffence which the Central "
+        },
+        {
+          "label": "209",
+          "page": 95,
+          "offset": 3716,
+          "anchor": "209. Restriction on conviction.—No person prosecuted for an offence punishable under section 183\nor section 184 shall be"
+        },
+        {
+          "label": "210",
+          "page": 96,
+          "offset": 667,
+          "anchor": "210. Courts to send intimation about conviction.—Every Court by which any person holding a\ndriving licence is convicted "
+        },
+        {
+          "label": "211",
+          "page": 96,
+          "offset": 1334,
+          "anchor": "211. Power to levy fee.—Any rule which the Central Government or the State Government is\nempowered to make under this Ac"
+        },
+        {
+          "label": "212",
+          "page": 96,
+          "offset": 2175,
+          "anchor": "212. Publication, commencement and laying of rules and notifications.—(1) The power to make\nrules under this Act is subj"
+        },
+        {
+          "label": "213",
+          "page": 97,
+          "offset": 126,
+          "anchor": "213. Appointment of motor vehicles officers.—(1) The State Government may, for the purpose of\ncarrying into effect the p"
+        },
+        {
+          "label": "214",
+          "page": 97,
+          "offset": 3412,
+          "anchor": "214. Effect of appeal and revision on orders passed by original authority.—(1) Where an appeal\nhas been preferred or an "
+        },
+        {
+          "label": "215",
+          "page": 98,
+          "offset": 1265,
+          "anchor": "215. Road Safety Councils and Committees.—(1) The Central Government may, by notification in\nthe Official Gazette, const"
+        },
+        {
+          "label": "216",
+          "page": 98,
+          "offset": 2420,
+          "anchor": "216. Power to remove difficulties.—(1) If any difficulty arises in giving effect to the provisions of\nthis Act, the Cent"
+        },
+        {
+          "label": "217",
+          "page": 98,
+          "offset": 3002,
+          "anchor": "217. Repeal and savings.—(1) The Motor Vehicles Act, 1939 (4 of 1939) and any law corresponding\nto that Act in force in "
+        },
+        {
+          "label": "217A",
+          "page": 99,
+          "offset": 1576,
+          "anchor": "1[217A. Renewal of permits, driving licences and registration granted under the Motor Vehicles\nAct, 1939.—Notwithstandin"
+        }
+      ]
+    },
+    {
+      "document_id": "motor_vehicles_amendment_2019",
+      "pages_file": "motor_vehicles_amendment_2019.pages.jsonl",
+      "pages_sha256": "6ce13ca2362fbf2e7ed34a0685cf41fb143724fd27c4377aa75e781a7edd0e1a",
+      "source_sha256": "488b7fc7b2051f4583501e6c06de8afb75a65a1de4f003cd8979f93c066b2b8d",
+      "expected_pages": 45,
+      "end_page": 45,
+      "end_offset": 282,
+      "boundaries": [
+        {
+          "label": "1",
+          "page": 1,
+          "offset": 243,
+          "anchor": "1. (1) This Act may be called the Motor Vehicles (Amendment) Act, 2019.\n(2) It shall come into force on such date as the"
+        },
+        {
+          "label": "2",
+          "page": 1,
+          "offset": 661,
+          "anchor": "2. In the Motor Vehicles Act, 1988 (hereinafter referred to as the principal Act), in\nsection 2,—\n(i) for clause (1), th"
+        },
+        {
+          "label": "3",
+          "page": 2,
+          "offset": 1800,
+          "anchor": "3. After section 2A of the principal Act, the following section shall be inserted,\nnamely:—\n“2B. Notwithstanding anythin"
+        },
+        {
+          "label": "4",
+          "page": 2,
+          "offset": 2320,
+          "anchor": "4. In section 8 of the principal Act,—\n(i) in sub-section (1), for the words “the licensing authority having jurisdictio"
+        },
+        {
+          "label": "5",
+          "page": 3,
+          "offset": 801,
+          "anchor": "5. In section 9 of the principal Act,—\n(i) in sub-section (1), for the words “the licensing authority having jurisdictio"
+        },
+        {
+          "label": "6",
+          "page": 3,
+          "offset": 1697,
+          "anchor": "6. In section 10 of the principal Act, in sub-section (2), in clause (c), for the words\n“invalid carriage”, the words “a"
+        },
+        {
+          "label": "7",
+          "page": 3,
+          "offset": 1855,
+          "anchor": "7. In section 11 of the principal Act,—\n(i) in sub-section (1), for the words “the licensing authority having jurisdicti"
+        },
+        {
+          "label": "8",
+          "page": 3,
+          "offset": 2311,
+          "anchor": "8. In section 12 of the principal Act, after sub-section (4), the following sub-sections\nshall be inserted, namely:—\n“(5"
+        },
+        {
+          "label": "9",
+          "page": 4,
+          "offset": 47,
+          "anchor": "9. In section 14 of the principal Act, in sub-section (2),—\n(i) in clause (a),—\n(A) for the words “three years”, the wor"
+        },
+        {
+          "label": "10",
+          "page": 4,
+          "offset": 1538,
+          "anchor": "10. In section 15 of the principal Act,—\n(i) in sub-section (1), in the first proviso, for the words “more than thirty d"
+        },
+        {
+          "label": "11",
+          "page": 4,
+          "offset": 2232,
+          "anchor": "11. In section 19 of the principal Act,—\n(i) after sub-section (1), the following sub-section shall be inserted, namely:"
+        },
+        {
+          "label": "12",
+          "page": 5,
+          "offset": 1472,
+          "anchor": "12. After section 25 of the principal Act, the following section shall be inserted,\nnamely:—\n“25A. (1) The Central Gover"
+        },
+        {
+          "label": "13",
+          "page": 5,
+          "offset": 2444,
+          "anchor": "13. For section 26 of the principal Act, the following section shall be substituted,\nnamely:—\n“26. Each State Government"
+        },
+        {
+          "label": "14",
+          "page": 6,
+          "offset": 256,
+          "anchor": "14. In section 27 of the principal Act,—\n(i) after clause (d), the following clauses shall be inserted, namely:—\n“(da) t"
+        },
+        {
+          "label": "15",
+          "page": 6,
+          "offset": 1776,
+          "anchor": "15. In section 28 of the principal Act, in sub-section (2), clause (j) shall be omitted.\n16. In section 40 of the princi"
+        },
+        {
+          "label": "16",
+          "page": 6,
+          "offset": 1865,
+          "anchor": "16. In section 40 of the principal Act, for the words “a registering authority”, the words\n“any registering authority in"
+        },
+        {
+          "label": "17",
+          "page": 6,
+          "offset": 2019,
+          "anchor": "17. In section 41 of the principal Act,––\n(i) in sub-section (1), after the proviso, the following proviso shall be inse"
+        },
+        {
+          "label": "18",
+          "page": 7,
+          "offset": 1196,
+          "anchor": "18. For section 43 of the principal Act, the following section shall be substituted,\nnamely:—\n“43. Notwithstanding anyth"
+        },
+        {
+          "label": "19",
+          "page": 7,
+          "offset": 1958,
+          "anchor": "19. For section 44 of the principal Act, the following section shall be substituted,\nnamely:—\n“44. (1) Subject to such t"
+        },
+        {
+          "label": "20",
+          "page": 7,
+          "offset": 2580,
+          "anchor": "20. In section 49 of the principal Act,—\n(i) in sub-section (1), for the words “registering authority, to that other reg"
+        },
+        {
+          "label": "21",
+          "page": 8,
+          "offset": 273,
+          "anchor": "21. In section 52 of the principal Act,—\n(i) in sub-section (1), for the second proviso, the following proviso shall be\n"
+        },
+        {
+          "label": "22",
+          "page": 8,
+          "offset": 1665,
+          "anchor": "22. In section 55 of the principal Act, after sub-section (5), the following sub-section\nshall be inserted, namely:—\n“(5"
+        },
+        {
+          "label": "23",
+          "page": 8,
+          "offset": 2313,
+          "anchor": "23. In section 56 of the principal Act,—\n(i) in sub-section (1), after the proviso, the following proviso shall be inser"
+        },
+        {
+          "label": "24",
+          "page": 9,
+          "offset": 1414,
+          "anchor": "24. In section 59 of the principal Act, after sub-section (3), the following sub-section\nshall be inserted, namely:—\n“(4"
+        },
+        {
+          "label": "25",
+          "page": 9,
+          "offset": 1789,
+          "anchor": "25. After section 62 in the principal Act, the following sections shall be inserted,\nnamely:—\n“62A. (1) No registering a"
+        },
+        {
+          "label": "26",
+          "page": 10,
+          "offset": 258,
+          "anchor": "26. For section 63 of the principal Act, the following section shall be substituted,\nnamely:—\n“63. Each State Government"
+        },
+        {
+          "label": "27",
+          "page": 10,
+          "offset": 806,
+          "anchor": "27. In section 64 of the principal Act,—\n(i) after clause (d), the following clause shall be inserted, namely:—\n“(da) pr"
+        },
+        {
+          "label": "28",
+          "page": 11,
+          "offset": 280,
+          "anchor": "28. In section 65 of the principal Act, in sub-section (2),—\n(i) in clause (f), after the word “marks”, the words and fi"
+        },
+        {
+          "label": "29",
+          "page": 11,
+          "offset": 493,
+          "anchor": "29. In section 66 of the principal Act,––\n(i) in sub-section (1), after the third proviso, the following proviso shall b"
+        },
+        {
+          "label": "30",
+          "page": 11,
+          "offset": 1239,
+          "anchor": "30. After section 66 of the principal Act, the following sections shall be inserted,\nnamely:––\n“66A. The Central Governm"
+        },
+        {
+          "label": "31",
+          "page": 12,
+          "offset": 641,
+          "anchor": "31. In section 67 of the principal Act,—\n(i) for sub-section (1), the following sub-section shall be substituted, namely"
+        },
+        {
+          "label": "32",
+          "page": 13,
+          "offset": 631,
+          "anchor": "32. In section 72 of the principal Act, in sub-section (2), the following proviso shall be\ninserted, namely:—\n“Provided "
+        },
+        {
+          "label": "33",
+          "page": 13,
+          "offset": 892,
+          "anchor": "33. In section 74 of the principal Act,—\n(i) in sub-section (2), the following proviso shall be inserted, namely:—\n“Prov"
+        },
+        {
+          "label": "34",
+          "page": 13,
+          "offset": 1375,
+          "anchor": "34. After section 88 of the principal Act, the following section shall be inserted,\nnamely:—\n“88A. (1) Notwithstanding a"
+        },
+        {
+          "label": "35",
+          "page": 14,
+          "offset": 609,
+          "anchor": "35. In section 92 of the principal Act, for the words “stage carriage or contract carriage,\nin respect of which a permit"
+        },
+        {
+          "label": "36",
+          "page": 14,
+          "offset": 825,
+          "anchor": "36. In section 93 of the principal Act,—\n(i) for the marginal heading, the following marginal heading shall be substitut"
+        },
+        {
+          "label": "37",
+          "page": 14,
+          "offset": 1504,
+          "anchor": "37. In section 94 of the principal Act, after the word “permit” occurring at both the\nplaces the words “or licence issue"
+        },
+        {
+          "label": "38",
+          "page": 14,
+          "offset": 1663,
+          "anchor": "38. In section 96 of the principal Act, in sub-section (2), after clause (xxxii), the\nfollowing clauses shall be inserte"
+        },
+        {
+          "label": "39",
+          "page": 14,
+          "offset": 1996,
+          "anchor": "39. In section 110 of the principal Act,—\n(i) in sub-section (1), in clause (k), after the words “standards of the\ncompo"
+        },
+        {
+          "label": "40",
+          "page": 15,
+          "offset": 276,
+          "anchor": "40. After section 110 of the principal Act, the following sections shall be inserted,\nnamely:—\n“110A. (1) The Central Go"
+        },
+        {
+          "label": "41",
+          "page": 16,
+          "offset": 2015,
+          "anchor": "41. In section 114 of the principal Act, in sub-section (1), for the words “authorised in\nthis behalf by the State Gover"
+        },
+        {
+          "label": "42",
+          "page": 16,
+          "offset": 2247,
+          "anchor": "42. In section 116 of the principal Act,—\n(i) after sub-section (1), the following sub-section shall be inserted, namely"
+        },
+        {
+          "label": "43",
+          "page": 17,
+          "offset": 219,
+          "anchor": "43. In section 117 of the principal Act, the following provisos shall be inserted, namely:—\n“Provided that the State Gov"
+        },
+        {
+          "label": "44",
+          "page": 17,
+          "offset": 737,
+          "anchor": "44. For section 129 of the principal Act, the following section shall be substituted,\nnamely:—\n‘129. Every person, above"
+        },
+        {
+          "label": "45",
+          "page": 17,
+          "offset": 1826,
+          "anchor": "45. After section 134 of the principal Act, the following section shall be inserted,\nnamely:—\n“134A. (1) A Good Samarita"
+        },
+        {
+          "label": "46",
+          "page": 17,
+          "offset": 2775,
+          "anchor": "46. In section 135 of the principal Act,—\n(i) in sub-section (1),—\n(a) in clause (c), the word “and” shall be omitted;\nA"
+        },
+        {
+          "label": "47",
+          "page": 18,
+          "offset": 567,
+          "anchor": "47. After section 136 of the principal Act, the following section shall be inserted,\nnamely:—\n‘136A. (1) The State Gover"
+        },
+        {
+          "label": "48",
+          "page": 18,
+          "offset": 1406,
+          "anchor": "48. In section 137 of the principal Act,—\n(i) after clause (a), the following clause shall be inserted, namely:—\n“(aa) p"
+        },
+        {
+          "label": "49",
+          "page": 18,
+          "offset": 1950,
+          "anchor": "49. In section 138 of the principal Act, after sub-section (1), the following sub-section\nshall be inserted, namely:—\n“("
+        },
+        {
+          "label": "50",
+          "page": 18,
+          "offset": 2435,
+          "anchor": "50. Chapter X in the principal Act shall be omitted.\n51. For Chapter XI of the principal Act, the following Chapter shal"
+        },
+        {
+          "label": "51",
+          "page": 18,
+          "offset": 2488,
+          "anchor": "51. For Chapter XI of the principal Act, the following Chapter shall be substituted,\nnamely:—\nInsertion of\nnew section\n1"
+        },
+        {
+          "label": "52",
+          "page": 31,
+          "offset": 2143,
+          "anchor": "52. In section 165 of the principal Act, in the Explanation, for the words, figures and\nletter \"section 140 and section "
+        },
+        {
+          "label": "53",
+          "page": 31,
+          "offset": 2327,
+          "anchor": "53. In section 166 of the principal Act,—\n(i) in sub-section (1), after the proviso, the following proviso shall be inse"
+        },
+        {
+          "label": "54",
+          "page": 32,
+          "offset": 893,
+          "anchor": "54. In section 168 of the principal Act, in sub-section (1),—\n(i) for the word and figures “section 162”, the word and f"
+        },
+        {
+          "label": "55",
+          "page": 32,
+          "offset": 1091,
+          "anchor": "55. In section 169 of the principal Act, after sub-section (3), the following sub-section\nshall be inserted, namely:—\n“("
+        },
+        {
+          "label": "56",
+          "page": 32,
+          "offset": 1492,
+          "anchor": "56. In section 170 of the principal Act, for the word and figures “section 149” the word\nand figures “section 150” shall"
+        },
+        {
+          "label": "57",
+          "page": 32,
+          "offset": 1629,
+          "anchor": "57. In section 173 of the principal Act, in sub-section (2), for the words “ten thousand”,\nthe words “one lakh” shall be"
+        },
+        {
+          "label": "58",
+          "page": 32,
+          "offset": 1763,
+          "anchor": "58. In section 177 of the principal Act, for the words “one hundred rupees” and “three\nhundred rupees”, the words “five "
+        },
+        {
+          "label": "59",
+          "page": 32,
+          "offset": 1977,
+          "anchor": "59. After section 177 of the principal Act, the following section shall be inserted,\nnamely:—\n“177A. Whoever contravenes"
+        },
+        {
+          "label": "60",
+          "page": 32,
+          "offset": 2259,
+          "anchor": "60. In section 178 of the principal Act, in sub-section (3), in clause (b), for the words\n“two hundred rupees”, the word"
+        },
+        {
+          "label": "61",
+          "page": 32,
+          "offset": 2425,
+          "anchor": "61. In section 179 of the principal Act,—\n(i) in sub-section (1), for the words \"five hundred rupees\", the words “two\nth"
+        },
+        {
+          "label": "62",
+          "page": 33,
+          "offset": 46,
+          "anchor": "62. In section 180 of the principal Act, for the words \"which may extend to one thousand\nrupees\", the words “of five tho"
+        },
+        {
+          "label": "63",
+          "page": 33,
+          "offset": 202,
+          "anchor": "63. In section 181 of the principal Act, for the words \"which may extend to five hundred\nrupees\", the words “of five tho"
+        },
+        {
+          "label": "64",
+          "page": 33,
+          "offset": 358,
+          "anchor": "64. In section 182 of the principal Act,—\n(i) in sub-section (1), for the words \"which may extend to five hundred rupees"
+        },
+        {
+          "label": "65",
+          "page": 33,
+          "offset": 653,
+          "anchor": "65. For section 182A of the principal Act, the following sections shall be substituted,\nnamely:—\n“182A. (1) Whoever, bei"
+        },
+        {
+          "label": "66",
+          "page": 33,
+          "offset": 2784,
+          "anchor": "66. In section 183 of the principal Act,—\n(i) in sub-section (1),—\n(a) after the words “Whoever drives”, the words “or c"
+        },
+        {
+          "label": "67",
+          "page": 34,
+          "offset": 1098,
+          "anchor": "67. In section 184 of the principal Act,—\n(i) after the words “dangerous to the public”, the words “or which causes a\nse"
+        },
+        {
+          "label": "68",
+          "page": 34,
+          "offset": 2413,
+          "anchor": "68. In section 185 of the principal Act,—\n(i) in clause (a), after the words “breath analyser,”, the words “or in any ot"
+        },
+        {
+          "label": "69",
+          "page": 35,
+          "offset": 945,
+          "anchor": "69. In section 186 in the principal Act, for the words “two hundred rupees” and “five\nhundred rupees”, the words “one th"
+        },
+        {
+          "label": "70",
+          "page": 35,
+          "offset": 1141,
+          "anchor": "70. In section 187 of the principal Act,—\n(i) for the brackets and letter “(c)” the brackets and letter “(a)” shall be\ns"
+        },
+        {
+          "label": "71",
+          "page": 35,
+          "offset": 1672,
+          "anchor": "71. In section 189 of the principal Act,—\n(i) for the words “one month”, the words “three months” shall be substituted;\n"
+        },
+        {
+          "label": "72",
+          "page": 35,
+          "offset": 2138,
+          "anchor": "72. In section 190 of the principal Act,—\n(i) in sub-section (1),—\n(a) for the words “which may extend to two hundred an"
+        },
+        {
+          "label": "73",
+          "page": 36,
+          "offset": 756,
+          "anchor": "73. Section 191of the principal Act shall be omitted.\n74. In section 192 of the principal Act, the following Explanation"
+        },
+        {
+          "label": "74",
+          "page": 36,
+          "offset": 810,
+          "anchor": "74. In section 192 of the principal Act, the following Explanation shall be inserted,\nnamely:—\n“Explanation.—Use of a mo"
+        },
+        {
+          "label": "75",
+          "page": 36,
+          "offset": 1138,
+          "anchor": "75. In section 192A of the principal Act, in sub-section (1),—\n(i) after the words “for the first offence with”, the wor"
+        },
+        {
+          "label": "76",
+          "page": 36,
+          "offset": 1756,
+          "anchor": "76. After section 192A of the principal Act, the following section shall be inserted,\nnamely:—\n“192B. (1) Whoever, being"
+        },
+        {
+          "label": "77",
+          "page": 37,
+          "offset": 631,
+          "anchor": "77. In the principal Act,—\n(A) in section 193, in the marginal heading, for the words \"agents and canvassers\",\nthe words"
+        },
+        {
+          "label": "78",
+          "page": 37,
+          "offset": 1739,
+          "anchor": "78. In section 194 of the principal Act,—\n(i) in sub-section (1),—\n(a) the word “minimum” shall be omitted;\n(b) for the "
+        },
+        {
+          "label": "79",
+          "page": 38,
+          "offset": 570,
+          "anchor": "79. After section 194 of the principal Act, the following sections shall be inserted,\nnamely:—\n\"194A. Whoever drives a t"
+        },
+        {
+          "label": "80",
+          "page": 39,
+          "offset": 389,
+          "anchor": "80. Section 195 of the principal Act shall be omitted.\n81. In section 196 of the principal Act,—\n(i) after the words “sh"
+        },
+        {
+          "label": "81",
+          "page": 39,
+          "offset": 444,
+          "anchor": "81. In section 196 of the principal Act,—\n(i) after the words “shall be punishable”, the words “for the first offence” s"
+        },
+        {
+          "label": "82",
+          "page": 39,
+          "offset": 938,
+          "anchor": "82. In section 197 of the principal Act,—\n(i) in sub-section (1), for the words “which may extend to five hundred rupees"
+        },
+        {
+          "label": "83",
+          "page": 39,
+          "offset": 1259,
+          "anchor": "83. In section 198 of the principal Act, for the words “with fine which may extend to\none hundred rupees”, the words “wi"
+        },
+        {
+          "label": "84",
+          "page": 39,
+          "offset": 1433,
+          "anchor": "84. After section 198 of the principal act, the following section shall be inserted,\nnamely:—\n'198A. (1) Any designated "
+        },
+        {
+          "label": "85",
+          "page": 40,
+          "offset": 960,
+          "anchor": "85. After section 199 of the principal Act, the following sections shall be inserted,\nnamely:—\n“199A. (1) Where an offen"
+        },
+        {
+          "label": "86",
+          "page": 41,
+          "offset": 355,
+          "anchor": "86. In section 200 of the principal Act,—\n(i) in sub-section (1),—\n(a) for the words, figures and brackets “punishable u"
+        },
+        {
+          "label": "87",
+          "page": 41,
+          "offset": 2082,
+          "anchor": "87. In section 201 of the principal Act,—\n(i) in sub-section (1),—\n(a) the word “disabled” shall be omitted;\n(b) for the"
+        },
+        {
+          "label": "88",
+          "page": 42,
+          "offset": 48,
+          "anchor": "88. In section 206 of the principal Act, after sub-section (3), the following sub-section\nshall be inserted, namely:—\n“("
+        },
+        {
+          "label": "89",
+          "page": 42,
+          "offset": 814,
+          "anchor": "89. After section 210 of the principal Act, the following sections shall be inserted,\nnamely:—\n“210A. Subject to conditi"
+        },
+        {
+          "label": "90",
+          "page": 42,
+          "offset": 2107,
+          "anchor": "90. After section 211 of the principal Act, the following section shall be inserted,\nnamely:—\n“211A. (1) Where any provi"
+        },
+        {
+          "label": "91",
+          "page": 43,
+          "offset": 396,
+          "anchor": "91. In section 212 of the principal Act,—\n(i) in sub-section (4),—\n(a) after the words, brackets and figures “the provis"
+        },
+        {
+          "label": "92",
+          "page": 43,
+          "offset": 1843,
+          "anchor": "92. After section 215 of the principal Act, the following sections shall be inserted,\nnamely:—\n“215A. Notwithstanding an"
+        },
+        {
+          "label": "93",
+          "page": 45,
+          "offset": 189,
+          "anchor": "93. In the principal Act, the Second Schedule shall be omitted.\nOmission of\nSecond\nSchedule.\n————\nDR. G.  NARAYANA  RAJU"
+        }
+      ]
+    }
+  ]
+}

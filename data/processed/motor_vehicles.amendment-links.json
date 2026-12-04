@@ -1,0 +1,1264 @@
+[
+  {
+    "amendment_section": "1",
+    "amendment_unit_id": "255325234a0043787fa74d6aecd0570b0b278ea17905b326dda800f94fa35005",
+    "operation": "commencement",
+    "target_kind": "amending_act",
+    "targets": [
+      "1"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "1. (1) This Act may be called the Motor Vehicles (Amendment) Act, 2019. (2) It shall come into force on such date as the Central Government may, by notification in the Official Gazette, appoint and different dates may be appointed for different provisions of this Act and any reference in any such provision to the commencement of this Act shall be c",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "2",
+    "amendment_unit_id": "52e537fdd59b076f7b488ab40d6c6842f536e4604c1d36b8a3af76ef88a90cd2",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "2"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "2. In the Motor Vehicles Act, 1988 (hereinafter referred to as the principal Act), in section 2,— (i) for clause (1), the following clauses shall be substituted, namely:— ‘(1) “adapted vehicle” means a motor vehicle either specially designed and constructed, or to which alterations have been made under sub-section (2) Short title and commencement. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "3",
+    "amendment_unit_id": "041e5714b5c04010cc43190d1542df2fd801c8eaff3a7955057ad7ee9410b131",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "2A"
+    ],
+    "new_labels": [
+      "2B"
+    ],
+    "instruction_excerpt": "3. After section 2A of the principal Act, the following section shall be inserted, namely:— “2B. Notwithstanding anything contained in this Act and subject to such conditions as may be prescribed by the Central Government, in order to promote innovation, research and development in the fields of vehicular engineering, mechanically propelled vehicle",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "4",
+    "amendment_unit_id": "a2b5bc57f3e11555b58d73927e2fa93a508cfc77d01bfcd1a046f51b39fd8342",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "8"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "4. In section 8 of the principal Act,— (i) in sub-section (1), for the words “the licensing authority having jurisdiction in the area”, the words “any of the licensing authority in the State” shall be substituted; (ii) in sub-section (2), for the words “and with such fee”, the words “with such fee and submit in such manner, including electronic mea",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "5",
+    "amendment_unit_id": "b8f34c109a2c2a91cc11238b008ac931fd7852edd52fb510d907a1e047a4a752",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "9"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "5. In section 9 of the principal Act,— (i) in sub-section (1), for the words “the licensing authority having jurisdiction in the area”, the words “any licensing authority in the State” shall be substituted; (ii) in sub-section (3), for the second proviso, the following proviso shall be substituted, namely:— “Provided further that a driving licence ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "6",
+    "amendment_unit_id": "2f9960cd1861c492251caeeb49ad78cccb4217f2092ab9f9ca25906118570960",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "10"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "6. In section 10 of the principal Act, in sub-section (2), in clause (c), for the words “invalid carriage”, the words “adapted vehicle” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "7",
+    "amendment_unit_id": "409895544adf9ddf1c64cf032009795b9a49be67e58ed8e24bdf82a6a0f769cf",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "11"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "7. In section 11 of the principal Act,— (i) in sub-section (1), for the words “the licensing authority having jurisdiction in the area”, the words “any licensing authority in the State” shall be substituted; (ii) in sub-section (2), the following proviso shall be inserted, namely:— “Provided that the licensing authority may, before issuing the lice",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "8",
+    "amendment_unit_id": "30db291dc684280ccbefa44c744abdaef1f51638101c43069f8a9045e0736493",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "12"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "8. In section 12 of the principal Act, after sub-section (4), the following sub-sections shall be inserted, namely:— “(5) Notwithstanding anything contained in any other provision, where any school or establishment has been accredited by a body notified by the Central Government under any other law for the time being in force, any person who has su",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "9",
+    "amendment_unit_id": "285a4ff9f28903f91a2ef9d2b930a03c64c3a6908f5071effd89b07070e721ff",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "14"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "9. In section 14 of the principal Act, in sub-section (2),— (i) in clause (a),— (A) for the words “three years”, the words “five years” shall be substituted; (B) in the proviso, for the portion beginning with the words “one year” and ending with the word “and” the words “three years and renewal thereof shall be subject to such conditions as the Cen",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "10",
+    "amendment_unit_id": "e58e95ba74472cd4a7365d12e249ae11397bc05c34f5284c8ca6fe7caa44c986",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "15"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "10. In section 15 of the principal Act,— (i) in sub-section (1), in the first proviso, for the words “more than thirty days”, the words “either one year prior to date of its expiry or within one year” shall be substituted; (ii) in sub-section (3), for the words “thirty days”, the words “one year” shall be substituted; and (iii) in sub-section (4),—",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "11",
+    "amendment_unit_id": "5cfcf679ba05e8e00b4bb29ec93520ba0128ce9fcedaabdb4fd31d58dcb8b106",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "19"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "11. In section 19 of the principal Act,— (i) after sub-section (1), the following sub-section shall be inserted, namely:— “(1A) Where a licence has been forwarded to the licensing authority under sub-section (4) of section 206, the licensing authority, if satisfied after giving the holder of the driving licence an opportunity of being heard, may ei",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "12",
+    "amendment_unit_id": "c03ca0cff35b3e9608c440f2f7e54bf2df4eb345c90a26ed875ed0360fcbe4e6",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "25"
+    ],
+    "new_labels": [
+      "25A"
+    ],
+    "instruction_excerpt": "12. After section 25 of the principal Act, the following section shall be inserted, namely:— “25A. (1) The Central Government shall maintain a National Register of Driving Licences in such form and manner as may be prescribed. (2) All State Registers of Driving Licences shall be subsumed under the National Register of Driving Licences by a date to ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "13",
+    "amendment_unit_id": "41a09189b695857d35c062f055fbc85378485e065ef7b519abb2449391c63eaa",
+    "operation": "substitute",
+    "target_kind": "section",
+    "targets": [
+      "26"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "13. For section 26 of the principal Act, the following section shall be substituted, namely:— “26. Each State Government shall maintain, in such form as may be prescribed by the Central Government, a register to be known as the State Register of Driving Licences, in respect of driving licences issued and renewed by the licensing authorities of the ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "14",
+    "amendment_unit_id": "f17632fbfdfee0ef054e25949440e2aebccda2eccad4e49b3ad917787319ff53",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "27"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "14. In section 27 of the principal Act,— (i) after clause (d), the following clauses shall be inserted, namely:— “(da) the form and manner in which a licensing authority may issue a learner’s licence under sub-section (6) of section 8; (db) the manner in which a licensing authority may verify the identity of the applicant under the third proviso to",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "15",
+    "amendment_unit_id": "bdc04a08320e240198de0c4290f1d0a8bfaeb19d89098bcf6010bb7a437f6c00",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "28"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "15. In section 28 of the principal Act, in sub-section (2), clause (j) shall be omitted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "16",
+    "amendment_unit_id": "fcd4ea2b57f2de80e86b6fdd2c1d1e87d974a873050a32c50798df7ce4f1419f",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "40"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "16. In section 40 of the principal Act, for the words “a registering authority”, the words “any registering authority in the State” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "17",
+    "amendment_unit_id": "1ecb8e98e011dd9530e8b89c6895135120b06bc44148ddc039ffd8f27f34c74d",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "41"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "17. In section 41 of the principal Act,–– (i) in sub-section (1), after the proviso, the following proviso shall be inserted, namely:— “Provided further that in the case of a new motor vehicle, the application for registration in the State shall be made by the dealer of such motor vehicle, if the new motor vehicle is being registered in the same St",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "18",
+    "amendment_unit_id": "237255720b44a9b5c24594e005186fc256c0d7b822e9438fd380ea0b0b7154bc",
+    "operation": "substitute",
+    "target_kind": "section",
+    "targets": [
+      "43"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "18. For section 43 of the principal Act, the following section shall be substituted, namely:— “43. Notwithstanding anything contained in section 40, the owner of a motor vehicle may apply to any registering authority or other authority as may be prescribed by the State Government to have the motor vehicle temporarily registered and such authority s",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "19",
+    "amendment_unit_id": "fbf86ecaddb1a858ebda90c7f77db0fcd37fe0ef2439db3af14a047b2825e1a7",
+    "operation": "substitute",
+    "target_kind": "section",
+    "targets": [
+      "44"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "19. For section 44 of the principal Act, the following section shall be substituted, namely:— “44. (1) Subject to such terms and conditions as may be prescribed by the Central Government in this behalf, a motor vehicle sold by an authorised dealer shall not require production before a registering authority for the purposes of registration for the f",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "20",
+    "amendment_unit_id": "78487132711f8cf178a695d2ba28c3f8fca7be03e70e42646c8b4e12f1063efa",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "49"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "20. In section 49 of the principal Act,— (i) in sub-section (1), for the words “registering authority, to that other registering authority”, the words “State, to any registering authority in that State” shall be substituted; (ii) after sub-section (1), the following sub-section shall be inserted, namely:— “(1A) The intimation under sub-section (1) ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "21",
+    "amendment_unit_id": "a74a2d3e7c0ed1df83fb625b045ca74fe991bce1fcd7aba9b3082f3af50264bd",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "52"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "21. In section 52 of the principal Act,— (i) in sub-section (1), for the second proviso, the following proviso shall be substituted, namely:— “Provided further that the Central Government may prescribe specifications, conditions for approval, retrofitment and other related matters for the alteration of motor vehicles and in such cases, the warranty",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "22",
+    "amendment_unit_id": "9ff3da5a5c5796cb1655d9940f204d9c899a692fe8fc24cc1d7447bc87a08312",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "55"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "22. In section 55 of the principal Act, after sub-section (5), the following sub-section shall be inserted, namely:— “(5A) If any registering authority or other prescribed authority has reason to believe that any motor vehicle within its jurisdiction has been used in the commission of an offence punishable under section 199A, the authority may, aft",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "23",
+    "amendment_unit_id": "47043e7aca12026c9b7fc97f4f48dca2bc2c91c03edf5f2c06860aacb18e7f6e",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "56"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "23. In section 56 of the principal Act,— (i) in sub-section (1), after the proviso, the following proviso shall be inserted, namely:— “Provided further that no certificate of fitness shall be granted to a vehicle, after such date as may be notified by the Central Government, unless such vehicle has been tested at an automated testing station.”; (ii",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "24",
+    "amendment_unit_id": "96e1b19dbe9768ad95c354392255351a6e0835fbf5f63a60b62c1f7c02c094e5",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "59"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "24. In section 59 of the principal Act, after sub-section (3), the following sub-section shall be inserted, namely:— “(4) The Central Government may, having regard to the public safety, convenience, protection of the environment and the objects of this Act, make rules prescribing the manner of recycling of motor vehicles and parts thereof which hav",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "25",
+    "amendment_unit_id": "e7ea748f70a3fb7409afca8ddd96f906bf5902394ed64bdc516055a907a5c690",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "62"
+    ],
+    "new_labels": [
+      "62A",
+      "62B"
+    ],
+    "instruction_excerpt": "25. After section 62 in the principal Act, the following sections shall be inserted, namely:— “62A. (1) No registering authority shall register any motor vehicle that contravenes any rule made under clause (a) of sub-section (1) of section 110. (2) No prescribed authority or authorised testing station shall issue a certificate of fitness under sect",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "26",
+    "amendment_unit_id": "be1fa60c02226eb4d5a673c72d419e416b47a804fd53ce1b16e2177be2cada75",
+    "operation": "substitute",
+    "target_kind": "section",
+    "targets": [
+      "63"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "26. For section 63 of the principal Act, the following section shall be substituted, namely:— “63. Each State Government shall maintain in such form as may be prescribed by the Central Government a register to be known as the State Register of Motor Vehicles, in respect of the motor vehicles in that State, containing the particulars including— (a) ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "27",
+    "amendment_unit_id": "7af091108c2c930b1de4c68056239b4c777a68574b4ff3ac0acc39757bd4bb41",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "64"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "27. In section 64 of the principal Act,— (i) after clause (d), the following clause shall be inserted, namely:— “(da) providing for the period of validity of a certificate of registration under sub-section (7) of section 41;”; (ii) after clause (e), the following clause shall be inserted, namely:— “(ea) the period of renewal of certificate of regis",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "28",
+    "amendment_unit_id": "6f74f848284e20c9d22248b0e7822e34bd05ac3f3bf91847a40ddcbb7e9c1605",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "65"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "28. In section 65 of the principal Act, in sub-section (2),— (i) in clause (f), after the word “marks”, the words and figures “under the proviso to section 43” shall be inserted; (ii) clause (o) shall be omitted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "29",
+    "amendment_unit_id": "014b3a81e75b467a936aefc04e5baeb73a625c41c4f4b5e98649c9e237a08089",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "66"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "29. In section 66 of the principal Act,–– (i) in sub-section (1), after the third proviso, the following proviso shall be inserted, namely:— “Provided also that where a transport vehicle has been issued any permit or permits, as well as a licence under this Act, such vehicle may be used either under the permit, or permits, so issued to it, or under",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "30",
+    "amendment_unit_id": "c945648826b09ff11a5d05ad27345c6374d376c77b812ae7064333edb4427a2e",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "66"
+    ],
+    "new_labels": [
+      "66A",
+      "66B"
+    ],
+    "instruction_excerpt": "30. After section 66 of the principal Act, the following sections shall be inserted, namely:–– “66A. The Central Government may develop a National Transportation Policy consistent with the objects of this Act in concurrence with the State Governments and other agencies with a view to— (i) establish a planning framework for passengers and goods tran",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "31",
+    "amendment_unit_id": "504b2f57c94557e1e5c587caf0b841dd53a388a22c5b0f3a642595481bb13b74",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "67"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "31. In section 67 of the principal Act,— (i) for sub-section (1), the following sub-section shall be substituted, namely:— “(1) A State Government, having regard to— (a) the advantages offered to the public, trade and industry by the development of motor transport; (b) the desirability of co-ordinating road and rail transport; (c) the desirability ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "32",
+    "amendment_unit_id": "0a717bace37cc058ed80b150cb915c72402308f8e583ae7139379f97ff1e5111",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "72"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "32. In section 72 of the principal Act, in sub-section (2), the following proviso shall be inserted, namely:— “Provided that the Regional Transport Authority may waive any such condition for a stage carriage permit operating in a rural area, as it deems fit.”. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "33",
+    "amendment_unit_id": "ef05c06389bf94e519d0b3ca424de09cf98d0e96e37045d4812a472050e28c38",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "74"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "33. In section 74 of the principal Act,— (i) in sub-section (2), the following proviso shall be inserted, namely:— “Provided that the Regional Transport Authority may in the interests of last mile connectivity waive any such condition in respect of any such types of vehicles as may be specified by the Central Government.”; (ii) in sub-section (3), ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "34",
+    "amendment_unit_id": "a4865591f02e351f95955a6d1698561fb9fac300831d4d15bf23cf123520f98e",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "88"
+    ],
+    "new_labels": [
+      "88A"
+    ],
+    "instruction_excerpt": "34. After section 88 of the principal Act, the following section shall be inserted, namely:— “88A. (1) Notwithstanding anything contained in this Act, the Central Government may, by notification in the Official Gazette, modify any permit issued under this Act or make schemes for national, multimodal and inter-State transportation of goods or passen",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "35",
+    "amendment_unit_id": "8f41655bec479f4a9005f0522a7f9d9f06d8b54c404183459f52b134d6908f11",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "92"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "35. In section 92 of the principal Act, for the words “stage carriage or contract carriage, in respect of which a permit”, the words “transport vehicle, in respect of which a permit or licence” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "36",
+    "amendment_unit_id": "2591e0025146f34fdabce2b6cee71ed02d7f705a47986a9e0a1d20139b8d44bf",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "93"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "36. In section 93 of the principal Act,— (i) for the marginal heading, the following marginal heading shall be substituted, namely:— “Agent or canvasser or aggregator to obtain licence.”; (ii) in sub-section (1),— (a) after clause (ii), the following clause shall be inserted, namely:— “(iii) as an aggregator,”; (b) the following provisos shall be i",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "37",
+    "amendment_unit_id": "642546b0d2ff91bd59334d752ac13731d58083c3bae63ec72afea0fc24d82fa5",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "94"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "37. In section 94 of the principal Act, after the word “permit” occurring at both the places the words “or licence issued under any scheme” shall be inserted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "38",
+    "amendment_unit_id": "08871c42898789f34d92f33e1636c7f5673ef8c8649c0607ff68c203f4cab1fe",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "96"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "38. In section 96 of the principal Act, in sub-section (2), after clause (xxxii), the following clauses shall be inserted, namely:— “(xxxiia) framing of schemes under sub-section (3) of section 67; (xxxiib) the promotion of effective competition, passenger convenience and safety, competitive fares and prevention of overcrowding;”. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "39",
+    "amendment_unit_id": "5e313770c73a000306b78c415829f2683403dada7bc6696be686bd0d7f57e779",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "110"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "39. In section 110 of the principal Act,— (i) in sub-section (1), in clause (k), after the words “standards of the components”, the words “, including software,” shall be inserted; (ii) in sub-section (2), after the words “in particular circumstances”, the words “and such rules may lay down the procedure for investigation, the officers empowered to",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "40",
+    "amendment_unit_id": "bef53dab983b1b006bc2660dbd5b855d1754e843998420f02c2bdd16f5eb3233",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "110"
+    ],
+    "new_labels": [
+      "110A",
+      "110B"
+    ],
+    "instruction_excerpt": "40. After section 110 of the principal Act, the following sections shall be inserted, namely:— “110A. (1) The Central Government may, by order, direct a manufacturer to recall motor vehicles of a particular type or its variants, if— (a) a defect in that particular type of motor vehicle may cause harm to the environment or to the driver or occupants",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "41",
+    "amendment_unit_id": "d46c94054b0aef2558c8d405af7667e65e936a3361e06cecad36b7b4bfd617bf",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "114"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "41. In section 114 of the principal Act, in sub-section (1), for the words “authorised in this behalf by the State Government”, the words “or any other person authorised in this behalf by the State Government” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "42",
+    "amendment_unit_id": "ead5005c052b42eb3e883e9eafc8863e664d02cacca174f414b69b2033f54df1",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "116"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "42. In section 116 of the principal Act,— (i) after sub-section (1), the following sub-section shall be inserted, namely:— “(1A) Notwithstanding anything contained in sub-section (1), the National Highways Authority of India constituted under the National Highways Authority of India Act, 1988 or any other agency authorised by the Central Government",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "43",
+    "amendment_unit_id": "62a714b0ff0caf43c98694caa4d83646014c6e2d154c96fd1d5a6e0ff4649970",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "117"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "43. In section 117 of the principal Act, the following provisos shall be inserted, namely:— “Provided that the State Government or the authorised authority shall, give primacy to the safety of road users and the free flow of traffic in determining such places: Provided further that for the purpose of this section the National Highways Authority of ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "44",
+    "amendment_unit_id": "d6052b65aed17643ed5c5d1b3b07a20d2d6f95145451f3ec160b8e8124aa7522",
+    "operation": "substitute",
+    "target_kind": "section",
+    "targets": [
+      "129"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "44. For section 129 of the principal Act, the following section shall be substituted, namely:— ‘129. Every person, above four years of age, driving or riding or being carried on a motorcycle of any class or description shall, while in a public place, wear protective headgear conforming to such standards as may be prescribed by the Central Governmen",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "45",
+    "amendment_unit_id": "8e214be3bfc859095b8bdf272165db469d75b2b4dbf9696397625db8b00579b2",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "134"
+    ],
+    "new_labels": [
+      "134A"
+    ],
+    "instruction_excerpt": "45. After section 134 of the principal Act, the following section shall be inserted, namely:— “134A. (1) A Good Samaritan shall not be liable for any civil or criminal action for any injury to or death of the victim of an accident involving a motor vehicle, where such injury or death resulted from the Good Samaritan’s negligence in acting or failin",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "46",
+    "amendment_unit_id": "061e13f1e770d4e4ebc09d77643a2c2682701effa14698127feb970c084ced04",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "135"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "46. In section 135 of the principal Act,— (i) in sub-section (1),— (a) in clause (c), the word “and” shall be omitted; Amendment of section 117. 68 of 1988. Substitution of new section for section 129. Wearing of protective headgear. Insertion of new section 134A. Protection of Good Samaritans. Amendment of section 135. 18 THE GAZETTE OF INDIA EXTR",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "47",
+    "amendment_unit_id": "3646ccd0751157de2ea3bb9096fef54c5ff665d04c8a2d6f367ec2f834cb61bb",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "136"
+    ],
+    "new_labels": [
+      "136A"
+    ],
+    "instruction_excerpt": "47. After section 136 of the principal Act, the following section shall be inserted, namely:— ‘136A. (1) The State Government shall ensure electronic monitoring and enforcement of road safety in the manner provided under sub-section (2) on national highways, state highways, roads or in any urban city within a State which has a population up to such",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "48",
+    "amendment_unit_id": "fcd80f3211f6f39a47f1edb62ae1c3dd1621fb731f3a5179c8ff1b3ef9a716f1",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "137"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "48. In section 137 of the principal Act,— (i) after clause (a), the following clause shall be inserted, namely:— “(aa) providing for the standards of protective headgear and measures for the safety of children below the age of four years riding under section 129;”; (ii) after clause (b), the following clauses shall be inserted, namely:— “(c) provid",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "49",
+    "amendment_unit_id": "e4e293ec4decaccd611aff4a9ab0a819e293cbf61b77c6ef435ca99ee0b909c3",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "138"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "49. In section 138 of the principal Act, after sub-section (1), the following sub-section shall be inserted, namely:— “(1A) The State Government may, in the interest of road safety, make rules for the purposes of regulating the activities and access of non-mechanically propelled vehicles and pedestrians to public places and national highways: Provi",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "50",
+    "amendment_unit_id": "78ec08c46c2d93b2c547253ead24f8208be2f97a2fa809d4a563ffc77ad31f09",
+    "operation": "omit",
+    "target_kind": "chapter",
+    "targets": [
+      "X"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "50. Chapter X in the principal Act shall be omitted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "51",
+    "amendment_unit_id": "2cd3198fff31981197c7e78aac67d2eaa5e231e4054bca0ff2139850427c7a92",
+    "operation": "substitute",
+    "target_kind": "chapter",
+    "targets": [
+      "XI"
+    ],
+    "new_labels": [
+      "164A",
+      "164B"
+    ],
+    "instruction_excerpt": "51. For Chapter XI of the principal Act, the following Chapter shall be substituted, namely:— Insertion of new section 136A. Electronic monitoring and enforcement of road safety. Amendment of section 137. Amendment of section 138. Omission of Chapter X. Substitution of new Chapter XI for Chapter XI. SEC. 1] THE GAZETTE OF INDIA EXTRAORDINARY 19 ‘CH",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "52",
+    "amendment_unit_id": "b96a1d67166ae0d1c417d08be1087dff04816e4998cc2b05fae51bb666bc3403",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "165"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "52. In section 165 of the principal Act, in the Explanation, for the words, figures and letter \"section 140 and section 163A\", the word and figures “section 164” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "53",
+    "amendment_unit_id": "808dcb79325738afd17b768984aef6e36afd5035d7f47c8a6a3dcc35290df809",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "166"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "53. In section 166 of the principal Act,— (i) in sub-section (1), after the proviso, the following proviso shall be inserted, namely:— “Provided further that where a person accepts compensation under section 164 in accordance with the procedure provided under section 149, his claims petition before the Claims Tribunal shall lapse.”. Power of State ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "54",
+    "amendment_unit_id": "28f839860dbc1f394d83aa13f8677c15af8f03827bfce7535ff127cb518e0aa1",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "168"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "54. In section 168 of the principal Act, in sub-section (1),— (i) for the word and figures “section 162”, the word and figures “section 163” shall be substituted; (ii) the proviso shall be omitted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "55",
+    "amendment_unit_id": "07c2aa98db427e81e53defdec5867b69589c80d6b211edd21db0e0beeec0e63e",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "169"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "55. In section 169 of the principal Act, after sub-section (3), the following sub-section shall be inserted, namely:— “(4) For the purpose of enforcement of its award, the Claims Tribunal shall also have all the powers of a Civil Court in the execution of a decree under the Code of Civil Procedure, 1908, as if the award were a decree for the paymen",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "56",
+    "amendment_unit_id": "542fe1f94cd2a94d67cd9dcf524b0c180c280264064e2ab13efbd53f3c08cce5",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "170"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "56. In section 170 of the principal Act, for the word and figures “section 149” the word and figures “section 150” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "57",
+    "amendment_unit_id": "e9aec123aa0da09fa3d6ffab69c0b8a478ebd2a48cb7fbde0bee804894f05eba",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "173"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "57. In section 173 of the principal Act, in sub-section (2), for the words “ten thousand”, the words “one lakh” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "58",
+    "amendment_unit_id": "2d0cb6caaf39b6762d82e67691f094c9d482006f6208ab84e733e205d39e719d",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "177"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "58. In section 177 of the principal Act, for the words “one hundred rupees” and “three hundred rupees”, the words “five hundred rupees” and “one thousand and five hundred rupees” shall respectively be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "59",
+    "amendment_unit_id": "fd0197d930cdf2affea184c56c63265d2b28f54dac825ae64faae8009e0c54e6",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "177"
+    ],
+    "new_labels": [
+      "177A"
+    ],
+    "instruction_excerpt": "59. After section 177 of the principal Act, the following section shall be inserted, namely:— “177A. Whoever contravenes the regulations made under section 118, shall be punishable with fine which shall not be less than five hundred rupees, but may extend to one thousand rupees.”. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "60",
+    "amendment_unit_id": "d6352658cf0b9937d1d8255912f43df27842878734e95b48eb76cb06c74b6ca1",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "178"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "60. In section 178 of the principal Act, in sub-section (3), in clause (b), for the words “two hundred rupees”, the words “five hundred rupees” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "61",
+    "amendment_unit_id": "df1c7f40af75f6707e29b5c217a1ec5f150a5e7d41b0075f6ec8b5855df26334",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "179"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "61. In section 179 of the principal Act,— (i) in sub-section (1), for the words \"five hundred rupees\", the words “two thousand rupees” shall be substituted; (ii) in sub-section (2), for the words \"five hundred rupees\", the words “two thousand rupees” shall be substituted. Amendment of section 168. Amendment of section 169. Amendment of section 170.",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "62",
+    "amendment_unit_id": "2dced5053d720689060036234df14e0fc1ac7ac474f380bd18a639c3e5bc17ca",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "180"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "62. In section 180 of the principal Act, for the words \"which may extend to one thousand rupees\", the words “of five thousand rupees” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "63",
+    "amendment_unit_id": "25e23f031ae3895a42553db3ed0086875cae1f870d5d9b31d9748560d231d963",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "181"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "63. In section 181 of the principal Act, for the words \"which may extend to five hundred rupees\", the words “of five thousand rupees” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "64",
+    "amendment_unit_id": "65562bd31e94827bb799f664807ec04f644d76ab424e98767ac5c6b24cd885cf",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "182"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "64. In section 182 of the principal Act,— (i) in sub-section (1), for the words \"which may extend to five hundred rupees\", the words “of ten thousand rupees” shall be substituted; (ii) in sub-section (2), for the words \"one hundred rupees\", the words “ten thousand rupees” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "65",
+    "amendment_unit_id": "3e95977024281c53f093dbc99429d1d692561f836816a4810e42e4b5d6284725",
+    "operation": "substitute",
+    "target_kind": "section",
+    "targets": [
+      "182A"
+    ],
+    "new_labels": [
+      "182A",
+      "182B"
+    ],
+    "instruction_excerpt": "65. For section 182A of the principal Act, the following sections shall be substituted, namely:— “182A. (1) Whoever, being a manufacturer, importer or dealer of motor vehicles, sells or delivers or alters or offers to sell or deliver or alter, a motor vehicle that is in contravention of the provisions of Chapter VII or the rules and regulations mad",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "66",
+    "amendment_unit_id": "2aa5bd682206a0f08d4edd8cd106ece8718b53b70b7c131e396f4d737e337033",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "183"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "66. In section 183 of the principal Act,— (i) in sub-section (1),— (a) after the words “Whoever drives”, the words “or causes any person who is employed by him or subjects someone under his control to drive” shall be inserted; (b) for the words \"with fine which extend to four hundred rupees, or, if having been previously convicted of an offence und",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "67",
+    "amendment_unit_id": "3fcc6fb8d0292021702969477b775719d868e6cbbff50931ec0872a805f448e5",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "184"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "67. In section 184 of the principal Act,— (i) after the words “dangerous to the public”, the words “or which causes a sense of alarm or distress to the occupants of the vehicle, other road users, and persons near roads,” shall be inserted; (ii) for the words “which may extend to six months or with fine which may extend to one thousand rupees”, the ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "68",
+    "amendment_unit_id": "06b0dd6e27b505b613762d064cb2110fad8b54a910ffde2cf3713638836bb2ed",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "185"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "68. In section 185 of the principal Act,— (i) in clause (a), after the words “breath analyser,”, the words “or in any other test including a laboratory test,” shall be inserted; Amendment of section 184. Amendment of section 185. SEC. 1] THE GAZETTE OF INDIA EXTRAORDINARY 35 (ii) for the words “which may extend to two thousand rupees”, the words “o",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "69",
+    "amendment_unit_id": "51bdc958064722c8bdc7e214886f92a84ff85a1dc433126d5a23c260d3c450ba",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "186"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "69. In section 186 in the principal Act, for the words “two hundred rupees” and “five hundred rupees”, the words “one thousand rupees” and “two thousand rupees” shall respectively be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "70",
+    "amendment_unit_id": "a4dd3068b06d49eef10274cb76e5d1b4a07a4bbd42d6f96f56a88a97ed17f1bf",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "187"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "70. In section 187 of the principal Act,— (i) for the brackets and letter “(c)” the brackets and letter “(a)” shall be substituted; (ii) for the words \"three months\", the words \"six months\" shall be substituted; (iii) for the words “which may extend to five hundred rupees”, the words “of five thousand rupees” shall be substituted; (iv) for the word",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "71",
+    "amendment_unit_id": "c7f1ea0f924801cde51a832fcdafb04381fcda2521ba1a0db9f55efb3f8402e2",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "189"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "71. In section 189 of the principal Act,— (i) for the words “one month”, the words “three months” shall be substituted; (ii) for the words “which may extend to five hundred rupees”, the words “of five thousand rupees” shall be substituted; (iii) after the words \"with both\", the words, \"and for a subsequent offence shall be punishable with imprisonm",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "72",
+    "amendment_unit_id": "c7cb85d81984f5540dd3ba0a59a3fa7c9400a95276e5e559b876b0d5600cd454",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "190"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "72. In section 190 of the principal Act,— (i) in sub-section (1),— (a) for the words “which may extend to two hundred and fifty rupees”, the words “of one thousand five hundred rupees” shall be substituted; (b) for the words “which may extend to one thousand rupees”, the words “of five thousand rupees” shall be substituted; and (c) after the words ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "73",
+    "amendment_unit_id": "caa76d1befd591eccdec486d8bf5d0b0a46410b58a46eba5ccc7826499880754",
+    "operation": "omit",
+    "target_kind": "section",
+    "targets": [
+      "191"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "73. Section 191of the principal Act shall be omitted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "74",
+    "amendment_unit_id": "be6dcf77e5903888582326b2a025033598f495405dca600cb9705e481ac7ab52",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "192"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "74. In section 192 of the principal Act, the following Explanation shall be inserted, namely:— “Explanation.—Use of a motor vehicle in contravention of the provisions of section 56 shall be deemed to be a contravention of the provisions of section 39 and shall be punishable in the same manner as provided in sub-section (1).”. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "75",
+    "amendment_unit_id": "8c9d2a264db491342d4178f2d124d60220b74862acaa271a5cc51f695b8aa548",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "192A"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "75. In section 192A of the principal Act, in sub-section (1),— (i) after the words “for the first offence with”, the words “imprisonment for a term which may extend to six months and” shall be inserted; (ii) for the words “which may extend to five thousand rupees but shall not be less than two thousand rupees”, the words “of ten thousand rupees” sh",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "76",
+    "amendment_unit_id": "4783fde7dc25cf5b4d523dd68f740360e91e6be8e33349d6d76bbf3193977817",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "192A"
+    ],
+    "new_labels": [
+      "192B"
+    ],
+    "instruction_excerpt": "76. After section 192A of the principal Act, the following section shall be inserted, namely:— “192B. (1) Whoever, being the owner of a motor vehicle, fails to make an application for registration of such motor vehicle under sub-section (1) of section 41 shall be punishable with fine of five times the annual road tax or one-third of the lifetime ta",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "77",
+    "amendment_unit_id": "70b662dd582a6fc21b37c2399f8ec1956a0cc7debe46dea39f5f4392acefbeff",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "193"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "77. In the principal Act,— (A) in section 193, in the marginal heading, for the words \"agents and canvassers\", the words \"agents, canvassers and aggregators\" shall be substituted; (B) section 193 shall be numbered as sub-section (1) thereof, and— (i) in sub-section (1) as so numbered,-— (a) for the words “which may extend to one thousand rupees”, t",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "78",
+    "amendment_unit_id": "b009e7c0c6151e1bf28dbf253030a1eed89946049cdd53700b3fd79aba5d6bb3",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "194"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "78. In section 194 of the principal Act,— (i) in sub-section (1),— (a) the word “minimum” shall be omitted; (b) for the words “of two thousand rupees and an additional amount of one thousand rupees per tonne of excess load”, the words “of twenty thousand rupees and an additional amount of two thousand rupees per tonne of excess load” shall be subst",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "79",
+    "amendment_unit_id": "5fb2c92e9478a96e1b9a935693a0cfbba39f0dc7a1f0543038c704637b47b231",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "194"
+    ],
+    "new_labels": [
+      "194A",
+      "194B",
+      "194C",
+      "194D",
+      "194E",
+      "194F"
+    ],
+    "instruction_excerpt": "79. After section 194 of the principal Act, the following sections shall be inserted, namely:— \"194A. Whoever drives a transport vehicle or causes or allows a transport vehicle to be driven while carrying more passengers than is authorised in the registration certificate of such transport vehicle or the permit conditions applicable to such transpor",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "80",
+    "amendment_unit_id": "9fb1f6e21efd08debbff73652ef36adfa9ed95d9fc6d218116b2932fdbbfc0e3",
+    "operation": "omit",
+    "target_kind": "section",
+    "targets": [
+      "195"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "80. Section 195 of the principal Act shall be omitted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "81",
+    "amendment_unit_id": "ae82e637a8c02a2cacf41eb1ce6eabe548615b810c3b92782d4be17835adc5a3",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "196"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "81. In section 196 of the principal Act,— (i) after the words “shall be punishable”, the words “for the first offence” shall be inserted; (ii) for the words “which may extend to one thousand rupees”, the words “of two thousand rupees,” shall be substituted; and (iii) after the words \"with both\", the words \", and for a subsequent offence shall be pu",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "82",
+    "amendment_unit_id": "098c174162f198a503a370392fdfea20f412e22a5c90378ce0029f712d42808b",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "197"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "82. In section 197 of the principal Act,— (i) in sub-section (1), for the words “which may extend to five hundred rupees”, the words “of five thousand rupees” shall be substituted; (ii) in sub-section (2), for the words “which may extend to five hundred rupees”, the words “of five thousand rupees” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "83",
+    "amendment_unit_id": "e2ba3a24eae9263565e36d7e94f69d7cdc69cae62331e7c1f784e25e8b93db07",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "198"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "83. In section 198 of the principal Act, for the words “with fine which may extend to one hundred rupees”, the words “with fine of one thousand rupees” shall be substituted. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "84",
+    "amendment_unit_id": "521dd80fe77d8fb468f174e88f9fbe8fbd57f5f7fd0a4110ba24b56571acc8d3",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "198"
+    ],
+    "new_labels": [
+      "198A"
+    ],
+    "instruction_excerpt": "84. After section 198 of the principal act, the following section shall be inserted, namely:— '198A. (1) Any designated authority, contractor, consultant or concessionaire responsible for the design or construction or maintenance of the safety standards of the road shall follow such design, construction and maintenance standards, as may be prescrib",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "85",
+    "amendment_unit_id": "164d1a18d5efd7676a9c35c58465df88af97aeb09516ad1aff7a5a1998be782e",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "199"
+    ],
+    "new_labels": [
+      "199A",
+      "199B"
+    ],
+    "instruction_excerpt": "85. After section 199 of the principal Act, the following sections shall be inserted, namely:— “199A. (1) Where an offence under this Act has been committed by a juvenile, the guardian of such juvenile or the owner of the motor vehicle shall be deemed to be guilty of the contravention and shall be liable to be proceeded against and punished accordi",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "86",
+    "amendment_unit_id": "b39163f0fa9d988d42c7157ddf041fbdcfb9e247f02144e80d09485aff3fdf63",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "200"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "86. In section 200 of the principal Act,— (i) in sub-section (1),— (a) for the words, figures and brackets “punishable under section 177, section 178, section 179, section 180, section 181, section 182, sub-section (1) or sub-section (2) of section 183, section 184, section 186, section 189, sub-section (2) of section 190, section 191, section 192,",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "87",
+    "amendment_unit_id": "4422141d508b687f8fedf2739bd16178d4f79a5792b293aac89fc7775132f16a",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "201"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "87. In section 201 of the principal Act,— (i) in sub-section (1),— (a) the word “disabled” shall be omitted; (b) for the words “fifty rupees per hour”, the words “five hundred rupees” shall be substituted; (c) in the second proviso, for the words “a Government Agency, towing charges”, the words “an agency authorised by the Central Government or Sta",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "88",
+    "amendment_unit_id": "6f3eb88c21fa6487304697da7943c94c0271cef07505d97fa8602efdf1bdbc5f",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "206"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "88. In section 206 of the principal Act, after sub-section (3), the following sub-section shall be inserted, namely:— “(4) A police officer or other person authorised in this behalf by the State Government shall, if he has reason to believe that the driver of a motor vehicle has committed an offence under any of sections 183, 184, 185, 189, 190, 19",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "89",
+    "amendment_unit_id": "dbb43dd29db2ea48f452e19bc6c2482ed2ec5d4734bb4a6f486a344942ce51d3",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "210"
+    ],
+    "new_labels": [
+      "210A",
+      "210B",
+      "210C",
+      "210D"
+    ],
+    "instruction_excerpt": "89. After section 210 of the principal Act, the following sections shall be inserted, namely:— “210A. Subject to conditions made by the Central Government, a State Government, shall, by notification in the Official Gazette, specify a multiplier, not less than one and not greater than ten, to be applied to each fine under this Act and such modified ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "90",
+    "amendment_unit_id": "cdef00e5fc4790cd11e68fbdfdbd3604a8f320cbb669d56593d1c5de548217fa",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "211"
+    ],
+    "new_labels": [
+      "211A"
+    ],
+    "instruction_excerpt": "90. After section 211 of the principal Act, the following section shall be inserted, namely:— “211A. (1) Where any provision of this Act or the rules and regulations made thereunder provide for— (a) the filing of any form, application or any other document with any office, authority, body or agency owned or controlled by the Central Government or t",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "91",
+    "amendment_unit_id": "9d719c6eeee64272f7d61fdbc7c088b7ccad31612270651b4994a4d47ec3df5d",
+    "operation": "amend",
+    "target_kind": "section",
+    "targets": [
+      "212"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "91. In section 212 of the principal Act,— (i) in sub-section (4),— (a) after the words, brackets and figures “the proviso to sub-section (1) of section 112”, the word and figures “section 118\" shall be inserted; (b) after the words, brackets, figures and letter “sub-section (4) of section 163A”, the words, figures and letter “section 164, section 1",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "92",
+    "amendment_unit_id": "c0817bfdee22b4ccf4c72b7744145ad30e4d942aa2b82f31acaf480ca0193214",
+    "operation": "insert_after",
+    "target_kind": "section",
+    "targets": [
+      "215"
+    ],
+    "new_labels": [
+      "215A",
+      "215B",
+      "215C",
+      "215D"
+    ],
+    "instruction_excerpt": "92. After section 215 of the principal Act, the following sections shall be inserted, namely:— “215A. Notwithstanding anything contained in this Act,— (a) the Central Government shall have the power to delegate any power or functions that have been conferred upon it by the Act to any public servant or public authority and authorise such public serv",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  },
+  {
+    "amendment_section": "93",
+    "amendment_unit_id": "025a29354d4d660a5d9d0f841e3e7589f1ff535c748a68a458edd01e701164cc",
+    "operation": "omit",
+    "target_kind": "schedule",
+    "targets": [
+      "Second Schedule"
+    ],
+    "new_labels": [],
+    "instruction_excerpt": "93. In the principal Act, the Second Schedule shall be omitted. Omission of Second Schedule. ",
+    "effective_from": null,
+    "approved_for_retrieval": false
+  }
+]

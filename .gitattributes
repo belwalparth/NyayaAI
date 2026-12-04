@@ -1,1 +1,2 @@
 *.pdf binary
+data/processed/motor_vehicles*.jsonl text eol=lf

@@ -1395,3 +1395,54 @@ Learning exercise: follow the same question through `select_collections()` with
 `auto` and `consumer`. Identify which corpus IDs enter SQL and why changing the
 candidate set can change the answer without changing the generation prompt or
 adding another model request.
+
+## Motor provision parsing and amendment mapping
+
+The Motor preparation path produces review artifacts, not an active retrieval
+collection. Run `python -m scripts.prepare_motor` from the repository root. It
+loads the two existing page artifacts, checks their checksums and original PDF
+bytes against `data/processed/motor_vehicles.boundary-profile.json`, and passes
+the explicit boundary list to `backend/ingestion/motor.py`. A boundary records
+the section label, physical page, character offset and an exact opening anchor.
+Changed files, missing labels, reordered starts or changed anchors stop the run.
+
+The historical Act has 223 section labels, including 2A, 163A and 163B. Its
+contents/preamble and schedules are separate front/back-matter units. Each unit
+retains its original text and page slices; joining every unit recreates the
+complete cleaned document. Footnotes, headers and marginal text remain inside
+those slices with explicit warnings. They are not interpreted as extra sections,
+but their position can still confuse a model, so these artifacts remain excluded
+from retrieval. The seven sparse historical pages occur in back matter. Schedules
+need separate visual/OCR review before they can become evidence.
+
+The 2019 amending Act has its own 93 sections. Section 63 of that Act amends
+section 181 of the principal Act; those numbers identify different provisions.
+Section 51 replaces Chapter XI, and its quoted replacement sections remain inside
+one amendment unit. `amendment_links()` records instruction type and target,
+including chapter/schedule omissions and explicitly checked new labels. It does
+not execute the instruction, infer an effective date or merge legal versions.
+The original Act plus this amendment does not establish current law. Later
+amendments, commencement and the downloaded amendment's provenance still need
+review before a Motor collection can be activated.
+
+The explicit profile is deliberately narrower than a generic PDF parser. It
+avoids guessing among repeated numbers in contents, footnotes and quoted text;
+another edition requires another inspected profile. Exact text preservation and
+valid offsets establish traceability, not correct legal interpretation. All
+records carry `approved_for_retrieval: false`; the existing collection registry
+still activates only Consumer sources.
+
+Verification: 66 focused tests passed. All 316 section units and their front/back
+matter reconstruct the original cleaned pages. Agent visual checks sampled
+historical page 83 and amendment page 33. Human boundary/legal review remains
+outstanding. This stage used no paid API calls or new dependencies.
+Page serialization now explicitly uses LF; the Motor JSONL Git attributes also
+require LF so pinned checksums are stable across Windows and Linux. Existing
+Consumer artifacts were not rewritten.
+
+Learning exercise: find amendment section 63 in
+`data/processed/motor_vehicles.amendment-links.json`, follow its unit ID into the
+amendment units artifact, then use its page spans to locate the instruction on
+physical PDF page 33. Explain why its target is principal-Act section 181, why
+changing the old section's fine directly would lose version history, and why
+the amending Act's publication date alone cannot establish commencement.

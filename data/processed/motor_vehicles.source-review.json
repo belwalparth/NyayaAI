@@ -9,7 +9,7 @@
       "source_manifest": "data/raw/motor_vehicles_1988_historical.source.json",
       "pages_artifact": "data/processed/motor_vehicles_1988_historical.pages.jsonl",
       "pdf_sha256": "1515b622862fc1057f34b02f71e86bb2e37dd412005c2ab536c903e2b5ac2127",
-      "pages_sha256": "b12931df69c5f7a66c2ec32a0c442042de37e5cf9c2f4cb941d3ff5aa9b70ad5",
+      "pages_sha256": "d422c0e7c6024a3becc84fdbdd5c53364d09fae03e5cbea9543ebfd0e5db3c16",
       "page_count": 111,
       "page_status_counts": {
         "text_extracted": 104,
@@ -294,7 +294,7 @@
       "source_manifest": "data/raw/motor_vehicles_amendment_2019.source.json",
       "pages_artifact": "data/processed/motor_vehicles_amendment_2019.pages.jsonl",
       "pdf_sha256": "488b7fc7b2051f4583501e6c06de8afb75a65a1de4f003cd8979f93c066b2b8d",
-      "pages_sha256": "d1f8aa4f50f30ae431b69eb1a3673ca27b0245870d4ccf39610b9f32711afe8d",
+      "pages_sha256": "6ce13ca2362fbf2e7ed34a0685cf41fb143724fd27c4377aa75e781a7edd0e1a",
       "page_count": 45,
       "page_status_counts": {
         "text_extracted": 45
