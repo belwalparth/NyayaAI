@@ -228,6 +228,8 @@ Stack: Python, FastAPI/Pydantic, PyMuPDF, Neon PostgreSQL/pgvector, OpenAI LLM a
 
 - [x] Apply requested drawer interaction revision (2026-12-05): remove the minimize button; pressing and releasing on the exposed homepage dismisses the half-width chat, while clicks inside and drags originating inside do not dismiss it. Add 260ms slide-in/slide-out and backdrop fade using native dialog discrete display/overlay transitions; reduced motion disables transitions. Preserve in-memory chat/draft, fullscreen, Back and Escape controls. Local browser checks confirm actual transform transitions on both open and close, fully hidden closed dialog, outside-pointer dismissal, draft preservation on reopening, inside interaction, fullscreen/restore, Escape and reduced-motion duration of zero. TypeScript, ESLint and production build pass; frontend tests: 9 passed, 2 database tests skipped. No paid API calls.
 
+- [x] Add the requested law symbol for browser tabs (2026-12-05): native Next.js `app/icon.svg` uses the existing scales-of-justice mark in gold on a navy rounded square. No generated raster asset or dependency. Production build passes and emits the static `/icon.svg` route.
+
 ## Milestone protocol
 Before each milestone: explain unfamiliar concepts, options and trade-offs; obtain approval. After implementation: show code walkthrough, test evidence, decisions and a short interview checkpoint. Mark complete only after human review.
 
