@@ -3,6 +3,8 @@
 import os
 import logging
 import psycopg
+from hashlib import sha256
+from psycopg.conninfo import conninfo_to_dict
 
 from backend.answering import answer_question
 from backend.api.contracts import QuestionRequest, QuestionResponse, public_response
@@ -19,6 +21,14 @@ def readiness() -> dict:
     url = os.environ.get("DATABASE_URL", "")
     if not url.strip():
         return {"ready": False, "code": "database_not_configured"}
+    # Operator-only fingerprint excludes credentials; pooled/direct Neon hosts identify the same DB.
+    try:
+        info = conninfo_to_dict(url)
+    except psycopg.Error:
+        return {"ready": False, "code": "database_unreachable"}
+    identity = sha256((info.get("host", "").replace("-pooler.", ".") + "/" + info.get("dbname", "")).encode()).hexdigest()
+    def result(ready: bool, code: str) -> dict:
+        return {"ready": ready, "code": code, "database_id": identity}
     try:
         selected = reviewed_collections()
         corpus_ids = [c.corpus_id for collection in selected for c in collection.corpora]
@@ -30,16 +40,16 @@ def readiness() -> dict:
                 to_regclass('nyaya.chunks') IS NOT NULL,
                 to_regclass('nyaya.embeddings') IS NOT NULL""").fetchone()
             if not present[0]:
-                return {"ready": False, "code": "vector_missing"}
+                return result(False, "vector_missing")
             if not all(present[1:]):
-                return {"ready": False, "code": "corpus_tables_missing"}
+                return result(False, "corpus_tables_missing")
             spec = EmbeddingSpec(model=os.environ.get("EMBEDDING_MODEL", "text-embedding-3-small"))
             require_ready(connection, corpus_ids, spec)
-        return {"ready": True, "code": "ready", "documents": len(corpus_ids)}
+        return {**result(True, "ready"), "documents": len(corpus_ids)}
     except RetrievalError:
-        return {"ready": False, "code": "corpus_not_ready"}
+        return result(False, "corpus_not_ready")
     except (psycopg.Error, OSError):
-        return {"ready": False, "code": "database_unreachable"}
+        return result(False, "database_unreachable")
 
 
 class ServiceUnavailable(Exception):
