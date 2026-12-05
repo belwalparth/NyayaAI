@@ -3,6 +3,14 @@
 ## Scope
 English-first legal awareness assistant for everyday Indian legal questions. Start with consumer rights; the developer's requested expansion scope is motor/traffic law, rental housing, basic constitutional rights and central criminal laws, using national/central laws only. Cyber fraud remains a later specialist extension. Answers explain applicable provisions, rights, possible next steps, sources and limitations. No definitive legal advice.
 
+### Everyday-awareness scope for all topics (2026-12-05)
+
+- [x] Apply the user's narrowed scope to every current and planned domain: consumer rights, motor/traffic, rental housing, basic rights, criminal laws and later additions. Prioritize common questions, plain-language rights and duties, practical first steps and when to seek qualified help.
+- Select a small set of everyday questions per domain and curate only the official provisions and supporting instruments needed to answer them. Check the relevant amendments, commencement dates, qualifications and territorial limits for that selected evidence; exhaustive whole-Act audits and complete historical chains are not prerequisites for unrelated, narrowly supported questions.
+- Preserve citation grounding, extraction checks, missing-fact clarification and abstention when evidence is insufficient. A smaller scope does not permit outdated provisions, invented citations or unsupported current-law claims. Use focused tests for the selected questions and their failure cases.
+- Keep case-specific legal strategy, predictions of outcomes, detailed liability or compensation calculations and comprehensive lawyer-level analysis outside the product scope. State/local procedures remain outside the current national-source coverage unless separately approved and sourced. Refer questions beyond supported coverage to an appropriate professional or official service.
+- This direction governs future work and narrows broader roadmap entries below; it does not activate unverified topics. The saved Motor work remains paused until the user resumes it.
+
 ### Motor progress checkpoint (2026-12-05; paused)
 
 - [x] User approved the Motor source-review step, then narrowed the scope: answer everyday awareness queries rather than pursue comprehensive lawyer-level coverage. Initial proposed topics: licence requirements, helmets, seat belts, vehicle documents and basic accident duties. Detailed liability, compensation calculations, local fine schedules and litigation strategy stay outside the initial scope.
