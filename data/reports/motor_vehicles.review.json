@@ -618,5 +618,204 @@
       "Central rules, state-specific enforcement, schedules with sparse extraction and case-law interpretation are outside the reviewed evidence set."
     ],
     "decision": "Do not enable Motor answers or apply a blanket effective date. Preserve original snapshots; use this ledger for the next evidence-curation milestone."
+  },
+  "everyday_scope_review": {
+    "reviewed_at": "2026-12-05T18:04:46.596485+00:00",
+    "status": "paused_at_user_request",
+    "approved_for_retrieval": false,
+    "paid_requests": 0,
+    "user_direction": "Keep scope to everyday awareness queries, not comprehensive lawyer-level coverage. Stop whole-Act audit; verify only provisions needed for selected questions.",
+    "proposed_initial_questions": [
+      "Driving licence requirements",
+      "Helmet requirements",
+      "Seat belt requirements",
+      "Vehicle documents",
+      "Basic duties after an accident"
+    ],
+    "excluded_initial_scope": [
+      "Case-specific liability or litigation strategy",
+      "Compensation calculations",
+      "State-specific fine schedules or challan procedures",
+      "Claiming complete current-law coverage of the Act"
+    ],
+    "acquired_evidence": [
+      {
+        "id": "commencement_2019",
+        "url": "https://cgtransport.gov.in/GadgetPDF_File/28082019_S.O.%203110%28E%29%20dated%2028%20august%202019%20regarding%20implementation%20of%20certain%20sections%20of%20Motor%20Vehicles%20%28Amendment%29%20Act%2C%202019.pdf",
+        "checked_at": "2026-12-05T18:00:02.380641+00:00",
+        "sha256": "08d5c7db21cced4ccc0407d30792e353c5b46dba24c67d9f0c802f4bb9c1f62c",
+        "bytes": 277840,
+        "pages": 3,
+        "local_cache_pdf": ".cache/motor-review/commencement_2019.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_2019.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "jan_vishwas_2023",
+        "url": "https://www.pci.gov.in/media/documents/19-1_circular_25102023.pdf",
+        "checked_at": "2026-12-05T18:00:02.383321+00:00",
+        "sha256": "244f2f34752667eb50143f789ea37d2b199e86772a131b360fa6ef7a254ec40b",
+        "bytes": 919302,
+        "pages": 73,
+        "local_cache_pdf": ".cache/motor-review/jan_vishwas_2023.pdf",
+        "local_cache_text": ".cache/motor-review/jan_vishwas_2023.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "commencement_2021_gazette",
+        "url": "https://egazette.gov.in/WriteReadData/2021/226325.pdf",
+        "checked_at": "2026-12-05T18:00:04.480877+00:00",
+        "sha256": "aa2091725f0ff990f3407bb9e965b62cba6dc407d3d8d4640d8bae48eecf134a",
+        "bytes": 1563011,
+        "pages": 3,
+        "local_cache_pdf": ".cache/motor-review/commencement_2021_gazette.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_2021_gazette.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "commencement_2022_gazette",
+        "url": "https://egazette.gov.in/WriteReadData/2022/233754.pdf",
+        "checked_at": "2026-12-05T18:00:07.147588+00:00",
+        "sha256": "df725f97dbeac03eb12f308e31a49219251b458e87e738031fdfdb7aead37537",
+        "bytes": 992641,
+        "pages": 2,
+        "local_cache_pdf": ".cache/motor-review/commencement_2022_gazette.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_2022_gazette.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "commencement_2025_gazette",
+        "url": "https://egazette.gov.in/WriteReadData/2025/260182.pdf",
+        "checked_at": "2026-12-05T18:00:09.408670+00:00",
+        "sha256": "cf10af1f29332e881fa57120a765f5188c7d90ab517e0c6ee20e9b8d68972ccc",
+        "bytes": 1657802,
+        "pages": 2,
+        "local_cache_pdf": ".cache/motor-review/commencement_2025_gazette.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_2025_gazette.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "commencement_2026_gazette",
+        "url": "https://egazette.gov.in/WriteReadData/2026/274798.pdf",
+        "checked_at": "2026-12-05T18:00:09.929270+00:00",
+        "sha256": "4174e3ed2f696d5393fc39c58ce89f2fe6460f7cb203fdd7f44da5596cd26b22",
+        "bytes": 485101,
+        "pages": 2,
+        "local_cache_pdf": ".cache/motor-review/commencement_2026_gazette.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_2026_gazette.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "commencement_section_1",
+        "url": "https://cgtransport.gov.in/GadgetPDF_File/30082019_S.O.%203147%28E%29%20dated%2030%20August%202019%20regarding%20implementation%20of%20Section%201%20of%20the%20MV%20%28Amendment%29%20Act%2C%202019.pdf",
+        "checked_at": "2026-12-05T18:00:12.490689+00:00",
+        "sha256": "1870da17ee746197f6f58933af096dd9219a2ec1d6f391bd01e9a618d7480353",
+        "bytes": 256287,
+        "pages": 1,
+        "local_cache_pdf": ".cache/motor-review/commencement_section_1.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_section_1.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "jan_vishwas_2026",
+        "url": "https://coal.gov.in/sites/default/files/2026-06/29-06-2026d-act.pdf",
+        "checked_at": "2026-12-05T18:00:14.235133+00:00",
+        "sha256": "d38327aac56a1dd06d44caed79eba8c328c82d981f9060edb6f8232176fb3ea6",
+        "bytes": 1985125,
+        "pages": 186,
+        "local_cache_pdf": ".cache/motor-review/jan_vishwas_2026.pdf",
+        "local_cache_text": ".cache/motor-review/jan_vishwas_2026.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "commencement_2020_gazette",
+        "url": "https://egazette.gov.in/WriteReadData/2020/222015.pdf",
+        "checked_at": "2026-12-05T18:02:34.726704+00:00",
+        "sha256": "63d28e00d3267f163f3719d105d530d31b4d9ba209089fb7361b9334ec3b0a79",
+        "bytes": 1225137,
+        "pages": 2,
+        "local_cache_pdf": ".cache/motor-review/commencement_2020_gazette.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_2020_gazette.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "commencement_recall_2021_gazette",
+        "url": "https://egazette.gov.in/WriteReadData/2021/225940.pdf",
+        "checked_at": "2026-12-05T18:02:34.727788+00:00",
+        "sha256": "6c5ea3c29b1d656659a9bfb6d0296f214f74c8386a9dda15276f3c6e093c309a",
+        "bytes": 853564,
+        "pages": 1,
+        "local_cache_pdf": ".cache/motor-review/commencement_recall_2021_gazette.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_recall_2021_gazette.pages.json",
+        "runtime_evidence": false
+      },
+      {
+        "id": "commencement_helmet_2022_gazette",
+        "url": "https://egazette.gov.in/WriteReadData/2022/233439.pdf",
+        "checked_at": "2026-12-05T18:02:34.727788+00:00",
+        "sha256": "15219c848003fb7eb30b0b4f5656f8ecbc5bf862f5eb7e706c842805cbc7b755",
+        "bytes": 884080,
+        "pages": 1,
+        "local_cache_pdf": ".cache/motor-review/commencement_helmet_2022_gazette.pdf",
+        "local_cache_text": ".cache/motor-review/commencement_helmet_2022_gazette.pages.json",
+        "runtime_evidence": false
+      }
+    ],
+    "confirmed_findings": [
+      {
+        "finding": "2019 amendment bytes again match the official Gazette.",
+        "source": "https://egazette.gov.in/WriteReadData/2019/210413.pdf",
+        "sha256": "488b7fc7b2051f4583501e6c06de8afb75a65a1de4f003cd8979f93c066b2b8d"
+      },
+      {
+        "finding": "Schedule serial 26 of the 2023 Jan Vishwas Act affects principal sections 192A, 200 and 215.",
+        "evidence_id": "jan_vishwas_2023",
+        "physical_pages": [
+          49,
+          50
+        ]
+      },
+      {
+        "finding": "S.O. 227(E), dated 13 January 2025, appoints that date for Schedule serial 26 of Act 18 of 2023.",
+        "evidence_id": "commencement_2025_gazette",
+        "physical_pages": [
+          2
+        ]
+      },
+      {
+        "finding": "2026 Act Schedule serial 51 contains Motor amendments, including licensing, documentation, accident compensation and penalties; not only penalty changes.",
+        "evidence_id": "jan_vishwas_2026",
+        "physical_pages": [
+          71,
+          72,
+          73,
+          74,
+          75,
+          76,
+          77,
+          78,
+          79
+        ]
+      },
+      {
+        "finding": "S.O. 4100(E), dated 24 July 2026, appoints 15 August 2026 for Schedule serial 51 of Act 8 of 2026.",
+        "evidence_id": "commencement_2026_gazette",
+        "physical_pages": [
+          2
+        ]
+      }
+    ],
+    "access_notes": [
+      "Official Gazette downloads succeeded using ssl.create_default_context(), which uses system trust; HTTPS verification was retained. Default httpx certificate bundle could not build the issuer chain.",
+      "Current India Code consolidation candidate still returned HTTP 401. Ministry PDF URLs timed out; Gazette copies resolved several notification gaps.",
+      "PDFs/text in .cache/motor-review are local ignored research artifacts, not committed or approved retrieval sources. Official URLs and exact hashes are recorded here for reacquisition.",
+      "Earlier source_currency and preparation sections are historical review snapshots; this follow-up supersedes only their acquisition gaps explicitly resolved here."
+    ],
+    "next_step": "Select the smallest provision set for everyday questions. Reconcile only those source slices and applicable dates against pinned official evidence, inspect extraction, then propose focused ingestion/evaluation for human review. Do not resume a whole-Act commencement audit.",
+    "remaining_limits": [
+      "No current consolidated text accepted.",
+      "Selected-provision reconciliation and visual extraction review unfinished.",
+      "No Motor chunks indexed, embeddings generated, runtime activation, live Motor answer test or legal validation."
+    ]
   }
 }
