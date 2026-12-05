@@ -156,6 +156,7 @@ test("routes refuse cross-origin writes, private field injection and unauthentic
 });
 
 test("chat proxy forwards only active context, validates output and never retries", async () => {
+  const logs = mock.method(console, "error", () => {});
   const limit = mock.method(QuestionLimiter.prototype, "admit", async () => ({ allowed: true, retryAfter: 1800 }));
   const previousSecret = process.env.BETTER_AUTH_SECRET;
   const previousProxySecret = process.env.API_PROXY_SECRET;
@@ -171,7 +172,7 @@ test("chat proxy forwards only active context, validates output and never retrie
     res.writeHead(code, { "Content-Type": "application/json" });
     res.end(
       JSON.stringify(
-        code === 200 ? fixture : { error: "private internal provider details" },
+        code === 200 ? fixture : { error: {code: "sources_unavailable", message: "private internal provider details"} },
       ),
     );
   });
@@ -210,7 +211,9 @@ test("chat proxy forwards only active context, validates output and never retrie
     assert.equal(failed.status, 503);
     assert.equal(received.length, 3);
     assert.equal((await failed.text()).includes("private internal"), false);
+    assert.deepEqual(logs.mock.calls[0].arguments, ["answer_backend_failure", JSON.stringify({status:503,code:"sources_unavailable"})]);
   } finally {
+    logs.mock.restore();
     limit.mock.restore();
     if (previousSecret === undefined) delete process.env.BETTER_AUTH_SECRET;
     else process.env.BETTER_AUTH_SECRET = previousSecret;

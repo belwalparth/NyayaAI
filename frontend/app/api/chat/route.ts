@@ -75,6 +75,16 @@ export async function POST(request: Request) {
       cache: "no-store",
     });
     if (!response.ok) {
+      // Only known service codes: never log backend bodies, questions or credentials.
+      let backendCode = "unknown";
+      try {
+        const failure = await response.json();
+        const code = failure?.error?.code;
+        if (["proxy_required", "not_configured", "sources_unavailable", "answer_unavailable",
+          "busy", "rate_limited", "answer_timeout", "topic_unavailable", "unavailable"].includes(code))
+          backendCode = code;
+      } catch { /* A platform failure may not return JSON. */ }
+      console.error("answer_backend_failure", JSON.stringify({status:response.status, code:backendCode}));
       return error(
         response.status === 429
           ? "Please wait a minute before asking another question."
