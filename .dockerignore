@@ -26,3 +26,22 @@
 **/.next
 **/*.tsbuildinfo
 **/test-results
+
+# Explicitly approved public Consumer evidence for the production target only.
+!data/
+!data/raw/
+!data/raw/CP Act 2019_1732700731.pdf
+!data/raw/consumer_protection_2019.source.json
+!data/raw/consumer_updates/
+!data/raw/consumer_updates/manifest.json
+!data/raw/consumer_updates/corrigendum-2020.pdf
+!data/raw/consumer_updates/corrigendum-2020.transcript.txt
+!data/raw/consumer_updates/commencement-2351.pdf
+!data/raw/consumer_updates/commencement-2421.pdf
+!data/raw/consumer_updates/jurisdiction-2021.pdf
+!data/raw/consumer_updates/fees-2023.pdf
+!data/raw/consumer_updates/appointments-2026.pdf
+!data/processed/
+!data/processed/consumer_protection_2019.pages.jsonl
+!data/processed/consumer_protection_2019.sections.jsonl
+!data/processed/consumer_protection_2019.chunks.jsonl

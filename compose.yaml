@@ -4,6 +4,7 @@ services:
     build:
       context: .
       dockerfile: backend/Dockerfile
+      target: development
     working_dir: /app
     # Local runtime injection only; .env is neither mounted nor copied into the image.
     env_file:

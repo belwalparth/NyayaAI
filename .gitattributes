@@ -1,2 +1,5 @@
 *.pdf binary
 data/processed/motor_vehicles*.jsonl text eol=lf
+# Preserve the exact bytes used in approved corpus and benchmark checksums.
+data/processed/consumer_protection_2019.pages.jsonl -text
+data/processed/consumer_protection_2019.questions-expanded.jsonl -text

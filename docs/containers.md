@@ -73,10 +73,11 @@ hide them.
 ## Data and credentials
 
 `backend/Dockerfile` uses the repository root as its build context. The root
-`.dockerignore` allows only dependency metadata and Python backend/scripts source, then
-excludes common local/private files within those source directories. Explicit
-Dockerfile `COPY` instructions provide an additional boundary: neither `data/`
-nor `.env` is copied. Raw/processed data directories in the image are empty.
+`.dockerignore` allows dependency metadata, Python backend/scripts source and an
+explicit list of reviewed public Consumer evidence. It excludes local/private
+files. The `development` target used by Compose copies no data or `.env` files;
+its data directories stay empty until mounted. The final `production` target
+copies only the named public evidence files and starts the API.
 
 Compose supplies these mounts at runtime:
 
@@ -167,3 +168,39 @@ outputs byte for byte for the same input pages. See the [chunking guide](chunkin
 for current Phase B results. The earlier 22-test result above records the Phase A
 validation, not the current suite size. Phase B human review remains pending;
 container verification does not establish legal correctness of the extracted text.
+
+## Production backend on Render
+
+Use the existing service with repository root left blank, Docker runtime,
+Dockerfile path `backend/Dockerfile`, build context `.`, and Docker Command left
+blank. The final Docker target is now production; Compose explicitly selects
+`development` so local extraction/tests keep their existing behavior. A manual
+development build needs `--target development`.
+
+The production image installs locked runtime dependencies without pytest, runs
+as the non-root app user and contains only the seven active Consumer documents
+and their required artifacts. It builds without runtime credentials or a local
+volume mount. `scripts.verify_production` loads the complete Consumer bundle and
+checks that no extra data/private configuration ships. A failed source hash or
+missing artifact fails the image build rather than failing on the first chat.
+
+The default command is `python -m scripts.start_api`. It starts Uvicorn on
+`0.0.0.0:$PORT` (default 10000), with one worker, access logging disabled and
+proxy-header trust disabled. `DATABASE_URL`, `OPENAI_API_KEY` and the matching `API_PROXY_SECRET`
+must be configured. When `API_ALLOWED_HOSTS` is unset or empty, the Render-provided
+`RENDER_EXTERNAL_HOSTNAME` supplies the external hostname. An explicit hostname
+list can override it for custom domains. Wildcards and URL prefixes are rejected;
+localhost is retained for local health probes. Do not copy the local-only host
+list from `.env.example` into the Render service.
+
+Set the Render health check path to `/api/health`. This proves only that the
+process is alive: its response deliberately says `readiness_checked: false`.
+`/api/coverage` must load the seven reviewed sources; working answers additionally
+require the Neon corpus tables and embeddings to be transferred and verified.
+The image does not migrate databases, index documents or call OpenAI at startup.
+`API_PROXY_SECRET` protects the question endpoint from direct quota bypass.
+
+The original Consumer page artifact and expanded question input keep exact bytes
+in Git (`-text` attributes) because their approved checksums include their original
+line endings. This repairs checkout normalization without changing legal text,
+section IDs, corpus IDs or existing embeddings. Motor JSONL remains LF as before.
