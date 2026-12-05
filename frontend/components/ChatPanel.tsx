@@ -31,6 +31,7 @@ export default function ChatPanel({
   onClose: () => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
+  const pressedBackdrop = useRef(false);
   const input = useRef<HTMLTextAreaElement>(null);
   const controller = useRef<AbortController | null>(null);
   const version = useRef(0);
@@ -285,6 +286,20 @@ export default function ChatPanel({
       ref={dialog}
       className={`chat-dialog${fullscreen ? " chat-fullscreen" : ""}`}
       aria-labelledby="chat-title"
+      onPointerDown={(event) => {
+        const bounds = event.currentTarget.getBoundingClientRect();
+        pressedBackdrop.current = event.button === 0 &&
+          (event.clientX < bounds.left || event.clientX > bounds.right ||
+            event.clientY < bounds.top || event.clientY > bounds.bottom);
+      }}
+      onPointerUp={(event) => {
+        const bounds = event.currentTarget.getBoundingClientRect();
+        const outside = event.clientX < bounds.left || event.clientX > bounds.right ||
+          event.clientY < bounds.top || event.clientY > bounds.bottom;
+        if (pressedBackdrop.current && outside) onClose();
+        pressedBackdrop.current = false;
+      }}
+      onPointerCancel={() => { pressedBackdrop.current = false; }}
       onCancel={(event) => {
         event.preventDefault();
         onClose();
@@ -308,13 +323,6 @@ export default function ChatPanel({
           aria-pressed={fullscreen}
         >
           <Icon name={fullscreen ? "restore" : "expand"} />
-        </button>
-        <button
-          onClick={onClose}
-          className="icon-button"
-          aria-label="Minimize assistant"
-        >
-          <Icon name="minimize" />
         </button>
       </div>
       <div className="chat-toolbar">
