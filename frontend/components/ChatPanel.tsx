@@ -23,9 +23,11 @@ type SavedChat = { id: string; title: string };
 
 export default function ChatPanel({
   prompt,
+  open,
   onClose,
 }: {
   prompt: string;
+  open: boolean;
   onClose: () => void;
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
@@ -51,12 +53,18 @@ export default function ChatPanel({
   const [conversationId, setConversationId] = useState<string | null>(null);
   const [saved, setSaved] = useState<SavedChat[]>([]);
   const [showSaved, setShowSaved] = useState(false);
+  const [fullscreen, setFullscreen] = useState(false);
+  const [signingIn, setSigningIn] = useState(false);
   const conversation = useRef<HTMLDivElement>(null);
   const latestTurn = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const node = dialog.current;
     const previous = document.activeElement as HTMLElement | null;
+    if (!open) {
+      node?.close();
+      return;
+    }
     node?.showModal();
     input.current?.focus({ preventScroll: true });
     const originalOverflow = document.body.style.overflow;
@@ -77,12 +85,13 @@ export default function ChatPanel({
       .catch(() => {});
     return () => {
       active = false;
-      controller.current?.abort();
       node?.close();
       document.body.style.overflow = originalOverflow;
       previous?.focus();
     };
-  }, []);
+  }, [open]);
+
+  useEffect(() => () => controller.current?.abort(), []);
 
   useLayoutEffect(() => {
     const container = conversation.current;
@@ -176,6 +185,7 @@ export default function ChatPanel({
 
   async function signIn() {
     setError("");
+    setSigningIn(true);
     try {
       const result = await authClient.signIn.social({
         provider: "google",
@@ -185,6 +195,8 @@ export default function ChatPanel({
         setError("Google sign-in could not be started. Please try again.");
     } catch {
       setError("Google sign-in is unavailable.");
+    } finally {
+      setSigningIn(false);
     }
   }
 
@@ -271,7 +283,7 @@ export default function ChatPanel({
   return (
     <dialog
       ref={dialog}
-      className="chat-dialog"
+      className={`chat-dialog${fullscreen ? " chat-fullscreen" : ""}`}
       aria-labelledby="chat-title"
       onCancel={(event) => {
         event.preventDefault();
@@ -279,6 +291,9 @@ export default function ChatPanel({
       }}
     >
       <div className="chat-header">
+        <button onClick={onClose} className="icon-button chat-back" aria-label="Back to homepage">
+          <Icon name="back" />
+        </button>
         <div className="chat-mark">
           <Icon name="scales" />
         </div>
@@ -287,11 +302,19 @@ export default function ChatPanel({
           <p>A clearer understanding of your rights</p>
         </div>
         <button
+          onClick={() => setFullscreen((value) => !value)}
+          className="icon-button"
+          aria-label={fullscreen ? "Exit fullscreen chat" : "Fullscreen chat"}
+          aria-pressed={fullscreen}
+        >
+          <Icon name={fullscreen ? "restore" : "expand"} />
+        </button>
+        <button
           onClick={onClose}
           className="icon-button"
-          aria-label="Close assistant"
+          aria-label="Minimize assistant"
         >
-          <Icon name="close" />
+          <Icon name="minimize" />
         </button>
       </div>
       <div className="chat-toolbar">
@@ -353,12 +376,14 @@ export default function ChatPanel({
               <button
                 className="google-button"
                 onClick={signIn}
-                disabled={!identity.configured || identity.unavailable}
+                disabled={!identity.configured || signingIn}
               >
-                <Icon name="google" size={18} /> Continue with Google
+                <Icon name="google" size={18} /> {signingIn ? "Opening Google…" : "Continue with Google"}
               </button>
               {!identity.configured ? (
                 <small>Google sign-in will be available after setup.</small>
+              ) : identity.unavailable ? (
+                <small>Account services could not be reached. You can try Google sign-in again.</small>
               ) : null}
             </>
           )}

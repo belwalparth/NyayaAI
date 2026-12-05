@@ -221,6 +221,9 @@ Stack: Python, FastAPI/Pydantic, PyMuPDF, Neon PostgreSQL/pgvector, OpenAI LLM a
 - Learn: RAG evaluation, regression testing, observability and deployment.
 - Exit: reproducible evaluation, passing tests, documented demo and interview-ready explanation.
 
+- [x] Implement requested chat controls (2026-12-05): fullscreen toggle, Back to homepage and minimize; keep the mounted chat and draft in memory when hidden. Browser Back minimizes through a same-page history entry; reopening resumes the chat. Selecting a homepage example starts a new preset chat. Google sign-in remains clickable when configured even if session lookup fails, with a visible account-service failure message and pending-click protection. Local browser checks verify fullscreen width, Back/browser Back, draft preservation, 390px header fit and a configured/unavailable session fixture with an enabled Google button. TypeScript, ESLint and production build pass; frontend tests: 9 passed, 2 database tests skipped. No paid model requests.
+- [ ] Review and deploy the chat-control changes, then resolve hosted integration failures: live frontend coverage is still 503 while Render health/coverage return 200; `/api/session` reports configured but unavailable and `/api/auth/get-session` returns 503. Runtime logs did not reveal the underlying caught exception. Production Secret values cannot be exported by the CLI; its local `.env` fallback is not evidence of deployed values or Neon connectivity. Google OAuth completion, database readiness and generated answers remain unverified.
+
 ## Milestone protocol
 Before each milestone: explain unfamiliar concepts, options and trade-offs; obtain approval. After implementation: show code walkthrough, test evidence, decisions and a short interview checkpoint. Mark complete only after human review.
 

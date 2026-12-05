@@ -40,6 +40,10 @@ export default function Icon({
       </>
     ),
     close: <path d="m6 6 12 12M18 6 6 18" />,
+    back: <path d="m12 5-7 7 7 7M5 12h15" />,
+    minimize: <path d="M5 12h14" />,
+    expand: <path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5" />,
+    restore: <path d="M3 8h5V3m8 0v5h5M8 21v-5H3m18 0h-5v5" />,
     plus: <path d="M12 4v16M4 12h16" />,
     send: (
       <>

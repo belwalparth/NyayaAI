@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Icon from "./Icon";
 const ChatPanel = dynamic(() => import("./ChatPanel"), { ssr: false });
 const common = [
@@ -54,10 +54,36 @@ export default function Home({
 }: {
   initialOpen?: boolean;
 }) {
-  const [chat, setChat] = useState<{ prompt: string } | null>(
-    initialOpen ? { prompt: "" } : null,
+  const [chat, setChat] = useState<{ prompt: string; revision: number } | null>(
+    initialOpen ? { prompt: "", revision: 0 } : null,
   );
-  const ask = (prompt = "") => setChat({ prompt });
+  const [chatOpen, setChatOpen] = useState(initialOpen);
+  useEffect(() => {
+    if (initialOpen && !window.history.state?.nyayaChat) {
+      const home = new URL(window.location.href);
+      home.searchParams.delete("chat");
+      window.history.replaceState(window.history.state, "", home);
+      const active = new URL(home);
+      active.searchParams.set("chat", "1");
+      window.history.pushState({ ...window.history.state, nyayaChat: true }, "", active);
+    }
+    const navigate = () => setChatOpen(Boolean(window.history.state?.nyayaChat));
+    window.addEventListener("popstate", navigate);
+    return () => window.removeEventListener("popstate", navigate);
+  }, [initialOpen]);
+  const ask = (prompt = "") => {
+    if (prompt || !chat) setChat((previous) => ({ prompt, revision: (previous?.revision ?? 0) + 1 }));
+    if (!window.history.state?.nyayaChat) {
+      const active = new URL(window.location.href);
+      active.searchParams.set("chat", "1");
+      window.history.pushState({ ...window.history.state, nyayaChat: true }, "", active);
+    }
+    setChatOpen(true);
+  };
+  const minimize = () => {
+    setChatOpen(false);
+    if (window.history.state?.nyayaChat) window.history.back();
+  };
   return (
     <>
       <a className="skip-link" href="#main">
@@ -340,7 +366,7 @@ export default function Home({
         <span>Ask NyayaAI</span>
       </button>
       {chat ? (
-        <ChatPanel prompt={chat.prompt} onClose={() => setChat(null)} />
+        <ChatPanel key={chat.revision} prompt={chat.prompt} open={chatOpen} onClose={minimize} />
       ) : null}
     </>
   );
