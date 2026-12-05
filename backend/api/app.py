@@ -22,7 +22,7 @@ from starlette.middleware.trustedhost import TrustedHostMiddleware
 import psycopg
 
 from backend.api.contracts import QuestionRequest, QuestionResponse
-from backend.api.service import AnswerService, ServiceUnavailable, coverage
+from backend.api.service import AnswerService, ServiceUnavailable, coverage, readiness
 from backend.generation.answers import GenerationError
 from backend.retrieval.corpus import RetrievalError
 from backend.retrieval.collections import TopicUnavailable
@@ -186,6 +186,14 @@ def create_app(*, settings: APISettings | None = None, service=None) -> FastAPI:
             return public_coverage()
         except Exception:
             return failure(503, "coverage_unavailable", "Reviewed source information is unavailable.")
+
+    @app.get("/api/readiness")
+    def get_readiness(request: Request):
+        if not proxy_secret or not secrets.compare_digest(
+            request.headers.get("x-nyaya-proxy-key", "").encode("utf-8"), proxy_secret.encode("utf-8")
+        ):
+            return failure(401, "proxy_required", "Operator authentication is required.")
+        return readiness()
 
     @app.post("/api/questions", response_model=QuestionResponse)
     async def question(payload: QuestionRequest, request: Request):

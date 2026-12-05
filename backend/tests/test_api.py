@@ -44,6 +44,25 @@ class StubService:
         return self.result
 
 
+def test_readiness_requires_proxy_secret_and_never_runs_unauthenticated(monkeypatch):
+    calls = []
+    def probe():
+        calls.append(True)
+        return {"ready": False, "code": "corpus_tables_missing"}
+    monkeypatch.setattr("backend.api.app.readiness", probe)
+    monkeypatch.delenv("API_PROXY_SECRET", raising=False)
+    with TestClient(create_app(settings=APISettings(allowed_hosts=("testserver",)))) as client:
+        assert client.get("/api/readiness").status_code == 401
+    monkeypatch.setenv("API_PROXY_SECRET", "test-only-operator-secret")
+    with TestClient(create_app(settings=APISettings(allowed_hosts=("testserver",)))) as client:
+        assert client.get("/api/readiness").status_code == 401
+        assert client.get("/api/readiness", headers={"x-nyaya-proxy-key": "wrong"}).status_code == 401
+        assert calls == []
+        response = client.get("/api/readiness", headers={"x-nyaya-proxy-key": "test-only-operator-secret"})
+        assert response.json() == {"ready": False, "code": "corpus_tables_missing"}
+        assert len(calls) == 1
+
+
 def app_for(service, **overrides):
     return create_app(settings=APISettings(allowed_hosts=("testserver",), **overrides), service=service)
 

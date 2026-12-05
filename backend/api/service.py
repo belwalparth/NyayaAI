@@ -2,6 +2,7 @@
 
 import os
 import logging
+import psycopg
 
 from backend.answering import answer_question
 from backend.api.contracts import QuestionRequest, QuestionResponse, public_response
@@ -9,6 +10,36 @@ from backend.generation.openai_provider import OpenAIGenerator, OpenAISettings
 from backend.retrieval.database import connect_database, register_types
 from backend.retrieval.embeddings import EmbeddingSpec, OpenAIEmbedder, token_counts
 from backend.retrieval.collections import TOPICS, reviewed_collections, select_collections, search_collections
+from backend.retrieval.search import require_ready
+from backend.retrieval.corpus import RetrievalError
+
+
+def readiness() -> dict:
+    """Protected, read-only retrieval preflight; no embeddings or generation calls."""
+    url = os.environ.get("DATABASE_URL", "")
+    if not url.strip():
+        return {"ready": False, "code": "database_not_configured"}
+    try:
+        selected = reviewed_collections()
+        corpus_ids = [c.corpus_id for collection in selected for c in collection.corpora]
+        with connect_database(url) as connection:
+            present = connection.execute("""SELECT
+                EXISTS(SELECT 1 FROM pg_extension WHERE extname='vector'),
+                to_regclass('nyaya.documents') IS NOT NULL,
+                to_regclass('nyaya.sections') IS NOT NULL,
+                to_regclass('nyaya.chunks') IS NOT NULL,
+                to_regclass('nyaya.embeddings') IS NOT NULL""").fetchone()
+            if not present[0]:
+                return {"ready": False, "code": "vector_missing"}
+            if not all(present[1:]):
+                return {"ready": False, "code": "corpus_tables_missing"}
+            spec = EmbeddingSpec(model=os.environ.get("EMBEDDING_MODEL", "text-embedding-3-small"))
+            require_ready(connection, corpus_ids, spec)
+        return {"ready": True, "code": "ready", "documents": len(corpus_ids)}
+    except RetrievalError:
+        return {"ready": False, "code": "corpus_not_ready"}
+    except (psycopg.Error, OSError):
+        return {"ready": False, "code": "database_unreachable"}
 
 
 class ServiceUnavailable(Exception):

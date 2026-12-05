@@ -1,6 +1,6 @@
 // Read-only deployment diagnostic. Prints schema readiness and public row counts only.
 import { Pool } from "pg";
-const url = process.env.DATABASE_URL;
+const url = process.argv.includes("--auth-database") ? process.env.AUTH_DATABASE_URL : process.env.DATABASE_URL;
 if (!url) throw new Error("Corpus database URL is absent.");
 const pool = new Pool({connectionString:url,connectionTimeoutMillis:10000});
 try {
