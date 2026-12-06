@@ -1,0 +1,907 @@
+{
+  "synthetic_cases_only": true,
+  "enabled_snapshots": 37,
+  "query_embeddings": 4,
+  "generation_requests": 0,
+  "source_embedding_requests": 0,
+  "fusion": "equal-weight reciprocal rank fusion, k=60",
+  "cases": [
+    {
+      "id": "adult_unspecified",
+      "modes": {
+        "vector": {
+          "matches": [
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 18",
+              "vector_rank": null,
+              "keyword_rank": null
+            }
+          ],
+          "evidence": [
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17"
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 18"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 2"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 24"
+            }
+          ]
+        },
+        "hybrid_5_candidates": {
+          "matches": [
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20",
+              "vector_rank": 1,
+              "keyword_rank": null
+            },
+            {
+              "document": "cyber_dos_donts",
+              "provision": "CERT-In security guidance - page 7",
+              "vector_rank": null,
+              "keyword_rank": 1
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19",
+              "vector_rank": 2,
+              "keyword_rank": null
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null,
+              "vector_rank": null,
+              "keyword_rank": 2
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 57",
+              "vector_rank": null,
+              "keyword_rank": 3
+            }
+          ],
+          "evidence": [
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20"
+            },
+            {
+              "document": "cyber_dos_donts",
+              "provision": "CERT-In security guidance - page 7"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19"
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 57"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 2"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 24"
+            }
+          ]
+        },
+        "hybrid_20_candidates": {
+          "matches": [
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17",
+              "vector_rank": 4,
+              "keyword_rank": 11
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 5",
+              "vector_rank": 6,
+              "keyword_rank": 10
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 16",
+              "vector_rank": 14,
+              "keyword_rank": 4
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 23",
+              "vector_rank": 9,
+              "keyword_rank": 9
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19",
+              "vector_rank": 2,
+              "keyword_rank": 20
+            }
+          ],
+          "evidence": [
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17"
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 5"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 16"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 23"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 2"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 24"
+            }
+          ]
+        }
+      },
+      "keyword_top_5": [
+        {
+          "document": "cyber_dos_donts",
+          "provision": "CERT-In security guidance - page 7"
+        },
+        {
+          "document": "consumer_protection_act_2019_gazette",
+          "provision": null
+        },
+        {
+          "document": "bnss_2023",
+          "provision": "Section 57"
+        },
+        {
+          "document": "posh_2013",
+          "provision": "Section 16"
+        },
+        {
+          "document": "consumer_protection_act_2019_gazette",
+          "provision": null
+        }
+      ]
+    },
+    {
+      "id": "adult_woman",
+      "modes": {
+        "vector": {
+          "matches": [
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 77",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 16",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66E",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9",
+              "vector_rank": null,
+              "keyword_rank": null
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 77"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 16"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66E"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            }
+          ]
+        },
+        "hybrid_5_candidates": {
+          "matches": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 85",
+              "vector_rank": null,
+              "keyword_rank": 1
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "vector_rank": 1,
+              "keyword_rank": null
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 77",
+              "vector_rank": 2,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8",
+              "vector_rank": null,
+              "keyword_rank": 2
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 79",
+              "vector_rank": null,
+              "keyword_rank": 3
+            }
+          ],
+          "evidence": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 85"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 77"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 79"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 86"
+            }
+          ]
+        },
+        "hybrid_20_candidates": {
+          "matches": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 16",
+              "vector_rank": 3,
+              "keyword_rank": 6
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8",
+              "vector_rank": 8,
+              "keyword_rank": 2
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "vector_rank": 1,
+              "keyword_rank": 10
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 77",
+              "vector_rank": 2,
+              "keyword_rank": 16
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9",
+              "vector_rank": 5,
+              "keyword_rank": 12
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 16"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 77"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            }
+          ]
+        }
+      },
+      "keyword_top_5": [
+        {
+          "document": "bns_2023",
+          "provision": "Section 85"
+        },
+        {
+          "document": "posh_rules_2013",
+          "provision": "2013 Central Rules - Rule 8"
+        },
+        {
+          "document": "bns_2023",
+          "provision": "Section 79"
+        },
+        {
+          "document": "bns_2023",
+          "provision": "Section 86"
+        },
+        {
+          "document": "posh_2013",
+          "provision": "Section 12"
+        }
+      ]
+    },
+    {
+      "id": "home_pressure",
+      "modes": {
+        "vector": {
+          "matches": [
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 18",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 19",
+              "vector_rank": null,
+              "keyword_rank": null
+            }
+          ],
+          "evidence": [
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22"
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 18"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 19"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 3"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 5"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 12"
+            }
+          ]
+        },
+        "hybrid_5_candidates": {
+          "matches": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 85",
+              "vector_rank": null,
+              "keyword_rank": 1
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20",
+              "vector_rank": 1,
+              "keyword_rank": null
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22",
+              "vector_rank": 2,
+              "keyword_rank": null
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null,
+              "vector_rank": null,
+              "keyword_rank": 2
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 36",
+              "vector_rank": null,
+              "keyword_rank": 3
+            }
+          ],
+          "evidence": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 85"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22"
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 36"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 86"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 3"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 5"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 12"
+            }
+          ]
+        },
+        "hybrid_20_candidates": {
+          "matches": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 85",
+              "vector_rank": 12,
+              "keyword_rank": 1
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20",
+              "vector_rank": 1,
+              "keyword_rank": null
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22",
+              "vector_rank": 2,
+              "keyword_rank": null
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null,
+              "vector_rank": null,
+              "keyword_rank": 2
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 36",
+              "vector_rank": null,
+              "keyword_rank": 3
+            }
+          ],
+          "evidence": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 85"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22"
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 36"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 86"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 3"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 5"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 12"
+            }
+          ]
+        }
+      },
+      "keyword_top_5": [
+        {
+          "document": "bns_2023",
+          "provision": "Section 85"
+        },
+        {
+          "document": "consumer_protection_act_2019_gazette",
+          "provision": null
+        },
+        {
+          "document": "bnss_2023",
+          "provision": "Section 36"
+        },
+        {
+          "document": "domestic_violence_rules_2006",
+          "provision": "2006 Central Rules - Rule 9"
+        },
+        {
+          "document": "pocso_rules_2020",
+          "provision": "2020 Rules - English Gazette page 12"
+        }
+      ]
+    },
+    {
+      "id": "workplace",
+      "modes": {
+        "vector": {
+          "matches": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8",
+              "vector_rank": null,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "vector_rank": null,
+              "keyword_rank": null
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            }
+          ]
+        },
+        "hybrid_5_candidates": {
+          "matches": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3",
+              "vector_rank": 1,
+              "keyword_rank": 1
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 75",
+              "vector_rank": null,
+              "keyword_rank": 2
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9",
+              "vector_rank": 2,
+              "keyword_rank": null
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9",
+              "vector_rank": 3,
+              "keyword_rank": null
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null,
+              "vector_rank": null,
+              "keyword_rank": 3
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 75"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9"
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            }
+          ]
+        },
+        "hybrid_20_candidates": {
+          "matches": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3",
+              "vector_rank": 1,
+              "keyword_rank": 1
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 75",
+              "vector_rank": 7,
+              "keyword_rank": 2
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8",
+              "vector_rank": 4,
+              "keyword_rank": 18
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20",
+              "vector_rank": 18,
+              "keyword_rank": 11
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 2",
+              "vector_rank": 11,
+              "keyword_rank": 19
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 75"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 2"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 2"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19"
+            }
+          ]
+        }
+      },
+      "keyword_top_5": [
+        {
+          "document": "posh_2013",
+          "provision": "Section 3"
+        },
+        {
+          "document": "bns_2023",
+          "provision": "Section 75"
+        },
+        {
+          "document": "consumer_protection_act_2019_gazette",
+          "provision": null
+        },
+        {
+          "document": "consumer_protection_act_2019_gazette",
+          "provision": null
+        },
+        {
+          "document": "cyber_dos_donts",
+          "provision": "CERT-In security guidance - page 5"
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "Retrieval trial only; source inclusion does not establish legal applicability or claim support.",
+    "Neither anonymous reporting nor confidentiality is established merely by finding a related source.",
+    "No chat retrieval configuration changed; broader hosted corpus remains disabled."
+  ]
+}
