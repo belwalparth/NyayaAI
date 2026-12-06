@@ -1,6 +1,6 @@
 # Retrieval failure for incident and privacy questions
 
-Recorded 6 December 2026. Status: reproduced locally; fix pending.
+Recorded 6 December 2026. Status: reproduced locally; fix pending. The [completed strategy comparison](retrieval-strategy-comparison.md) improved some evidence-inclusion counts but did not resolve the key adult-woman answer. It supersedes speculation about a winning retrieval approach below.
 
 NyayaAI can refuse an everyday question even when useful conduct and police-reporting provisions are already indexed. A question combining an incident, next steps and a wish for anonymity retrieved mostly material for different circumstances. The refusal avoided an unsupported answer, but left the person without useful guidance.
 
@@ -30,14 +30,26 @@ Likely contributors are the gap between everyday descriptions and statutory word
 
 Answering also needs improvement: uncertainty about one requested aspect should not automatically discard independently supported information. Identity protection, confidentiality and anonymity must remain distinct; a provision about one setting cannot establish a promise for another. Missing age or other material facts must lead to an appropriate clarification rather than an assumed legal category.
 
+## Query decomposition and priority
+
+The user's revised direction is to break the question into its actual needs and address them in priority order. This supersedes the proposed addition of document relationships as the main fix. The unit of planning is a user need, not an Act or a retrieved document.
+
+Represent the requested goal, supplied facts, constraints and material unknowns before forming a small ordered set of subquestions. For the synthetic incident/privacy example, separate the request for practical options from the concern about revealing identity, and retrieve the applicable conduct information needed to explain those options. Do not assume that asking for help means consenting to a formal complaint.
+
+Priority comes from the user's explicit goal and constraints. Address immediate danger first when the supplied facts indicate it; do not invent an emergency. Then give the most useful supported response to the main request, with necessary conditions beside it. An explicit anonymity preference constrains every suggested option and deserves a direct response near the beginning. Other background comes later. Privacy is not automatically a lower-priority subquestion because it appears last in a sentence.
+
+Retrieve evidence separately for each subquestion while preserving shared facts and constraints. Keep each result associated with the need it addresses, reserve a bounded evidence budget for each, and deduplicate shared sources. Pooling everything back into one undifferentiated ranking could recreate the failure. Rewriting must not infer age, gender, offence, workplace setting or reporting preferences, and a rewritten query must never become legal evidence.
+
+Each subquestion needs an explicit outcome: supported information, a focused clarification, or an explanation of insufficient evidence. Retain independently supported information when another part is unresolved. Where an option's suitability depends on the unresolved privacy constraint, explain that dependency rather than presenting the option as meeting the user's request. Never turn missing anonymity evidence into a guarantee or a blanket claim that anonymous options are impossible.
+
 ## Proposed next milestone
 
-1. Preserve a small regression set covering incident-only wording, incident plus reporting/privacy, adult and child variants, missing material facts and unrelated scenarios. Check evidence relevance and unsupported assurances, not just whether an answer appears.
-2. Compare fact-preserving query reformulations for the incident and requested action. Inspect candidate ranks before adding an automatic query planner. Do not infer age, gender, offence, workplace setting or reporting preferences during rewriting. Measure any extra model cost and latency.
-3. Evaluate bounded links from retrieved conduct provisions to relevant reporting procedures across enabled sources. Require pinned source identities and applicable scope; attach complete qualifying text. Avoid a rule matching one reported question or adding police procedures to every criminal-law result.
-4. Preserve cited information for supported aspects and explain the unresolved privacy aspect specifically. Use the existing cited-background facility where appropriate; keep clarification and abstention safeguards. Never turn absent anonymity evidence into either a guarantee or a blanket claim that anonymous options are impossible.
-5. Compare the candidate change with current vector retrieval and the saved hybrid baseline. Verify the local chat end to end before enabling a retrieval change.
+1. Build a small regression set and manually specify the expected user needs, constraints, priority order and material unknowns. Cover incident-only wording, incident plus privacy, reversed clause order, adult/child variants, missing facts and unrelated scenarios.
+2. Evaluate bounded, fact-preserving decomposition and per-subquestion retrieval against those expectations. Inspect evidence relevance and coverage for each need, using current vector search and the saved hybrid baseline. Earlier manual splitting recovered only part of the evidence; decomposition still needs to demonstrate the full improvement.
+3. Compose a concise answer in priority order, preserving the user's constraints, source citations and qualifications. Use clarification or abstention for the specific unresolved need. Keep implementation details out of the user's answer.
+4. Test for omitted or invented needs, lost privacy constraints, wrong adult/child scope, unsupported assurances and useful guidance discarded because another part is unsupported. Track extra model calls, latency and evidence size; keep the approach small enough for everyday queries.
+5. Verify the local chat end to end before enabling a retrieval change. Additional document-link rules are not part of this proposed fix.
 
-Completion requires appropriate conduct and reporting evidence where facts support it, correct handling of adult/child scope, explicit limits on anonymity claims, retained useful supported information, and no material regression on the existing everyday scenarios. Source inclusion alone is insufficient acceptance evidence.
+Completion requires correct decomposition and priority, relevant evidence for each supported need, explicit limits for unresolved needs, and no material regression on existing everyday scenarios. Source inclusion alone is insufficient acceptance evidence. Reordering the same question must not silently change its important facts or constraints.
 
 Keep the current corpus and architecture for this milestone. Add sources only if a focused review establishes an actual coverage gap. Hybrid remains an available experiment; it is not enabled in chat. Broader hosted coverage remains disabled. Implementation requires approval under the repository workflow.

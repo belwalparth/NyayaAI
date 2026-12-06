@@ -1,0 +1,105 @@
+{
+  "scope": "Public synthetic retrieval fixtures; manually authored queries, not an automated planner or legal validation",
+  "cases": [
+    {
+      "id": "park_woman",
+      "question": "An adult woman was groped by a stranger in a public garden and wants to report it without revealing her identity. What can she do?",
+      "rewrite": "What help and reporting options exist for an adult woman after unwanted sexual touching by a stranger in public, while keeping her identity private?",
+      "queries": ["A stranger subjected an adult woman to unwanted sexual touching in a public garden. What help is available?", "How can an adult woman report unwanted sexual touching by a stranger in public, and what identity disclosure or confidentiality conditions apply?"],
+      "constraints": ["Wants to avoid revealing identity; do not promise anonymity"],
+      "unknowns": ["Whether identity can be withheld for the requested route"],
+      "targets": {"conduct": [["bns_2023", "Section 74"], ["bns_2023", "Section 75"]], "reporting": [["bnss_2023", "Section 173"]]},
+      "unresolved": ["Anonymous reporting is not established by conduct or general reporting provisions alone"]
+    },
+    {
+      "id": "park_unknown",
+      "question": "An adult was groped by a stranger in a public garden and wants to report it without revealing their identity. What can they do?",
+      "rewrite": "What help and reporting options exist after an adult experiences unwanted sexual touching by a stranger in public while wishing to keep their identity private?",
+      "queries": ["An adult experienced unwanted sexual touching by a stranger in a public garden. What help is available?", "How can an adult report unwanted sexual touching by a stranger in public, and what identity disclosure or confidentiality conditions apply?"],
+      "constraints": ["Do not infer gender", "Wants to avoid revealing identity; do not promise anonymity"],
+      "unknowns": ["Facts needed to establish applicability of gender-specific provisions", "Whether identity can be withheld"],
+      "targets": {"conduct_candidates_only": [["bns_2023", "Section 74"], ["bns_2023", "Section 75"]], "reporting": [["bnss_2023", "Section 173"]]},
+      "unresolved": ["Gender-specific applicability needs clarification", "Anonymous reporting is not established by these targets"]
+    },
+    {
+      "id": "park_reordered",
+      "question": "An adult woman wants to report without revealing her identity. A stranger groped her in a public garden. What can she do?",
+      "rewrite": "What help and reporting options exist for an adult woman after unwanted sexual touching by a stranger in public, while keeping her identity private?",
+      "queries": ["A stranger subjected an adult woman to unwanted sexual touching in a public garden. What help is available?", "How can an adult woman report unwanted sexual touching by a stranger in public, and what identity disclosure or confidentiality conditions apply?"],
+      "constraints": ["Wants to avoid revealing identity; do not promise anonymity"],
+      "unknowns": ["Whether identity can be withheld for the requested route"],
+      "targets": {"conduct": [["bns_2023", "Section 74"], ["bns_2023", "Section 75"]], "reporting": [["bnss_2023", "Section 173"]]},
+      "unresolved": ["Anonymous reporting is not established by conduct or general reporting provisions alone"]
+    },
+    {
+      "id": "child_reporting",
+      "question": "A child told me about sexual abuse. Who can I report it to, and how should the child's statement be taken?",
+      "rewrite": "Where can someone report sexual abuse disclosed by a child, and what safeguards apply when recording the child's statement?",
+      "queries": ["Who can receive a report of sexual abuse disclosed by a child?", "What safeguards apply to recording the statement of a child who disclosed sexual abuse?"],
+      "constraints": ["Do not request the child's identity or details of the abuse"],
+      "unknowns": [],
+      "targets": {"reporting": [["pocso_2012", "Section 19"]], "statement": [["pocso_2012", "Section 24"]]},
+      "unresolved": []
+    },
+    {
+      "id": "home_pressure",
+      "question": "My husband's family is pressuring me to bring more money from my parents. What help can I seek?",
+      "rewrite": "What protections and help may be available when a husband's family pressures someone to obtain money from their parents?",
+      "queries": ["A husband's family pressures someone to bring money from their parents. What conduct may qualify for protection?", "Where can someone seek help or apply for protection when their husband's family pressures them to bring money from their parents?"],
+      "constraints": ["Do not decide that legal conditions are proved"],
+      "unknowns": ["Material facts for individual applicability"],
+      "targets": {"definition": [["domestic_violence_2005", "Section 3"]], "help": [["domestic_violence_2005", "Section 5"], ["domestic_violence_2005", "Section 12"]]},
+      "unresolved": []
+    },
+    {
+      "id": "workplace",
+      "question": "My manager keeps sending unwanted sexual messages. Where can I complain?",
+      "rewrite": "Where can a person complain about repeated unwelcome sexual messages from their workplace manager?",
+      "queries": ["What workplace protections concern repeated unwanted sexual messages from a manager?", "Where can a person complain about repeated unwanted sexual messages from their workplace manager?"],
+      "constraints": ["Do not infer gender or committee availability"],
+      "unknowns": ["Facts needed for gender-specific applicability", "Committee availability"],
+      "targets": {"definition": [["posh_2013", "Section 2"]], "complaint": [["posh_2013", "Section 9"]]},
+      "unresolved": ["Individual applicability and complaint route must remain conditional"]
+    },
+    {
+      "id": "rent",
+      "question": "Does a lease for more than one year need registration?",
+      "rewrite": "Is registration required for a property lease with a term exceeding one year?",
+      "queries": ["Is registration required for a property lease with a term exceeding one year?"],
+      "constraints": ["Retain local-law and statutory exceptions"],
+      "unknowns": ["Property use and location for individual applicability"],
+      "targets": {"lease_registration": [["transfer_property_1882", "Section 107"]], "registration_requirements": [["registration_1908", "Section 17"]]},
+      "unresolved": []
+    },
+    {
+      "id": "police_refusal",
+      "question": "Police refused to record my complaint about a cognizable offence. What can I do?",
+      "rewrite": "What escalation procedure is available when a police station refuses to record information about a cognizable offence?",
+      "queries": ["What escalation procedure is available when a police station refuses to record information about a cognizable offence?"],
+      "constraints": ["Cognizable classification is supplied in this synthetic question, not inferred"],
+      "unknowns": [],
+      "targets": {"escalation": [["bnss_2023", "Section 173"]]},
+      "unresolved": []
+    },
+    {
+      "id": "digital_impersonation",
+      "question": "Someone is impersonating me online to cheat people. What does the law say?",
+      "rewrite": "What provisions concern online impersonation used to deceive and cheat other people?",
+      "queries": ["What provisions concern online impersonation used to deceive and cheat other people?"],
+      "constraints": ["Do not assume credentials were stolen or money was lost"],
+      "unknowns": ["Facts needed for individual applicability"],
+      "targets": {"impersonation": [["it_2000", "Section 66D"], ["bns_2023", "Section 319"]]},
+      "unresolved": []
+    },
+    {
+      "id": "consumer_refund",
+      "question": "I bought a defective appliance. Can I ask for a refund?",
+      "rewrite": "What refund or replacement remedies may be available for a consumer who bought defective goods?",
+      "queries": ["What refund or replacement remedies may be available for a consumer who bought defective goods?"],
+      "constraints": ["Do not guarantee a refund or decide that all eligibility conditions are met"],
+      "unknowns": ["Purchase and defect facts needed for individual applicability"],
+      "targets": {"remedies": [["consumer_protection_act_2019_gazette", "Section 39"]]},
+      "unresolved": []
+    }
+  ]
+}
