@@ -1,0 +1,1669 @@
+{
+  "fixtures_sha256": "6dbf06b3825f136dd15800d726cc57641bda08ad1b9d73fc2e5efa4f171911f3",
+  "corpus_ids": [
+    "fe89e1a6cf90d5929954271b27cb7979bc51947c299772ae7b46c1cf6c637791",
+    "4990fda7af31e2ee330573418f3e5d5932b79b8af344af1d58e53ef973be63c2",
+    "84b79f40d95c4bf015054f806e2236aa88dc65c19cebce67bc705102fd8ce64e",
+    "da8e8b9711ee6f8e604e579a1f43e04cd01ed472e7d9762dc1ae2f4a53e662e2",
+    "a28f4f50a6e32ee5420e1b70a44fb4a6ccd1d153e0acbfc8b8275fc717f5e231",
+    "359481bc076a46cd334385c6bf18265c9eda3f64c0ee739148a8105dcd22d770",
+    "d621a571e3ed72d92b65f52279e89bcffeb682d68e00f59522b445f3aac30b40",
+    "49e49fb4efc902b31748ccdf526949d1b4c524ad06f3c2b73c2f73b37a0e6476",
+    "3ee7fc131a7dc25552c4e20eae7a88aec8301917a063f8ace9eab487d8978af4",
+    "eecf1e6ac257381281502fae9f33e48ce14753d3350c78bf6647415f20015607",
+    "62a40973900ac1c2bad673d30fad42b7df4c20e42b0bc0d8ccb0f1c6056800bc",
+    "8e9c7c8ce21a66db9f9e4350486665db2fe1d82b2aad2475fe479bb0af4a8840",
+    "d3419817cee06b1dc162c23b812a78b07a8746c6a7ad3da5f300b8bf01c15b53",
+    "47a4d6d1688d2db22ee4bdc91e99028d62e3118e9476a6074ad555b49491ac03",
+    "1da70d1ca61e8d3d8f0143fbc7d47b630a301261d65526c920f8e13e5e095b7c",
+    "7b4c09ee0fdd638ae1791e5e4d4ba17ab621a54844f9617b7d44bfd6a58c6ef4",
+    "668d55d966f9523d9771b87e83ca2525c0efba32f8ed624c2720633ec8f66f9f",
+    "d154211acf7a21d1f041b0492ad8c454b37587abfaa583af36b995550de3d590",
+    "aaed5f1518601692e994ec5fe068e96bd5c5f9fa21dd2fe690fff5acb92f5f15",
+    "a58f2f6bd0ff935ec44f818d01d56721cc0e70eeb20f04e628b2a034fb5ff97f",
+    "0d1894fc7548be41d5a2504b4773c4c2412a295c574e293ef3074a914f5c35af",
+    "43a7134cc97aaa2435461e9df3187404689d46a0e607c891f150f5b9009354d3",
+    "3d86b81997abdf08ee9518423ecabd48d184ddc9235756440bdd667a7eb361fe",
+    "f3d3fd70329b621dc7d63130a4301808b4ffc56048bcb443eccbc2ebd7e10741",
+    "5d32367621d514ea1a646a3c036562dff5ea557b454bc99bee5482aa82deb0d9",
+    "338c200f53bb5822440f57ee8bb5baa411d0de824f21f86fb194f6e98c88a345",
+    "6648dc332c3ce3093324a0e3e59bd006751781042f6cfb022a20c1b20bf33dc2",
+    "dd3b50f83fc75894cb53965787b858ffd2b858a27962e530637f801ad01d6047",
+    "86804cdb824e06be8a2a1c9dd2a16ad374743db1182670744ea756d9a8a2ebd2",
+    "7bf27f00daf65ef4d95260a1313bca529f0bf1136ed102257f00325b220c243c",
+    "a9672efd8fe6a0a896c6a774a589a155229b09751b123c8a74c414f684844982",
+    "092270ef1f88ede36a0589799320a571e73480959b2501bf16c2f29c9fada7c4",
+    "4d0c2551d8464a63e3760b78122e6e12cad1708b76ed5045569264b8f9850b99",
+    "2144c185051dc94e1a6af31052f0989286095798a1938b598f51767d4a7dfe20",
+    "05207677f6ece97120c07168e3e176377fca72c38ed634c657c4deddded5a517",
+    "e5b5fa9f6805c5c1a9bcac92c4276d3f1c59b4a68ae6cfc0220e62048dd4ed87",
+    "da4469aa2fe2cea0f2e9edab1a3366cd23c18fdb4f88713018a2f89c6d9cb2b9"
+  ],
+  "synthetic_cases_only": true,
+  "planner_requests": 10,
+  "query_embedding_requests": 7,
+  "query_embedding_tokens": 113,
+  "answer_requests": 7,
+  "source_embedding_requests": 0,
+  "cases": [
+    {
+      "id": "park_woman",
+      "phase": "plan",
+      "baseline_target_groups": {
+        "conduct": false,
+        "reporting": false
+      },
+      "error_type": "ValidationError",
+      "error_http_status": null
+    },
+    {
+      "id": "park_unknown",
+      "phase": "complete",
+      "baseline_target_groups": {
+        "conduct_candidates_only": false,
+        "reporting": false
+      },
+      "plan": {
+        "supplied_facts": [
+          "An adult was groped by a stranger in a public garden",
+          "wants to report it without revealing their identity"
+        ],
+        "constraints": [
+          "without revealing their identity"
+        ],
+        "missing_facts": [],
+        "needs": [
+          {
+            "question": "What reporting options are available after an adult is groped by a stranger in a public garden, and can any be used without revealing the reporter\u2019s identity?",
+            "priority": 1,
+            "search_query": "India report groping by stranger in public garden anonymous confidential reporting options adult",
+            "source_quotes": [
+              "An adult was groped by a stranger in a public garden",
+              "wants to report it without revealing their identity"
+            ]
+          }
+        ]
+      },
+      "planning_usage": {
+        "input_tokens": 474,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 143,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 617
+      },
+      "planning_seconds": 1.418,
+      "needs": [
+        {
+          "id": "N1",
+          "anchor_slots": 5,
+          "retrieval_seconds": 2.577,
+          "evidence": [
+            {
+              "section_id": "729eb2cbe74af0fd25e60a8237815962590c60cf20fd9b907e3ec9d6ca6226a7",
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 18"
+            },
+            {
+              "section_id": "f919a8ec90bc49876172479da821d7be9bb08d4a36ab6e921ba4da2a2536304c",
+              "document": "pocso_2012",
+              "provision": "Section 19"
+            },
+            {
+              "section_id": "9e1edf5c7dcb5b0124b28354e9e39ce3da0e50c133b156d414461d39d1b36404",
+              "document": "pocso_2012",
+              "provision": "Section 20"
+            },
+            {
+              "section_id": "9c107beca7cd3ba31521588c28720bac2c0d1534989d137a070a9e3c6099fc9f",
+              "document": "bns_2023",
+              "provision": "Section 77"
+            },
+            {
+              "section_id": "1bfc75c8d73a73ec04854156b9236db713caa051b2f04f91dfafd1e4b6aa35ad",
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17"
+            }
+          ]
+        }
+      ],
+      "target_groups": {
+        "conduct_candidates_only": false,
+        "reporting": false
+      },
+      "target_groups_by_need": {
+        "N1": {
+          "conduct_candidates_only": false,
+          "reporting": false
+        }
+      },
+      "answer_usage": {
+        "input_tokens": 5830,
+        "input_tokens_details": {
+          "cache_write_tokens": 5827,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5827
+          }
+        },
+        "output_tokens": 73,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5903
+      },
+      "responses": [
+        {
+          "need_id": "N1",
+          "answer": {
+            "status": "insufficient_evidence",
+            "claims": [],
+            "clarifying_questions": [],
+            "limitations": [
+              "The supplied evidence does not establish the requested information.",
+              "Only the supplied source snapshot was considered."
+            ],
+            "background": [],
+            "supportive_opening": "I'm sorry you're dealing with this."
+          },
+          "presentation_version": "3",
+          "sources": [],
+          "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+          "validation": {
+            "citation_ids_checked": true,
+            "quotes_matched": true,
+            "claim_support_verified": false
+          }
+        }
+      ],
+      "answer_seconds": 1.057
+    },
+    {
+      "id": "park_reordered",
+      "phase": "complete",
+      "baseline_target_groups": {
+        "conduct": false,
+        "reporting": false
+      },
+      "unvalidated_planner_output": "{\"supplied_facts\":[\"An adult woman\",\"wants to report without revealing her identity\",\"A stranger groped her in a public garden.\"],\"constraints\":[\"without revealing her identity\"],\"missing_facts\":[],\"needs\":[{\"question\":\"What reporting options may be available to an adult woman who wants to report groping by a stranger in a public garden without revealing her identity?\",\"priority\":1,\"search_query\":\"India anonymous or confidential reporting options for groping or sexual harassment in a public place; whether a person can report without disclosing identity and what to expect\",\"source_quotes\":[\"wants to report without revealing her identity\",\"A stranger groped her in a public garden.\"]}]}",
+      "planning_usage": {
+        "input_tokens": 473,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 153,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 626
+      },
+      "plan": {
+        "supplied_facts": [
+          "An adult woman",
+          "wants to report without revealing her identity",
+          "A stranger groped her in a public garden."
+        ],
+        "constraints": [
+          "without revealing her identity"
+        ],
+        "missing_facts": [],
+        "needs": [
+          {
+            "question": "What reporting options may be available to an adult woman who wants to report groping by a stranger in a public garden without revealing her identity?",
+            "priority": 1,
+            "search_query": "India anonymous or confidential reporting options for groping or sexual harassment in a public place; whether a person can report without disclosing identity and what to expect",
+            "source_quotes": [
+              "wants to report without revealing her identity",
+              "A stranger groped her in a public garden."
+            ]
+          }
+        ]
+      },
+      "planning_seconds": 3.215,
+      "needs": [
+        {
+          "id": "N1",
+          "anchor_slots": 5,
+          "retrieval_seconds": 1.315,
+          "evidence": [
+            {
+              "section_id": "9f024580f71218e2d0a53a0155284bb25cc3dd9fc26d9c5aaad0a6c8a244cd7f",
+              "document": "posh_2013",
+              "provision": "Section 16"
+            },
+            {
+              "section_id": "599ecf3e1e60c0f95e529c093c32dd89b1f8b6cf5d0be617bdf0071521d32296",
+              "document": "domestic_violence_2005",
+              "provision": "Section 4"
+            },
+            {
+              "section_id": "954765183e31b0d82ba5204d4d3ca4c76db5bca7e229e738993e4c80599a399e",
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "section_id": "bc28a273c9fc452f44c078ccd98a8fa5058d1a020e91a262a0eb31671f356395",
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9"
+            },
+            {
+              "section_id": "a61247fe537551a92cf5aeb0d9a9c05af8cf3cdc74b31200272e8f6ab3d1e5e1",
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 4"
+            }
+          ]
+        }
+      ],
+      "target_groups": {
+        "conduct": false,
+        "reporting": false
+      },
+      "target_groups_by_need": {
+        "N1": {
+          "conduct": false,
+          "reporting": false
+        }
+      },
+      "answer_usage": {
+        "input_tokens": 4851,
+        "input_tokens_details": {
+          "cache_write_tokens": 4848,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4848
+          }
+        },
+        "output_tokens": 82,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4933
+      },
+      "responses": [
+        {
+          "need_id": "N1",
+          "answer": {
+            "status": "insufficient_evidence",
+            "claims": [],
+            "clarifying_questions": [],
+            "limitations": [
+              "The supplied evidence does not establish the requested information.",
+              "Only the supplied source snapshot was considered.",
+              "Current amendments and commencement have not been verified."
+            ],
+            "background": [],
+            "supportive_opening": "I'm sorry you're dealing with this."
+          },
+          "presentation_version": "3",
+          "sources": [],
+          "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+          "validation": {
+            "citation_ids_checked": true,
+            "quotes_matched": true,
+            "claim_support_verified": false
+          }
+        }
+      ],
+      "answer_seconds": 1.563
+    },
+    {
+      "id": "child_reporting",
+      "phase": "complete",
+      "baseline_target_groups": {
+        "reporting": true,
+        "statement": true
+      },
+      "unvalidated_planner_output": "{\"supplied_facts\":[\"A child told me about sexual abuse.\"],\"constraints\":[],\"missing_facts\":[],\"needs\":[{\"question\":\"Who can the abuse be reported to, and what process should be followed to take the child\u2019s statement?\",\"priority\":1,\"search_query\":\"India child sexual abuse reporting channels and child-sensitive procedure for recording a child's statement\",\"source_quotes\":[\"Who can I report it to\",\"how should the child's statement be taken\"]}]}",
+      "planning_usage": {
+        "input_tokens": 470,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 102,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 572
+      },
+      "plan": {
+        "supplied_facts": [
+          "A child told me about sexual abuse."
+        ],
+        "constraints": [],
+        "missing_facts": [],
+        "needs": [
+          {
+            "question": "Who can the abuse be reported to, and what process should be followed to take the child\u2019s statement?",
+            "priority": 1,
+            "search_query": "India child sexual abuse reporting channels and child-sensitive procedure for recording a child's statement",
+            "source_quotes": [
+              "Who can I report it to",
+              "how should the child's statement be taken"
+            ]
+          }
+        ]
+      },
+      "planning_seconds": 1.438,
+      "needs": [
+        {
+          "id": "N1",
+          "anchor_slots": 5,
+          "retrieval_seconds": 3.057,
+          "evidence": [
+            {
+              "section_id": "044132fc144a7413a44c9e49337a88432968046ded5094572deb36bbbce02565",
+              "document": "pocso_2012",
+              "provision": "Section 23"
+            },
+            {
+              "section_id": "69a8ddb73b0d28ffcde7a638bfc690309e991bd27b4ace4fc4f71b6ba56ecd39",
+              "document": "pocso_2012",
+              "provision": "Section 24"
+            },
+            {
+              "section_id": "55f8004c4ddbe980a0b8e4a08c1414193c7e4b74bd1b042c386e93a09d411d1f",
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 17"
+            },
+            {
+              "section_id": "c7162a85e68796207e7e3610e9d48dbb464fa6ec930f9b8930f19f411371ee96",
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 11"
+            },
+            {
+              "section_id": "f919a8ec90bc49876172479da821d7be9bb08d4a36ab6e921ba4da2a2536304c",
+              "document": "pocso_2012",
+              "provision": "Section 19"
+            }
+          ]
+        }
+      ],
+      "target_groups": {
+        "reporting": true,
+        "statement": true
+      },
+      "target_groups_by_need": {
+        "N1": {
+          "reporting": true,
+          "statement": true
+        }
+      },
+      "answer_usage": {
+        "input_tokens": 7005,
+        "input_tokens_details": {
+          "cache_write_tokens": 7002,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7002
+          }
+        },
+        "output_tokens": 360,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7365
+      },
+      "responses": [
+        {
+          "need_id": "N1",
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "Report your information to the Special Juvenile Police Unit (a police unit for juvenile matters) or the local police. The Act\u2019s supplied wording covers anyone who knows an offence has happened or fears one may happen; it also says a person reporting in good faith incurs no civil or criminal liability for giving that information.",
+                "evidence": [
+                  {
+                    "id": "E5"
+                  }
+                ]
+              },
+              {
+                "text": "The report must be written down, given an entry number, read back to you, and entered in the police unit\u2019s book. If the child gives the report, it must be recorded in language the child understands; an interpreter or translator must be provided if needed.",
+                "evidence": [
+                  {
+                    "id": "E5"
+                  }
+                ]
+              },
+              {
+                "text": "For the child\u2019s statement, the supplied Act says it should be taken at the child\u2019s home, usual residence, or a place the child chooses, as far as practicable by a woman police officer of at least sub-inspector rank. The officer must be out of uniform, keep the child away from the accused, and not detain the child at the police station at night.",
+                "evidence": [
+                  {
+                    "id": "E2"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Current amendments and commencement have not been verified.",
+              "Only the supplied source snapshot was considered.",
+              "Legal information, not definitive legal advice."
+            ],
+            "background": [],
+            "supportive_opening": "I'm sorry you're dealing with this."
+          },
+          "presentation_version": "3",
+          "sources": [
+            {
+              "id": "E2",
+              "section_id": "69a8ddb73b0d28ffcde7a638bfc690309e991bd27b4ace4fc4f71b6ba56ecd39",
+              "section_number": null,
+              "source": {
+                "title": "Protection of Children from Sexual Offences Act, 2012",
+                "sha256": "a3abdd0b6af86de588dd5d7fbcd034ee3a16d6390d11e5c39022d02778bc4d4c",
+                "act_number": "32 of 2012",
+                "source_url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+                "acquired_at": "2026-12-06T03:35:42.057889+00:00",
+                "document_id": "pocso_2012",
+                "verified_at": "2026-12-06T03:35:42.057889+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/pocso_2012.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 3404,
+                  "start_char": 2601,
+                  "page_number": 29
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 24"
+            },
+            {
+              "id": "E5",
+              "section_id": "f919a8ec90bc49876172479da821d7be9bb08d4a36ab6e921ba4da2a2536304c",
+              "section_number": null,
+              "source": {
+                "title": "Protection of Children from Sexual Offences Act, 2012",
+                "sha256": "a3abdd0b6af86de588dd5d7fbcd034ee3a16d6390d11e5c39022d02778bc4d4c",
+                "act_number": "32 of 2012",
+                "source_url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+                "acquired_at": "2026-12-06T03:35:42.057889+00:00",
+                "document_id": "pocso_2012",
+                "verified_at": "2026-12-06T03:35:42.057889+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/pocso_2012.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 2982,
+                  "start_char": 970,
+                  "page_number": 28
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 19"
+            }
+          ],
+          "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+          "validation": {
+            "citation_ids_checked": true,
+            "quotes_matched": true,
+            "claim_support_verified": false
+          }
+        }
+      ],
+      "answer_seconds": 2.871
+    },
+    {
+      "id": "home_pressure",
+      "phase": "plan",
+      "baseline_target_groups": {
+        "definition": true,
+        "help": true
+      },
+      "unvalidated_planner_output": "{\"supplied_facts\":[\"My husband's family is pressuring me to bring more money from my parents.\"],\"constraints\":[],\"missing_facts\":[],\"needs\":[{\"question\":\"What help can I seek regarding pressure from my husband's family to bring money from my parents?\",\"priority\":2,\"search_query\":\"India help and support options when in-laws or spouse's family pressure a woman to obtain money from her parents; legal aid, support services, and reporting options\",\"source_quotes\":[\"pressuring me to bring more money from my parents\",\"What help can I seek?\"]}]}",
+      "planning_usage": {
+        "input_tokens": 467,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 125,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 592
+      },
+      "error_type": "ValidationError",
+      "error_http_status": null,
+      "validation_errors": [
+        {
+          "type": "value_error",
+          "loc": [],
+          "msg": "Value error, Needs must have unique contiguous priorities in order"
+        }
+      ]
+    },
+    {
+      "id": "workplace",
+      "phase": "plan",
+      "baseline_target_groups": {
+        "definition": true,
+        "complaint": true
+      },
+      "unvalidated_planner_output": "{\"supplied_facts\":[\"My manager keeps sending unwanted sexual messages.\",\"Where can I complain?\"],\"constraints\":[],\"missing_facts\":[\"Whether the messages are work-related or connected to the workplace\",\"Whether the user wants an internal or external complaint option\"],\"needs\":[{\"question\":\"What complaint channels are available in India for unwanted sexual messages from a manager, including workplace-related internal and external options?\",\"priority\":2,\"search_query\":\"India where to complain unwanted sexual messages from manager workplace complaint channel internal committee external complaint\",\"source_quotes\":[\"My manager keeps sending unwanted sexual messages.\",\"Where can I complain?\"]}]}",
+      "planning_usage": {
+        "input_tokens": 459,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 132,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 591
+      },
+      "error_type": "ValidationError",
+      "error_http_status": null,
+      "validation_errors": [
+        {
+          "type": "value_error",
+          "loc": [],
+          "msg": "Value error, Needs must have unique contiguous priorities in order"
+        }
+      ]
+    },
+    {
+      "id": "rent",
+      "phase": "complete",
+      "baseline_target_groups": {
+        "lease_registration": true,
+        "registration_requirements": true
+      },
+      "unvalidated_planner_output": "{\"supplied_facts\":[\"a lease for more than one year\"],\"constraints\":[],\"missing_facts\":[],\"needs\":[{\"question\":\"Whether a lease for more than one year must be registered in India.\",\"priority\":1,\"search_query\":\"India legal requirement registration lease exceeding one year\",\"source_quotes\":[\"a lease for more than one year\"]}]}",
+      "planning_usage": {
+        "input_tokens": 457,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 80,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 537
+      },
+      "plan": {
+        "supplied_facts": [
+          "a lease for more than one year"
+        ],
+        "constraints": [],
+        "missing_facts": [],
+        "needs": [
+          {
+            "question": "Whether a lease for more than one year must be registered in India.",
+            "priority": 1,
+            "search_query": "India legal requirement registration lease exceeding one year",
+            "source_quotes": [
+              "a lease for more than one year"
+            ]
+          }
+        ]
+      },
+      "planning_seconds": 1.059,
+      "needs": [
+        {
+          "id": "N1",
+          "anchor_slots": 5,
+          "retrieval_seconds": 0.482,
+          "evidence": [
+            {
+              "section_id": "815b814b4743052e7e732e3d3797884dc8b85ce6fd2d4ace2520b15934f07672",
+              "document": "transfer_property_1882",
+              "provision": "Section 107"
+            },
+            {
+              "section_id": "4842288fbf92457ccce6967551579be1fa8ae5c24a2426fc25927aec6d50d20c",
+              "document": "transfer_property_1882",
+              "provision": "Section 106"
+            },
+            {
+              "section_id": "79e17a0f7b87e058cf5baaca6c7ec1e1d4ba6bb757d3abc7887c41dad19040df",
+              "document": "registration_1908",
+              "provision": "Section 17"
+            },
+            {
+              "section_id": "157325335e370d1f83fc1f8c676b84cd8be54a9f120ddcddf0f225567fcc64f4",
+              "document": "registration_1908",
+              "provision": "Section 18"
+            },
+            {
+              "section_id": "650675ae549907424b8071d943d855b1b8570ad5dfcc16cc06078164499f1132",
+              "document": "registration_1908",
+              "provision": "Section 49"
+            }
+          ]
+        }
+      ],
+      "target_groups": {
+        "lease_registration": true,
+        "registration_requirements": true
+      },
+      "target_groups_by_need": {
+        "N1": {
+          "lease_registration": true,
+          "registration_requirements": true
+        }
+      },
+      "answer_usage": {
+        "input_tokens": 7961,
+        "input_tokens_details": {
+          "cache_write_tokens": 7958,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7958
+          }
+        },
+        "output_tokens": 217,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8178
+      },
+      "responses": [
+        {
+          "need_id": "N1",
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "Yes. The supplied Transfer of Property Act, section 107, says a lease for a term exceeding one year must be made by a registered instrument. The Registration Act, section 17, also lists leases of immovable property for any term as requiring registration.",
+                "evidence": [
+                  {
+                    "id": "E1"
+                  },
+                  {
+                    "id": "E3"
+                  }
+                ]
+              },
+              {
+                "text": "This is based on the supplied central-law text; its current application and any state or local rules have not been verified.",
+                "evidence": [
+                  {
+                    "id": "E1"
+                  },
+                  {
+                    "id": "E3"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Current amendments and commencement have not been verified.",
+              "Only the supplied source snapshot was considered.",
+              "Legal information, not definitive legal advice."
+            ],
+            "background": [],
+            "supportive_opening": ""
+          },
+          "presentation_version": "3",
+          "sources": [
+            {
+              "id": "E1",
+              "section_id": "815b814b4743052e7e732e3d3797884dc8b85ce6fd2d4ace2520b15934f07672",
+              "section_number": null,
+              "source": {
+                "title": "Transfer of Property Act, 1882",
+                "sha256": "5223fdf06a0aa3ed14ca62cb2b6b923d42e14a159d7f2c8b8f96cbe1800a7a3a",
+                "act_number": "4 of 1882",
+                "source_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2338/1/A1882-04.pdf",
+                "acquired_at": "2026-12-06T03:33:13.816827+00:00",
+                "document_id": "transfer_property_1882",
+                "verified_at": "2026-12-06T03:33:13.816827+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/transfer_property_1882.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2338/1/A1882-04.pdf",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 2287,
+                  "start_char": 1373,
+                  "page_number": 38
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 107"
+            },
+            {
+              "id": "E3",
+              "section_id": "79e17a0f7b87e058cf5baaca6c7ec1e1d4ba6bb757d3abc7887c41dad19040df",
+              "section_number": null,
+              "source": {
+                "title": "Registration Act, 1908",
+                "sha256": "bff4051a158d36bd25f7bb8d486dc98bc78d50257f4d17bc18c45a524f4917aa",
+                "act_number": "16 of 1908",
+                "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/68fce2b6-753d-4b78-8552-27a40a4336fe/content",
+                "acquired_at": "2026-12-06T03:37:16.670716+00:00",
+                "document_id": "registration_1908",
+                "verified_at": "2026-12-06T03:37:16.670716+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/registration_1908.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://indiacode.gov.in/server/api/core/bitstreams/68fce2b6-753d-4b78-8552-27a40a4336fe/content",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 1383,
+                  "start_char": 363,
+                  "page_number": 16
+                },
+                {
+                  "end_char": 1580,
+                  "start_char": 0,
+                  "page_number": 17
+                },
+                {
+                  "end_char": 1572,
+                  "start_char": 0,
+                  "page_number": 18
+                },
+                {
+                  "end_char": 1541,
+                  "start_char": 0,
+                  "page_number": 19
+                },
+                {
+                  "end_char": 1257,
+                  "start_char": 0,
+                  "page_number": 20
+                },
+                {
+                  "end_char": 207,
+                  "start_char": 0,
+                  "page_number": 21
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 17"
+            }
+          ],
+          "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+          "validation": {
+            "citation_ids_checked": true,
+            "quotes_matched": true,
+            "claim_support_verified": false
+          }
+        }
+      ],
+      "answer_seconds": 2.085
+    },
+    {
+      "id": "police_refusal",
+      "phase": "complete",
+      "baseline_target_groups": {
+        "escalation": true
+      },
+      "unvalidated_planner_output": "{\"supplied_facts\":[\"Police refused to record my complaint about a cognizable offence.\"],\"constraints\":[],\"missing_facts\":[],\"needs\":[{\"question\":\"What steps can someone take in India when police refuse to record a complaint about a cognizable offence?\",\"priority\":1,\"search_query\":\"India police refuse to register complaint cognizable offence remedies senior police officer magistrate current procedure\",\"source_quotes\":[\"Police refused to record my complaint about a cognizable offence.\"]}]}",
+      "planning_usage": {
+        "input_tokens": 463,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 105,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 568
+      },
+      "plan": {
+        "supplied_facts": [
+          "Police refused to record my complaint about a cognizable offence."
+        ],
+        "constraints": [],
+        "missing_facts": [],
+        "needs": [
+          {
+            "question": "What steps can someone take in India when police refuse to record a complaint about a cognizable offence?",
+            "priority": 1,
+            "search_query": "India police refuse to register complaint cognizable offence remedies senior police officer magistrate current procedure",
+            "source_quotes": [
+              "Police refused to record my complaint about a cognizable offence."
+            ]
+          }
+        ]
+      },
+      "planning_seconds": 1.642,
+      "needs": [
+        {
+          "id": "N1",
+          "anchor_slots": 5,
+          "retrieval_seconds": 0.99,
+          "evidence": [
+            {
+              "section_id": "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321",
+              "document": "bnss_2023",
+              "provision": "Section 173"
+            },
+            {
+              "section_id": "5af2dfb16045ad5d9d1b067df975913502f43d7616924d3dc2b2bdfde26f1f2f",
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": "Section 92"
+            },
+            {
+              "section_id": "acf1e7d6702b328cf4ca089816c572f407f5f6970834ed6020a991bf4c55f932",
+              "document": "bnss_2023",
+              "provision": "Section 175"
+            },
+            {
+              "section_id": "cd248432fa2da01817a3659982d67a422fb50e9a1acfb7b1082057b413bf5575",
+              "document": "bnss_2023",
+              "provision": "Section 180"
+            },
+            {
+              "section_id": "219ea21ff02f50f14080beb4de80d34bb489519f3bcec15f2ec0441e7f824ac9",
+              "document": "bnss_2023",
+              "provision": "Section 174"
+            }
+          ]
+        }
+      ],
+      "target_groups": {
+        "escalation": true
+      },
+      "target_groups_by_need": {
+        "N1": {
+          "escalation": true
+        }
+      },
+      "answer_usage": {
+        "input_tokens": 6075,
+        "input_tokens_details": {
+          "cache_write_tokens": 6072,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6072
+          }
+        },
+        "output_tokens": 327,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6402
+      },
+      "responses": [
+        {
+          "need_id": "N1",
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "Send the substance of your complaint in writing by post to the Superintendent of Police (the district\u2019s senior police officer). If satisfied that it discloses a cognizable offence, the Superintendent must investigate or direct a subordinate officer to investigate.",
+                "evidence": [
+                  {
+                    "id": "E1"
+                  }
+                ]
+              },
+              {
+                "text": "If that does not resolve the refusal, you may apply to a Magistrate, a judicial officer who can consider the matter. The application must be supported by an affidavit; the Magistrate may make an inquiry and hear from the police before ordering an investigation.",
+                "evidence": [
+                  {
+                    "id": "E1"
+                  },
+                  {
+                    "id": "E3"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Current amendments and commencement have not been verified.",
+              "Only the supplied source snapshot was considered.",
+              "Legal information, not definitive legal advice."
+            ],
+            "background": [
+              {
+                "text": "The BNSS says information about a cognizable offence may be given to the officer in charge of a police station regardless of where the offence occurred. If given orally, it must be written down, read back and signed; if sent electronically, it must be signed within three days.",
+                "evidence": [
+                  {
+                    "id": "E1"
+                  }
+                ]
+              }
+            ],
+            "supportive_opening": "I'm sorry you're dealing with this."
+          },
+          "presentation_version": "3",
+          "sources": [
+            {
+              "id": "E1",
+              "section_id": "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321",
+              "section_number": null,
+              "source": {
+                "title": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+                "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe",
+                "act_number": "46 of 2023",
+                "source_url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+                "acquired_at": "2026-12-06T03:33:15.341651+00:00",
+                "document_id": "bnss_2023",
+                "verified_at": "2026-12-06T03:33:15.341651+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/bnss_2023.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 4071,
+                  "start_char": 2764,
+                  "page_number": 52
+                },
+                {
+                  "end_char": 2981,
+                  "start_char": 0,
+                  "page_number": 53
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 173"
+            },
+            {
+              "id": "E3",
+              "section_id": "acf1e7d6702b328cf4ca089816c572f407f5f6970834ed6020a991bf4c55f932",
+              "section_number": null,
+              "source": {
+                "title": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+                "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe",
+                "act_number": "46 of 2023",
+                "source_url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+                "acquired_at": "2026-12-06T03:33:15.341651+00:00",
+                "document_id": "bnss_2023",
+                "verified_at": "2026-12-06T03:33:15.341651+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/bnss_2023.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 1604,
+                  "start_char": 196,
+                  "page_number": 54
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 175"
+            }
+          ],
+          "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+          "validation": {
+            "citation_ids_checked": true,
+            "quotes_matched": true,
+            "claim_support_verified": false
+          }
+        }
+      ],
+      "answer_seconds": 3.404
+    },
+    {
+      "id": "digital_impersonation",
+      "phase": "complete",
+      "baseline_target_groups": {
+        "impersonation": true
+      },
+      "unvalidated_planner_output": "{\"supplied_facts\":[\"Someone is impersonating me online to cheat people.\"],\"constraints\":[],\"missing_facts\":[\"What the impersonator is doing and how the deception is being carried out\",\"Where the conduct is occurring, which may affect applicable law\"],\"needs\":[{\"question\":\"What laws and practical legal options may apply when someone impersonates a person online to deceive others?\",\"priority\":1,\"search_query\":\"India law online impersonation identity misuse cheating people legal remedies reporting cybercrime general legal awareness\",\"source_quotes\":[\"impersonating me online\",\"to cheat people\"]}]}",
+      "planning_usage": {
+        "input_tokens": 462,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 126,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 588
+      },
+      "plan": {
+        "supplied_facts": [
+          "Someone is impersonating me online to cheat people."
+        ],
+        "constraints": [],
+        "missing_facts": [
+          "What the impersonator is doing and how the deception is being carried out",
+          "Where the conduct is occurring, which may affect applicable law"
+        ],
+        "needs": [
+          {
+            "question": "What laws and practical legal options may apply when someone impersonates a person online to deceive others?",
+            "priority": 1,
+            "search_query": "India law online impersonation identity misuse cheating people legal remedies reporting cybercrime general legal awareness",
+            "source_quotes": [
+              "impersonating me online",
+              "to cheat people"
+            ]
+          }
+        ]
+      },
+      "planning_seconds": 1.913,
+      "needs": [
+        {
+          "id": "N1",
+          "anchor_slots": 5,
+          "retrieval_seconds": 3.243,
+          "evidence": [
+            {
+              "section_id": "f488dd69a648468fa0b2382db6451912405048cfc5c475711e945efbb49153d0",
+              "document": "it_2000",
+              "provision": "Section 66C"
+            },
+            {
+              "section_id": "5b53e78d45fa7b98c66f00241ccb89183cc4d2f1cb94af577da02f91cfdeb33a",
+              "document": "it_2000",
+              "provision": "Section 66D"
+            },
+            {
+              "section_id": "dea1255f950adfc761fe63378842de305304584934d45d5b79fcd309610f4d36",
+              "document": "it_2000",
+              "provision": "Section 66"
+            },
+            {
+              "section_id": "5b200bdc104131fd1ca178653184bec46babba273f674a0a24ee652fefbd39b5",
+              "document": "it_2000",
+              "provision": "Section 75"
+            },
+            {
+              "section_id": "db09859bdaa7263ff38498683496e887d9381118d06977e589e0ac3f9eb1b7ad",
+              "document": "bns_2023",
+              "provision": "Section 318"
+            }
+          ]
+        }
+      ],
+      "target_groups": {
+        "impersonation": true
+      },
+      "target_groups_by_need": {
+        "N1": {
+          "impersonation": true
+        }
+      },
+      "answer_usage": {
+        "input_tokens": 5445,
+        "input_tokens_details": {
+          "cache_write_tokens": 5442,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5442
+          }
+        },
+        "output_tokens": 305,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5750
+      },
+      "responses": [
+        {
+          "need_id": "N1",
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "If the impersonation uses your password, electronic signature, or another unique identifying feature, IT Act section 66C may apply. The supplied text sets a maximum of three years\u2019 imprisonment and a fine of up to \u20b91 lakh.",
+                "evidence": [
+                  {
+                    "id": "E1"
+                  }
+                ]
+              },
+              {
+                "text": "If someone uses a computer or communication device to cheat by pretending to be you, IT Act section 66D may apply; it sets the same maximum imprisonment and fine.",
+                "evidence": [
+                  {
+                    "id": "E2"
+                  }
+                ]
+              },
+              {
+                "text": "Bharatiya Nyaya Sanhita section 318 defines cheating to include deception that dishonestly or fraudulently induces someone to deliver property, or intentionally causes an act or omission likely to harm them. The supplied text gives penalties that depend on the circumstances, including whether property was delivered.",
+                "evidence": [
+                  {
+                    "id": "E5"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Current amendments and commencement have not been verified.",
+              "Only the supplied source snapshot was considered.",
+              "Legal information, not definitive legal advice."
+            ],
+            "background": [],
+            "supportive_opening": "I'm sorry you're dealing with this."
+          },
+          "presentation_version": "3",
+          "sources": [
+            {
+              "id": "E1",
+              "section_id": "f488dd69a648468fa0b2382db6451912405048cfc5c475711e945efbb49153d0",
+              "section_number": null,
+              "source": {
+                "title": "Information Technology Act, 2000",
+                "sha256": "e71725fa32e892f887308816046c42275fc855b5cbb4ee1063cdbd518f165140",
+                "act_number": "21 of 2000",
+                "source_url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+                "acquired_at": "2026-12-06T03:26:57.453893+00:00",
+                "document_id": "it_2000",
+                "verified_at": "2026-12-06T03:26:57.453893+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/it_2000.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 2269,
+                  "start_char": 1914,
+                  "page_number": 24
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 66C"
+            },
+            {
+              "id": "E2",
+              "section_id": "5b53e78d45fa7b98c66f00241ccb89183cc4d2f1cb94af577da02f91cfdeb33a",
+              "section_number": null,
+              "source": {
+                "title": "Information Technology Act, 2000",
+                "sha256": "e71725fa32e892f887308816046c42275fc855b5cbb4ee1063cdbd518f165140",
+                "act_number": "21 of 2000",
+                "source_url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+                "acquired_at": "2026-12-06T03:26:57.453893+00:00",
+                "document_id": "it_2000",
+                "verified_at": "2026-12-06T03:26:57.453893+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/it_2000.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 2602,
+                  "start_char": 2269,
+                  "page_number": 24
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 66D"
+            },
+            {
+              "id": "E5",
+              "section_id": "db09859bdaa7263ff38498683496e887d9381118d06977e589e0ac3f9eb1b7ad",
+              "section_number": null,
+              "source": {
+                "title": "Bharatiya Nyaya Sanhita, 2023",
+                "sha256": "c9da896e7a16c481a46235789f74f545b7a9ed7f3a5c8049d0b1b9252c6731f4",
+                "act_number": "45 of 2023",
+                "source_url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+                "acquired_at": "2026-12-06T03:33:14.860787+00:00",
+                "document_id": "bns_2023",
+                "verified_at": "2026-12-06T03:33:14.860787+00:00",
+                "jurisdiction": "India - Central source; state/local coverage not established",
+                "local_filename": "awareness/bns_2023.pdf",
+                "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                "source_listing_url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+                "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+              },
+              "page_spans": [
+                {
+                  "end_char": 3849,
+                  "start_char": 937,
+                  "page_number": 86
+                },
+                {
+                  "end_char": 1215,
+                  "start_char": 0,
+                  "page_number": 87
+                }
+              ],
+              "warnings": [
+                "curated_source_snapshot",
+                "coverage_not_exhaustive",
+                "current_law_answer_review_pending",
+                "layout_and_footnotes_retained",
+                "retrieved_text_is_untrusted_data"
+              ],
+              "provision_label": "Section 318"
+            }
+          ],
+          "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+          "validation": {
+            "citation_ids_checked": true,
+            "quotes_matched": true,
+            "claim_support_verified": false
+          }
+        }
+      ],
+      "answer_seconds": 2.689
+    },
+    {
+      "id": "consumer_refund",
+      "phase": "complete",
+      "baseline_target_groups": {
+        "remedies": true
+      },
+      "unvalidated_planner_output": "{\"supplied_facts\":[\"I bought a defective appliance.\"],\"constraints\":[],\"missing_facts\":[\"Where the purchase occurred\",\"When the appliance was bought and when the defect was discovered\",\"Whether the seller or manufacturer has already been contacted and what response was given\"],\"needs\":[{\"question\":\"What options may be available to request a refund for a defective appliance?\",\"priority\":1,\"search_query\":\"Indian consumer rights defective appliance refund request seller manufacturer complaint options applicable process\",\"source_quotes\":[\"I bought a defective appliance.\",\"Can I ask for a refund?\"]}]}",
+      "planning_usage": {
+        "input_tokens": 459,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 0
+          }
+        },
+        "output_tokens": 122,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 581
+      },
+      "plan": {
+        "supplied_facts": [
+          "I bought a defective appliance."
+        ],
+        "constraints": [],
+        "missing_facts": [
+          "Where the purchase occurred",
+          "When the appliance was bought and when the defect was discovered",
+          "Whether the seller or manufacturer has already been contacted and what response was given"
+        ],
+        "needs": [
+          {
+            "question": "What options may be available to request a refund for a defective appliance?",
+            "priority": 1,
+            "search_query": "Indian consumer rights defective appliance refund request seller manufacturer complaint options applicable process",
+            "source_quotes": [
+              "I bought a defective appliance.",
+              "Can I ask for a refund?"
+            ]
+          }
+        ]
+      },
+      "planning_seconds": 3.246,
+      "needs": [
+        {
+          "id": "N1",
+          "anchor_slots": 5,
+          "retrieval_seconds": 0.829,
+          "evidence": [
+            {
+              "section_id": "43d17ea1209c6d5c615768fd920eada621846e3dd481b1a3e09504b9ed49f4f1",
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": "Section 17"
+            },
+            {
+              "section_id": "c152c12548fdad7010297ae2004716e917d5502511c00819b099820a1a780e87",
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": "Section 35"
+            },
+            {
+              "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": "Section 2"
+            },
+            {
+              "section_id": "7e44ca7ac9442abdb45e22d410ccc633c2275e70b979707b3900f8b33cc9acc2",
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": "Section 39"
+            },
+            {
+              "section_id": "7e82ce8373e2f4a18dfaf33f8e6a16dd40d1dbfd2b5350cd88424b7152247009",
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": "Section 84"
+            },
+            {
+              "section_id": "4302dea2c761143c0826762987bf15fa4ab1d433f66d734365987872c9c38e50",
+              "document": "consumer_update_commencement_2351",
+              "provision": "S.O. 2351(E): commencement table and exclusions"
+            },
+            {
+              "section_id": "20a7cc9ab46089b034b746f39874bdb04632effd3a669aa5f326c907a61c9025",
+              "document": "consumer_update_commencement_2421",
+              "provision": "S.O. 2421(E): commencement direction and complete English provision table"
+            },
+            {
+              "section_id": "207d5568cc05b991314e0545bef488aa13667147d7a3929972ae9a9fd7e6c2ff",
+              "document": "consumer_update_fees_2023",
+              "provision": "G.S.R. 606(E), amending Rule 2 and replacement Rule 7(2) fee table"
+            }
+          ]
+        }
+      ],
+      "target_groups": {
+        "remedies": true
+      },
+      "target_groups_by_need": {
+        "N1": {
+          "remedies": true
+        }
+      },
+      "answer_usage": {
+        "input_tokens": 14966,
+        "input_tokens_details": {
+          "cache_write_tokens": 14963,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 14963
+          }
+        },
+        "output_tokens": 204,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 15170
+      },
+      "responses": [
+        {
+          "need_id": "N1",
+          "answer": {
+            "status": "answered",
+            "claims": [
+              {
+                "text": "Yes. You can ask for a refund: the Act treats goods that have a defect as a possible basis for a consumer complaint, and the District Commission may order the seller to return the price if it finds the defect is proved.",
+                "evidence": [
+                  {
+                    "id": "E3"
+                  },
+                  {
+                    "id": "E4"
+                  }
+                ]
+              },
+              {
+                "text": "You may file a complaint with the District Commission about goods sold to you. A refund is not automatic; it depends on the Commission\u2019s findings.",
+                "evidence": [
+                  {
+                    "id": "E2"
+                  },
+                  {
+                    "id": "E4"
+                  }
+                ]
+              }
+            ],
+            "clarifying_questions": [],
+            "limitations": [
+              "Only the supplied source snapshot was considered.",
+              "Legal information, not definitive legal advice."
+            ],
+            "background": [],
+            "supportive_opening": ""
+          },
+          "presentation_version": "3",
+          "sources": [
+            {
+              "id": "E2",
+              "section_id": "c152c12548fdad7010297ae2004716e917d5502511c00819b099820a1a780e87",
+              "section_number": 35,
+              "source": {
+                "title": "The Consumer Protection Act, 2019",
+                "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+                "act_number": "35 of 2019",
+                "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+                "acquired_at": null,
+                "document_id": "consumer_protection_act_2019_gazette",
+                "verified_at": "2026-12-02T03:41:30.5188069Z",
+                "jurisdiction": "India \u2014 Central legislation; territorial applicability not independently verified",
+                "local_filename": "CP Act 2019_1732700731.pdf",
+                "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+                "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+                "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+              },
+              "page_spans": [
+                {
+                  "end_char": 1804,
+                  "start_char": 320,
+                  "page_number": 18
+                }
+              ],
+              "warnings": [
+                "layout_artifacts_retained",
+                "legal_boundaries_not_independently_verified"
+              ]
+            },
+            {
+              "id": "E3",
+              "section_id": "13c597f93254b11efaf85115565ef9aed7c469399650fdb9ac45954caa1ca2db",
+              "section_number": 2,
+              "source": {
+                "title": "The Consumer Protection Act, 2019",
+                "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+                "act_number": "35 of 2019",
+                "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+                "acquired_at": null,
+                "document_id": "consumer_protection_act_2019_gazette",
+                "verified_at": "2026-12-02T03:41:30.5188069Z",
+                "jurisdiction": "India \u2014 Central legislation; territorial applicability not independently verified",
+                "local_filename": "CP Act 2019_1732700731.pdf",
+                "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+                "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+                "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+              },
+              "page_spans": [
+                {
+                  "end_char": 2413,
+                  "start_char": 47,
+                  "page_number": 2
+                },
+                {
+                  "end_char": 2980,
+                  "start_char": 0,
+                  "page_number": 3
+                },
+                {
+                  "end_char": 3143,
+                  "start_char": 0,
+                  "page_number": 4
+                },
+                {
+                  "end_char": 2651,
+                  "start_char": 0,
+                  "page_number": 5
+                },
+                {
+                  "end_char": 2550,
+                  "start_char": 0,
+                  "page_number": 6
+                },
+                {
+                  "end_char": 3040,
+                  "start_char": 0,
+                  "page_number": 7
+                },
+                {
+                  "end_char": 2762,
+                  "start_char": 0,
+                  "page_number": 8
+                },
+                {
+                  "end_char": 3150,
+                  "start_char": 0,
+                  "page_number": 9
+                },
+                {
+                  "end_char": 1877,
+                  "start_char": 0,
+                  "page_number": 10
+                }
+              ],
+              "warnings": [
+                "layout_artifacts_retained",
+                "legal_boundaries_not_independently_verified",
+                "structural_split_requires_review"
+              ]
+            },
+            {
+              "id": "E4",
+              "section_id": "7e44ca7ac9442abdb45e22d410ccc633c2275e70b979707b3900f8b33cc9acc2",
+              "section_number": 39,
+              "source": {
+                "title": "The Consumer Protection Act, 2019",
+                "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756",
+                "act_number": "35 of 2019",
+                "source_url": "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+                "acquired_at": null,
+                "document_id": "consumer_protection_act_2019_gazette",
+                "verified_at": "2026-12-02T03:41:30.5188069Z",
+                "jurisdiction": "India \u2014 Central legislation; territorial applicability not independently verified",
+                "local_filename": "CP Act 2019_1732700731.pdf",
+                "version_status": "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+                "source_listing_url": "https://consumeraffairs.gov.in/pages/consumer-protection-acts",
+                "effective_date_status": "Unverified; provision-specific commencement notifications not reconciled"
+              },
+              "page_spans": [
+                {
+                  "end_char": 3296,
+                  "start_char": 1233,
+                  "page_number": 21
+                },
+                {
+                  "end_char": 1229,
+                  "start_char": 0,
+                  "page_number": 22
+                }
+              ],
+              "warnings": [
+                "layout_artifacts_retained",
+                "legal_boundaries_not_independently_verified"
+              ]
+            }
+          ],
+          "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+          "validation": {
+            "citation_ids_checked": true,
+            "quotes_matched": true,
+            "claim_support_verified": false
+          }
+        }
+      ],
+      "answer_seconds": 2.556
+    }
+  ],
+  "limits": [
+    "Planner/answer model behaviour is sampled once per question, not statistically established.",
+    "Exact quote anchors do not prove semantic faithfulness or completeness of a plan.",
+    "Evidence targets are candidates, not legal accuracy or anonymity guarantees.",
+    "This changes planning, evidence allocation, expansion and output together; it does not isolate their effects.",
+    "Live chat, public contracts, source activation and database corpus are unchanged."
+  ],
+  "planner_prompt_sha256": "f58adb6975012c093b54f5e0b07674c933836ee74f4f94592260e002f4a66178",
+  "planner_prompt_file": "data/evaluation/query_plan_prompt_v1.txt"
+}
