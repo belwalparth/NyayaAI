@@ -1,0 +1,324 @@
+[
+  {
+    "id": "posh_2013",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/2104/1/A2013-14.pdf",
+    "checked_at": "2026-12-06T03:26:57.451179+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "domestic_violence_2005",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15101/1/wdv_act.pdf",
+    "checked_at": "2026-12-06T03:26:57.451179+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "pocso_2012",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/2079/1/AA2012-32.pdf",
+    "checked_at": "2026-12-06T03:26:57.451179+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "it_2000",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+    "checked_at": "2026-12-06T03:26:57.453893+00:00",
+    "status": 200,
+    "final_url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+    "sha256": "e71725fa32e892f887308816046c42275fc855b5cbb4ee1063cdbd518f165140",
+    "pages": 36,
+    "bytes": 832355
+  },
+  {
+    "id": "registration_1908",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/13236/1/the_registration_act%2C_1908.pdf",
+    "checked_at": "2026-12-06T03:26:57.453893+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "transfer_property_1882",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/14648/1/tpa.pdf",
+    "checked_at": "2026-12-06T03:26:58.780598+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "constitution",
+    "url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+    "checked_at": "2026-12-06T03:27:18.109933+00:00",
+    "status": 200,
+    "final_url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+    "sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608",
+    "pages": 402,
+    "bytes": 3389876
+  },
+  {
+    "id": "bns_2023",
+    "url": "https://www.mha.gov.in/sites/default/files/250883_english01042024.pdf",
+    "checked_at": "2026-12-06T03:27:18.109933+00:00",
+    "status": 404,
+    "final_url": "https://www.mha.gov.in/sites/default/files/250883_english01042024.pdf"
+  },
+  {
+    "id": "bnss_2023",
+    "url": "https://www.mha.gov.in/sites/default/files/250882_english_01042024_0.pdf",
+    "checked_at": "2026-12-06T03:27:18.109933+00:00",
+    "status": 404,
+    "final_url": "https://www.mha.gov.in/sites/default/files/250882_english_01042024_0.pdf"
+  },
+  {
+    "id": "bsa_2023",
+    "url": "https://www.mha.gov.in/sites/default/files/250884_2english_01042024.pdf",
+    "checked_at": "2026-12-06T03:27:18.109933+00:00",
+    "status": 404,
+    "final_url": "https://www.mha.gov.in/sites/default/files/250884_2english_01042024.pdf"
+  },
+  {
+    "id": "posh_2013",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15239/1/sexual_harassment_act_2013.pdf",
+    "checked_at": "2026-12-06T03:28:27.268674+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "posh_act_rules",
+    "url": "https://morth.nic.in/sites/default/files/establishment/PoSH-Act.pdf",
+    "checked_at": "2026-12-06T03:28:27.268674+00:00",
+    "error_type": "ConnectTimeout"
+  },
+  {
+    "id": "domestic_violence_2005",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15436/1/protection_of_women_from_domestic_violence_act%2C_2005.pdf",
+    "checked_at": "2026-12-06T03:28:27.268674+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "pocso_2012",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/15303/1/pocso_act%2C_2012.pdf",
+    "checked_at": "2026-12-06T03:28:27.271327+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "registration_1908",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/19013/1/the_registration_act%2C_1908.pdf",
+    "checked_at": "2026-12-06T03:28:27.271327+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "transfer_property_1882",
+    "url": "https://www.indiacode.nic.in/bitstream/123456789/2338/1/A1882-04.pdf",
+    "checked_at": "2026-12-06T03:28:47.827436+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "bns_2023",
+    "url": "https://www.mha.gov.in/sites/default/files/2024-04/250883_english01042024.pdf",
+    "checked_at": "2026-12-06T03:28:47.942551+00:00",
+    "status": 404,
+    "final_url": "https://www.mha.gov.in/sites/default/files/2024-04/250883_english01042024.pdf"
+  },
+  {
+    "id": "bnss_2023",
+    "url": "https://www.mha.gov.in/sites/default/files/2024-04/250884_2english_01042024.pdf",
+    "checked_at": "2026-12-06T03:28:47.943095+00:00",
+    "status": 404,
+    "final_url": "https://www.mha.gov.in/sites/default/files/2024-04/250884_2english_01042024.pdf"
+  },
+  {
+    "id": "bsa_2023",
+    "url": "https://www.mha.gov.in/sites/default/files/2024-04/250882_english_01042024_0.pdf",
+    "checked_at": "2026-12-06T03:28:47.943095+00:00",
+    "status": 404,
+    "final_url": "https://www.mha.gov.in/sites/default/files/2024-04/250882_english_01042024_0.pdf"
+  },
+  {
+    "id": "posh_2013",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+    "checked_at": "2026-12-06T03:33:13.816139+00:00",
+    "status": 200,
+    "final_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+    "sha256": "e59776d9ce4300c35acb8f3ed8150b33c18a77b5b553423ef9f1c69dbd144475",
+    "pages": 14,
+    "bytes": 236208
+  },
+  {
+    "id": "domestic_violence_2005",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/1/200543.pdf",
+    "checked_at": "2026-12-06T03:33:13.816827+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "pocso_2012",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2079/1/AA2012-32.pdf",
+    "checked_at": "2026-12-06T03:33:13.816827+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "registration_1908",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/19013/1/the_registration_act%2C_1908.pdf",
+    "checked_at": "2026-12-06T03:33:13.816827+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "transfer_property_1882",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2338/1/A1882-04.pdf",
+    "checked_at": "2026-12-06T03:33:13.816827+00:00",
+    "status": 200,
+    "final_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2338/1/A1882-04.pdf",
+    "sha256": "5223fdf06a0aa3ed14ca62cb2b6b923d42e14a159d7f2c8b8f96cbe1800a7a3a",
+    "pages": 46,
+    "bytes": 565764
+  },
+  {
+    "id": "bns_2023",
+    "url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+    "checked_at": "2026-12-06T03:33:14.860787+00:00",
+    "status": 200,
+    "final_url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+    "sha256": "c9da896e7a16c481a46235789f74f545b7a9ed7f3a5c8049d0b1b9252c6731f4",
+    "pages": 102,
+    "bytes": 1324200
+  },
+  {
+    "id": "bnss_2023",
+    "url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+    "checked_at": "2026-12-06T03:33:15.341651+00:00",
+    "status": 200,
+    "final_url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+    "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe",
+    "pages": 249,
+    "bytes": 2033181
+  },
+  {
+    "id": "bsa_2023",
+    "url": "https://www.mha.gov.in/files/documents/250882_english_01042024_0.pdf",
+    "checked_at": "2026-12-06T03:33:16.754044+00:00",
+    "status": 200,
+    "final_url": "https://www.mha.gov.in/files/documents/250882_english_01042024_0.pdf",
+    "sha256": "13e2b6eb66add222c7262ccaa0b08d58e48ca22cdf0953f6541123ef039de239",
+    "pages": 47,
+    "bytes": 670370
+  },
+  {
+    "id": "domestic_violence_2005",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/15436/1/protection_of_women_from_domestic_violence_act%2C_2005.pdf",
+    "checked_at": "2026-12-06T03:35:42.057889+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "pocso_2012",
+    "url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+    "checked_at": "2026-12-06T03:35:42.057889+00:00",
+    "status": 200,
+    "final_url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+    "sha256": "a3abdd0b6af86de588dd5d7fbcd034ee3a16d6390d11e5c39022d02778bc4d4c",
+    "pages": 35,
+    "bytes": 1001632
+  },
+  {
+    "id": "pocso_rules_2020",
+    "url": "https://www.ncpcr.gov.in/public/viewPdf/165648753162bbfe6bea3ba_pocso-rules-merged_2.pdf",
+    "checked_at": "2026-12-06T03:35:42.057889+00:00",
+    "status": 200,
+    "final_url": "https://www.ncpcr.gov.in/public/viewPdf/165648753162bbfe6bea3ba_pocso-rules-merged_2.pdf",
+    "sha256": "fc6818e64774da24c8fe6ebe7c267c8c205a993614f89db80204fcd6c1c3ad52",
+    "pages": 19,
+    "bytes": 1682476
+  },
+  {
+    "id": "registration_1908",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2190/1/A1908-16.pdf",
+    "checked_at": "2026-12-06T03:35:42.057889+00:00",
+    "error_type": "ReadTimeout"
+  },
+  {
+    "id": "posh_handbook_2026",
+    "url": "https://wcd.gov.in/public/documents/uploaded/1778581688.pdf",
+    "checked_at": "2026-12-06T03:35:42.057889+00:00",
+    "error_type": "ConnectError"
+  },
+  {
+    "id": "domestic_violence_2005",
+    "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+    "checked_at": "2026-12-06T03:37:16.668951+00:00",
+    "status": 200,
+    "final_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+    "sha256": "17ea6d7cb89fcae52825ec4b15f61e5573285ae9d6eca6937665161afcdad9b1",
+    "pages": 12,
+    "bytes": 267233
+  },
+  {
+    "id": "registration_1908",
+    "url": "https://indiacode.gov.in/server/api/core/bitstreams/68fce2b6-753d-4b78-8552-27a40a4336fe/content",
+    "checked_at": "2026-12-06T03:37:16.670716+00:00",
+    "status": 200,
+    "final_url": "https://indiacode.gov.in/server/api/core/bitstreams/68fce2b6-753d-4b78-8552-27a40a4336fe/content",
+    "sha256": "bff4051a158d36bd25f7bb8d486dc98bc78d50257f4d17bc18c45a524f4917aa",
+    "pages": 71,
+    "bytes": 753414
+  },
+  {
+    "id": "posh_handbook_2026",
+    "url": "https://www.wcd.gov.in/public/documents/uploaded/1778581688.pdf",
+    "checked_at": "2026-12-06T03:37:16.671232+00:00",
+    "error_type": "ConnectError"
+  },
+  {
+    "id": "domestic_violence_rules_2006",
+    "url": "https://thc.nic.in/Central%20Governmental%20Rules/Protection%20of%20Woemn%20from%20Domestic%20Violence%20Rules%2C2006.pdf",
+    "checked_at": "2026-12-06T03:43:51.644098+00:00",
+    "status": 200,
+    "final_url": "https://thc.nic.in/Central%20Governmental%20Rules/Protection%20of%20Woemn%20from%20Domestic%20Violence%20Rules%2C2006.pdf",
+    "sha256": "f875b9c111a1058fc911e10cb7c196f6fbeb532f6a13dc1f5396bcf38c25d6b8",
+    "pages": 31,
+    "bytes": 9670327
+  },
+  {
+    "id": "motor_rules_1989",
+    "url": "https://thc.nic.in/Central%20Governmental%20Rules/Central%20Motor%20Vehicles%20Rules%2C%201989.pdf",
+    "checked_at": "2026-12-06T03:43:51.644098+00:00",
+    "status": 200,
+    "final_url": "https://thc.nic.in/Central%20Governmental%20Rules/Central%20Motor%20Vehicles%20Rules%2C%201989.pdf",
+    "sha256": "e786e2640f185a4cb2b9f15a9c5806c54e34e2fbd8eafd5a4e1e9b136ef0fea4",
+    "pages": 376,
+    "bytes": 24857421
+  },
+  {
+    "id": "cyber_dos_donts",
+    "url": "https://cert-in.org.in/PDF/Dos_and_Donts.pdf",
+    "checked_at": "2026-12-06T03:43:51.646107+00:00",
+    "status": 200,
+    "final_url": "https://cert-in.org.in/PDF/Dos_and_Donts.pdf",
+    "sha256": "a02a0249d8aeb32d6cc1391b3b65e2328720ca87f3f98a50327623e0e0e0f7bd",
+    "pages": 9,
+    "bytes": 5962587
+  },
+  {
+    "id": "posh_rules_2013",
+    "url": "https://mpiti.delhi.gov.in/sites/default/files/mpiti/circulars-orders/sexual-harassment-at-workplace-rules.pdf",
+    "checked_at": "2026-12-06T03:49:57.722629+00:00",
+    "error_type": "ConnectError"
+  },
+  {
+    "id": "domestic_violence_act_rules",
+    "url": "https://goaprintingpress.gov.in/wp-content/uploads/2025/02/Protection-of-women-from-Domestic-Violence-Act-2005.pdf",
+    "checked_at": "2026-12-06T03:49:57.722629+00:00",
+    "status": 200,
+    "final_url": "https://goaprintingpress.gov.in/wp-content/uploads/2025/02/Protection-of-women-from-Domestic-Violence-Act-2005.pdf",
+    "sha256": "bd18d246b1ee7a0ad4afc6451a5bce298763768fe51510d515d5d82cc23aa55b",
+    "pages": 54,
+    "bytes": 567762
+  },
+  {
+    "id": "motor_rules_1989_text",
+    "url": "https://upload.indiacode.nic.in/showfile?actid=AC_CG_61_1084_00001_00001_1554966634246&filename=the_central_motor_vehicles_rules%2C_1989.pdf&type=rule",
+    "checked_at": "2026-12-06T03:49:57.725268+00:00",
+    "error_type": "ConnectTimeout"
+  },
+  {
+    "id": "posh_rules_2013",
+    "url": "https://www.nrsc.gov.in/nrscnew/assets/pdf/SH_Rules,_2013.pdf",
+    "checked_at": "2026-12-06T03:56:03.811793+00:00",
+    "status": 200,
+    "final_url": "https://www.nrsc.gov.in/nrscnew/assets/pdf/SH_Rules,_2013.pdf",
+    "sha256": "d372e3dbc83f1f960ed9d4c9f2204eac2f716c70688a8e299c75e03753c8f09d",
+    "pages": 6,
+    "bytes": 138947
+  }
+]

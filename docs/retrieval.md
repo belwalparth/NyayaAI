@@ -1514,3 +1514,21 @@ different evidence levels, which the ledger makes explicit. Only the original
 Web-inspected notifications have not been imported as retrieval evidence; the
 amendment links therefore still retain `effective_from: null`. Motor remains
 disabled while the identified current-law gaps are unresolved.
+
+### Incremental awareness source snapshots
+
+`data/raw/awareness/manifest.json` pins selected excerpts to official PDF hashes,
+physical pages, character offsets and text hashes. `load_awareness_corpora`
+reconstructs those excerpts; `python -m scripts.index_awareness` runs an offline
+token preflight. `--live` uses the existing resumable pgvector indexer; `--check`
+reads stored counts without making embedding calls. Vectors live in PostgreSQL,
+while local `.cache` files are temporary research artifacts.
+
+These snapshots do not register public answer collections. Version/date and
+judicial-interpretation gaps remain explicit. Source or offset changes fail
+validation; successful vectors survive interrupted indexing and identical text
+can reuse a database embedding for the same model. Expand evidence only when an
+everyday question reveals a gap.
+
+Learning check: trace one manifest excerpt into its source PDF and explain why
+an unchanged excerpt can reuse its vector, while a changed embedding model cannot.

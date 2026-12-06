@@ -1,0 +1,3394 @@
+{
+  "version": "awareness-excerpts-1",
+  "documents": [
+    {
+      "source": {
+        "document_id": "posh_2013",
+        "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+        "act_number": "14 of 2013",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+        "source_listing_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+        "local_filename": "awareness/posh_2013.pdf",
+        "sha256": "e59776d9ce4300c35acb8f3ed8150b33c18a77b5b553423ef9f1c69dbd144475",
+        "acquired_at": "2026-12-06T03:33:13.816139+00:00",
+        "verified_at": "2026-12-06T03:33:13.816139+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 14,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 2",
+          "parts": [
+            {
+              "page": 3,
+              "start": 1660,
+              "end": 2511
+            },
+            {
+              "page": 4,
+              "start": 0,
+              "end": 2901
+            },
+            {
+              "page": 5,
+              "start": 0,
+              "end": 1829
+            }
+          ],
+          "text_sha256": "67b8761ce06c2fb2e2f862fdb289dbc858d0b8eb9aae1b9d3a8b4c8e84e9ae25"
+        },
+        {
+          "provision_label": "Section 3",
+          "parts": [
+            {
+              "page": 5,
+              "start": 1829,
+              "end": 2610
+            }
+          ],
+          "text_sha256": "05087bdce88d460e2bf1b57fcf13c05b2e53446115a29205a6d24099e265d654"
+        },
+        {
+          "provision_label": "Section 4",
+          "parts": [
+            {
+              "page": 5,
+              "start": 2610,
+              "end": 2801
+            },
+            {
+              "page": 6,
+              "start": 0,
+              "end": 2522
+            }
+          ],
+          "text_sha256": "ba051bfa3ae2c5827dee83420f27f95cdb9717eff4cdbdee7e5c4c189e6de9c8"
+        },
+        {
+          "provision_label": "Section 6",
+          "parts": [
+            {
+              "page": 6,
+              "start": 2789,
+              "end": 3104
+            },
+            {
+              "page": 7,
+              "start": 0,
+              "end": 572
+            }
+          ],
+          "text_sha256": "38adb87a4e3e15829659bc64625ab2641046a0750bd0078dbfbeb57200610208"
+        },
+        {
+          "provision_label": "Section 9",
+          "parts": [
+            {
+              "page": 8,
+              "start": 830,
+              "end": 2057
+            }
+          ],
+          "text_sha256": "0eee2f109464ceb355073c401c0ba56a7b7e63b2e5766af2a8116f00c745a676"
+        },
+        {
+          "provision_label": "Section 10",
+          "parts": [
+            {
+              "page": 8,
+              "start": 2057,
+              "end": 3045
+            }
+          ],
+          "text_sha256": "711f972bbd14b6b2ac7ccbce7fc16f1b6cec8e1b4ffd53623d1e1ae60aad1d30"
+        },
+        {
+          "provision_label": "Section 11",
+          "parts": [
+            {
+              "page": 8,
+              "start": 3045,
+              "end": 3729
+            },
+            {
+              "page": 9,
+              "start": 0,
+              "end": 1632
+            }
+          ],
+          "text_sha256": "4851f3c8bc28beefba8e88220bf9560987d0f118b0260ccab1d04566ea55aabb"
+        },
+        {
+          "provision_label": "Section 12",
+          "parts": [
+            {
+              "page": 9,
+              "start": 1632,
+              "end": 2524
+            }
+          ],
+          "text_sha256": "89162c1c3895e30e1a0f7f73c0ab0b94a18811eb7807f830d5aa56b003350b82"
+        },
+        {
+          "provision_label": "Section 14",
+          "parts": [
+            {
+              "page": 10,
+              "start": 1396,
+              "end": 3044
+            }
+          ],
+          "text_sha256": "220839795428a0651b1d84010f6b8a228e59f843241fe37ddaf6cbe2f9bd9154"
+        },
+        {
+          "provision_label": "Section 16",
+          "parts": [
+            {
+              "page": 11,
+              "start": 4,
+              "end": 935
+            }
+          ],
+          "text_sha256": "613609e7d75590286ac07f38f14ba773ec6a14c51ee1e2203384f10f077afc05"
+        },
+        {
+          "provision_label": "Section 19",
+          "parts": [
+            {
+              "page": 11,
+              "start": 2192,
+              "end": 3774
+            },
+            {
+              "page": 12,
+              "start": 0,
+              "end": 235
+            }
+          ],
+          "text_sha256": "a5145f836090c2f9918738116b971df1f6da1deb4f556feb396d2029731aeb8a"
+        },
+        {
+          "provision_label": "Section 20",
+          "parts": [
+            {
+              "page": 12,
+              "start": 235,
+              "end": 576
+            }
+          ],
+          "text_sha256": "9ffc2ae5c8aa2631f5c415f06fe85fc907e6f51891d8c55ddf8e16e49ddffd32"
+        },
+        {
+          "provision_label": "Section 28",
+          "parts": [
+            {
+              "page": 13,
+              "start": 1543,
+              "end": 1724
+            }
+          ],
+          "text_sha256": "ef6f72b4c28c3e63bcc1b09db9481ee82b258fdfe260a9b37080b8dd4b0cb8ff"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "domestic_violence_2005",
+        "title": "Protection of Women from Domestic Violence Act, 2005",
+        "act_number": "43 of 2005",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+        "source_listing_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+        "local_filename": "awareness/domestic_violence_2005.pdf",
+        "sha256": "17ea6d7cb89fcae52825ec4b15f61e5573285ae9d6eca6937665161afcdad9b1",
+        "acquired_at": "2026-12-06T03:37:16.668951+00:00",
+        "verified_at": "2026-12-06T03:37:16.668951+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 12,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 2",
+          "parts": [
+            {
+              "page": 3,
+              "start": 740,
+              "end": 3209
+            },
+            {
+              "page": 4,
+              "start": 0,
+              "end": 1576
+            }
+          ],
+          "text_sha256": "4becf80c2d1975dc54bf0f27e89145b881b2fefc85633b7c8515c31696b5e7c6"
+        },
+        {
+          "provision_label": "Section 3",
+          "parts": [
+            {
+              "page": 4,
+              "start": 1576,
+              "end": 3501
+            },
+            {
+              "page": 5,
+              "start": 0,
+              "end": 1171
+            }
+          ],
+          "text_sha256": "fa61cd40696b8ab4d7f037489725b049f7a3a6de86b488a480ac537cdca1c4cf"
+        },
+        {
+          "provision_label": "Section 4",
+          "parts": [
+            {
+              "page": 5,
+              "start": 1171,
+              "end": 1588
+            }
+          ],
+          "text_sha256": "d2cfe76ca60837a8a18f0ce5d1e9996dfa7f3275e73ba4e2061ce0ee43b3062b"
+        },
+        {
+          "provision_label": "Section 5",
+          "parts": [
+            {
+              "page": 5,
+              "start": 1588,
+              "end": 2722
+            }
+          ],
+          "text_sha256": "d077400d8f097223163fa3a02da65e6f38f702a04bfbd55af593d54e767673a3"
+        },
+        {
+          "provision_label": "Section 6",
+          "parts": [
+            {
+              "page": 5,
+              "start": 2722,
+              "end": 3017
+            }
+          ],
+          "text_sha256": "8923a9a151f9e8c72a25b642b78715445c6990bbf40ee05ba97e19bc9b693305"
+        },
+        {
+          "provision_label": "Section 7",
+          "parts": [
+            {
+              "page": 5,
+              "start": 3017,
+              "end": 3342
+            }
+          ],
+          "text_sha256": "b29a29d18ffee0d6b0675db77b71c7c0c300d1af201fbd2ca409e4a1ed833032"
+        },
+        {
+          "provision_label": "Section 8",
+          "parts": [
+            {
+              "page": 5,
+              "start": 3342,
+              "end": 3818
+            },
+            {
+              "page": 6,
+              "start": 0,
+              "end": 147
+            }
+          ],
+          "text_sha256": "ff9d10789f8e7f51f8526c0a17b65b5d286c150b87482c0be15ac9311c222dc8"
+        },
+        {
+          "provision_label": "Section 9",
+          "parts": [
+            {
+              "page": 6,
+              "start": 147,
+              "end": 2277
+            }
+          ],
+          "text_sha256": "0d4e49b07e5b75d992ca601b12706f05ed9367bf6c9a6597510f69fa87b5bb5e"
+        },
+        {
+          "provision_label": "Section 10",
+          "parts": [
+            {
+              "page": 6,
+              "start": 2277,
+              "end": 4011
+            }
+          ],
+          "text_sha256": "8c5b0e57b1df9c992417b828109b1893fc9dd6a698334a52f3fa404d80ebe61c"
+        },
+        {
+          "provision_label": "Section 12",
+          "parts": [
+            {
+              "page": 7,
+              "start": 867,
+              "end": 2598
+            }
+          ],
+          "text_sha256": "20b03b44b16df57bc9a6e296f14ffa414389448d6da9a6df71d72d36ec9247fa"
+        },
+        {
+          "provision_label": "Section 17",
+          "parts": [
+            {
+              "page": 8,
+              "start": 551,
+              "end": 1028
+            }
+          ],
+          "text_sha256": "8002885f50b86b6659a923e15f2217c898142c6fe7974e38a5de8a886fd3b5fb"
+        },
+        {
+          "provision_label": "Section 18",
+          "parts": [
+            {
+              "page": 8,
+              "start": 1028,
+              "end": 2319
+            }
+          ],
+          "text_sha256": "34ac0bc6af38af45315baa10997fa8eca8ff8b239c390119fe78d93fce308968"
+        },
+        {
+          "provision_label": "Section 19",
+          "parts": [
+            {
+              "page": 8,
+              "start": 2319,
+              "end": 3510
+            },
+            {
+              "page": 9,
+              "start": 0,
+              "end": 1474
+            }
+          ],
+          "text_sha256": "5b4c4ed4898e3640d5994aeb42b78765b4fa76ccc6d649a3e68966c1909016cd"
+        },
+        {
+          "provision_label": "Section 20",
+          "parts": [
+            {
+              "page": 9,
+              "start": 1474,
+              "end": 3441
+            }
+          ],
+          "text_sha256": "2b97807e30ecc58347ae2c0f24427b12df618b198ea64362485d513688910889"
+        },
+        {
+          "provision_label": "Section 21",
+          "parts": [
+            {
+              "page": 9,
+              "start": 3441,
+              "end": 3887
+            },
+            {
+              "page": 10,
+              "start": 0,
+              "end": 194
+            }
+          ],
+          "text_sha256": "01a021f9b46cf244c416cb83c11239b4beeb0ac62006430f121d56000fc5062d"
+        },
+        {
+          "provision_label": "Section 22",
+          "parts": [
+            {
+              "page": 10,
+              "start": 194,
+              "end": 563
+            }
+          ],
+          "text_sha256": "946a1a5e2592a95ade7689e41a5ef5df046dbbf0e50de3356f15f150d187340a"
+        },
+        {
+          "provision_label": "Section 23",
+          "parts": [
+            {
+              "page": 10,
+              "start": 563,
+              "end": 1212
+            }
+          ],
+          "text_sha256": "bc653c27e361609baf00a4c8594c4331c02081dab15a74ba3805e4baea4dba5d"
+        },
+        {
+          "provision_label": "Section 27",
+          "parts": [
+            {
+              "page": 10,
+              "start": 2975,
+              "end": 3540
+            }
+          ],
+          "text_sha256": "51b46e9714d4db495935c8a0f8697de0484308795979eeb61e96f85c02537eb3"
+        },
+        {
+          "provision_label": "Section 31",
+          "parts": [
+            {
+              "page": 11,
+              "start": 629,
+              "end": 1501
+            }
+          ],
+          "text_sha256": "3371eb883fe84a705c60c4848ba320c05a94e7ebd462c10680031ac747f18068"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "pocso_2012",
+        "title": "Protection of Children from Sexual Offences Act, 2012",
+        "act_number": "32 of 2012",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+        "source_listing_url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+        "local_filename": "awareness/pocso_2012.pdf",
+        "sha256": "a3abdd0b6af86de588dd5d7fbcd034ee3a16d6390d11e5c39022d02778bc4d4c",
+        "acquired_at": "2026-12-06T03:35:42.057889+00:00",
+        "verified_at": "2026-12-06T03:35:42.057889+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 35,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 2",
+          "parts": [
+            {
+              "page": 21,
+              "start": 2216,
+              "end": 2947
+            },
+            {
+              "page": 22,
+              "start": 0,
+              "end": 1705
+            }
+          ],
+          "text_sha256": "73467cfc976d670b18de6b02af86a8e52f2bcfe6ec6da640e3a4026950d3fc03"
+        },
+        {
+          "provision_label": "Section 19",
+          "parts": [
+            {
+              "page": 28,
+              "start": 970,
+              "end": 2982
+            }
+          ],
+          "text_sha256": "74eb2777e95e64ee1733899237d29ed44acad7961f16e9fa2d1fc16dbd698ef0"
+        },
+        {
+          "provision_label": "Section 20",
+          "parts": [
+            {
+              "page": 28,
+              "start": 2982,
+              "end": 3576
+            }
+          ],
+          "text_sha256": "872a9d72d9489306d909b8eca1e5c855fe0cb714cdd5e8db63911f0a873021f1"
+        },
+        {
+          "provision_label": "Section 21",
+          "parts": [
+            {
+              "page": 28,
+              "start": 3576,
+              "end": 3774
+            },
+            {
+              "page": 29,
+              "start": 0,
+              "end": 560
+            }
+          ],
+          "text_sha256": "b5e8d958813a6e1aef29175b66123f9e38771c92217f54f22b58ab740a185163"
+        },
+        {
+          "provision_label": "Section 23",
+          "parts": [
+            {
+              "page": 29,
+              "start": 1390,
+              "end": 2601
+            }
+          ],
+          "text_sha256": "87608c803e49e1a26067b9b71aa3be2d789b2fc36f09514ec5d409f6fdda690f"
+        },
+        {
+          "provision_label": "Section 24",
+          "parts": [
+            {
+              "page": 29,
+              "start": 2601,
+              "end": 3404
+            }
+          ],
+          "text_sha256": "91555ce91e10e098aae50148177a1f9fbce1d5bc1239fb944d18fb18c0b7b550"
+        },
+        {
+          "provision_label": "Section 25",
+          "parts": [
+            {
+              "page": 29,
+              "start": 3404,
+              "end": 3953
+            },
+            {
+              "page": 30,
+              "start": 0,
+              "end": 234
+            }
+          ],
+          "text_sha256": "b24987212140484a012214b4070b783f1df2f8ba60665360f95bd9d286e30700"
+        },
+        {
+          "provision_label": "Section 26",
+          "parts": [
+            {
+              "page": 30,
+              "start": 234,
+              "end": 1361
+            }
+          ],
+          "text_sha256": "8f793ff41a7cf113b28596a81f83761aaea9c50a25a270e02d6ab3ac0d7f1161"
+        },
+        {
+          "provision_label": "Section 27",
+          "parts": [
+            {
+              "page": 30,
+              "start": 1361,
+              "end": 2301
+            }
+          ],
+          "text_sha256": "e3d573fd159500afcae0c3e84c1cf3027ce3a9bb3c6cee45648cb858669293e9"
+        },
+        {
+          "provision_label": "Section 33",
+          "parts": [
+            {
+              "page": 31,
+              "start": 1836,
+              "end": 3548
+            },
+            {
+              "page": 32,
+              "start": 0,
+              "end": 633
+            }
+          ],
+          "text_sha256": "4388f538738eb58efe55ae8525b068ee55816f5d3e3a969d80a493b532bfe13d"
+        },
+        {
+          "provision_label": "Section 37",
+          "parts": [
+            {
+              "page": 32,
+              "start": 2357,
+              "end": 2816
+            }
+          ],
+          "text_sha256": "9e9f7b7757708e53d63203c074f453a38258a27d1379a717ff28af38d6d9de3a"
+        },
+        {
+          "provision_label": "Section 42A",
+          "parts": [
+            {
+              "page": 33,
+              "start": 1863,
+              "end": 2206
+            }
+          ],
+          "text_sha256": "5b0569294d040446fe8ce9390b019a491a5e349500aa69bae5b8c3686fbc09b7"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "transfer_property_1882",
+        "title": "Transfer of Property Act, 1882",
+        "act_number": "4 of 1882",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2338/1/A1882-04.pdf",
+        "source_listing_url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2338/1/A1882-04.pdf",
+        "local_filename": "awareness/transfer_property_1882.pdf",
+        "sha256": "5223fdf06a0aa3ed14ca62cb2b6b923d42e14a159d7f2c8b8f96cbe1800a7a3a",
+        "acquired_at": "2026-12-06T03:33:13.816827+00:00",
+        "verified_at": "2026-12-06T03:33:13.816827+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 46,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 105",
+          "parts": [
+            {
+              "page": 37,
+              "start": 3045,
+              "end": 3987
+            },
+            {
+              "page": 38,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "text_sha256": "eb1833f0fa4ef832604766a9be1d2eaf4d721f7b0b9d444126af4595aeaf226d"
+        },
+        {
+          "provision_label": "Section 106",
+          "parts": [
+            {
+              "page": 38,
+              "start": 4,
+              "end": 1373
+            }
+          ],
+          "text_sha256": "d14124e094ef8c3ce7e7643ca4be1b1c873386ce03a246e017cd4546beffe10e"
+        },
+        {
+          "provision_label": "Section 107",
+          "parts": [
+            {
+              "page": 38,
+              "start": 1373,
+              "end": 2287
+            }
+          ],
+          "text_sha256": "7c4d36e1a4b576f523992ff00d4b4f22f78c699d6ac3fece6da04e6a55eb2dd5"
+        },
+        {
+          "provision_label": "Section 108",
+          "parts": [
+            {
+              "page": 38,
+              "start": 2287,
+              "end": 4164
+            },
+            {
+              "page": 39,
+              "start": 0,
+              "end": 3957
+            },
+            {
+              "page": 40,
+              "start": 0,
+              "end": 244
+            }
+          ],
+          "text_sha256": "6dab5d0c66dfbd2787c582014b987ca4aa2af584dfdf987183ede495963ac6c4"
+        },
+        {
+          "provision_label": "Section 109",
+          "parts": [
+            {
+              "page": 40,
+              "start": 244,
+              "end": 1441
+            }
+          ],
+          "text_sha256": "23c86540ee0eb13c71bc055dcf3b2ebfdb2659b1fcd28a165303440cfc8f0772"
+        },
+        {
+          "provision_label": "Section 111",
+          "parts": [
+            {
+              "page": 40,
+              "start": 2209,
+              "end": 3453
+            },
+            {
+              "page": 41,
+              "start": 0,
+              "end": 550
+            }
+          ],
+          "text_sha256": "0b95d3fd136fcb0e6230b89e301abaf1ed4c4c4127194e9b8c4fb0b3a3cfbfc6"
+        },
+        {
+          "provision_label": "Section 112",
+          "parts": [
+            {
+              "page": 41,
+              "start": 550,
+              "end": 1056
+            }
+          ],
+          "text_sha256": "9f8ba2e6ac2ffc2541d889f475e371e2ac64102679a65a769aa243781b2c3d72"
+        },
+        {
+          "provision_label": "Section 113",
+          "parts": [
+            {
+              "page": 41,
+              "start": 1056,
+              "end": 1765
+            }
+          ],
+          "text_sha256": "7f4b5d0c107d278b74327ca8c89a492faebdcacf2a7fc094874e6dfb6b7519d0"
+        },
+        {
+          "provision_label": "Section 114",
+          "parts": [
+            {
+              "page": 41,
+              "start": 1765,
+              "end": 2419
+            }
+          ],
+          "text_sha256": "4f1f1479c374d36170690cff2ecedc6709a54f487320ccee60f120b22fd0e089"
+        },
+        {
+          "provision_label": "Section 115",
+          "parts": [
+            {
+              "page": 41,
+              "start": 3278,
+              "end": 3968
+            },
+            {
+              "page": 42,
+              "start": 0,
+              "end": 220
+            }
+          ],
+          "text_sha256": "6ee4797c981a8abdc84074031259f3078dbdcd8979466bb1e6fc91cccff01a02"
+        },
+        {
+          "provision_label": "Section 116",
+          "parts": [
+            {
+              "page": 42,
+              "start": 220,
+              "end": 1103
+            }
+          ],
+          "text_sha256": "0f9c358b2b18498a8584df7657342dace07833b440dae1f497e012a73700a95a"
+        },
+        {
+          "provision_label": "Section 117",
+          "parts": [
+            {
+              "page": 42,
+              "start": 1103,
+              "end": 1659
+            }
+          ],
+          "text_sha256": "81f55a8d7cd3126e8e01364e4d1a32240f321b3e8af6aa05ee6c67c808c1fdcb"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "registration_1908",
+        "title": "Registration Act, 1908",
+        "act_number": "16 of 1908",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://indiacode.gov.in/server/api/core/bitstreams/68fce2b6-753d-4b78-8552-27a40a4336fe/content",
+        "source_listing_url": "https://indiacode.gov.in/server/api/core/bitstreams/68fce2b6-753d-4b78-8552-27a40a4336fe/content",
+        "local_filename": "awareness/registration_1908.pdf",
+        "sha256": "bff4051a158d36bd25f7bb8d486dc98bc78d50257f4d17bc18c45a524f4917aa",
+        "acquired_at": "2026-12-06T03:37:16.670716+00:00",
+        "verified_at": "2026-12-06T03:37:16.670716+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 71,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 17",
+          "parts": [
+            {
+              "page": 16,
+              "start": 363,
+              "end": 1383
+            },
+            {
+              "page": 17,
+              "start": 0,
+              "end": 1580
+            },
+            {
+              "page": 18,
+              "start": 0,
+              "end": 1572
+            },
+            {
+              "page": 19,
+              "start": 0,
+              "end": 1541
+            },
+            {
+              "page": 20,
+              "start": 0,
+              "end": 1257
+            },
+            {
+              "page": 21,
+              "start": 0,
+              "end": 207
+            }
+          ],
+          "text_sha256": "1933a4aea8ace0c8ee43a4d1dedc5af5b12c4aa834eba67b1daf01a583760215"
+        },
+        {
+          "provision_label": "Section 18",
+          "parts": [
+            {
+              "page": 21,
+              "start": 207,
+              "end": 1708
+            },
+            {
+              "page": 22,
+              "start": 0,
+              "end": 255
+            }
+          ],
+          "text_sha256": "2aa491f2242dfbc1534a7c9836164c867cb08ad19b121004a0a69d3833ddffaf"
+        },
+        {
+          "provision_label": "Section 23",
+          "parts": [
+            {
+              "page": 26,
+              "start": 714,
+              "end": 1208
+            }
+          ],
+          "text_sha256": "1fc889ce6de99ac5ab23260bbb42e003aae68a5d21e8a2a9a9ba64284052bd27"
+        },
+        {
+          "provision_label": "Section 25",
+          "parts": [
+            {
+              "page": 28,
+              "start": 4,
+              "end": 560
+            }
+          ],
+          "text_sha256": "f08a15189276eef4dc120203e2341a0708259bad4fd5393b7237e0e98d27963f"
+        },
+        {
+          "provision_label": "Section 28",
+          "parts": [
+            {
+              "page": 29,
+              "start": 40,
+              "end": 581
+            }
+          ],
+          "text_sha256": "5a20f0afaf0c4658de03dec8df91da21626a5b3ef34ffd6254dca6c70fd8898e"
+        },
+        {
+          "provision_label": "Section 32",
+          "parts": [
+            {
+              "page": 30,
+              "start": 636,
+              "end": 1401
+            },
+            {
+              "page": 31,
+              "start": 0,
+              "end": 170
+            }
+          ],
+          "text_sha256": "9e8bddfb09015c7f2c5b9e742393f46e4a7218c2cb3db26dfcba64381431279d"
+        },
+        {
+          "provision_label": "Section 49",
+          "parts": [
+            {
+              "page": 41,
+              "start": 1232,
+              "end": 1600
+            },
+            {
+              "page": 42,
+              "start": 0,
+              "end": 754
+            }
+          ],
+          "text_sha256": "2ff729118eadb059b9cbc232f942d38b4b5d596eedc4a26bf4a848b1534e23cb"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "it_2000",
+        "title": "Information Technology Act, 2000",
+        "act_number": "21 of 2000",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+        "source_listing_url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+        "local_filename": "awareness/it_2000.pdf",
+        "sha256": "e71725fa32e892f887308816046c42275fc855b5cbb4ee1063cdbd518f165140",
+        "acquired_at": "2026-12-06T03:26:57.453893+00:00",
+        "verified_at": "2026-12-06T03:26:57.453893+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 36,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 43",
+          "parts": [
+            {
+              "page": 18,
+              "start": 2436,
+              "end": 3302
+            },
+            {
+              "page": 19,
+              "start": 0,
+              "end": 2914
+            }
+          ],
+          "text_sha256": "4bd1737b721aaf281fcd67d670c53a630d9725d7e40576502292b76c5e7f3263"
+        },
+        {
+          "provision_label": "Section 66",
+          "parts": [
+            {
+              "page": 23,
+              "start": 3312,
+              "end": 4007
+            },
+            {
+              "page": 24,
+              "start": 0,
+              "end": 289
+            }
+          ],
+          "text_sha256": "fba13ab183c633386b2cefe6a01154d6f89a9ec94616b9209b2a27d2d1e0baf5"
+        },
+        {
+          "provision_label": "Section 66C",
+          "parts": [
+            {
+              "page": 24,
+              "start": 1914,
+              "end": 2269
+            }
+          ],
+          "text_sha256": "ed8fb4a7103d10f47a35c157ab885cb9f5a024d76e041b86425b3230267ef1fd"
+        },
+        {
+          "provision_label": "Section 66D",
+          "parts": [
+            {
+              "page": 24,
+              "start": 2269,
+              "end": 2602
+            }
+          ],
+          "text_sha256": "9d9770ad093ea238b52ffc74f5ec5b6ed0632e8b9111ddd41f5afc05e3ca74bc"
+        },
+        {
+          "provision_label": "Section 66E",
+          "parts": [
+            {
+              "page": 24,
+              "start": 2602,
+              "end": 3592
+            },
+            {
+              "page": 25,
+              "start": 0,
+              "end": 391
+            }
+          ],
+          "text_sha256": "cea0a2026b695b7b2b6c3b4aacfd33f5a0d500487a584f5932eb8bed9eb10d4a"
+        },
+        {
+          "provision_label": "Section 67",
+          "parts": [
+            {
+              "page": 25,
+              "start": 2213,
+              "end": 3012
+            }
+          ],
+          "text_sha256": "169f89855370fe926131057bf2e517f47834b5ea1f30d673081c0a14cf9f65a5"
+        },
+        {
+          "provision_label": "Section 67A",
+          "parts": [
+            {
+              "page": 25,
+              "start": 3012,
+              "end": 3648
+            }
+          ],
+          "text_sha256": "c037d4195376a12841044be82fd96f1651e367d46ab8df5c1516e33b11f2b524"
+        },
+        {
+          "provision_label": "Section 67B",
+          "parts": [
+            {
+              "page": 25,
+              "start": 3648,
+              "end": 4185
+            },
+            {
+              "page": 26,
+              "start": 0,
+              "end": 1382
+            }
+          ],
+          "text_sha256": "9cb1e96d1b99e9536f3a0af9b610a77fc189cc8285e866296dbb3e9c0dee9d86"
+        },
+        {
+          "provision_label": "Section 75",
+          "parts": [
+            {
+              "page": 29,
+              "start": 1410,
+              "end": 1948
+            }
+          ],
+          "text_sha256": "52452e5ddae35878d4b4dbf18b9efc35eef90f59ff0fc15d00109cd516ccc638"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "bns_2023",
+        "title": "Bharatiya Nyaya Sanhita, 2023",
+        "act_number": "45 of 2023",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+        "source_listing_url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+        "local_filename": "awareness/bns_2023.pdf",
+        "sha256": "c9da896e7a16c481a46235789f74f545b7a9ed7f3a5c8049d0b1b9252c6731f4",
+        "acquired_at": "2026-12-06T03:33:14.860787+00:00",
+        "verified_at": "2026-12-06T03:33:14.860787+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 102,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 74",
+          "parts": [
+            {
+              "page": 27,
+              "start": 754,
+              "end": 1079
+            }
+          ],
+          "text_sha256": "6f56c60d39724829f71e132df8eca5771d9e732dfbe444809f94857cdb9b521d"
+        },
+        {
+          "provision_label": "Section 75",
+          "parts": [
+            {
+              "page": 27,
+              "start": 1079,
+              "end": 1848
+            }
+          ],
+          "text_sha256": "8e492369408df4d8cd5a449b50adba7268d1c6631c3e7e67c5dbceb2f8fd290d"
+        },
+        {
+          "provision_label": "Section 76",
+          "parts": [
+            {
+              "page": 27,
+              "start": 1848,
+              "end": 2167
+            }
+          ],
+          "text_sha256": "07a4ff15bfd6e3b31f74e6e3547baed1868271d690aafe5248156ee9fe9ffa7d"
+        },
+        {
+          "provision_label": "Section 77",
+          "parts": [
+            {
+              "page": 27,
+              "start": 2167,
+              "end": 3931
+            },
+            {
+              "page": 28,
+              "start": 0,
+              "end": 245
+            }
+          ],
+          "text_sha256": "0a1cb05f0c7575bfd595786d21fd42b762cab1b749ba270f97271f914c9aa854"
+        },
+        {
+          "provision_label": "Section 78",
+          "parts": [
+            {
+              "page": 28,
+              "start": 245,
+              "end": 1438
+            }
+          ],
+          "text_sha256": "1c2bcb60d957ea09f285a0ccc61d84aa9aad2d96980439e9975a315b71423059"
+        },
+        {
+          "provision_label": "Section 79",
+          "parts": [
+            {
+              "page": 28,
+              "start": 1438,
+              "end": 1874
+            }
+          ],
+          "text_sha256": "bc01fe59dd7754db45da669e91fc8d4ff28fb219a77c1aca163a71768854f747"
+        },
+        {
+          "provision_label": "Section 85",
+          "parts": [
+            {
+              "page": 29,
+              "start": 1327,
+              "end": 1545
+            }
+          ],
+          "text_sha256": "b300353e474d7b64048b63e15a327e67f598caae6388b333a72ecaf574dc2814"
+        },
+        {
+          "provision_label": "Section 86",
+          "parts": [
+            {
+              "page": 29,
+              "start": 1545,
+              "end": 2063
+            }
+          ],
+          "text_sha256": "6822dc38650aaedaf58dad0aef8e4da509278a18028cb5299738b2293c21299b"
+        },
+        {
+          "provision_label": "Section 115",
+          "parts": [
+            {
+              "page": 38,
+              "start": 1649,
+              "end": 2164
+            }
+          ],
+          "text_sha256": "c3b71e92c229b1bd09f781ea8b9496029fd9d70e0186cbdc105115cfbd0a9a52"
+        },
+        {
+          "provision_label": "Section 126",
+          "parts": [
+            {
+              "page": 41,
+              "start": 1728,
+              "end": 2524
+            }
+          ],
+          "text_sha256": "45115d8973f9772b44829926d58aa000a0711d7947b9f02a2c99c2b5b8f14301"
+        },
+        {
+          "provision_label": "Section 303",
+          "parts": [
+            {
+              "page": 78,
+              "start": 1146,
+              "end": 3976
+            },
+            {
+              "page": 79,
+              "start": 0,
+              "end": 4015
+            }
+          ],
+          "text_sha256": "12e7b9583dc283bdf8c19653f212a73557df5772894aa26b001628fd6661bffa"
+        },
+        {
+          "provision_label": "Section 316",
+          "parts": [
+            {
+              "page": 84,
+              "start": 1603,
+              "end": 4215
+            },
+            {
+              "page": 85,
+              "start": 0,
+              "end": 2897
+            }
+          ],
+          "text_sha256": "f36d0dda24c4d48eaf4e0808f4290b63907b296125a3e47d2379077f1b1cb945"
+        },
+        {
+          "provision_label": "Section 318",
+          "parts": [
+            {
+              "page": 86,
+              "start": 937,
+              "end": 3849
+            },
+            {
+              "page": 87,
+              "start": 0,
+              "end": 1215
+            }
+          ],
+          "text_sha256": "063624ddc19ca23702de6c6f1f203f9d4cf1ce98eb91083b5e50dac17323cc4e"
+        },
+        {
+          "provision_label": "Section 319",
+          "parts": [
+            {
+              "page": 87,
+              "start": 1215,
+              "end": 1988
+            }
+          ],
+          "text_sha256": "d854a214312827fdff7fd87a509ee11f91dee3a52bedb25ede83036e5ce8e062"
+        },
+        {
+          "provision_label": "Section 351",
+          "parts": [
+            {
+              "page": 97,
+              "start": 3168,
+              "end": 4333
+            },
+            {
+              "page": 98,
+              "start": 0,
+              "end": 1301
+            }
+          ],
+          "text_sha256": "3c18d33cf2c4dac2aed6821d5d12547832f4115a60135d4309dc3e6596285101"
+        },
+        {
+          "provision_label": "Section 358",
+          "parts": [
+            {
+              "page": 102,
+              "start": 624,
+              "end": 2594
+            }
+          ],
+          "text_sha256": "032339bec5d00ff22adf3653ca9c1a5065ff1e827e1b30d175ca2a94605889b0"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "bnss_2023",
+        "title": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+        "act_number": "46 of 2023",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+        "source_listing_url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+        "local_filename": "awareness/bnss_2023.pdf",
+        "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe",
+        "acquired_at": "2026-12-06T03:33:15.341651+00:00",
+        "verified_at": "2026-12-06T03:33:15.341651+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 249,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 35",
+          "parts": [
+            {
+              "page": 13,
+              "start": 28,
+              "end": 3315
+            },
+            {
+              "page": 14,
+              "start": 0,
+              "end": 2225
+            }
+          ],
+          "text_sha256": "d315d879a4c0f69ed7a88e2762557d0d55ee41f4fe57110943bfa03d74d84375"
+        },
+        {
+          "provision_label": "Section 36",
+          "parts": [
+            {
+              "page": 14,
+              "start": 2225,
+              "end": 2852
+            }
+          ],
+          "text_sha256": "68018a1d993e031b1141f5211b7177bd3a6f778aec0761d014a51c82fa32a23c"
+        },
+        {
+          "provision_label": "Section 38",
+          "parts": [
+            {
+              "page": 15,
+              "start": 0,
+              "end": 178
+            }
+          ],
+          "text_sha256": "819e73bc7f0cdd9b116d8e0a2cf8f6497af0d0876f9c39104365e5c872a55f02"
+        },
+        {
+          "provision_label": "Section 43",
+          "parts": [
+            {
+              "page": 16,
+              "start": 0,
+              "end": 1790
+            }
+          ],
+          "text_sha256": "e464041dea1d5352ddf9182d2ed3738a48f2a208c886d878b4ed3db6d94d9501"
+        },
+        {
+          "provision_label": "Section 47",
+          "parts": [
+            {
+              "page": 17,
+              "start": 265,
+              "end": 721
+            }
+          ],
+          "text_sha256": "1d7c9bc514259a5c2e6e36417d0a06ecaa7e9586f37d950385d28e888a67b3c1"
+        },
+        {
+          "provision_label": "Section 48",
+          "parts": [
+            {
+              "page": 17,
+              "start": 721,
+              "end": 1694
+            }
+          ],
+          "text_sha256": "a6d6934b98304c1255b1aba5fe790893effd18dfa80db4e0621f72d012bd54f7"
+        },
+        {
+          "provision_label": "Section 56",
+          "parts": [
+            {
+              "page": 19,
+              "start": 2588,
+              "end": 2725
+            }
+          ],
+          "text_sha256": "864e2fee124cb52a467dfb8304acbf1b4ad2263e474d00d355b3002f91bdc6dc"
+        },
+        {
+          "provision_label": "Section 57",
+          "parts": [
+            {
+              "page": 19,
+              "start": 2725,
+              "end": 3010
+            }
+          ],
+          "text_sha256": "8568bb42f81dc837b0835f2e81e0185204a0f47a4d70dbccf66f258271248f9d"
+        },
+        {
+          "provision_label": "Section 58",
+          "parts": [
+            {
+              "page": 19,
+              "start": 3010,
+              "end": 3427
+            }
+          ],
+          "text_sha256": "5c313479e9a318966c88accf59c8ac6f56e39da2a4781501913a23bda5aca9d5"
+        },
+        {
+          "provision_label": "Section 173",
+          "parts": [
+            {
+              "page": 52,
+              "start": 2764,
+              "end": 4071
+            },
+            {
+              "page": 53,
+              "start": 0,
+              "end": 2981
+            }
+          ],
+          "text_sha256": "124a6aef3251293a10404d72c1565b2d8614407bf8b2f30ea64e740d597a48ca"
+        },
+        {
+          "provision_label": "Section 174",
+          "parts": [
+            {
+              "page": 53,
+              "start": 2981,
+              "end": 4318
+            },
+            {
+              "page": 54,
+              "start": 0,
+              "end": 196
+            }
+          ],
+          "text_sha256": "8d362d4e49e5a87af9b5bf4a01c695fe8ad173a07b9a80bec6a0ec44598294d2"
+        },
+        {
+          "provision_label": "Section 179",
+          "parts": [
+            {
+              "page": 55,
+              "start": 1659,
+              "end": 2641
+            }
+          ],
+          "text_sha256": "b4fd502de1967e8e7c50226e37f9de03c8ba0651ec22672c5a38a2bce6a22ea0"
+        },
+        {
+          "provision_label": "Section 193",
+          "parts": [
+            {
+              "page": 62,
+              "start": 1800,
+              "end": 3874
+            },
+            {
+              "page": 63,
+              "start": 0,
+              "end": 3175
+            }
+          ],
+          "text_sha256": "f7e1dfbdfc606232985871f0d4ef3a3dde51833e032d6dcaed0e9f279cace774"
+        },
+        {
+          "provision_label": "Section 396",
+          "parts": [
+            {
+              "page": 123,
+              "start": 2828,
+              "end": 4021
+            },
+            {
+              "page": 124,
+              "start": 0,
+              "end": 1253
+            }
+          ],
+          "text_sha256": "f2a3c23415ba7c2a4a63fa04db84d26e008703f97b12d93e4374a9cfa51f8ea8"
+        },
+        {
+          "provision_label": "Section 397",
+          "parts": [
+            {
+              "page": 124,
+              "start": 1253,
+              "end": 1822
+            }
+          ],
+          "text_sha256": "d3d9500c0c850ff601880b944f662c30f4b428ebae249fb1178c62725bcd68a0"
+        },
+        {
+          "provision_label": "Section 398",
+          "parts": [
+            {
+              "page": 124,
+              "start": 1822,
+              "end": 1968
+            }
+          ],
+          "text_sha256": "96a5116ba263619a23e1f1009e9f6b9f908dcf4a4b4566e9ab2fcc748f9cdce5"
+        },
+        {
+          "provision_label": "Section 479",
+          "parts": [
+            {
+              "page": 144,
+              "start": 1334,
+              "end": 3326
+            }
+          ],
+          "text_sha256": "e47b9043a0f302741c09e93fc9f8a5ed84b0f4088da9064ef4d19adae25ef942"
+        },
+        {
+          "provision_label": "Section 531",
+          "parts": [
+            {
+              "page": 156,
+              "start": 2381,
+              "end": 3692
+            }
+          ],
+          "text_sha256": "8643b32b87ad03832e3fcb662b31a3fca7e46dcc1d509de69e44affb878e0ac7"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "bsa_2023",
+        "title": "Bharatiya Sakshya Adhiniyam, 2023",
+        "act_number": "47 of 2023",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.mha.gov.in/files/documents/250882_english_01042024_0.pdf",
+        "source_listing_url": "https://www.mha.gov.in/files/documents/250882_english_01042024_0.pdf",
+        "local_filename": "awareness/bsa_2023.pdf",
+        "sha256": "13e2b6eb66add222c7262ccaa0b08d58e48ca22cdf0953f6541123ef039de239",
+        "acquired_at": "2026-12-06T03:33:16.754044+00:00",
+        "verified_at": "2026-12-06T03:33:16.754044+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 47,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Section 61",
+          "parts": [
+            {
+              "page": 22,
+              "start": 1853,
+              "end": 2149
+            }
+          ],
+          "text_sha256": "2b804c95fdb991629cee086698f39f353336801a843949310080dd44328a21e4"
+        },
+        {
+          "provision_label": "Section 62",
+          "parts": [
+            {
+              "page": 22,
+              "start": 2149,
+              "end": 2251
+            }
+          ],
+          "text_sha256": "4741c098dd502801ce4301b562d77b6403c0a0d641ad15cedc057dcef657d7f8"
+        },
+        {
+          "provision_label": "Section 63",
+          "parts": [
+            {
+              "page": 22,
+              "start": 2251,
+              "end": 3381
+            },
+            {
+              "page": 23,
+              "start": 0,
+              "end": 3946
+            },
+            {
+              "page": 24,
+              "start": 0,
+              "end": 591
+            }
+          ],
+          "text_sha256": "1f764fbf95837b377911bd259d9726b9fa41ef711ee81f617b3abb56f2fb7bbe"
+        },
+        {
+          "provision_label": "Section 170",
+          "parts": [
+            {
+              "page": 45,
+              "start": 510,
+              "end": 1516
+            }
+          ],
+          "text_sha256": "ef109c088b4decaf7568b0c02f5afb4bb2c07b6464a2e6d5c073d300bab420a3"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "constitution",
+        "title": "Constitution of India",
+        "act_number": "Constitution",
+        "jurisdiction": "India - Central source; state/local coverage not established",
+        "source_url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+        "source_listing_url": "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+        "local_filename": "awareness/constitution.pdf",
+        "sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608",
+        "acquired_at": "2026-12-06T03:27:18.109933+00:00",
+        "verified_at": "2026-12-06T03:27:18.109933+00:00",
+        "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+        "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim"
+      },
+      "expected_pages": 402,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Article 14",
+          "parts": [
+            {
+              "page": 37,
+              "start": 1491,
+              "end": 1646
+            }
+          ],
+          "text_sha256": "67b85c017af55537d8b7a6c96ee7c3011928808050661941a1051f824d387716"
+        },
+        {
+          "provision_label": "Article 15",
+          "parts": [
+            {
+              "page": 37,
+              "start": 1646,
+              "end": 2153
+            },
+            {
+              "page": 38,
+              "start": 0,
+              "end": 2377
+            },
+            {
+              "page": 39,
+              "start": 0,
+              "end": 295
+            }
+          ],
+          "text_sha256": "a0db830c145476d08d5e6f22ee8f7b6d87cf1fdbaaa94a09885b685a1e4a6920"
+        },
+        {
+          "provision_label": "Article 19",
+          "parts": [
+            {
+              "page": 40,
+              "start": 1557,
+              "end": 2059
+            },
+            {
+              "page": 41,
+              "start": 0,
+              "end": 2269
+            },
+            {
+              "page": 42,
+              "start": 0,
+              "end": 893
+            }
+          ],
+          "text_sha256": "6cfc14ccf825ab1329b414a849af8f5d02920a5545da0e7b428ebd872bc09227"
+        },
+        {
+          "provision_label": "Article 20",
+          "parts": [
+            {
+              "page": 42,
+              "start": 893,
+              "end": 1420
+            }
+          ],
+          "text_sha256": "1eaa6ac41c89e67b640b9f0b5cdf8641c29ab66a85dd34377a50d5fde8bb14d3"
+        },
+        {
+          "provision_label": "Article 21",
+          "parts": [
+            {
+              "page": 42,
+              "start": 1420,
+              "end": 1575
+            }
+          ],
+          "text_sha256": "360444562de31a39f577e2a6441234c58ad19d697be8dc3d2e91317203d6ad54"
+        },
+        {
+          "provision_label": "Article 21A",
+          "parts": [
+            {
+              "page": 42,
+              "start": 1575,
+              "end": 1761
+            }
+          ],
+          "text_sha256": "c34b15ba0b35aecc010a92230e5d50f0c7d4ebcad07b47a404b0ddd9be86d64c"
+        },
+        {
+          "provision_label": "Article 22",
+          "parts": [
+            {
+              "page": 42,
+              "start": 1761,
+              "end": 2254
+            },
+            {
+              "page": 43,
+              "start": 0,
+              "end": 2742
+            },
+            {
+              "page": 44,
+              "start": 0,
+              "end": 1995
+            },
+            {
+              "page": 45,
+              "start": 0,
+              "end": 88
+            }
+          ],
+          "text_sha256": "040fde36c79307f310b8e13dda809c9db478301dfd857dd59ea64c27d739b1e8"
+        },
+        {
+          "provision_label": "Article 23",
+          "parts": [
+            {
+              "page": 45,
+              "start": 88,
+              "end": 584
+            }
+          ],
+          "text_sha256": "e8cb313d82c2fd6c403f02ff71a9a2496ae4c12a7cdb6c165c1276fae5eb4c2c"
+        },
+        {
+          "provision_label": "Article 24",
+          "parts": [
+            {
+              "page": 45,
+              "start": 584,
+              "end": 810
+            }
+          ],
+          "text_sha256": "a2c18fa7307dab5e27a59f9c85d2e6f17f16b10625c873b1f48efc85b152852b"
+        },
+        {
+          "provision_label": "Article 25",
+          "parts": [
+            {
+              "page": 45,
+              "start": 810,
+              "end": 1906
+            }
+          ],
+          "text_sha256": "78d8cfa36a7015776c222054dbb8db7cd6b8d491e9f0693bcd932beb5b58a3ca"
+        },
+        {
+          "provision_label": "Article 32",
+          "parts": [
+            {
+              "page": 50,
+              "start": 94,
+              "end": 1147
+            }
+          ],
+          "text_sha256": "4e0a529c5cd5244381cf8a497f909ab721f38a3b0bc9ee0cf360b3c37cd5c796"
+        },
+        {
+          "provision_label": "Article 39A",
+          "parts": [
+            {
+              "page": 53,
+              "start": 319,
+              "end": 705
+            }
+          ],
+          "text_sha256": "41135c5ed2439d6cfebc70e6c50ea6bb170b3187a9546d4450b3a1e3f479deba"
+        },
+        {
+          "provision_label": "Article 226",
+          "parts": [
+            {
+              "page": 135,
+              "start": 1039,
+              "end": 2710
+            },
+            {
+              "page": 136,
+              "start": 0,
+              "end": 1433
+            }
+          ],
+          "text_sha256": "ac90a0d06004ad2c62cefc9e6d45c17d9b39a6cee1bff11d720e50fa9f2aea4a"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_vehicles_1988_historical",
+        "title": "The Motor Vehicles Act, 1988",
+        "act_number": "59 of 1988",
+        "jurisdiction": "India - Central legislation; provision-specific territorial applicability remains to be reviewed",
+        "source_url": "https://transport.delhi.gov.in/sites/default/files/Transport/generic_multiple_files/mv_act_1988.pdf",
+        "source_listing_url": "https://transport.delhi.gov.in/transport/acts-and-rules",
+        "local_filename": "a1988-59.pdf",
+        "sha256": "1515b622862fc1057f34b02f71e86bb2e37dd412005c2ab536c903e2b5ac2127",
+        "acquired_at": null,
+        "verified_at": "2026-12-04T04:43:09.750961+00:00",
+        "version_status": "Historical consolidation of unknown cutoff; byte-identical to the previously downloaded official Delhi Transport mirror. Omits the 2019 amendments; not a current-law source.",
+        "effective_date_status": "Unverified; staged commencement and applicable dates must be checked before answers"
+      },
+      "expected_pages": 111,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Historical principal Act section 2",
+          "parts": [
+            {
+              "page": 8,
+              "start": 743,
+              "end": 2976
+            },
+            {
+              "page": 9,
+              "start": 0,
+              "end": 3550
+            },
+            {
+              "page": 10,
+              "start": 0,
+              "end": 3755
+            },
+            {
+              "page": 11,
+              "start": 0,
+              "end": 2037
+            }
+          ],
+          "text_sha256": "33879f42f76261bc1227023c733261a86c38465fdc67a960d1efabd012965088"
+        },
+        {
+          "provision_label": "Historical principal Act section 3",
+          "parts": [
+            {
+              "page": 11,
+              "start": 2672,
+              "end": 3470
+            },
+            {
+              "page": 12,
+              "start": 0,
+              "end": 4
+            }
+          ],
+          "text_sha256": "f9ea120461f7838cefa982e1395102f44b3786e16a8d472198e5cdd816a66356"
+        },
+        {
+          "provision_label": "Historical principal Act section 4",
+          "parts": [
+            {
+              "page": 12,
+              "start": 4,
+              "end": 677
+            }
+          ],
+          "text_sha256": "4e2db35d5521af4a7873371412ef02e308d16612aa3a12e1f5d3d5fda50362e2"
+        },
+        {
+          "provision_label": "Historical principal Act section 5",
+          "parts": [
+            {
+              "page": 12,
+              "start": 677,
+              "end": 927
+            }
+          ],
+          "text_sha256": "9a3021e61126a9d6d486cb58f543ab1137fed36ecc161e036956f98ca3bafce6"
+        },
+        {
+          "provision_label": "Historical principal Act section 8",
+          "parts": [
+            {
+              "page": 12,
+              "start": 2243,
+              "end": 3732
+            },
+            {
+              "page": 13,
+              "start": 0,
+              "end": 2238
+            }
+          ],
+          "text_sha256": "df7fa4df8b71bb4d791271207231d54a8aacb2f5cc1f80d97cbd72a3c48cdc94"
+        },
+        {
+          "provision_label": "Historical principal Act section 9",
+          "parts": [
+            {
+              "page": 13,
+              "start": 2238,
+              "end": 3758
+            },
+            {
+              "page": 14,
+              "start": 0,
+              "end": 3624
+            },
+            {
+              "page": 15,
+              "start": 0,
+              "end": 199
+            }
+          ],
+          "text_sha256": "00c4394abc411ba0f08bb61996ae239e48aec051579d30426050b4f5d8045f0f"
+        },
+        {
+          "provision_label": "Historical principal Act section 14",
+          "parts": [
+            {
+              "page": 16,
+              "start": 2246,
+              "end": 3540
+            },
+            {
+              "page": 17,
+              "start": 0,
+              "end": 445
+            }
+          ],
+          "text_sha256": "123c8127fd4d88e2b6e2a2b24b3b51b6431c377ed88224b28fec07744e97d68d"
+        },
+        {
+          "provision_label": "Historical principal Act section 15",
+          "parts": [
+            {
+              "page": 17,
+              "start": 445,
+              "end": 3017
+            }
+          ],
+          "text_sha256": "6e635fba508d9e2fc113a12af24841a218a9b5d7dd2cdb1ba1291b4394bb27bf"
+        },
+        {
+          "provision_label": "Historical principal Act section 39",
+          "parts": [
+            {
+              "page": 26,
+              "start": 625,
+              "end": 1220
+            }
+          ],
+          "text_sha256": "572969d17205b1c0b3f3cf285c8913128f44006c8c052af27223a37f6ae773be"
+        },
+        {
+          "provision_label": "Historical principal Act section 56",
+          "parts": [
+            {
+              "page": 36,
+              "start": 500,
+              "end": 2828
+            }
+          ],
+          "text_sha256": "535cf96df0cf0c13753d41afb93398732daa3a0ee166e26c31b0f39a0332f3d9"
+        },
+        {
+          "provision_label": "Historical principal Act section 128",
+          "parts": [
+            {
+              "page": 69,
+              "start": 785,
+              "end": 1326
+            }
+          ],
+          "text_sha256": "5e337e51fc0492bb608606e722eaaac9c35d304791e334d070affb5231fee2b1"
+        },
+        {
+          "provision_label": "Historical principal Act section 129",
+          "parts": [
+            {
+              "page": 69,
+              "start": 1326,
+              "end": 2266
+            }
+          ],
+          "text_sha256": "e1948b419bf3ea6993670e612075d5c70f2b5b92c2a7f99cc682c9efedae302b"
+        },
+        {
+          "provision_label": "Historical principal Act section 130",
+          "parts": [
+            {
+              "page": 69,
+              "start": 2266,
+              "end": 4073
+            },
+            {
+              "page": 70,
+              "start": 0,
+              "end": 861
+            }
+          ],
+          "text_sha256": "75bb74bd906589bdd6280fc7f907703b42c081e85fcfde8c889f2c318b95166c"
+        },
+        {
+          "provision_label": "Historical principal Act section 132",
+          "parts": [
+            {
+              "page": 70,
+              "start": 1613,
+              "end": 2836
+            }
+          ],
+          "text_sha256": "d47193eb666bc7190f9517ecbcac209646be4844687722892c2702cf57ff17f3"
+        },
+        {
+          "provision_label": "Historical principal Act section 133",
+          "parts": [
+            {
+              "page": 70,
+              "start": 2836,
+              "end": 3279
+            }
+          ],
+          "text_sha256": "a306238cc9d2179e33534d0f877e4353a0b5ea867cd01a80b68a4b8010c3c907"
+        },
+        {
+          "provision_label": "Historical principal Act section 134",
+          "parts": [
+            {
+              "page": 70,
+              "start": 3279,
+              "end": 4279
+            },
+            {
+              "page": 71,
+              "start": 0,
+              "end": 1055
+            }
+          ],
+          "text_sha256": "716ffb184184db65c529cb85583ceaea1b146b50b7ed2951b0a71fd434392e98"
+        },
+        {
+          "provision_label": "Historical principal Act section 146",
+          "parts": [
+            {
+              "page": 75,
+              "start": 598,
+              "end": 3028
+            }
+          ],
+          "text_sha256": "8d86dd207f49bfef81316654d5c7d92467719b3fcd9bee12565a7af133bc57bc"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_vehicles_amendment_2019",
+        "title": "The Motor Vehicles (Amendment) Act, 2019",
+        "act_number": "32 of 2019",
+        "jurisdiction": "India - Central legislation; provision-specific territorial applicability remains to be reviewed",
+        "source_url": "https://egazette.gov.in/WriteReadData/2019/210413.pdf",
+        "source_listing_url": "https://egazette.gov.in/WriteReadData/2019/210413.pdf",
+        "local_filename": "Motor Vehicles (Amendment) Act, 2019.pdf",
+        "sha256": "488b7fc7b2051f4583501e6c06de8afb75a65a1de4f003cd8979f93c066b2b8d",
+        "acquired_at": null,
+        "verified_at": "2026-12-04T04:43:09.750961+00:00",
+        "version_status": "Official 2019 Gazette amendment; exact remote PDF hash reconfirmed 2026-12-05; separate from principal Act",
+        "effective_date_status": "Unverified; staged commencement and applicable dates must be checked before answers"
+      },
+      "expected_pages": 45,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "2019 amending Act section 2",
+          "parts": [
+            {
+              "page": 1,
+              "start": 661,
+              "end": 1798
+            },
+            {
+              "page": 2,
+              "start": 0,
+              "end": 1800
+            }
+          ],
+          "text_sha256": "9a395c693b64a899b5b8d7e18728ddde74611376ab109643951ce08738e7bd91"
+        },
+        {
+          "provision_label": "2019 amending Act section 3",
+          "parts": [
+            {
+              "page": 2,
+              "start": 1800,
+              "end": 2320
+            }
+          ],
+          "text_sha256": "bfbf7b2a5960db794d4ea82eb9beb2a9c4147c1172dc2e8cd875f3824d522371"
+        },
+        {
+          "provision_label": "2019 amending Act section 4",
+          "parts": [
+            {
+              "page": 2,
+              "start": 2320,
+              "end": 2900
+            },
+            {
+              "page": 3,
+              "start": 0,
+              "end": 801
+            }
+          ],
+          "text_sha256": "015f3ea9d8c7637de22ac2578990bc2c8e5aa5cc3d361ca9682001d35f23683a"
+        },
+        {
+          "provision_label": "2019 amending Act section 5",
+          "parts": [
+            {
+              "page": 3,
+              "start": 801,
+              "end": 1697
+            }
+          ],
+          "text_sha256": "80def9bea32a796b5ad060183d39e6d3edac6a8849874a1fb4b9ca50aec8a25f"
+        },
+        {
+          "provision_label": "2019 amending Act section 6",
+          "parts": [
+            {
+              "page": 3,
+              "start": 1697,
+              "end": 1855
+            }
+          ],
+          "text_sha256": "4f22015debf40e94eb8fffa87571cb4b1d19b2cc1df682a491747253c1170f29"
+        },
+        {
+          "provision_label": "2019 amending Act section 7",
+          "parts": [
+            {
+              "page": 3,
+              "start": 1855,
+              "end": 2311
+            }
+          ],
+          "text_sha256": "cc02c664e4361a9b4f6a80bf048d41dba1f15dfa51ff26639ca345a3fc595352"
+        },
+        {
+          "provision_label": "2019 amending Act section 8",
+          "parts": [
+            {
+              "page": 3,
+              "start": 2311,
+              "end": 3262
+            },
+            {
+              "page": 4,
+              "start": 0,
+              "end": 47
+            }
+          ],
+          "text_sha256": "5a904d94e7609514ff4e1e2095d75eea6637a608c25ddfb8e4cbc3ec6580f155"
+        },
+        {
+          "provision_label": "2019 amending Act section 9",
+          "parts": [
+            {
+              "page": 4,
+              "start": 47,
+              "end": 1538
+            }
+          ],
+          "text_sha256": "6640ef282a2f21198bb464468639a7bc594b8d23df0ba9fb300a00af0d81c7dd"
+        },
+        {
+          "provision_label": "2019 amending Act section 10",
+          "parts": [
+            {
+              "page": 4,
+              "start": 1538,
+              "end": 2232
+            }
+          ],
+          "text_sha256": "a8d03a8a67dffec050d92590945814a6df129be2479404f75bf031cbe46da767"
+        },
+        {
+          "provision_label": "2019 amending Act section 16",
+          "parts": [
+            {
+              "page": 6,
+              "start": 1865,
+              "end": 2019
+            }
+          ],
+          "text_sha256": "2d19e8b5af3da791edf1e2a9c7e3754392da41ea544628e77e61e1bf2f8bf851"
+        },
+        {
+          "provision_label": "2019 amending Act section 43",
+          "parts": [
+            {
+              "page": 17,
+              "start": 219,
+              "end": 737
+            }
+          ],
+          "text_sha256": "121b185188ba36698c5a3c7135894e158f82b25c6adaa5ae9563ab78360c2c69"
+        },
+        {
+          "provision_label": "2019 amending Act section 44",
+          "parts": [
+            {
+              "page": 17,
+              "start": 737,
+              "end": 1826
+            }
+          ],
+          "text_sha256": "97a5cdcb0f3a778c63486464112a4197aeb654c787a3d09686a8b1fd4bf2bd0f"
+        },
+        {
+          "provision_label": "2019 amending Act section 45",
+          "parts": [
+            {
+              "page": 17,
+              "start": 1826,
+              "end": 2775
+            }
+          ],
+          "text_sha256": "9dca8c8b4bfde62f34ab9bf3f8ef19a80f17c8fdddbfd65f9433693004a81eb9"
+        },
+        {
+          "provision_label": "2019 amending Act section 46",
+          "parts": [
+            {
+              "page": 17,
+              "start": 2775,
+              "end": 3097
+            },
+            {
+              "page": 18,
+              "start": 0,
+              "end": 567
+            }
+          ],
+          "text_sha256": "9188fd6d62e706de40538861ad9736c4e084dbca4feb7c1d1cde47909c471a4c"
+        },
+        {
+          "provision_label": "2019 amending Act section 50",
+          "parts": [
+            {
+              "page": 18,
+              "start": 2435,
+              "end": 2488
+            }
+          ],
+          "text_sha256": "1053b8f30e65b1627851a67702ea84575f3644cb1a39e1a80adc234eda14c2e3"
+        },
+        {
+          "provision_label": "2019 amending Act section 79 - inserts principal sections 194A-194F",
+          "parts": [
+            {
+              "page": 38,
+              "start": 570,
+              "end": 3310
+            },
+            {
+              "page": 39,
+              "start": 0,
+              "end": 389
+            }
+          ],
+          "text_sha256": "ff4f974c69ebd33ed2e34fc5cba3645ffea7f5eba8073d63f09c73542e82b12e"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "pocso_rules_2020",
+        "title": "Protection of Children from Sexual Offences Rules, 2020",
+        "act_number": "G.S.R. 165(E), 9 March 2020",
+        "jurisdiction": "India - Central rules",
+        "source_url": "https://www.ncpcr.gov.in/public/viewPdf/165648753162bbfe6bea3ba_pocso-rules-merged_2.pdf",
+        "source_listing_url": "https://www.ncpcr.gov.in/public/POCSO",
+        "local_filename": "awareness/pocso_rules_2020.pdf",
+        "sha256": "fc6818e64774da24c8fe6ebe7c267c8c205a993614f89db80204fcd6c1c3ad52",
+        "acquired_at": "2026-12-06T03:35:42.057889+00:00",
+        "verified_at": "2026-12-06T03:35:42.057889+00:00",
+        "version_status": "Official bilingual Gazette including 2020 Rules and corrigendum; English slices only",
+        "effective_date_status": "Rule 1 commencement retained in source; current-law activation review pending"
+      },
+      "expected_pages": 19,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "2020 Rules - English Gazette page 10",
+          "parts": [
+            {
+              "page": 10,
+              "start": 1144,
+              "end": 2038
+            }
+          ],
+          "text_sha256": "8471b3475f2fbe1b68f2f2da4773da6e5d432ae0ba9a087bd3ea27142fd5ad0d"
+        },
+        {
+          "provision_label": "2020 Rules - English Gazette page 11",
+          "parts": [
+            {
+              "page": 11,
+              "start": 0,
+              "end": 4824
+            }
+          ],
+          "text_sha256": "d210374e2e5276e13f1a3f6333379a23870f118d34072c93e2ded8da1474d534"
+        },
+        {
+          "provision_label": "2020 Rules - English Gazette page 12",
+          "parts": [
+            {
+              "page": 12,
+              "start": 0,
+              "end": 4636
+            }
+          ],
+          "text_sha256": "3d3cd71f2e63f9db32271b4e58fb7ce4c5a7e20c2bf0c5c37dd23b4ca69a3121"
+        },
+        {
+          "provision_label": "2020 Rules - English Gazette page 13",
+          "parts": [
+            {
+              "page": 13,
+              "start": 0,
+              "end": 4907
+            }
+          ],
+          "text_sha256": "ddf879b0a4663ef3c7a91133ce936bf4a326a5beaf154785b04b1dc29fae8109"
+        },
+        {
+          "provision_label": "2020 Rules - English Gazette page 14",
+          "parts": [
+            {
+              "page": 14,
+              "start": 0,
+              "end": 5370
+            }
+          ],
+          "text_sha256": "9af4a3cc4ae825ec4f61891e813bb7006c611633157401d718035b4399835999"
+        },
+        {
+          "provision_label": "2020 Rules - English Gazette page 15",
+          "parts": [
+            {
+              "page": 15,
+              "start": 0,
+              "end": 4172
+            }
+          ],
+          "text_sha256": "80f1e63d89608b6b3a643d42bf373cb0a27920e8cbc640b5c7cb2d404bd62062"
+        },
+        {
+          "provision_label": "2020 Rules - English Gazette page 16",
+          "parts": [
+            {
+              "page": 16,
+              "start": 0,
+              "end": 4708
+            }
+          ],
+          "text_sha256": "5e33562f89e1cb2060b04aed0824172386d6556f514cbad9f9ab8598176b8c4a"
+        },
+        {
+          "provision_label": "2020 Rules - English Gazette page 17",
+          "parts": [
+            {
+              "page": 17,
+              "start": 0,
+              "end": 3648
+            }
+          ],
+          "text_sha256": "b7810653c65829f97969010a04bada89a48db92debc05a7b31a0489f9e02b931"
+        },
+        {
+          "provision_label": "2020 Rules - English Gazette page 18",
+          "parts": [
+            {
+              "page": 18,
+              "start": 0,
+              "end": 1618
+            }
+          ],
+          "text_sha256": "974186476da5a3518a89d6bb4fc6ca84d9765994a22c051ffde559f2c46946f8"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_2019",
+        "title": "Motor Vehicles Act - commencement 2019",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://cgtransport.gov.in/GadgetPDF_File/28082019_S.O.%203110%28E%29%20dated%2028%20august%202019%20regarding%20implementation%20of%20certain%20sections%20of%20Motor%20Vehicles%20%28Amendment%29%20Act%2C%202019.pdf",
+        "source_listing_url": "https://cgtransport.gov.in/GadgetPDF_File/28082019_S.O.%203110%28E%29%20dated%2028%20august%202019%20regarding%20implementation%20of%20certain%20sections%20of%20Motor%20Vehicles%20%28Amendment%29%20Act%2C%202019.pdf",
+        "local_filename": "awareness/motor_commencement_2019.pdf",
+        "sha256": "08d5c7db21cced4ccc0407d30792e353c5b46dba24c67d9f0c802f4bb9c1f62c",
+        "acquired_at": "2026-12-05T18:00:02.380641+00:00",
+        "verified_at": "2026-12-05T18:00:02.380641+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 3,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2019 - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 1081
+            }
+          ],
+          "text_sha256": "0d606e15ecdf86fb8a2b2eecfe35e252dab79e80cfaea11d8b8078469a5866ae"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2019 - source page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 1178
+            }
+          ],
+          "text_sha256": "a90bcbcfbb05a0cb23ffac6375d318f6a0ba6aa2edf2aa38c107bd731d8a2ae9"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2019 - source page 3",
+          "parts": [
+            {
+              "page": 3,
+              "start": 0,
+              "end": 933
+            }
+          ],
+          "text_sha256": "6f21d656ed71ca159e785dbe2f32579cae9d77215b774904bd79330a1af3f583"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_section_1",
+        "title": "Motor Vehicles Act - commencement section 1",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://cgtransport.gov.in/GadgetPDF_File/30082019_S.O.%203147%28E%29%20dated%2030%20August%202019%20regarding%20implementation%20of%20Section%201%20of%20the%20MV%20%28Amendment%29%20Act%2C%202019.pdf",
+        "source_listing_url": "https://cgtransport.gov.in/GadgetPDF_File/30082019_S.O.%203147%28E%29%20dated%2030%20August%202019%20regarding%20implementation%20of%20Section%201%20of%20the%20MV%20%28Amendment%29%20Act%2C%202019.pdf",
+        "local_filename": "awareness/motor_commencement_section_1.pdf",
+        "sha256": "1870da17ee746197f6f58933af096dd9219a2ec1d6f391bd01e9a618d7480353",
+        "acquired_at": "2026-12-05T18:00:12.490689+00:00",
+        "verified_at": "2026-12-05T18:00:12.490689+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 1,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement section 1 - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 1523
+            }
+          ],
+          "text_sha256": "08c6a5e22fd6cb7b6f9a03ff43367c2fc05291d264b6c516a14522ee5d081c3f"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_2020_gazette",
+        "title": "Motor Vehicles Act - commencement 2020 gazette",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://egazette.gov.in/WriteReadData/2020/222015.pdf",
+        "source_listing_url": "https://egazette.gov.in/WriteReadData/2020/222015.pdf",
+        "local_filename": "awareness/motor_commencement_2020_gazette.pdf",
+        "sha256": "63d28e00d3267f163f3719d105d530d31b4d9ba209089fb7361b9334ec3b0a79",
+        "acquired_at": "2026-12-05T18:02:34.726704+00:00",
+        "verified_at": "2026-12-05T18:02:34.726704+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 2,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2020 gazette - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 935
+            }
+          ],
+          "text_sha256": "3f3dc7798c38fada14e3399eece1d67994b2cb5bf96001b484bfb0b65bc7b1fe"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2020 gazette - source page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 949
+            }
+          ],
+          "text_sha256": "e13cd187d1e9ef397113a3190bf0cf901aadfac8eca58aa8f5f48d62ff2fb546"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_recall_2021_gazette",
+        "title": "Motor Vehicles Act - commencement recall 2021 gazette",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://egazette.gov.in/WriteReadData/2021/225940.pdf",
+        "source_listing_url": "https://egazette.gov.in/WriteReadData/2021/225940.pdf",
+        "local_filename": "awareness/motor_commencement_recall_2021_gazette.pdf",
+        "sha256": "6c5ea3c29b1d656659a9bfb6d0296f214f74c8386a9dda15276f3c6e093c309a",
+        "acquired_at": "2026-12-05T18:02:34.727788+00:00",
+        "verified_at": "2026-12-05T18:02:34.727788+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 1,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement recall 2021 gazette - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 1475
+            }
+          ],
+          "text_sha256": "e28bdb872e7ee97b67572f4bac47a80316281f601e50c2b88eaee098297a4cdf"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_2021_gazette",
+        "title": "Motor Vehicles Act - commencement 2021 gazette",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://egazette.gov.in/WriteReadData/2021/226325.pdf",
+        "source_listing_url": "https://egazette.gov.in/WriteReadData/2021/226325.pdf",
+        "local_filename": "awareness/motor_commencement_2021_gazette.pdf",
+        "sha256": "aa2091725f0ff990f3407bb9e965b62cba6dc407d3d8d4640d8bae48eecf134a",
+        "acquired_at": "2026-12-05T18:00:04.480877+00:00",
+        "verified_at": "2026-12-05T18:00:04.480877+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 3,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2021 gazette - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 888
+            }
+          ],
+          "text_sha256": "07ccbfea28c8e2ad9e823096e169e9c011875e5da3ef6339dec2cde3b39adea1"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2021 gazette - source page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 1125
+            }
+          ],
+          "text_sha256": "796c4f4b3e7b1b477df10521c338868137d7e81e33a32ed85ae01dda7db6e4a7"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2021 gazette - source page 3",
+          "parts": [
+            {
+              "page": 3,
+              "start": 0,
+              "end": 509
+            }
+          ],
+          "text_sha256": "f2db1918b98296fb13bbeb5a7331756a85bdc601e4e1671a180ec0fef666e7dc"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_helmet_2022_gazette",
+        "title": "Motor Vehicles Act - commencement helmet 2022 gazette",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://egazette.gov.in/WriteReadData/2022/233439.pdf",
+        "source_listing_url": "https://egazette.gov.in/WriteReadData/2022/233439.pdf",
+        "local_filename": "awareness/motor_commencement_helmet_2022_gazette.pdf",
+        "sha256": "15219c848003fb7eb30b0b4f5656f8ecbc5bf862f5eb7e706c842805cbc7b755",
+        "acquired_at": "2026-12-05T18:02:34.727788+00:00",
+        "verified_at": "2026-12-05T18:02:34.727788+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 1,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement helmet 2022 gazette - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 1453
+            }
+          ],
+          "text_sha256": "adaef6ecf3b254c6c9925ea5496debdbbaa02feb9cb2364d59322333402e09a8"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_2022_gazette",
+        "title": "Motor Vehicles Act - commencement 2022 gazette",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://egazette.gov.in/WriteReadData/2022/233754.pdf",
+        "source_listing_url": "https://egazette.gov.in/WriteReadData/2022/233754.pdf",
+        "local_filename": "awareness/motor_commencement_2022_gazette.pdf",
+        "sha256": "df725f97dbeac03eb12f308e31a49219251b458e87e738031fdfdb7aead37537",
+        "acquired_at": "2026-12-05T18:00:07.147588+00:00",
+        "verified_at": "2026-12-05T18:00:07.147588+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 2,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2022 gazette - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 962
+            }
+          ],
+          "text_sha256": "5ce098c160101877b26e6aea56a6cfce541f86db66a3d2391cdd5ee74b4ce7a3"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2022 gazette - source page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 928
+            }
+          ],
+          "text_sha256": "242339e36b17e45c5997e027488089610e50c951f6a43af8daaa4f1d8d0c51fb"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_jan_vishwas_2023",
+        "title": "Motor Vehicles Act - jan vishwas 2023",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://www.pci.gov.in/media/documents/19-1_circular_25102023.pdf",
+        "source_listing_url": "https://www.pci.gov.in/media/documents/19-1_circular_25102023.pdf",
+        "local_filename": "awareness/motor_jan_vishwas_2023.pdf",
+        "sha256": "244f2f34752667eb50143f789ea37d2b199e86772a131b360fa6ef7a254ec40b",
+        "acquired_at": "2026-12-05T18:00:02.383321+00:00",
+        "verified_at": "2026-12-05T18:00:02.383321+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 73,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2023 - source page 49",
+          "parts": [
+            {
+              "page": 49,
+              "start": 1248,
+              "end": 1644
+            }
+          ],
+          "text_sha256": "2741982b395cf669e8ac4b2d8d217b72a80f0a7c054afd00f5f57228887bb338"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2023 - source page 50",
+          "parts": [
+            {
+              "page": 50,
+              "start": 0,
+              "end": 1347
+            }
+          ],
+          "text_sha256": "c2d94a410428ce5ee1bf4d77d09e050fd515fe72f00e18a55adae97140daf1e3"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_2025_gazette",
+        "title": "Motor Vehicles Act - commencement 2025 gazette",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://egazette.gov.in/WriteReadData/2025/260182.pdf",
+        "source_listing_url": "https://egazette.gov.in/WriteReadData/2025/260182.pdf",
+        "local_filename": "awareness/motor_commencement_2025_gazette.pdf",
+        "sha256": "cf10af1f29332e881fa57120a765f5188c7d90ab517e0c6ee20e9b8d68972ccc",
+        "acquired_at": "2026-12-05T18:00:09.408670+00:00",
+        "verified_at": "2026-12-05T18:00:09.408670+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 2,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2025 gazette - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 868
+            }
+          ],
+          "text_sha256": "6f4d56760f58ba8056c4afffb7dceb23d3d84a36059bc56c2c339df63b6e85c3"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2025 gazette - source page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 882
+            }
+          ],
+          "text_sha256": "2a1818d37557c3e3251b8ce83b631ff36d4aace06d9e42f0ee0507d63f873b22"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_jan_vishwas_2026",
+        "title": "Motor Vehicles Act - jan vishwas 2026",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://coal.gov.in/sites/default/files/2026-06/29-06-2026d-act.pdf",
+        "source_listing_url": "https://coal.gov.in/sites/default/files/2026-06/29-06-2026d-act.pdf",
+        "local_filename": "awareness/motor_jan_vishwas_2026.pdf",
+        "sha256": "d38327aac56a1dd06d44caed79eba8c328c82d981f9060edb6f8232176fb3ea6",
+        "acquired_at": "2026-12-05T18:00:14.235133+00:00",
+        "verified_at": "2026-12-05T18:00:14.235133+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 186,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 71",
+          "parts": [
+            {
+              "page": 71,
+              "start": 1234,
+              "end": 2135
+            }
+          ],
+          "text_sha256": "a2e635dcfd12d5b98ceaab919cca53a65585a5962fcf5bbe20674ff9a0cb13e5"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 72",
+          "parts": [
+            {
+              "page": 72,
+              "start": 0,
+              "end": 2028
+            }
+          ],
+          "text_sha256": "eda3ac67d2df0479f40790d7e6b556ab8aac998394e0498220bb5d82b2b4224b"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 73",
+          "parts": [
+            {
+              "page": 73,
+              "start": 0,
+              "end": 2421
+            }
+          ],
+          "text_sha256": "0fd4f81081524fc14dd389003ffddcfdf5281400f64668127509bb313fa8cd01"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 74",
+          "parts": [
+            {
+              "page": 74,
+              "start": 0,
+              "end": 2221
+            }
+          ],
+          "text_sha256": "5149e8830fcc2cf1f700bc4ebe53fa853a85b1ce2c97573b1f25554ac75f6d30"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 75",
+          "parts": [
+            {
+              "page": 75,
+              "start": 0,
+              "end": 2677
+            }
+          ],
+          "text_sha256": "837714c324fbf3af72d3d0a2bf0c638fe40eb2f8d0e458008474c950cadf3648"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 76",
+          "parts": [
+            {
+              "page": 76,
+              "start": 0,
+              "end": 1826
+            }
+          ],
+          "text_sha256": "cff285940b917ff98ce0b4eac7951e1d91feb1d12e3c68d5914a5e00e7f38eed"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 77",
+          "parts": [
+            {
+              "page": 77,
+              "start": 0,
+              "end": 2092
+            }
+          ],
+          "text_sha256": "a89303ccff71408dfa0263b634179e738b9332519430c8ad8dc719fe3420cbe4"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 78",
+          "parts": [
+            {
+              "page": 78,
+              "start": 0,
+              "end": 1960
+            }
+          ],
+          "text_sha256": "09ef33c546dd9e0f76569c4b8ae1117acde8f9e04b43f89ad2871bf1ae6f0697"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - jan vishwas 2026 - source page 79",
+          "parts": [
+            {
+              "page": 79,
+              "start": 0,
+              "end": 1509
+            }
+          ],
+          "text_sha256": "c21c765631ba8bb3a0529a6d84665eeb3d67747deb6e30174a965689e244876f"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_commencement_2026_gazette",
+        "title": "Motor Vehicles Act - commencement 2026 gazette",
+        "act_number": "Motor amendment/commencement supporting instrument",
+        "jurisdiction": "India - Central legislation",
+        "source_url": "https://egazette.gov.in/WriteReadData/2026/274798.pdf",
+        "source_listing_url": "https://egazette.gov.in/WriteReadData/2026/274798.pdf",
+        "local_filename": "awareness/motor_commencement_2026_gazette.pdf",
+        "sha256": "4174e3ed2f696d5393fc39c58ce89f2fe6460f7cb203fdd7f44da5596cd26b22",
+        "acquired_at": "2026-12-05T18:00:09.929270+00:00",
+        "verified_at": "2026-12-05T18:00:09.929270+00:00",
+        "version_status": "Official amendment/notification snapshot; not an automatic consolidation",
+        "effective_date_status": "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act"
+      },
+      "expected_pages": 2,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2026 gazette - source page 1",
+          "parts": [
+            {
+              "page": 1,
+              "start": 0,
+              "end": 951
+            }
+          ],
+          "text_sha256": "7ef65c3b7dd29e0a35604407bcd6988115d57b1a2e2e6933615562a26707b1a0"
+        },
+        {
+          "provision_label": "Motor Vehicles Act - commencement 2026 gazette - source page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 966
+            }
+          ],
+          "text_sha256": "7e7eab539cfe7bb0e44270718a760fb1143f6a7f0d2d9c92362cb284edf03d88"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "cyber_dos_donts",
+        "title": "CERT-In Cyber Security Do's and Don'ts",
+        "act_number": "Official security guidance - not legislation",
+        "jurisdiction": "India - general cyber safety guidance",
+        "source_url": "https://cert-in.org.in/PDF/Dos_and_Donts.pdf",
+        "source_listing_url": "https://cert-in.org.in/AwarenessBooklets.jsp",
+        "local_filename": "awareness/cyber_dos_donts.pdf",
+        "sha256": "a02a0249d8aeb32d6cc1391b3b65e2328720ca87f3f98a50327623e0e0e0f7bd",
+        "acquired_at": "2026-12-06T03:43:51.646107+00:00",
+        "verified_at": "2026-12-06T03:43:51.646107+00:00",
+        "version_status": "Official CERT-In booklet linked from Awareness Booklets on acquisition date; not bank/platform policy",
+        "effective_date_status": "Practical security guidance; does not establish legal deadlines or guarantee recovery"
+      },
+      "expected_pages": 9,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "CERT-In security guidance - page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 1693
+            }
+          ],
+          "text_sha256": "d10c102d8c4ad7faf6836275a6cc0dca50b26faf07ca0143e65fe40b4a166e98"
+        },
+        {
+          "provision_label": "CERT-In security guidance - page 3",
+          "parts": [
+            {
+              "page": 3,
+              "start": 0,
+              "end": 398
+            }
+          ],
+          "text_sha256": "3adc53adefb3723cae54b8d729a1a63fda720d76b307fd1e7ea0a0fa15aaa2a1"
+        },
+        {
+          "provision_label": "CERT-In security guidance - page 4",
+          "parts": [
+            {
+              "page": 4,
+              "start": 0,
+              "end": 476
+            }
+          ],
+          "text_sha256": "5200fdb23d291dfbb1ac08628c353fb9400156140aa9807de3ebd4427002e2c8"
+        },
+        {
+          "provision_label": "CERT-In security guidance - page 5",
+          "parts": [
+            {
+              "page": 5,
+              "start": 0,
+              "end": 405
+            }
+          ],
+          "text_sha256": "24a1b0c7708d514db47b6e7e76ef97706dea81de7c92db156c37d94d7083a631"
+        },
+        {
+          "provision_label": "CERT-In security guidance - page 6",
+          "parts": [
+            {
+              "page": 6,
+              "start": 0,
+              "end": 820
+            }
+          ],
+          "text_sha256": "5958c2f999c7951b8c5e03afdda1ca1970c85201ed8ba06ed01e1720024a7d31"
+        },
+        {
+          "provision_label": "CERT-In security guidance - page 7",
+          "parts": [
+            {
+              "page": 7,
+              "start": 0,
+              "end": 700
+            }
+          ],
+          "text_sha256": "33852c1ced45023c208f0c83ef3928f57131ef97e2a92ff47eb0b4af098335aa"
+        },
+        {
+          "provision_label": "CERT-In security guidance - page 8",
+          "parts": [
+            {
+              "page": 8,
+              "start": 0,
+              "end": 596
+            }
+          ],
+          "text_sha256": "384ca3195f274c41812a1fe5110397d7e5bc7a1454af663c43d2acfe49917a26"
+        },
+        {
+          "provision_label": "CERT-In security guidance - page 9",
+          "parts": [
+            {
+              "page": 9,
+              "start": 0,
+              "end": 1055
+            }
+          ],
+          "text_sha256": "e821b7c352b364fc8cc2a836418a563a76be515e34b23a7c930750306cb9962f"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "domestic_violence_rules_2006",
+        "title": "Protection of Women from Domestic Violence Rules, 2006 - official Act/Rules compilation",
+        "act_number": "Central Rules under Act 43 of 2005",
+        "jurisdiction": "India - Central rules; Goa government publication mirror",
+        "source_url": "https://goaprintingpress.gov.in/wp-content/uploads/2025/02/Protection-of-women-from-Domestic-Violence-Act-2005.pdf",
+        "source_listing_url": "https://goaprintingpress.gov.in/wp-content/uploads/2025/02/Protection-of-women-from-Domestic-Violence-Act-2005.pdf",
+        "local_filename": "awareness/domestic_violence_act_rules.pdf",
+        "sha256": "bd18d246b1ee7a0ad4afc6451a5bce298763768fe51510d515d5d82cc23aa55b",
+        "acquired_at": "2026-12-06T03:49:57.722629+00:00",
+        "verified_at": "2026-12-06T03:49:57.722629+00:00",
+        "version_status": "Official government compilation; selected central Rules only; not proof of current judicial interpretation",
+        "effective_date_status": "Rule 1 commencement retained; version/current-law answer review pending"
+      },
+      "expected_pages": 54,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "2006 Central Rules - Rule 1",
+          "parts": [
+            {
+              "page": 20,
+              "start": 1886,
+              "end": 2077
+            }
+          ],
+          "text_sha256": "262e43ded82653da65562d735815c17d67f52808a6545d8b761bb9e45c9208b6"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 2",
+          "parts": [
+            {
+              "page": 20,
+              "start": 2077,
+              "end": 2237
+            },
+            {
+              "page": 21,
+              "start": 0,
+              "end": 480
+            }
+          ],
+          "text_sha256": "c1585c7d57204b8db0de9630a893a1117560abddfeea8b6b6197be0ff31981b0"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 4",
+          "parts": [
+            {
+              "page": 21,
+              "start": 1103,
+              "end": 1918
+            }
+          ],
+          "text_sha256": "8294ec461ecd28d35488fcfd75b223abe00c84326e171c7887f668601a830104"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 5",
+          "parts": [
+            {
+              "page": 21,
+              "start": 1918,
+              "end": 2631
+            },
+            {
+              "page": 22,
+              "start": 0,
+              "end": 8
+            }
+          ],
+          "text_sha256": "f73c1f5645caccaf96b74e3a360195526a8f5fc9a81603064ce1d4ce39308db6"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 6",
+          "parts": [
+            {
+              "page": 22,
+              "start": 8,
+              "end": 756
+            }
+          ],
+          "text_sha256": "89e6c776af2ed75838e3410ac8eb3222b8f501fba2de7582647754162eadbb3b"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 7",
+          "parts": [
+            {
+              "page": 22,
+              "start": 756,
+              "end": 924
+            }
+          ],
+          "text_sha256": "ad61f93faf79e5e67cb6c85723f7c5aef5acf0a7c0d80266f4354cc775761a21"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 8",
+          "parts": [
+            {
+              "page": 22,
+              "start": 924,
+              "end": 2464
+            },
+            {
+              "page": 23,
+              "start": 0,
+              "end": 1463
+            }
+          ],
+          "text_sha256": "576c6c07d67fd286da5f9918fafd83e11e913cb5cec20f7c2110806895e440d9"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 9",
+          "parts": [
+            {
+              "page": 23,
+              "start": 1463,
+              "end": 2193
+            }
+          ],
+          "text_sha256": "af79a4da0629b61cb27cf6c39c635de523b65d07f9621dd6ccb901684f4f0ce5"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 10",
+          "parts": [
+            {
+              "page": 23,
+              "start": 2193,
+              "end": 2731
+            },
+            {
+              "page": 24,
+              "start": 0,
+              "end": 1194
+            }
+          ],
+          "text_sha256": "5a5dd0b3c1c50adaf78165e65c0e7a6028dde4d9c8cc8642b42aa362bb3d8e6a"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 11",
+          "parts": [
+            {
+              "page": 24,
+              "start": 1194,
+              "end": 2884
+            },
+            {
+              "page": 25,
+              "start": 0,
+              "end": 985
+            }
+          ],
+          "text_sha256": "4caa5bd5b03d360ac57128c17cc3d04cddf146bcfcb13dc8dd8df96eb81af0e4"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 12",
+          "parts": [
+            {
+              "page": 25,
+              "start": 985,
+              "end": 2849
+            },
+            {
+              "page": 26,
+              "start": 0,
+              "end": 808
+            }
+          ],
+          "text_sha256": "c696b1ed47e3e18971fa4fe0726a86349f31e52ff7d163c74b5350abefcc7fc1"
+        },
+        {
+          "provision_label": "2006 Central Rules - Rule 17",
+          "parts": [
+            {
+              "page": 29,
+              "start": 1398,
+              "end": 2337
+            },
+            {
+              "page": 30,
+              "start": 0,
+              "end": 9
+            }
+          ],
+          "text_sha256": "baf0b9b3819929663a9d01cc267da123fba8147172bac11e21dfa9657a5aa58a"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "posh_rules_2013",
+        "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Rules, 2013",
+        "act_number": "G.S.R. 769(E), 9 December 2013",
+        "jurisdiction": "India - Central rules",
+        "source_url": "https://www.nrsc.gov.in/nrscnew/assets/pdf/SH_Rules,_2013.pdf",
+        "source_listing_url": "https://www.nrsc.gov.in/nrscnew/IC_POSH.php?lang_code=en",
+        "local_filename": "awareness/posh_rules_2013.pdf",
+        "sha256": "d372e3dbc83f1f960ed9d4c9f2204eac2f716c70688a8e299c75e03753c8f09d",
+        "acquired_at": "2026-12-06T03:56:03.811793+00:00",
+        "verified_at": "2026-12-06T03:56:03.811793+00:00",
+        "version_status": "Official 2013 Gazette PDF published by NRSC; selected English rules only",
+        "effective_date_status": "Rule 1 provides commencement on Gazette publication; source date 9 December 2013; current-law activation review pending"
+      },
+      "expected_pages": 6,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "2013 Central Rules - Rule 1",
+          "parts": [
+            {
+              "page": 4,
+              "start": 596,
+              "end": 847
+            }
+          ],
+          "text_sha256": "be413b06b010bb82d4d809812fe4a67669ab9599765b4c0608ba5a83bb018ec6"
+        },
+        {
+          "provision_label": "2013 Central Rules - Rule 2",
+          "parts": [
+            {
+              "page": 4,
+              "start": 847,
+              "end": 1649
+            }
+          ],
+          "text_sha256": "398a672535e9f857ecd64fbbcad3736acc661a06347d34b2ad4f5925d05e512f"
+        },
+        {
+          "provision_label": "2013 Central Rules - Rule 6",
+          "parts": [
+            {
+              "page": 4,
+              "start": 3636,
+              "end": 3853
+            },
+            {
+              "page": 5,
+              "start": 0,
+              "end": 1191
+            }
+          ],
+          "text_sha256": "a29025880fe576ba6540b6729d1430f7b8f0fcf7b59de2179d98ef1934c1f0d1"
+        },
+        {
+          "provision_label": "2013 Central Rules - Rule 7",
+          "parts": [
+            {
+              "page": 5,
+              "start": 1191,
+              "end": 2899
+            }
+          ],
+          "text_sha256": "419d8c83e513de74db6cc5f69c70ed2a4d5fe78d9063e1ccb3006b1bae1fab67"
+        },
+        {
+          "provision_label": "2013 Central Rules - Rule 8",
+          "parts": [
+            {
+              "page": 5,
+              "start": 2899,
+              "end": 3362
+            }
+          ],
+          "text_sha256": "5326e39bebeb5a4a8f60707dc9809ffca047ab0f079d33c41b75617929eed41b"
+        },
+        {
+          "provision_label": "2013 Central Rules - Rule 9",
+          "parts": [
+            {
+              "page": 5,
+              "start": 3362,
+              "end": 3910
+            },
+            {
+              "page": 6,
+              "start": 0,
+              "end": 67
+            }
+          ],
+          "text_sha256": "1ca305a643208d36ec598e567e5849b863281f4daa287df66be952c96b6d4f13"
+        },
+        {
+          "provision_label": "2013 Central Rules - Rule 10",
+          "parts": [
+            {
+              "page": 6,
+              "start": 67,
+              "end": 646
+            }
+          ],
+          "text_sha256": "4862a52973433994b9fa5c1d00e39460e9c92e5688709e9a64069d971f3b67b0"
+        },
+        {
+          "provision_label": "2013 Central Rules - Rule 11",
+          "parts": [
+            {
+              "page": 6,
+              "start": 646,
+              "end": 1129
+            }
+          ],
+          "text_sha256": "b8b6626a5e5cedeec207084d778b140cf48c8c862cd6b083f2317a9c82ed6029"
+        },
+        {
+          "provision_label": "2013 Central Rules - Rule 12",
+          "parts": [
+            {
+              "page": 6,
+              "start": 1129,
+              "end": 1375
+            }
+          ],
+          "text_sha256": "65537a8c3d589371e3b34396f8f9ca4ef4661322401710d2d549d2684aa5432f"
+        }
+      ]
+    }
+  ]
+}
