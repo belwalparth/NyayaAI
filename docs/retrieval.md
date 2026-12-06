@@ -1532,3 +1532,15 @@ everyday question reveals a gap.
 
 Learning check: trace one manifest excerpt into its source PDF and explain why
 an unchanged excerpt can reuse its vector, while a changed embedding model cannot.
+
+The focused Rights & Police expansion uses a separate
+`data/raw/awareness/rights_police.manifest.json`, leaving the first 222 excerpt
+identities intact. Pass it to `scripts.index_awareness --manifest` to inspect or
+resume only that batch. `python -m scripts.evaluate_rights_police` validates the
+13 public synthetic questions offline; `--live` embeds those questions and
+searches both batches. It generates no answers and checks retrieved records
+against the pinned source slices. A top-five hit shows evidence was retrieved;
+it does not prove legal applicability, completeness or a supported final answer.
+
+Learning check: inspect the retrieved property-return or legal-aid provisions
+and identify a qualification that a plain-language answer must preserve.

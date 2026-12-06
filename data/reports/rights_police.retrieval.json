@@ -1,0 +1,556 @@
+{
+  "recorded_at_utc": "2026-12-06T04:15:02.586185+00:00",
+  "cases": 13,
+  "search_corpora": 30,
+  "search_chunks": 261,
+  "model": {
+    "model": "text-embedding-3-small",
+    "dimensions": 1536,
+    "provider": "openai"
+  },
+  "query_input_tokens": 259,
+  "query_embedding_requests": 13,
+  "generation_requests": 0,
+  "paid_api_calls": true,
+  "notes": [
+    "Exploratory top-five retrieval, not legal accuracy or an answer-quality benchmark.",
+    "Pass means at least one expected provision occurs in the top five.",
+    "All-question searches include the original awareness batch and this expansion.",
+    "Version, transition, exceptions and public answer activation remain separate reviews."
+  ],
+  "results": [
+    {
+      "id": "rp01",
+      "question": "The police station refused to register my complaint about a cognizable offence. Where can I escalate it?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 173"
+        ],
+        [
+          "bnss_2023",
+          "Section 175"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 173",
+          "similarity": 0.546600010275468
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 174",
+          "similarity": 0.505125885316319
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 175",
+          "similarity": 0.5018422649744685
+        },
+        {
+          "document_id": "posh_rules_2013",
+          "provision_label": "2013 Central Rules - Rule 6",
+          "similarity": 0.4959308280212733
+        },
+        {
+          "document_id": "domestic_violence_rules_2006",
+          "provision_label": "2006 Central Rules - Rule 17",
+          "similarity": 0.4923116063313031
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp02",
+      "question": "I am a woman called to the police station only as a witness. Must I attend there?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 179"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 179",
+          "similarity": 0.5241188599679988
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 180",
+          "similarity": 0.47544103194590126
+        },
+        {
+          "document_id": "pocso_2012",
+          "provision_label": "Section 24",
+          "similarity": 0.431522424248041
+        },
+        {
+          "document_id": "domestic_violence_2005",
+          "provision_label": "Section 5",
+          "similarity": 0.4222553502630735
+        },
+        {
+          "document_id": "posh_rules_2013",
+          "provision_label": "2013 Central Rules - Rule 7",
+          "similarity": 0.41304718575408017
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp03",
+      "question": "The police wrote down my witness statement during investigation. Am I supposed to sign it?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 181"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 181",
+          "similarity": 0.48705700636783766
+        },
+        {
+          "document_id": "pocso_2012",
+          "provision_label": "Section 24",
+          "similarity": 0.4789482278642907
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 36",
+          "similarity": 0.46154913518147866
+        },
+        {
+          "document_id": "pocso_2012",
+          "provision_label": "Section 25",
+          "similarity": 0.45785095572917855
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 180",
+          "similarity": 0.45585742128504414
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp04",
+      "question": "When police search my house, should independent witnesses be present and should I get a list of things seized?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 103"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 103",
+          "similarity": 0.5234951711285133
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 105",
+          "similarity": 0.5000061823673593
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 106",
+          "similarity": 0.4806888384465643
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 185",
+          "similarity": 0.4703242921714397
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 36",
+          "similarity": 0.4510024323291171
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp05",
+      "question": "Does a police search and seizure have to be recorded using audio-video means?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 105"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 105",
+          "similarity": 0.6108223416791054
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 185",
+          "similarity": 0.5200191254057015
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 180",
+          "similarity": 0.44633548542631774
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 106",
+          "similarity": 0.44247586014505425
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 103",
+          "similarity": 0.44168370590896266
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp06",
+      "question": "Police seized my phone. What provisions let a Magistrate arrange return or custody of seized property?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 503"
+        ],
+        [
+          "bnss_2023",
+          "Section 497"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 106",
+          "similarity": 0.646020310478726
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 503",
+          "similarity": 0.6190671373251699
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 497",
+          "similarity": 0.5734732200379457
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 498",
+          "similarity": 0.5664923014894676
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 105",
+          "similarity": 0.5608107345759694
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp07",
+      "question": "I am arrested for a bailable offence and cannot afford a surety. What does the law say about release on a bond?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 478"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 487",
+          "similarity": 0.631620581015065
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 478",
+          "similarity": 0.6264101583456742
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 482",
+          "similarity": 0.6113359173238144
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 480",
+          "similarity": 0.5985897501588298
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 479",
+          "similarity": 0.5632115420082048
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp08",
+      "question": "I fear arrest for a non-bailable offence. Where is the provision about applying for anticipatory bail?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 482"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 482",
+          "similarity": 0.6600911727272785
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 478",
+          "similarity": 0.6160537458215597
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 483",
+          "similarity": 0.5963465995476441
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 480",
+          "similarity": 0.5945414664415819
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 35",
+          "similarity": 0.5650758590635571
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp09",
+      "question": "I cannot afford an advocate for a criminal trial or appeal. Is there a provision for legal aid at State expense?",
+      "expected": [
+        [
+          "bnss_2023",
+          "Section 341"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 341",
+          "similarity": 0.6571462486963525
+        },
+        {
+          "document_id": "constitution",
+          "provision_label": "Article 39A",
+          "similarity": 0.5669688664470632
+        },
+        {
+          "document_id": "legal_services_1987",
+          "provision_label": "Section 12",
+          "similarity": 0.5350038157397099
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 396",
+          "similarity": 0.4635476840994348
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 340",
+          "similarity": 0.45636214252196694
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp10",
+      "question": "Can a woman apply for free legal aid and what eligibility conditions must the legal services authority consider?",
+      "expected": [
+        [
+          "legal_services_1987",
+          "Section 12"
+        ],
+        [
+          "legal_services_1987",
+          "Section 13"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "legal_services_1987",
+          "provision_label": "Section 12",
+          "similarity": 0.5695780834785575
+        },
+        {
+          "document_id": "constitution",
+          "provision_label": "Article 39A",
+          "similarity": 0.5445038674285048
+        },
+        {
+          "document_id": "legal_services_1987",
+          "provision_label": "Section 13",
+          "similarity": 0.5331108982218621
+        },
+        {
+          "document_id": "domestic_violence_rules_2006",
+          "provision_label": "2006 Central Rules - Rule 11",
+          "similarity": 0.4861951200331548
+        },
+        {
+          "document_id": "legal_services_1987",
+          "provision_label": "Section 11A",
+          "similarity": 0.4435080002300942
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp11",
+      "question": "Someone locked me in a room and would not let me leave. Which provision defines wrongful confinement?",
+      "expected": [
+        [
+          "bns_2023",
+          "Section 127"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 127",
+          "similarity": 0.6383843217612958
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 126",
+          "similarity": 0.51974962634714
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 316",
+          "similarity": 0.4103876188985329
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 351",
+          "similarity": 0.38976441379591564
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 3",
+          "similarity": 0.3753340751699037
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp12",
+      "question": "Someone threatened to hit me by making gestures but did not touch me. How does the law define assault?",
+      "expected": [
+        [
+          "bns_2023",
+          "Section 130"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 130",
+          "similarity": 0.6122025210543909
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 351",
+          "similarity": 0.44233745641209665
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 129",
+          "similarity": 0.4183668306041245
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 131",
+          "similarity": 0.4100031638755245
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 75",
+          "similarity": 0.4098330180226546
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    },
+    {
+      "id": "rp13",
+      "question": "Someone suddenly grabbed my phone out of my hand and ran away. Which provision defines snatching?",
+      "expected": [
+        [
+          "bns_2023",
+          "Section 304"
+        ]
+      ],
+      "matches": [
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 304",
+          "similarity": 0.6059263703047438
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 130",
+          "similarity": 0.4446951349921022
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 303",
+          "similarity": 0.4441973616592869
+        },
+        {
+          "document_id": "bns_2023",
+          "provision_label": "Section 126",
+          "similarity": 0.414071071666678
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision_label": "Section 106",
+          "similarity": 0.4095957844099207
+        }
+      ],
+      "expected_hit_at_5": true,
+      "all_expected_found_at_5": true,
+      "source_records_verified": true
+    }
+  ],
+  "expected_hits_at_5": 13
+}

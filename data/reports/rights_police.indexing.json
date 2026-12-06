@@ -1,0 +1,113 @@
+{
+  "recorded_at_utc": "2026-12-06T04:14:20.704199+00:00",
+  "model": {
+    "model": "text-embedding-3-small",
+    "dimensions": 1536,
+    "provider": "openai"
+  },
+  "documents": [
+    {
+      "document_id": "bns_2023",
+      "corpus_id": "a9672efd8fe6a0a896c6a774a589a155229b09751b123c8a74c414f684844982",
+      "source_url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+      "sha256": "c9da896e7a16c481a46235789f74f545b7a9ed7f3a5c8049d0b1b9252c6731f4",
+      "units": 10,
+      "input_tokens": 7680,
+      "max_chunk_tokens": 3253,
+      "provisions": [
+        "Section 1",
+        "Section 2",
+        "Section 3",
+        "Section 114",
+        "Section 127",
+        "Section 128",
+        "Section 129",
+        "Section 130",
+        "Section 131",
+        "Section 304"
+      ],
+      "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+      "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+      "new_embedding_requests": 10,
+      "stored_chunks": 10,
+      "pending_embeddings": 0,
+      "stored_embeddings": 10
+    },
+    {
+      "document_id": "bnss_2023",
+      "corpus_id": "092270ef1f88ede36a0589799320a571e73480959b2501bf16c2f29c9fada7c4",
+      "source_url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+      "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe",
+      "units": 23,
+      "input_tokens": 9242,
+      "max_chunk_tokens": 1337,
+      "provisions": [
+        "Section 1",
+        "Section 2",
+        "Section 94",
+        "Section 96",
+        "Section 103",
+        "Section 105",
+        "Section 106",
+        "Section 175",
+        "Section 180",
+        "Section 181",
+        "Section 182",
+        "Section 185",
+        "Section 340",
+        "Section 341",
+        "Section 478",
+        "Section 480",
+        "Section 482",
+        "Section 483",
+        "Section 484",
+        "Section 487",
+        "Section 497",
+        "Section 498",
+        "Section 503"
+      ],
+      "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+      "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+      "new_embedding_requests": 23,
+      "stored_chunks": 23,
+      "pending_embeddings": 0,
+      "stored_embeddings": 23
+    },
+    {
+      "document_id": "legal_services_1987",
+      "corpus_id": "4d0c2551d8464a63e3760b78122e6e12cad1708b76ed5045569264b8f9850b99",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s32e45f93088c7db59767efef516b306aa/uploads/2025/04/202504081796627129.pdf",
+      "sha256": "3aae5d5c9f8c2ad100c0553c351af559e35fb36c3fc68a921fd1e64dd4a9318f",
+      "units": 6,
+      "input_tokens": 2177,
+      "max_chunk_tokens": 618,
+      "provisions": [
+        "Section 2",
+        "Section 9",
+        "Section 10",
+        "Section 11A",
+        "Section 12",
+        "Section 13"
+      ],
+      "version_status": "Official English source linked by NALSA; selected definitions, local authorities and eligibility provisions",
+      "effective_date_status": "Source commencement footnote records 9 November 1995; applicable income limits and current-law activation review pending",
+      "new_embedding_requests": 6,
+      "stored_chunks": 6,
+      "pending_embeddings": 0,
+      "stored_embeddings": 6
+    }
+  ],
+  "total_documents": 3,
+  "total_units": 39,
+  "input_tokens": 19099,
+  "paid_api_calls": true,
+  "database_imported": true,
+  "answer_activation_approved": false,
+  "limitations": [
+    "Exact official source snapshots, not a current-law consolidation.",
+    "Provision currency, linked exceptions and transition review remain required before public answers.",
+    "Existing Consumer corpus and runtime collection registrations are unchanged."
+  ],
+  "embedding_complete": true,
+  "new_embedding_requests": 39
+}

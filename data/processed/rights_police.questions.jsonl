@@ -1,0 +1,13 @@
+{"id":"rp01","question":"The police station refused to register my complaint about a cognizable offence. Where can I escalate it?","expected":[["bnss_2023","Section 173"],["bnss_2023","Section 175"]]}
+{"id":"rp02","question":"I am a woman called to the police station only as a witness. Must I attend there?","expected":[["bnss_2023","Section 179"]]}
+{"id":"rp03","question":"The police wrote down my witness statement during investigation. Am I supposed to sign it?","expected":[["bnss_2023","Section 181"]]}
+{"id":"rp04","question":"When police search my house, should independent witnesses be present and should I get a list of things seized?","expected":[["bnss_2023","Section 103"]]}
+{"id":"rp05","question":"Does a police search and seizure have to be recorded using audio-video means?","expected":[["bnss_2023","Section 105"]]}
+{"id":"rp06","question":"Police seized my phone. What provisions let a Magistrate arrange return or custody of seized property?","expected":[["bnss_2023","Section 503"],["bnss_2023","Section 497"]]}
+{"id":"rp07","question":"I am arrested for a bailable offence and cannot afford a surety. What does the law say about release on a bond?","expected":[["bnss_2023","Section 478"]]}
+{"id":"rp08","question":"I fear arrest for a non-bailable offence. Where is the provision about applying for anticipatory bail?","expected":[["bnss_2023","Section 482"]]}
+{"id":"rp09","question":"I cannot afford an advocate for a criminal trial or appeal. Is there a provision for legal aid at State expense?","expected":[["bnss_2023","Section 341"]]}
+{"id":"rp10","question":"Can a woman apply for free legal aid and what eligibility conditions must the legal services authority consider?","expected":[["legal_services_1987","Section 12"],["legal_services_1987","Section 13"]]}
+{"id":"rp11","question":"Someone locked me in a room and would not let me leave. Which provision defines wrongful confinement?","expected":[["bns_2023","Section 127"]]}
+{"id":"rp12","question":"Someone threatened to hit me by making gestures but did not touch me. How does the law define assault?","expected":[["bns_2023","Section 130"]]}
+{"id":"rp13","question":"Someone suddenly grabbed my phone out of my hand and ran away. Which provision defines snatching?","expected":[["bns_2023","Section 304"]]}
