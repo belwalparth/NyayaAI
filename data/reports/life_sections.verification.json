@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-06",
+  "scope": "local everyday-awareness retrieval milestone",
+  "backend": {"passed": 85, "skipped": 0, "database": "local PostgreSQL disposable test schemas"},
+  "frontend": {"passed": 13, "skipped": 0, "typecheck": "passed", "lint": "passed"},
+  "retrieval": {
+    "synthetic_cases": 8,
+    "modes_per_case": 2,
+    "expected_document_in_both_modes": 8,
+    "enabled_snapshots_in_each_mode": 37,
+    "query_embedding_requests": 8,
+    "source_embedding_requests": 0,
+    "generation_requests": 0,
+    "full_openai_request_budget_checks": {"passed": 16, "api_calls": 0},
+    "details": "data/reports/life_sections.retrieval.json"
+  },
+  "browser": {
+    "engine": "Chrome",
+    "url": "http://localhost:3000",
+    "synthetic_requests": 3,
+    "workplace_question_under_shopping": {"cited_answer_rendered": true, "provisions": ["POSH Section 2", "POSH Section 9"], "supportive_opening": true},
+    "guaranteed_outcome_request": "insufficient-evidence message rendered without a promised outcome",
+    "tenancy_missing_facts": "clarifying questions rendered about location, lease/notice and use/breach",
+    "section_hint_matches_global_search": true,
+    "isolated_test_browser_closed": true
+  },
+  "runtime": {"local_services_left_running": true, "broader_hosted_activation": false, "new_dependencies": 0},
+  "limits": [
+    "Evidence inclusion and citation validation are not semantic legal-accuracy scores.",
+    "Global search can return unrelated passages; candidate and context budgets can omit useful material.",
+    "Curated dependency links and source version/current-law coverage remain incomplete.",
+    "No actual user conversation was persisted in these reports."
+  ]
+}

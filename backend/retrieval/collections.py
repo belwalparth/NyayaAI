@@ -1,4 +1,4 @@
-"""Server-approved legal collections: one vector search, optional topic restriction."""
+"""Server-enabled sources: one global vector search, optional section preference."""
 
 from dataclasses import asdict, dataclass, replace
 from functools import lru_cache
@@ -15,6 +15,7 @@ from backend.retrieval.consumer_updates import expand_consumer_context
 from backend.retrieval.corpus import Corpus, RetrievalError
 from backend.retrieval.embeddings import Embedder, EmbeddingSpec
 from backend.retrieval.search import SearchResult
+from backend.retrieval.supporting_context import add_supporting_context
 
 
 Topic = Literal["auto", "consumer", "motor_traffic", "basic_rights", "rental", "criminal",
@@ -89,6 +90,7 @@ def _local_collections() -> tuple[LegalCollection, ...]:
 
 
 def select_collections(topic: Topic, available: tuple[LegalCollection, ...]) -> tuple[LegalCollection, ...]:
+    """Validate navigation and select its preference group, not the search scope."""
     if len({c.topic for c in available}) != len(available):
         raise RetrievalError("Duplicate topic registrations are not allowed.")
     selected = available if topic == "auto" else tuple(c for c in available if c.topic == topic)
@@ -122,34 +124,26 @@ def expand_collection_context(result: SearchResult, collections: tuple[LegalColl
         expanded = expand_consumer_context(scoped, collection.corpora[0], collection.corpora[1:])
         parents.update({p["section_id"]: p for p in expanded.parent_sections})
         warnings.update(expanded.warnings)
-    # A remedy/penalty excerpt alone cannot explain eligibility and first steps.
-    # Link only complete pinned provisions from the same selected source snapshot.
-    by_label = {(p["source"]["document_id"], p["source"]["sha256"], p.get("provision_label")): p
-                for p in available.values()}
-    linked = False
-    for parent in result.parent_sections:
-        source = parent["source"]
-        labels = ()
-        if source["document_id"] == "domestic_violence_2005":
-            labels = ("Section 3", "Section 5", "Section 12")
-        elif source["document_id"] == "bns_2023" and parent.get("provision_label") == "Section 85":
-            labels = ("Section 86",)
-        for label in labels:
-            target = by_label.get((source["document_id"], source["sha256"], label))
-            if target is None:
-                warnings.add("linked_awareness_context_missing")
-            elif target["section_id"] not in parents:
-                parents[target["section_id"]] = target
-                linked = True
-    if linked:
-        warnings.add("linked_awareness_context_added")
-    return replace(result, parent_sections=tuple(parents.values()), warnings=tuple(sorted(warnings)))
+    expanded = replace(result, parent_sections=tuple(parents.values()), warnings=tuple(sorted(warnings)))
+    return add_supporting_context(expanded, tuple(available.values()))
 
 
 def search_collections(question: str, connection: psycopg.Connection,
                        collections: tuple[LegalCollection, ...], spec: EmbeddingSpec,
-                       embedder: Embedder, *, top_k: int = 5) -> SearchResult:
+                       embedder: Embedder, *, top_k: int = 5,
+                       preferred: tuple[LegalCollection, ...] = ()) -> SearchResult:
+    if type(top_k) is not int or not 1 <= top_k <= 20:
+        raise RetrievalError("top_k must be an integer between 1 and 20.")
     ids = list(dict.fromkeys(c.corpus_id for collection in collections for c in collection.corpora))
-    # Rank chunks across selected collections together, using one query embedding.
-    result = retrieve_question(question, connection, ids, spec, embedder, top_k=top_k)
+    preferred_ids = {c.corpus_id for collection in preferred for c in collection.corpora}
+    if not preferred_ids.issubset(ids):
+        raise RetrievalError("Section preference must use enabled sources.")
+    # A small preference can resolve close matches, never exclude another section.
+    # Keep original cosine similarities; the preference is not legal confidence.
+    result = retrieve_question(question, connection, ids, spec, embedder, top_k=20)
+    matches = tuple(sorted(result.matches, key=lambda m: (
+        -(m.similarity + (0.01 if m.corpus_id in preferred_ids else 0)), m.chunk["chunk_id"])))[:top_k]
+    parent_ids = {m.chunk["parent_section_id"] for m in matches}
+    result = replace(result, matches=matches,
+                     parent_sections=tuple(p for p in result.parent_sections if p["section_id"] in parent_ids))
     return expand_collection_context(result, collections)

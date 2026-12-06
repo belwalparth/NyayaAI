@@ -362,7 +362,7 @@ export default function ChatPanel({
         {topic === "auto"
           ? "Automatic searches all available collections."
           : localPreview
-            ? "Searches this section’s selected sources."
+            ? "Searches all enabled sources, with a small preference for this section."
             : "Searches only this topic’s reviewed sources."}{" "}
         Changing topic starts a new chat.
         {localPreview && " Local preview: broader source snapshots; current-law review is incomplete."}

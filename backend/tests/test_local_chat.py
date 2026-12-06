@@ -66,3 +66,30 @@ def test_cert_in_sources_render_without_allowing_lookalike_hosts():
     source["url"] = "https://cert-in.org.in.evil.example/fake.pdf"
     with pytest.raises(ValidationError):
         PublicSource(**source)
+
+
+@pytest.mark.parametrize("topic", ["auto", "consumer", "women_safety", "cyber_digital", "criminal", "rental", "motor_traffic", "basic_rights"])
+def test_service_passes_full_enabled_scope_and_separate_preference(monkeypatch, topic):
+    from contextlib import nullcontext
+    from types import SimpleNamespace
+    from backend.api.service import AnswerService
+    monkeypatch.setenv("API_ENABLE_LOCAL_CORPUS", "1")
+    monkeypatch.setenv("DATABASE_URL", "postgresql://example:unused@db/test")
+    monkeypatch.setenv("OPENAI_API_KEY", "synthetic-unused")
+    monkeypatch.delenv("RENDER", raising=False)
+    monkeypatch.delenv("VERCEL", raising=False)
+    available = reviewed_collections()
+    client = SimpleNamespace(client=SimpleNamespace(close=lambda: None))
+    monkeypatch.setattr("backend.api.service.OpenAIEmbedder", lambda *args: client)
+    monkeypatch.setattr("backend.api.service.OpenAIGenerator", lambda *args: client)
+    monkeypatch.setattr("backend.api.service.connect_database", lambda *args: nullcontext(None))
+    monkeypatch.setattr("backend.api.service.register_types", lambda *args: None)
+    class VerifiedScope(Exception):
+        pass
+    def search(question, connection, scope, spec, embedder, *, preferred):
+        assert scope == available
+        assert preferred == (() if topic == "auto" else select_collections(topic, available))
+        raise VerifiedScope()
+    monkeypatch.setattr("backend.api.service.search_collections", search)
+    with pytest.raises(VerifiedScope):
+        AnswerService().answer(QuestionRequest(question="Synthetic scope check", topic=topic))

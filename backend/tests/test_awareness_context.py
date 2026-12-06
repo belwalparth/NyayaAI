@@ -51,3 +51,42 @@ def test_missing_context_is_flagged_without_reaching_into_unselected_sources(doc
     expanded = expand_collection_context(result, (LegalCollection("women_safety", (restricted,)),))
     assert expanded.parent_sections == result.parent_sections
     assert "linked_awareness_context_missing" in expanded.warnings
+
+
+@pytest.mark.parametrize("document,hit,required", [
+    ("posh_2013", "Section 12", {"Section 2", "Section 9"}),
+    ("pocso_2012", "Section 21", {"Section 2", "Section 19", "Section 24"}),
+    ("transfer_property_1882", "Section 108", {"Section 105", "Section 106", "Section 117"}),
+    ("registration_1908", "Section 49", {"Section 17"}),
+    ("it_2000", "Section 66", {"Section 43"}),
+    ("bsa_2023", "Section 61", {"Section 62", "Section 63"}),
+])
+def test_shared_context_across_life_areas(documents, document, hit, required):
+    corpus = documents[document]
+    result = seed((corpus,), corpus, hit)
+    expanded = expand_collection_context(result, (LegalCollection("criminal", (corpus,)),))
+    assert required <= {p["provision_label"] for p in expanded.parent_sections}
+    assert expanded.matches == result.matches
+    assert all(p in [asdict(s) for s in corpus.sections] for p in expanded.parent_sections)
+
+
+def test_supporting_context_never_uses_different_pdf_version(documents):
+    from backend.retrieval.supporting_context import add_supporting_context
+    corpus = documents["bns_2023"]
+    result = seed((corpus,), corpus, "Section 85")
+    definition = asdict(next(p for p in corpus.sections if p.provision_label == "Section 86"))
+    definition["source"]["sha256"] = "f" * 64
+    expanded = add_supporting_context(result, (definition,))
+    assert expanded.parent_sections == result.parent_sections
+    assert "linked_awareness_context_missing" in expanded.warnings
+
+
+def test_context_budget_keeps_complete_provisions_and_warns(documents, monkeypatch):
+    from backend.retrieval.supporting_context import add_supporting_context
+    corpus = documents["domestic_violence_2005"]
+    result = seed((corpus,), corpus, "Section 22")
+    monkeypatch.setattr("backend.retrieval.supporting_context.MAX_ADDED_PARENTS", 1)
+    expanded = add_supporting_context(result, tuple(asdict(p) for p in corpus.sections))
+    assert len(expanded.parent_sections) == 2
+    assert "supporting_context_budget_reached" in expanded.warnings
+    assert expanded.parent_sections[-1]["text"] == next(p.text for p in corpus.sections if p.provision_label == "Section 3")

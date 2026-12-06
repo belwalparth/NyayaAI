@@ -62,7 +62,8 @@ class AnswerService:
         url, key = os.environ.get("DATABASE_URL", ""), os.environ.get("OPENAI_API_KEY", "")
         if not url.strip() or not key.strip():
             raise ServiceUnavailable()
-        selected = select_collections(request.topic, reviewed_collections())
+        available = reviewed_collections()
+        selected = select_collections(request.topic, available)
         spec = EmbeddingSpec(model=os.environ.get("EMBEDDING_MODEL", "text-embedding-3-small"))
         settings = OpenAISettings(model=os.environ.get("OPENAI_GENERATION_MODEL", "gpt-6-luna"),
                                   timeout_seconds=45)
@@ -72,7 +73,8 @@ class AnswerService:
         try:
             with connect_database(url) as connection:
                 register_types(connection)
-                result = search_collections(request.retrieval_query(), connection, selected, spec, embedder)
+                result = search_collections(request.retrieval_query(), connection, available, spec, embedder,
+                                            preferred=selected if request.topic != "auto" else ())
             generated = answer_question(request.generation_question(), result, generator)
             response = public_response(generated)
             usage = generated.get("usage") or {}

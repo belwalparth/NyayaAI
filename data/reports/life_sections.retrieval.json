@@ -1,0 +1,1207 @@
+{
+  "synthetic_questions_only": true,
+  "source_embeddings_created": 0,
+  "query_embedding_requests": 8,
+  "generation_requests": 0,
+  "cases": [
+    {
+      "id": "workplace",
+      "section": "women_safety",
+      "same_enabled_scope": true,
+      "corpus_snapshots": 37,
+      "modes": {
+        "auto": {
+          "matches": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3",
+              "cosine_similarity": 0.4347856495933131
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9",
+              "cosine_similarity": 0.4327689735241327
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9",
+              "cosine_similarity": 0.42668228296816335
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8",
+              "cosine_similarity": 0.40856127792167163
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "cosine_similarity": 0.40570277922437037
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "layout_artifacts_retained",
+            "legal_boundaries_not_independently_verified",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        },
+        "women_safety": {
+          "matches": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3",
+              "cosine_similarity": 0.4347856495933131
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9",
+              "cosine_similarity": 0.4327689735241327
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9",
+              "cosine_similarity": 0.42668228296816335
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8",
+              "cosine_similarity": 0.40856127792167163
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "cosine_similarity": 0.40570277922437037
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "layout_artifacts_retained",
+            "legal_boundaries_not_independently_verified",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        }
+      }
+    },
+    {
+      "id": "home_pressure",
+      "section": "women_safety",
+      "same_enabled_scope": true,
+      "corpus_snapshots": 37,
+      "modes": {
+        "auto": {
+          "matches": [
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20",
+              "cosine_similarity": 0.32586302494860275
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22",
+              "cosine_similarity": 0.28533679014050173
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17",
+              "cosine_similarity": 0.25795887426248454
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 18",
+              "cosine_similarity": 0.25646262101111383
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 19",
+              "cosine_similarity": 0.24210422025717482
+            }
+          ],
+          "evidence": [
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22"
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 18"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 19"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 3"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 5"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 12"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        },
+        "women_safety": {
+          "matches": [
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20",
+              "cosine_similarity": 0.32586302494860275
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22",
+              "cosine_similarity": 0.28533679014050173
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17",
+              "cosine_similarity": 0.25795887426248454
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 18",
+              "cosine_similarity": 0.25646262101111383
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 19",
+              "cosine_similarity": 0.24210422025717482
+            }
+          ],
+          "evidence": [
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 20"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 22"
+            },
+            {
+              "document": "domestic_violence_rules_2006",
+              "provision": "2006 Central Rules - Rule 17"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 18"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 19"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 3"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 5"
+            },
+            {
+              "document": "domestic_violence_2005",
+              "provision": "Section 12"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        }
+      }
+    },
+    {
+      "id": "child_reporting",
+      "section": "criminal",
+      "same_enabled_scope": true,
+      "corpus_snapshots": 37,
+      "modes": {
+        "auto": {
+          "matches": [
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 18",
+              "cosine_similarity": 0.5206898620693191
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19",
+              "cosine_similarity": 0.5176224871883878
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 17",
+              "cosine_similarity": 0.5103932306444869
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20",
+              "cosine_similarity": 0.5039209858538604
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 11",
+              "cosine_similarity": 0.48303716850769185
+            }
+          ],
+          "evidence": [
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 18"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19"
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 17"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20"
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 11"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 2"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 24"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        },
+        "criminal": {
+          "matches": [
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 18",
+              "cosine_similarity": 0.5206898620693191
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19",
+              "cosine_similarity": 0.5176224871883878
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 17",
+              "cosine_similarity": 0.5103932306444869
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20",
+              "cosine_similarity": 0.5039209858538604
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 11",
+              "cosine_similarity": 0.48303716850769185
+            }
+          ],
+          "evidence": [
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 18"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 19"
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 17"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 20"
+            },
+            {
+              "document": "pocso_rules_2020",
+              "provision": "2020 Rules - English Gazette page 11"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 2"
+            },
+            {
+              "document": "pocso_2012",
+              "provision": "Section 24"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        }
+      }
+    },
+    {
+      "id": "rent",
+      "section": "rental",
+      "same_enabled_scope": true,
+      "corpus_snapshots": 37,
+      "modes": {
+        "auto": {
+          "matches": [
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 107",
+              "cosine_similarity": 0.5451653115890959
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 106",
+              "cosine_similarity": 0.4654484818378327
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 39",
+              "cosine_similarity": 0.4607760104921028
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 105",
+              "cosine_similarity": 0.4252854688185296
+            },
+            {
+              "document": "registration_1908",
+              "provision": "Section 49",
+              "cosine_similarity": 0.42404818703791136
+            }
+          ],
+          "evidence": [
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 107"
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 106"
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 39"
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 105"
+            },
+            {
+              "document": "registration_1908",
+              "provision": "Section 49"
+            },
+            {
+              "document": "registration_1908",
+              "provision": "Section 17"
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 117"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        },
+        "rental": {
+          "matches": [
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 107",
+              "cosine_similarity": 0.5451653115890959
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 106",
+              "cosine_similarity": 0.4654484818378327
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 39",
+              "cosine_similarity": 0.4607760104921028
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 105",
+              "cosine_similarity": 0.4252854688185296
+            },
+            {
+              "document": "registration_1908",
+              "provision": "Section 49",
+              "cosine_similarity": 0.42404818703791136
+            }
+          ],
+          "evidence": [
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 107"
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 106"
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 39"
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 105"
+            },
+            {
+              "document": "registration_1908",
+              "provision": "Section 49"
+            },
+            {
+              "document": "registration_1908",
+              "provision": "Section 17"
+            },
+            {
+              "document": "transfer_property_1882",
+              "provision": "Section 117"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        }
+      }
+    },
+    {
+      "id": "digital",
+      "section": "cyber_digital",
+      "same_enabled_scope": true,
+      "corpus_snapshots": 37,
+      "modes": {
+        "auto": {
+          "matches": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 319",
+              "cosine_similarity": 0.5365694098696802
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66D",
+              "cosine_similarity": 0.4883020430520608
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66C",
+              "cosine_similarity": 0.45580319962077964
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 318",
+              "cosine_similarity": 0.45315833530396576
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66",
+              "cosine_similarity": 0.41033545987637743
+            }
+          ],
+          "evidence": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 319"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66D"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66C"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 318"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 43"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        },
+        "cyber_digital": {
+          "matches": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 319",
+              "cosine_similarity": 0.5365694098696802
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66D",
+              "cosine_similarity": 0.4883020430520608
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66C",
+              "cosine_similarity": 0.45580319962077964
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 318",
+              "cosine_similarity": 0.45315833530396576
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66",
+              "cosine_similarity": 0.41033545987637743
+            }
+          ],
+          "evidence": [
+            {
+              "document": "bns_2023",
+              "provision": "Section 319"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66D"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66C"
+            },
+            {
+              "document": "bns_2023",
+              "provision": "Section 318"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 66"
+            },
+            {
+              "document": "it_2000",
+              "provision": "Section 43"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        }
+      }
+    },
+    {
+      "id": "police",
+      "section": "criminal",
+      "same_enabled_scope": true,
+      "corpus_snapshots": 37,
+      "modes": {
+        "auto": {
+          "matches": [
+            {
+              "document": "bnss_2023",
+              "provision": "Section 173",
+              "cosine_similarity": 0.5351596258218466
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null,
+              "cosine_similarity": 0.5039841053038987
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 174",
+              "cosine_similarity": 0.49671510985850154
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 180",
+              "cosine_similarity": 0.4696734912895091
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 14",
+              "cosine_similarity": 0.4591268988297592
+            }
+          ],
+          "evidence": [
+            {
+              "document": "bnss_2023",
+              "provision": "Section 173"
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 174"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 180"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 14"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 179"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 181"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 182"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "layout_artifacts_retained",
+            "legal_boundaries_not_independently_verified",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        },
+        "criminal": {
+          "matches": [
+            {
+              "document": "bnss_2023",
+              "provision": "Section 173",
+              "cosine_similarity": 0.5351596258218466
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 174",
+              "cosine_similarity": 0.49671510985850154
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null,
+              "cosine_similarity": 0.5039841053038987
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 180",
+              "cosine_similarity": 0.4696734912895091
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 175",
+              "cosine_similarity": 0.45093849675051545
+            }
+          ],
+          "evidence": [
+            {
+              "document": "bnss_2023",
+              "provision": "Section 173"
+            },
+            {
+              "document": "consumer_protection_act_2019_gazette",
+              "provision": null
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 174"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 180"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 175"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 179"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 181"
+            },
+            {
+              "document": "bnss_2023",
+              "provision": "Section 182"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "layout_artifacts_retained",
+            "legal_boundaries_not_independently_verified",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wrong_section",
+      "section": "consumer",
+      "same_enabled_scope": true,
+      "corpus_snapshots": 37,
+      "modes": {
+        "auto": {
+          "matches": [
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 129",
+              "cosine_similarity": 0.5033185098502857
+            },
+            {
+              "document": "motor_vehicles_amendment_2019",
+              "provision": "2019 amending Act section 44",
+              "cosine_similarity": 0.4582087005901936
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 128",
+              "cosine_similarity": 0.35429182207448107
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 146",
+              "cosine_similarity": 0.3177915440836241
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 39",
+              "cosine_similarity": 0.28060949951962355
+            }
+          ],
+          "evidence": [
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 129"
+            },
+            {
+              "document": "motor_vehicles_amendment_2019",
+              "provision": "2019 amending Act section 44"
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 128"
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 146"
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 39"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        },
+        "consumer": {
+          "matches": [
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 129",
+              "cosine_similarity": 0.5033185098502857
+            },
+            {
+              "document": "motor_vehicles_amendment_2019",
+              "provision": "2019 amending Act section 44",
+              "cosine_similarity": 0.4582087005901936
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 128",
+              "cosine_similarity": 0.35429182207448107
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 146",
+              "cosine_similarity": 0.3177915440836241
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 39",
+              "cosine_similarity": 0.28060949951962355
+            }
+          ],
+          "evidence": [
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 129"
+            },
+            {
+              "document": "motor_vehicles_amendment_2019",
+              "provision": "2019 amending Act section 44"
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 128"
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 146"
+            },
+            {
+              "document": "motor_vehicles_1988_historical",
+              "provision": "Historical principal Act section 39"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        }
+      }
+    },
+    {
+      "id": "overlap",
+      "section": "consumer",
+      "same_enabled_scope": true,
+      "corpus_snapshots": 37,
+      "modes": {
+        "auto": {
+          "matches": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3",
+              "cosine_similarity": 0.4347856495933131
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9",
+              "cosine_similarity": 0.4327689735241327
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9",
+              "cosine_similarity": 0.42668228296816335
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8",
+              "cosine_similarity": 0.40856127792167163
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "cosine_similarity": 0.40570277922437037
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "layout_artifacts_retained",
+            "legal_boundaries_not_independently_verified",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        },
+        "consumer": {
+          "matches": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3",
+              "cosine_similarity": 0.4347856495933131
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9",
+              "cosine_similarity": 0.4327689735241327
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9",
+              "cosine_similarity": 0.42668228296816335
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8",
+              "cosine_similarity": 0.40856127792167163
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6",
+              "cosine_similarity": 0.40570277922437037
+            }
+          ],
+          "evidence": [
+            {
+              "document": "posh_2013",
+              "provision": "Section 3"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 9"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 8"
+            },
+            {
+              "document": "posh_rules_2013",
+              "provision": "2013 Central Rules - Rule 6"
+            },
+            {
+              "document": "posh_2013",
+              "provision": "Section 2"
+            }
+          ],
+          "expected_document_present": true,
+          "warnings": [
+            "coverage_not_exhaustive",
+            "cross_section_dependencies_not_resolved",
+            "curated_source_snapshot",
+            "current_law_answer_review_pending",
+            "current_law_coverage_not_verified",
+            "layout_and_footnotes_retained",
+            "layout_artifacts_retained",
+            "legal_boundaries_not_independently_verified",
+            "linked_awareness_context_added",
+            "retrieved_text_is_untrusted_data",
+            "similarity_is_not_legal_confidence"
+          ]
+        }
+      }
+    }
+  ],
+  "limits": [
+    "Evidence inclusion is not legal accuracy or answer quality.",
+    "Curated context links are incomplete; missing support must still cause clarification or abstention.",
+    "Source version and current-law limitations remain; broader hosted coverage is disabled."
+  ]
+}
