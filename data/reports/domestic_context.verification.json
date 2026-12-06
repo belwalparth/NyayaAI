@@ -1,0 +1,38 @@
+{
+  "verified_on": "2026-12-06",
+  "scope": "Local evidence assembly, response readability and supportive tone",
+  "privacy": "Used synthetic non-identifying scenarios; no actual user query or conversation was persisted.",
+  "diagnosis": {
+    "compared_topics": ["auto", "women_safety"],
+    "same_leading_vector_passages_for_fresh_synthetic_scenario": true,
+    "missing_help_and_application_context": true,
+    "original_user_request_with_history_reproduced_exactly": false,
+    "existing_hybrid_search_enabled": false
+  },
+  "context_links": {
+    "domestic_violence_2005": ["Section 3", "Section 5", "Section 12"],
+    "bns_2023_Section_85": ["Section 86"],
+    "selected_document_and_pdf_checksum_required": true,
+    "vector_rankings_changed": false,
+    "new_source_embeddings": 0
+  },
+  "tests": {
+    "initial_backend_targeted": {"passed": 138, "skipped": 2},
+    "final_api_compatibility": {"passed": 34, "skipped": 2},
+    "frontend": {"passed": 11, "skipped": 2},
+    "typecheck": "passed",
+    "lint": "passed"
+  },
+  "browser": {
+    "engine": "Chrome",
+    "url": "http://localhost:3000",
+    "topics_tested": ["women_safety", "auto"],
+    "rendered_statuses": ["answered", "answered"],
+    "supportive_opening_rendered_in_both": true,
+    "practical_guidance_rendered_in_both": true,
+    "citations_rendered_in_both": ["DV Section 3", "DV Section 5", "DV Section 12", "BNS Section 85", "BNS Section 86"],
+    "bullet_structure_verified": true,
+    "coverage_disclosure_verified": true
+  },
+  "limits": ["Synthetic examples do not establish legal accuracy or complete scenario coverage.", "Source version, date and judicial interpretation limits remain.", "No new source collection or public broader-corpus activation."]
+}

@@ -2,33 +2,41 @@ import type { Answer } from "@/lib/contracts";
 
 export default function AnswerView({ result }: { result: Answer }) {
   const { answer, sources } = result;
+  const renderStatement = (statement: Answer["answer"]["claims"][number]) => (
+    <>
+      <p>{statement.text}</p>
+      <div className="citation-row">
+        {statement.evidence.map((ref) => {
+          const source = sources.find((s) => s.id === ref.id);
+          return source ? (
+            <a key={ref.id} href={`${source.url}#page=${source.pages[0] ?? 1}`}
+              target="_blank" rel="noopener noreferrer" className="citation" title={source.title}>
+              {source.provision}
+            </a>
+          ) : null;
+        })}
+      </div>
+    </>
+  );
   return (
     <div className="answer-content">
+      {answer.supportive_opening ? <p className="answer-opening">{answer.supportive_opening}</p> : null}
       {answer.status === "insufficient_evidence" ? (
         <p className="coverage-message">
-          The selected sources don’t establish an answer to this question.
+          I don’t have enough information in these sources to give you a reliable answer.
         </p>
       ) : null}
-      {[...answer.claims, ...answer.background].map((statement, index) => (
+      {answer.claims[0] ? <div className="answer-statement">{renderStatement(answer.claims[0])}</div> : null}
+      {answer.claims.length > 1 ? (
+        <ul className="answer-points">
+          {answer.claims.slice(1).map((statement, index) => (
+            <li key={index} className="answer-statement">{renderStatement(statement)}</li>
+          ))}
+        </ul>
+      ) : null}
+      {answer.background.map((statement, index) => (
         <div key={index} className="answer-statement">
-          <p>{statement.text}</p>
-          <div className="citation-row">
-            {statement.evidence.map((ref) => {
-              const source = sources.find((s) => s.id === ref.id);
-              return source ? (
-                <a
-                  key={ref.id}
-                  href={`${source.url}#page=${source.pages[0] ?? 1}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="citation"
-                  title={source.title}
-                >
-                  {source.provision}
-                </a>
-              ) : null;
-            })}
-          </div>
+          {renderStatement(statement)}
         </div>
       ))}
       {answer.clarifying_questions.length ? (
@@ -61,7 +69,10 @@ export default function AnswerView({ result }: { result: Answer }) {
           ))}
         </details>
       ) : null}
-      <p className="answer-notice">{result.notice}</p>
+      <details className="answer-notice">
+        <summary>Source coverage &amp; limitations</summary>
+        <p>{result.notice}</p>
+      </details>
     </div>
   );
 }

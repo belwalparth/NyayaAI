@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 import tiktoken
 
-from backend.retrieval.collections import Topic
+from backend.retrieval.collections import Topic, local_preview_enabled
 
 
 class StrictModel(BaseModel):
@@ -63,6 +63,7 @@ class Statement(StrictModel):
 
 
 class PublicAnswer(StrictModel):
+    supportive_opening: Literal["", "I'm sorry you're dealing with this.", "That sounds difficult to deal with."] = ""
     status: Literal["answered", "needs_clarification", "insufficient_evidence"]
     claims: Annotated[list[Statement], Field(max_length=6)]
     background: Annotated[list[Statement], Field(max_length=2)]
@@ -137,5 +138,9 @@ def public_response(result: dict) -> QuestionResponse:
             "version_status": source["version_status"], "effective_date_status": source["effective_date_status"],
             "verified_at": source["verified_at"],
         })
-    return QuestionResponse.model_validate({"answer": result["answer"], "sources": sources,
+    answer = dict(result["answer"])
+    if not local_preview_enabled():
+        # Keep the hosted response compatible until the preview is approved there.
+        answer.pop("supportive_opening", None)
+    return QuestionResponse.model_validate({"answer": answer, "sources": sources,
         "notice": result["notice"], "validation": result["validation"]})

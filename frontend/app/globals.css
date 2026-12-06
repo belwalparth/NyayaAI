@@ -817,9 +817,29 @@ h1 {
   margin-bottom: 18px;
 }
 .answer-statement p {
-  font-size: 0.9rem;
+  font-size: 0.95rem;
+  line-height: 1.75;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
+}
+.answer-opening {
+  margin-bottom: 16px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.answer-points {
+  padding-left: 22px;
+  margin: 0 0 18px;
+}
+.answer-points > li {
+  padding-left: 4px;
+}
+.answer-notice summary {
+  cursor: pointer;
+}
+.answer-notice > p {
+  margin-top: 8px;
 }
 .citation-row {
   display: flex;

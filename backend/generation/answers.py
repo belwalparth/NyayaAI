@@ -39,7 +39,8 @@ def make_evidence(result: SearchResult) -> tuple[Evidence, ...]:
     return tuple(evidence)
 
 
-PRESENTATION_VERSION = "2"
+PRESENTATION_VERSION = "3"
+SUPPORTIVE_OPENINGS = ("", "I'm sorry you're dealing with this.", "That sounds difficult to deal with.")
 
 
 LIMITATION_NOTICES = [
@@ -124,7 +125,13 @@ def parse_answer_object(content: str) -> dict:
                 record[key] = value
             return record
 
-        return _object(json.loads(content, object_pairs_hook=unique_pairs), set(ANSWER_SCHEMA["required"]))
+        answer = json.loads(content, object_pairs_hook=unique_pairs)
+        keys = set(ANSWER_SCHEMA["required"])
+        if isinstance(answer, dict) and "supportive_opening" in answer:
+            keys.add("supportive_opening")
+            if answer["supportive_opening"] not in SUPPORTIVE_OPENINGS:
+                raise GenerationError("Supportive openings must not contain uncited advice or assurances.")
+        return _object(answer, keys)
     except (ValueError, TypeError, RecursionError) as exc:
         raise GenerationError("Generated response is not a valid answer object.") from exc
 

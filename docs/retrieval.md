@@ -1559,3 +1559,23 @@ public deployment; preview snapshots have unresolved current-law limits.
 The frontend needs its updated image and the existing `npm run db:migrate`
 command against local auth storage for the two new saved-topic IDs. Old topic
 values remain valid. No re-embedding or new retrieval framework is involved.
+
+### Linked context and readable responses
+
+A semantically related remedy or penalty is not always enough to answer a
+next-step question. Collection expansion now attaches Domestic Violence Act
+sections 3/5/12 to hits from that Act, and the BNS 86 definition to a BNS 85 hit.
+These links use the selected document ID and PDF hash, never a query keyword or
+an out-of-scope document. Stored vectors and their rankings remain unchanged.
+
+The span-generation prompt asks for plain words and short practical points.
+An optional `supportive_opening` selects only a fixed non-legal acknowledgement;
+it cannot contain advice, promises or an uncited legal claim. Legal statements
+still resolve to exact source spans and pass the existing citation validator.
+Older saved answers can omit the field, and hosted HTTP output keeps the old
+shape until local preview is explicitly enabled. The UI separates the opening,
+direct answer, additional bullet points and expandable coverage information.
+
+Learning check: compare a remedy-only result with the linked application/help
+passages. Explain why adding an empathetic sentence must not weaken citation
+requirements for the actual advice.

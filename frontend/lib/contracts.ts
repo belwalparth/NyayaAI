@@ -64,6 +64,7 @@ export const answerSchema = z
   .object({
     answer: z
       .object({
+        supportive_opening: z.enum(["", "I'm sorry you're dealing with this.", "That sounds difficult to deal with."]).optional(),
         status: z.enum([
           "answered",
           "needs_clarification",

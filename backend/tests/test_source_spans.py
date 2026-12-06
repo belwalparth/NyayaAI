@@ -84,3 +84,21 @@ def test_real_span_does_not_prove_claim_support(evidence):
     answer["claims"][0]["text"] = "A misleading claim despite a valid passage ID."
     resolved, _ = resolve_span_answer(json.dumps(answer), evidence)
     assert resolved["claims"][0]["text"] == answer["claims"][0]["text"]
+
+
+def test_supportive_opening_is_separate_from_the_cited_legal_claim(evidence):
+    answer = selection(make_source_spans(evidence)[0].id)
+    answer["supportive_opening"] = "I'm sorry you're dealing with this."
+    resolved, _ = resolve_span_answer(json.dumps(answer), evidence)
+    assert resolved["supportive_opening"] == answer["supportive_opening"]
+    assert resolved["claims"][0]["evidence"][0]["supporting_quote"] == evidence[0].text
+    _, schema = prepare_span_input("Test?", evidence)
+    assert "supportive_opening" in schema["required"]
+
+
+@pytest.mark.parametrize("opening", ["You will definitely win.", "You must file a complaint today.", None, {}])
+def test_supportive_opening_cannot_bypass_citation_checks(evidence, opening):
+    answer = selection(make_source_spans(evidence)[0].id)
+    answer["supportive_opening"] = opening
+    with pytest.raises(GenerationError):
+        resolve_span_answer(json.dumps(answer), evidence)

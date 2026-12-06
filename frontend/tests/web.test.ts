@@ -92,6 +92,15 @@ test("local section IDs and CERT-In citations preserve the public contract", () 
   assert.equal(answerSchema.safeParse(answer).success, false);
 });
 
+test("supportive openings accept old saved answers and cannot carry uncited advice", () => {
+  assert.equal(answerSchema.safeParse(fixture).success, true);
+  const answer = structuredClone(fixture);
+  answer.answer.supportive_opening = "I'm sorry you're dealing with this.";
+  assert.equal(answerSchema.safeParse(answer).success, true);
+  const untrusted = { ...answer, answer: { ...answer.answer, supportive_opening: "You will win your case." } };
+  assert.equal(answerSchema.safeParse(untrusted).success, false);
+});
+
 test("JSON reader bounds bodies before parsing", async () => {
   await assert.rejects(
     boundedJSON(

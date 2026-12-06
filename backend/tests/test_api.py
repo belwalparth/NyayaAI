@@ -95,6 +95,17 @@ def test_proxy_secret_blocks_direct_questions_before_model_work(monkeypatch, pub
     assert len(service.calls) == 1
 
 
+def test_supportive_opening_rollout_keeps_default_response_compatible(monkeypatch, public_result):
+    public_result["answer"]["supportive_opening"] = "I'm sorry you're dealing with this."
+    monkeypatch.delenv("API_ENABLE_LOCAL_CORPUS", raising=False)
+    assert "supportive_opening" not in public_response(public_result).model_dump(exclude_defaults=True)["answer"]
+    monkeypatch.setenv("API_ENABLE_LOCAL_CORPUS", "1")
+    monkeypatch.setenv("DATABASE_URL", "postgresql://fixture:unused@db/test")
+    monkeypatch.delenv("RENDER", raising=False)
+    monkeypatch.delenv("VERCEL", raising=False)
+    assert public_response(public_result).answer.supportive_opening == "I'm sorry you're dealing with this."
+
+
 @pytest.mark.parametrize("status", ["answered", "needs_clarification", "insufficient_evidence"])
 def test_public_answer_states_keep_citations_but_not_private_internals(public_result, status):
     if status != "answered":

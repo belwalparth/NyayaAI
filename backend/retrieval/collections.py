@@ -122,6 +122,27 @@ def expand_collection_context(result: SearchResult, collections: tuple[LegalColl
         expanded = expand_consumer_context(scoped, collection.corpora[0], collection.corpora[1:])
         parents.update({p["section_id"]: p for p in expanded.parent_sections})
         warnings.update(expanded.warnings)
+    # A remedy/penalty excerpt alone cannot explain eligibility and first steps.
+    # Link only complete pinned provisions from the same selected source snapshot.
+    by_label = {(p["source"]["document_id"], p["source"]["sha256"], p.get("provision_label")): p
+                for p in available.values()}
+    linked = False
+    for parent in result.parent_sections:
+        source = parent["source"]
+        labels = ()
+        if source["document_id"] == "domestic_violence_2005":
+            labels = ("Section 3", "Section 5", "Section 12")
+        elif source["document_id"] == "bns_2023" and parent.get("provision_label") == "Section 85":
+            labels = ("Section 86",)
+        for label in labels:
+            target = by_label.get((source["document_id"], source["sha256"], label))
+            if target is None:
+                warnings.add("linked_awareness_context_missing")
+            elif target["section_id"] not in parents:
+                parents[target["section_id"]] = target
+                linked = True
+    if linked:
+        warnings.add("linked_awareness_context_added")
     return replace(result, parent_sections=tuple(parents.values()), warnings=tuple(sorted(warnings)))
 
 

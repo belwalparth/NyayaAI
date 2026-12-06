@@ -198,7 +198,7 @@ def create_app(*, settings: APISettings | None = None, service=None) -> FastAPI:
             return failure(401, "proxy_required", "Operator authentication is required.")
         return readiness()
 
-    @app.post("/api/questions", response_model=QuestionResponse)
+    @app.post("/api/questions", response_model=QuestionResponse, response_model_exclude_defaults=True)
     async def question(payload: QuestionRequest, request: Request):
         if proxy_secret and not secrets.compare_digest(
             request.headers.get("x-nyaya-proxy-key", "").encode("utf-8"), proxy_secret.encode("utf-8")

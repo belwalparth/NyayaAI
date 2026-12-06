@@ -10,7 +10,7 @@ from backend.generation.spans import SPAN_PROMPT_VERSION, prepare_span_input, re
 
 
 DEFAULT_OPENAI_MODEL = "gpt-6-luna"
-OPENAI_OUTPUT_SCHEMA_VERSION = "4"
+OPENAI_OUTPUT_SCHEMA_VERSION = "5"
 # Conservative byte-based application cap, well below Luna's context capacity.
 # Unlike the local model's 8K budget, this admits complete long legal sections.
 OPENAI_CONTEXT_BYTE_BUDGET = 65_536

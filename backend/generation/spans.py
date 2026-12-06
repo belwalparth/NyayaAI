@@ -4,14 +4,27 @@ from copy import deepcopy
 from dataclasses import asdict, dataclass
 import json
 
-from backend.generation.answers import ANSWER_SCHEMA, Evidence, GenerationError, parse_answer_object, validate_answer
+from backend.generation.answers import (ANSWER_SCHEMA, SUPPORTIVE_OPENINGS, Evidence, GenerationError,
+                                       parse_answer_object, validate_answer)
 from backend.generation.ollama import build_messages
 
 
-SPAN_PROMPT_VERSION = "5"
+SPAN_PROMPT_VERSION = "6"
 
 
 SPAN_SYSTEM_PROMPT = """You provide cautious Indian legal awareness from supplied source passages.
+Write for a person without legal training. Start with the useful answer in plain words.
+Use two to four short claims where possible, each with one point and one or two short
+sentences. For 'what can I do' questions, give supported practical first steps instead
+of a catalogue of provisions. Explain unfamiliar court or officer titles briefly.
+Avoid long sentences, legal jargon and repeatedly saying 'the supplied snapshot';
+source names and section numbers appear in the citations. Keep material conditions
+in the relevant point. Coverage notices are shown separately, so do not repeat them
+in every claim. Do not omit a condition or invent a step to simplify an answer.
+When someone describes a personal, distressing situation, choose a brief
+supportive_opening from the allowed phrases. Use an empty opening for neutral factual
+questions. Never blame, diagnose, claim to know their feelings, promise an outcome or
+put legal/safety advice in the opening. All legal guidance still needs evidence.
 Return only JSON matching the response schema. Put every substantive legal statement,
 including suggested legal steps, in claims or optional background with evidence entries
 containing span_id only. Select passages first, then write one focused proposition per
@@ -107,6 +120,8 @@ def prepare_span_input(question: str, evidence: tuple[Evidence, ...]) -> tuple[l
     messages[0]["content"] = SPAN_SYSTEM_PROMPT
     messages[1]["content"] = json.dumps({"question": question, "evidence": records}, ensure_ascii=False)
     schema = deepcopy(ANSWER_SCHEMA)
+    schema["properties"]["supportive_opening"] = {"type": "string", "enum": list(SUPPORTIVE_OPENINGS)}
+    schema["required"].append("supportive_opening")
     for field in ("claims", "background"):
         schema["properties"][field]["items"]["properties"]["evidence"]["items"] = {
             "type": "object", "additionalProperties": False,
