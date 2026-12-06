@@ -3,6 +3,11 @@
 ## Scope
 English-first legal awareness assistant for everyday Indian legal questions, organized around aspects of life: Shopping & Services, Roads & Travel, Home & Renting, Women's Safety & Rights, Cyber & Digital Life, and Rights & Police. Use national/central laws and verified official guidance as supporting evidence across sections. Answers explain applicable provisions, rights, possible next steps, sources and limitations. No definitive legal advice.
 
+### Incident and privacy retrieval failure checkpoint (2026-12-06)
+
+- [x] At the user's request, document the reproduced failure, vector/hybrid evidence, confirmed findings versus hypotheses, privacy/applicability limits and a focused next milestone in [Retrieval failure for incident and privacy questions](retrieval-failure-incident-privacy.md). Use synthetic examples; do not persist the actual sensitive user question.
+- [ ] Approve and implement the proposed retrieval fix separately: establish a small regression set, evaluate fact-preserving query reformulations and bounded reporting-context links, then preserve supported information while identifying the unresolved aspect. Manual query splitting alone has not demonstrated a complete fix. No new source batch, automatic planner or chat retrieval change is authorized by this documentation request.
+
 ### Hybrid retrieval trial for incident + anonymity questions (2026-12-06)
 
 - [x] User requested trying hybrid search after an adult public-groping/privacy scenario produced a refusal. A synthetic reproduction retrieved mostly child-protection/workplace material despite existing BNS 74/75 and BNSS 173 excerpts. This is a retrieval failure; refusing unsupported conclusions does not establish useful evidence coverage.
