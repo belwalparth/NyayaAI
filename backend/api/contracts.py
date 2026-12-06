@@ -96,7 +96,8 @@ class PublicSource(StrictModel):
         parsed = urlsplit(value)
         host = parsed.hostname or ""
         if (parsed.scheme != "https" or parsed.username or parsed.password or parsed.port not in {None, 443}
-                or not (host.endswith(".gov.in") or host.endswith(".nic.in"))):
+                or not (host.endswith(".gov.in") or host.endswith(".nic.in")
+                        or host in {"cert-in.org.in", "www.cert-in.org.in"})):
             raise ValueError("Source must link to an official HTTPS document.")
         return value
 

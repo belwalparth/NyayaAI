@@ -1,0 +1,28 @@
+{
+  "verified_on": "2026-12-06",
+  "scope": "Local browser to Next.js proxy to FastAPI to local pgvector to cited response",
+  "url": "http://localhost:3000",
+  "local_preview": true,
+  "unique_corpus_snapshots": 37,
+  "chunks_available_to_automatic": 378,
+  "consumer_chunks": 117,
+  "awareness_chunks": 261,
+  "section_choices": ["Shopping & Services", "Roads & Travel", "Home & Renting", "Women's Safety & Rights", "Cyber & Digital Life", "Rights & Police"],
+  "backend_tests": {"passed": 41, "skipped": 5},
+  "frontend_tests_with_local_postgresql": {"passed": 12, "skipped": 0},
+  "frontend_typecheck": "passed",
+  "frontend_lint": "passed",
+  "local_history_migration": "completed; topic constraint extended, legal corpus tables unchanged",
+  "browser": "Chrome",
+  "browser_probes": [
+    {"topic": "auto", "scenario": "Signing a witness statement recorded by police during investigation", "rendered_status": "answered", "rendered_citations": ["BNSS Section 181"]},
+    {"topic": "women_safety", "scenario": "Unwanted sexual message from a workplace supervisor", "rendered_status": "answered", "rendered_citations": ["POSH Section 2", "POSH Section 9"]},
+    {"topic": "cyber_digital", "scenario": "CERT-In account security and password sharing guidance", "rendered_status": "answered", "rendered_citations": ["CERT-In guidance page 4", "CERT-In guidance page 5", "CERT-In guidance page 6", "CERT-In guidance page 9"]}
+  ],
+  "new_source_embedding_requests": 0,
+  "browser_query_embedding_requests": 3,
+  "browser_generation_requests": 3,
+  "hosted_configuration_changed": false,
+  "public_broader_corpus_enabled": false,
+  "limits": ["Source snapshots are not a verified current-law compilation.", "Browser probes used public synthetic questions and anonymous ephemeral chats.", "Signed-in browser history and Google OAuth were not verified in this task.", "Homepage scenario cards remain Consumer-focused."]
+}

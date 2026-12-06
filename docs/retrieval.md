@@ -1544,3 +1544,18 @@ it does not prove legal applicability, completeness or a supported final answer.
 
 Learning check: inspect the retrieved property-return or legal-aid provisions
 and identify a qualification that a plain-language answer must preserve.
+
+### Broader corpus in local chat
+
+Set `API_ENABLE_LOCAL_CORPUS=1` in the ignored local `.env`, then start the
+existing Docker Compose API/frontend services. This preview requires a local
+database and refuses Render/Vercel runtimes. The API validates and caches both
+awareness manifests at startup. Automatic searches Consumer plus the awareness
+snapshots; the six local section choices restrict the same vector search to
+their source groups. Existing citation/quote checks and abstention still apply.
+Restart the API after changing a pinned corpus file. Keep the flag off for
+public deployment; preview snapshots have unresolved current-law limits.
+
+The frontend needs its updated image and the existing `npm run db:migrate`
+command against local auth storage for the two new saved-topic IDs. Old topic
+values remain valid. No re-embedding or new retrieval framework is involved.

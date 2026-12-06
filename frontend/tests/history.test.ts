@@ -67,16 +67,19 @@ test(
         null,
         "Manual topic",
         answer,
-        "consumer",
+        "women_safety",
       );
       assert.equal(
         (await store.load("owner-a", manualId))?.[0].topic,
-        "consumer",
+        "women_safety",
       );
       assert.equal(
-        (await store.checkCapacity("owner-a", manualId, "consumer")).length,
+        (await store.checkCapacity("owner-a", manualId, "women_safety")).length,
         2,
       );
+      const cyberId = await store.save("owner-a", null, "Fictional cyber topic", answer, "cyber_digital");
+      assert.equal((await store.load("owner-a", cyberId))?.[0].topic, "cyber_digital");
+      await store.delete("owner-a", cyberId);
       assert.equal(await store.load("owner-b", id), null);
       await assert.rejects(
         store.save("owner-b", id, "Forbidden write", answer),

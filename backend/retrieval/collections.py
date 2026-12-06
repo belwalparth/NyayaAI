@@ -1,10 +1,14 @@
 """Server-approved legal collections: one vector search, optional topic restriction."""
 
 from dataclasses import asdict, dataclass, replace
+from functools import lru_cache
 import json
+import os
+from pathlib import Path
 from typing import Literal
 
 import psycopg
+from psycopg.conninfo import conninfo_to_dict
 
 from backend.answering import consumer_collection, retrieve_question
 from backend.retrieval.consumer_updates import expand_consumer_context
@@ -13,9 +17,28 @@ from backend.retrieval.embeddings import Embedder, EmbeddingSpec
 from backend.retrieval.search import SearchResult
 
 
-Topic = Literal["auto", "consumer", "motor_traffic", "basic_rights", "rental", "criminal"]
+Topic = Literal["auto", "consumer", "motor_traffic", "basic_rights", "rental", "criminal",
+                "women_safety", "cyber_digital"]
 TOPICS = {"consumer": "Consumer rights", "motor_traffic": "Motor & traffic",
           "basic_rights": "Basic rights", "rental": "Rental housing", "criminal": "Criminal laws"}
+PUBLIC_TOPICS = dict(TOPICS)
+TOPICS.update(women_safety="Women's Safety & Rights", cyber_digital="Cyber & Digital Life")
+LOCAL_TOPICS = {"consumer": "Shopping & Services", "motor_traffic": "Roads & Travel",
+                "rental": "Home & Renting", "women_safety": "Women's Safety & Rights",
+                "cyber_digital": "Cyber & Digital Life", "criminal": "Rights & Police"}
+
+
+def local_preview_enabled() -> bool:
+    """Opt in only against a local database, never on hosted deployment runtimes."""
+    if os.environ.get("API_ENABLE_LOCAL_CORPUS", "0") != "1":
+        return False
+    try:
+        host = conninfo_to_dict(os.environ.get("DATABASE_URL", "")).get("host", "")
+    except psycopg.Error as exc:
+        raise RetrievalError("Local corpus preview requires a configured local database.") from exc
+    if host not in {"db", "localhost", "127.0.0.1", "::1"} or os.environ.get("RENDER") or os.environ.get("VERCEL"):
+        raise RetrievalError("Local corpus preview is restricted to local PostgreSQL and local runtimes.")
+    return True
 
 
 class TopicUnavailable(ValueError):
@@ -36,15 +59,42 @@ class LegalCollection:
 
 
 def reviewed_collections() -> tuple[LegalCollection, ...]:
-    """Only activate a collection after its ingestion, indexing and review checkpoint."""
+    """Reviewed public coverage by default; explicit local preview adds snapshots."""
+    if local_preview_enabled():
+        return _local_collections()
     original, updates = consumer_collection()
     return (LegalCollection("consumer", (original, *updates), consumer_links=True),)
+
+
+@lru_cache(maxsize=1)
+def _local_collections() -> tuple[LegalCollection, ...]:
+    """Load pinned PDFs once at local startup, retaining existing citation checks."""
+    from backend.ingestion.awareness import load_awareness_corpora
+
+    original, updates = consumer_collection()
+    corpora = (*load_awareness_corpora(for_indexing=True),
+               *load_awareness_corpora(Path("data/raw/awareness/rights_police.manifest.json"), for_indexing=True))
+    def choose(predicate):
+        return tuple(c for c in corpora if predicate(c.sections[0].source.document_id))
+    rights = {"constitution", "bns_2023", "bnss_2023", "bsa_2023", "legal_services_1987"}
+    women = {"posh_2013", "posh_rules_2013", "domestic_violence_2005", "domestic_violence_rules_2006",
+             "pocso_2012", "pocso_rules_2020", "bns_2023", "bnss_2023", "legal_services_1987"}
+    cyber = {"it_2000", "cyber_dos_donts", "bns_2023", "bnss_2023", "bsa_2023", "pocso_2012", "pocso_rules_2020"}
+    return (LegalCollection("consumer", (original, *updates), consumer_links=True),
+            LegalCollection("motor_traffic", choose(lambda name: name.startswith("motor_"))),
+            LegalCollection("rental", choose(lambda name: name in {"transfer_property_1882", "registration_1908"})),
+            LegalCollection("women_safety", choose(lambda name: name in women)),
+            LegalCollection("cyber_digital", choose(lambda name: name in cyber)),
+            LegalCollection("criminal", choose(lambda name: name in rights)))
 
 
 def select_collections(topic: Topic, available: tuple[LegalCollection, ...]) -> tuple[LegalCollection, ...]:
     if len({c.topic for c in available}) != len(available):
         raise RetrievalError("Duplicate topic registrations are not allowed.")
     selected = available if topic == "auto" else tuple(c for c in available if c.topic == topic)
+    if not selected and topic == "basic_rights":
+        # Preserve old saved topic IDs while the local selector uses life sections.
+        selected = tuple(c for c in available if c.topic == "criminal")
     if not selected:
         raise TopicUnavailable("This topic has no reviewed sources yet.")
     return selected

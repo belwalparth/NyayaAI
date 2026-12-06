@@ -42,6 +42,7 @@ export default function ChatPanel({
   const [topics, setTopics] = useState<
     { id: Topic; label: string; available: boolean }[]
   >([]);
+  const [localPreview, setLocalPreview] = useState(false);
   const [turns, setTurns] = useState<Turn[]>([]);
   const [identity, setIdentity] = useState<Identity>({
     configured: false,
@@ -81,7 +82,10 @@ export default function ChatPanel({
       .then((r) => r.json())
       .then((data) => {
         const parsed = topicCatalogSchema.safeParse(data);
-        if (active && parsed.success) setTopics(parsed.data.topics);
+        if (active && parsed.success) {
+          setTopics(parsed.data.topics);
+          setLocalPreview(parsed.data.local_preview);
+        }
       })
       .catch(() => {});
     return () => {
@@ -357,8 +361,11 @@ export default function ChatPanel({
       <p className="topic-hint">
         {topic === "auto"
           ? "Automatic searches all available collections."
-          : "Searches only this topic’s reviewed sources."}{" "}
+          : localPreview
+            ? "Searches this section’s selected sources."
+            : "Searches only this topic’s reviewed sources."}{" "}
         Changing topic starts a new chat.
+        {localPreview && " Local preview: broader source snapshots; current-law review is incomplete."}
       </p>
       <div
         ref={conversation}

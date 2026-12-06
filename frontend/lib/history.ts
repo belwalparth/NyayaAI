@@ -19,6 +19,10 @@ CREATE TABLE IF NOT EXISTS conversations (
 );
 ALTER TABLE conversations ADD COLUMN IF NOT EXISTS topic text NOT NULL DEFAULT 'auto'
   CHECK(topic IN ('auto','consumer','motor_traffic','basic_rights','rental','criminal'));
+ALTER TABLE conversations DROP CONSTRAINT IF EXISTS conversations_topic_check;
+ALTER TABLE conversations DROP CONSTRAINT IF EXISTS conversations_topic_check1;
+ALTER TABLE conversations ADD CONSTRAINT conversations_topic_check
+  CHECK(topic IN ('auto','consumer','motor_traffic','basic_rights','rental','criminal','women_safety','cyber_digital'));
 CREATE TABLE IF NOT EXISTS messages (
   id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
   conversation_id uuid NOT NULL, user_id text NOT NULL,

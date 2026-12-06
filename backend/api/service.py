@@ -11,7 +11,8 @@ from backend.api.contracts import QuestionRequest, QuestionResponse, public_resp
 from backend.generation.openai_provider import OpenAIGenerator, OpenAISettings
 from backend.retrieval.database import connect_database, register_types
 from backend.retrieval.embeddings import EmbeddingSpec, OpenAIEmbedder, token_counts
-from backend.retrieval.collections import TOPICS, reviewed_collections, select_collections, search_collections
+from backend.retrieval.collections import (LOCAL_TOPICS, PUBLIC_TOPICS, local_preview_enabled,
+    reviewed_collections, select_collections, search_collections)
 from backend.retrieval.search import require_ready
 from backend.retrieval.corpus import RetrievalError
 
@@ -31,7 +32,7 @@ def readiness() -> dict:
         return {"ready": ready, "code": code, "database_id": identity}
     try:
         selected = reviewed_collections()
-        corpus_ids = [c.corpus_id for collection in selected for c in collection.corpora]
+        corpus_ids = list(dict.fromkeys(c.corpus_id for collection in selected for c in collection.corpora))
         with connect_database(url) as connection:
             present = connection.execute("""SELECT
                 EXISTS(SELECT 1 FROM pg_extension WHERE extname='vector'),
@@ -89,12 +90,16 @@ class AnswerService:
 
 def coverage() -> dict:
     collections = reviewed_collections()
+    preview = local_preview_enabled()
+    topics = LOCAL_TOPICS if preview else PUBLIC_TOPICS
     active = {c.topic: c for c in collections}
+    documents = {c.corpus_id: c.sections[0].source for collection in collections for c in collection.corpora}
     return {
-        "active_domains": list(active), "planned_domains": [t for t in TOPICS if t not in active],
+        "local_preview": preview,
+        "active_domains": list(active), "planned_domains": [t for t in topics if t not in active],
         "topics": [{"id": topic, "label": label, "available": topic in active,
                     "document_count": len(active[topic].corpora) if topic in active else 0}
-                   for topic, label in TOPICS.items()],
+                   for topic, label in topics.items()],
         "current_law_complete": False,
         "notice": "Selected reviewed national legal sources only; amendments, judgments and territorial "
                   "or transitional applicability may be missing. Legal information, not definitive legal advice.",
@@ -102,5 +107,5 @@ def coverage() -> dict:
                        "url": source.source_url, "version_status": source.version_status,
                        "effective_date_status": source.effective_date_status,
                        "verified_at": source.verified_at}
-                      for collection in collections for c in collection.corpora for source in [c.sections[0].source]],
+                      for source in documents.values()],
     }

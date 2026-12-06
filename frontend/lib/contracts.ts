@@ -7,9 +7,12 @@ export const topicSchema = z.enum([
   "basic_rights",
   "rental",
   "criminal",
+  "women_safety",
+  "cyber_digital",
 ]);
 export type Topic = z.infer<typeof topicSchema>;
 export const topicCatalogSchema = z.object({
+  local_preview: z.boolean().default(false),
   topics: z.array(
     z.object({
       id: topicSchema,
@@ -53,7 +56,8 @@ const officialURL = z.url().refine((value) => {
     !u.username &&
     !u.password &&
     (!u.port || u.port === "443") &&
-    (u.hostname.endsWith(".gov.in") || u.hostname.endsWith(".nic.in"))
+    (u.hostname.endsWith(".gov.in") || u.hostname.endsWith(".nic.in") ||
+      ["cert-in.org.in", "www.cert-in.org.in"].includes(u.hostname))
   );
 });
 export const answerSchema = z

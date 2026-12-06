@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { after, mock, test } from "node:test";
 import { createServer } from "node:http";
-import { answerSchema, type Answer, type Message } from "../lib/contracts";
+import { answerSchema, topicCatalogSchema, topicSchema, type Answer, type Message } from "../lib/contracts";
 import { sessionContext } from "../lib/context";
 import { boundedJSON, sameOrigin } from "../lib/http";
 import { POST } from "../app/api/chat/route";
@@ -79,6 +79,17 @@ test("public output rejects missing citations, raw quotes and untrusted links", 
       .success,
     false,
   );
+});
+
+test("local section IDs and CERT-In citations preserve the public contract", () => {
+  assert.equal(topicSchema.parse("women_safety"), "women_safety");
+  assert.equal(topicSchema.parse("cyber_digital"), "cyber_digital");
+  assert.equal(topicCatalogSchema.parse({ topics: [] }).local_preview, false);
+  const answer = structuredClone(fixture);
+  answer.sources[0].url = "https://cert-in.org.in/PDF/Dos_and_Donts.pdf";
+  assert.equal(answerSchema.safeParse(answer).success, true);
+  answer.sources[0].url = "https://cert-in.org.in.evil.example/fake.pdf";
+  assert.equal(answerSchema.safeParse(answer).success, false);
 });
 
 test("JSON reader bounds bodies before parsing", async () => {
