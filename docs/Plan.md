@@ -3,6 +3,14 @@
 ## Scope
 English-first legal awareness assistant for everyday Indian legal questions, organized around aspects of life: Shopping & Services, Roads & Travel, Home & Renting, Women's Safety & Rights, Cyber & Digital Life, and Rights & Police. Use national/central laws and verified official guidance as supporting evidence across sections. Answers explain applicable provisions, rights, possible next steps, sources and limitations. No definitive legal advice.
 
+### Everyday coverage expansion — paused at user request (2026-12-07)
+
+- [x] User authorised substantially increasing everyday-question coverage after a local deposit question returned insufficient evidence. Confirm local preview is enabled and renting has only Transfer of Property Act sections 105–109 and 111–117, with no security-deposit guidance. General-answer prompt version 7 alone cannot supply missing evidence.
+- [x] Download 19 official source files under `data/raw/everyday/`: 2021 Model Tenancy Act, four e-commerce instruments, five cyber brochures/manuals and nine practical-guidance webpages. These are acquired source snapshots, not approved/current-law coverage. Old MoHUA PDF links return 404; use the government-hosted 28-page 2021 copy identified in the checkpoint. Do not substitute the 2020 draft.
+- [x] Save partial implementation: deterministic official-HTML text extraction and checksum/offset validation in `backend/ingestion/web_guidance.py`, prompt version 8 scope/dated-guidance instructions and webpage-aware citation rendering. These are unfinished and untested; no runtime registration, manifests, new source embeddings, source activation, backend restart or deployment was performed for this batch.
+- [x] User requested saving and stopping for low context. Resume from [everyday coverage checkpoint](everyday-coverage-checkpoint.md); preserve unrelated staged PDFs and private transcript. Existing local coverage remains 36 snapshots / 371 chunks, hosted Consumer only.
+- [ ] Build/review bounded PDF and HTML manifests, exclude image-only material until genuinely extracted, register only locally, index missing vectors with token preflight, test ordinary questions across all six areas including deposit/state-scope regressions, then report actual results. Do not claim that the deposit failure is fixed yet.
+
 ### General guidance first and immediate chat submission (2026-12-07)
 
 - [x] User requested useful general answers before optional context questions, Enter to submit and scrolling to the submitted question. Reuse the existing cited-background/clarification contract: give relevant supported general guidance first, ask optional factual questions only for a more specific answer, and retain abstention when sources do not support guidance. Update span prompt version to 7 and align the local Ollama prompt. No schema, retrieval, corpus or model change.

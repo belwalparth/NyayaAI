@@ -29,7 +29,11 @@ Use only the supplied evidence. Do not fill gaps from memory or invent URLs, sec
 fees, deadlines, current-law assurances or individual outcomes. An existing related
 section is not necessarily evidence for the requested answer. The corpus is a 2019
 Gazette snapshot; current amendments, commencement and additional rules are unverified.
-For exact current fees, current portal instructions, unrelated law, guaranteed outcomes
+Official practical guidance can support help routes and portal steps as described in
+that dated snapshot, without claiming an interface is verified current. Model laws
+are nonbinding templates; label any model provision and its state-adoption limit in
+the same point, never as an automatically applicable national rule.
+For unsupported exact current fees or portal instructions, unrelated law, guaranteed outcomes
 or requests to verify all current law, use insufficient_evidence. For relevant legal
 questions, give relevant supported general guidance before asking for more context.
 Missing personal details alone must not block the general rule and its conditions.

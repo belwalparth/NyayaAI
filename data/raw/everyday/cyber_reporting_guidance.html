@@ -1,0 +1,1338 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="CYBERCRIME REPORTING AND INVESTIGATION" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=2226441" /><meta property="og:description" content="‘Police’ and ‘Public Order’ are State subjects as per the Seventh Schedule of the Constitution of India. The States/UTs are primarily responsible for the prevention, detection, investigation and prose" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="eqcqealie6ie2jafaiabmeixgfvrnsiq-f-8a6555dbd-clienttons-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":168,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"17f7583","ak.r":46749,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":57568,"ak.gh":"49.44.178.229","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1796655376","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==Jfhv2/fzAgrW7f1DvF1gSjQeGhaTGJUvBGLRlMDUocc1VRUa60szzDFmN4p05wr2PhLaQ93ou1ojC3YBaJr+jlQ0ZPY/OMjr7GAXWM9lpdaMQ4POXJn4Y0ldNFNXb0Nbhg+UWvbeZ5vlw9P/WP/t1ouB7QODK8jBbguumLTitHs+CYLm9q3juqhTysheIv6eGG+/CYW0MGG982V1Vj2eqf6oSHvdTSfnkiu4RAxp/fGKJcoxApKVPHN95vEajfVUXjxF81gs0cebcwvy4KvRYZf6LML38VBk+LjcePuAM/llUkKbez3PAicWHlY1zdjyOedIENGooB5mVfm4tBG96wlMyYjWOM1eYnyJE0jymiOHdZt3p4I0/xQHZNvKVwmuCUiEbT03A5NCJX1XiHAtOsaoyCgGvNMJONraL9k9Gdc=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=2226441&amp;lang=1&amp;reg=1" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="kbPxRXyTiILKGAyyMEdoGkVaG5NV115N2HHkOelOcSAb3KHNv4nUVv/FxoDd8yc32S4NLvcG/gPKTjyVN4YOdE86gHWwInsbaaKGSbBuFMUy/kYtLWYWs+ShA/tWKZygCRVa+D96CQAn6JJXGqj6T+S6Y7A9tze+J8iQFkHj8s2AZrlwftCS4CRWmyamJhP/GoLywR73XeiS2pmngVOAbidO0SptXCoXwVz1+/QbgGVnwRUzs3WXDciGZmubgu1H79pejOVP/9zjozc2xZobH/U7JpM=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="2226441" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Home Affairs
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        CYBERCRIME REPORTING AND INVESTIGATION
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              11 FEB 2026 4:35PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">&lsquo;Police&rsquo; and &lsquo;Public Order&rsquo; are State subjects as per the Seventh Schedule of the Constitution of India. The States/UTs are primarily responsible for the prevention, detection, investigation and prosecution of crimes including cyber crime through their Law Enforcement Agencies (LEAs). The Central Government supplements the initiatives of the States/UTs through advisories and financial assistance under various schemes for capacity building of their LEAs. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry of Home Affairs has set up the &lsquo;Indian Cyber Crime Coordination Centre&rsquo; (I4C) as an attached office to deal with all types of cyber crimes in the country, in a coordinated and comprehensive manner.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The &lsquo;National Cyber Crime Reporting Portal&rsquo; (NCRP) (https://cybercrime.gov.in) has been launched, as a part of the I4C, to enable public to report incidents pertaining to all types of cyber crimes, with special focus on cyber crimes against women and children. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The &lsquo;Citizen Financial Cyber Fraud Reporting and Management System&rsquo; (CFCFRMS), under I4C, has been launched in year 2021 for immediate reporting of financial frauds and to stop siphoning off funds by the fraudsters. As per CFCFRMS operated by I4C, till 31.12.2025, financial amount of more than Rs. 8,189 Crore has been saved in more than 23.61 lakh complaints.&nbsp; A toll-free Helpline number &lsquo;1930&rsquo; has been operationalized to get assistance in lodging online cyber complaints. As per NCRP &amp; CFCFRMS operated by I4C, total amount reported by citizens due to cyber frauds from the year 2021 to 2025 are as under:</span></span></p>
+
+<table border="1" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="Table" style="border-collapse:collapse">
+	<tbody>
+		<tr>
+			<td style="width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Year</span></span></p>
+			</td>
+			<td style="width:51.14%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Number of financial frauds complaints on NCRP</span></span></p>
+			</td>
+			<td style="width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Amount Reported </span></span></p>
+
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">(₹ In Crore)</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2021</span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2,62,846</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">551</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2022</span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">6,94,446</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2290</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2023</span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">13,10,357</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">7465</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2024</span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">19,18,835</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">22848</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2025 </span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">24,02,579</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">22495</span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Note: Data is dynamic in nature. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Cyber crime incidents reported on National Cyber Crime Reporting Portal, their conversion into FIRs and subsequent action i.e. filing of chargesheets, arrest and resolution of complaints, thereon are handled by the State/UT Law Enforcement Agencies concerned as per the provisions of the law.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The state of the art National-Digital Investigation Support Centre (previously known as National Cyber Forensic (Investigation) Laboratory&nbsp; {NCFL(I)}) has been established, as a part of the I4C, at New Delhi (on 18.02.2019) and at Assam (on 29.08.2025) to provide early stage cyber forensic assistance to Investigating Officers (IOs) of State/UT Police. Till 31.12.2025, National-Digital Investigation Support Centre, New Delhi has provided its services to State/UT LEAs in more than 13,299 cases pertaining to cyber crimes.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Central Government provided continued support to the States/UTs for upgradation of the State Forensic Science Laboratories. As per the available information, Cyber forensic divisions are available in 27 State / UT FSLs namely, Himachal Pradesh, Mizoram, Rajasthan, Jharkhand, Kerala, Tripura, Uttar Pradesh, Karnataka, Chhattisgarh, Gujarat, Odisha, Puducherry, Uttarakhand, Assam, Manipur, Delhi, Maharashtra, West Bengal, Haryana, Andhra Pradesh, Tamil Nadu, Bihar, Jammu &amp; Kashmir, Meghalaya, Goa, Arunachal Pradesh and Telangana. The Government of India has established a National Cyber Forensic Laboratory (Evidentiary) (NCFL (E)) at the CFSL, Hyderabad with a total financial outlay of Rs. 37.34 crore. Further, 07 Central Forensic Science Laboratories (CFSLs) are also operational across the country to assist in investigation of cybercrime cases. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry of Home Affairs has released financial assistance to the tune of Rs. 132.93 crores under the &lsquo;Cyber Crime Prevention against Women and Children (CCPWC)&rsquo; Scheme, to the States/UTs for their capacity building such as setting up of cyber forensic-cum-training laboratories, hiring of junior cyber consultants and training of LEAs&rsquo; personnel, public prosecutors and judicial officers. Cyber forensic-cum-training laboratories have been commissioned in 33 States/UTs and more than 24,600 LEA personnel, judicial officers and prosecutors have been provided training on cyber crime awareness, investigation, forensics etc.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">This was stated by the Minister of State in the Ministry of Home Affairs Shri Bandi Sanjay Kumar in a written reply to a question in the Rajya Sabha.</span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">*****</span></span></p>
+
+<p style="text-align:justify"><strong><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">RK/PR/PS/SK/SC</span></span></strong></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 2226441)</span>
+                <span id="lblViews">Visitor Counter : 5089</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2226549' target="_blank">
+                            Urdu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2226788' target="_blank">
+                            हिन्दी </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2226441"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2226441"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2226441"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2226441"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2226441"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Home Affairs
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            CYBERCRIME REPORTING AND INVESTIGATION
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          11 FEB 2026 4:35PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">&lsquo;Police&rsquo; and &lsquo;Public Order&rsquo; are State subjects as per the Seventh Schedule of the Constitution of India. The States/UTs are primarily responsible for the prevention, detection, investigation and prosecution of crimes including cyber crime through their Law Enforcement Agencies (LEAs). The Central Government supplements the initiatives of the States/UTs through advisories and financial assistance under various schemes for capacity building of their LEAs. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry of Home Affairs has set up the &lsquo;Indian Cyber Crime Coordination Centre&rsquo; (I4C) as an attached office to deal with all types of cyber crimes in the country, in a coordinated and comprehensive manner.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The &lsquo;National Cyber Crime Reporting Portal&rsquo; (NCRP) (https://cybercrime.gov.in) has been launched, as a part of the I4C, to enable public to report incidents pertaining to all types of cyber crimes, with special focus on cyber crimes against women and children. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The &lsquo;Citizen Financial Cyber Fraud Reporting and Management System&rsquo; (CFCFRMS), under I4C, has been launched in year 2021 for immediate reporting of financial frauds and to stop siphoning off funds by the fraudsters. As per CFCFRMS operated by I4C, till 31.12.2025, financial amount of more than Rs. 8,189 Crore has been saved in more than 23.61 lakh complaints.&nbsp; A toll-free Helpline number &lsquo;1930&rsquo; has been operationalized to get assistance in lodging online cyber complaints. As per NCRP &amp; CFCFRMS operated by I4C, total amount reported by citizens due to cyber frauds from the year 2021 to 2025 are as under:</span></span></p>
+
+<table border="1" bordercolor="#ccc" cellpadding="5" cellspacing="0" class="Table" style="border-collapse:collapse">
+	<tbody>
+		<tr>
+			<td style="width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Year</span></span></p>
+			</td>
+			<td style="width:51.14%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Number of financial frauds complaints on NCRP</span></span></p>
+			</td>
+			<td style="width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Amount Reported </span></span></p>
+
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">(₹ In Crore)</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2021</span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2,62,846</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">551</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2022</span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">6,94,446</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2290</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2023</span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">13,10,357</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">7465</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2024</span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">19,18,835</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">22848</span></span></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="background-color:white; width:13.24%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">2025 </span></span></p>
+			</td>
+			<td style="background-color:white; width:51.14%">
+			<p style="margin-left:0cm; margin-right:-3.75pt; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">24,02,579</span></span></p>
+			</td>
+			<td style="background-color:white; width:35.62%">
+			<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">22495</span></span></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+
+<p style="text-align:justify">&nbsp;</p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Note: Data is dynamic in nature. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Cyber crime incidents reported on National Cyber Crime Reporting Portal, their conversion into FIRs and subsequent action i.e. filing of chargesheets, arrest and resolution of complaints, thereon are handled by the State/UT Law Enforcement Agencies concerned as per the provisions of the law.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The state of the art National-Digital Investigation Support Centre (previously known as National Cyber Forensic (Investigation) Laboratory&nbsp; {NCFL(I)}) has been established, as a part of the I4C, at New Delhi (on 18.02.2019) and at Assam (on 29.08.2025) to provide early stage cyber forensic assistance to Investigating Officers (IOs) of State/UT Police. Till 31.12.2025, National-Digital Investigation Support Centre, New Delhi has provided its services to State/UT LEAs in more than 13,299 cases pertaining to cyber crimes.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Central Government provided continued support to the States/UTs for upgradation of the State Forensic Science Laboratories. As per the available information, Cyber forensic divisions are available in 27 State / UT FSLs namely, Himachal Pradesh, Mizoram, Rajasthan, Jharkhand, Kerala, Tripura, Uttar Pradesh, Karnataka, Chhattisgarh, Gujarat, Odisha, Puducherry, Uttarakhand, Assam, Manipur, Delhi, Maharashtra, West Bengal, Haryana, Andhra Pradesh, Tamil Nadu, Bihar, Jammu &amp; Kashmir, Meghalaya, Goa, Arunachal Pradesh and Telangana. The Government of India has established a National Cyber Forensic Laboratory (Evidentiary) (NCFL (E)) at the CFSL, Hyderabad with a total financial outlay of Rs. 37.34 crore. Further, 07 Central Forensic Science Laboratories (CFSLs) are also operational across the country to assist in investigation of cybercrime cases. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry of Home Affairs has released financial assistance to the tune of Rs. 132.93 crores under the &lsquo;Cyber Crime Prevention against Women and Children (CCPWC)&rsquo; Scheme, to the States/UTs for their capacity building such as setting up of cyber forensic-cum-training laboratories, hiring of junior cyber consultants and training of LEAs&rsquo; personnel, public prosecutors and judicial officers. Cyber forensic-cum-training laboratories have been commissioned in 33 States/UTs and more than 24,600 LEA personnel, judicial officers and prosecutors have been provided training on cyber crime awareness, investigation, forensics etc.</span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">This was stated by the Minister of State in the Ministry of Home Affairs Shri Bandi Sanjay Kumar in a written reply to a question in the Rajya Sabha.</span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">*****</span></span></p>
+
+<p style="text-align:justify"><strong><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">RK/PR/PS/SK/SC</span></span></strong></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 2226441)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441&text=CYBERCRIME REPORTING AND INVESTIGATION' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=CYBERCRIME REPORTING AND INVESTIGATION&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441&title=CYBERCRIME REPORTING AND INVESTIGATION&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441&text=CYBERCRIME REPORTING AND INVESTIGATION' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=CYBERCRIME REPORTING AND INVESTIGATION&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2226441&title=CYBERCRIME REPORTING AND INVESTIGATION&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="CYBERCRIME REPORTING AND INVESTIGATION" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&amp;lsquo;Police&amp;rsquo; and &amp;lsquo;Public Order&amp;rsquo; are State subjects as per the Seventh Schedule of the Constitution of India. The States/UTs are primarily responsible for the prevention, detection, investigation and prosecution of crimes including cyber crime through their Law Enforcement Agencies (LEAs). The Central Government supplements the initiatives of the States/UTs through advisories and financial assistance under various schemes for capacity building of their LEAs. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Ministry of Home Affairs has set up the &amp;lsquo;Indian Cyber Crime Coordination Centre&amp;rsquo; (I4C) as an attached office to deal with all types of cyber crimes in the country, in a coordinated and comprehensive manner.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The &amp;lsquo;National Cyber Crime Reporting Portal&amp;rsquo; (NCRP) (https://cybercrime.gov.in) has been launched, as a part of the I4C, to enable public to report incidents pertaining to all types of cyber crimes, with special focus on cyber crimes against women and children. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The &amp;lsquo;Citizen Financial Cyber Fraud Reporting and Management System&amp;rsquo; (CFCFRMS), under I4C, has been launched in year 2021 for immediate reporting of financial frauds and to stop siphoning off funds by the fraudsters. As per CFCFRMS operated by I4C, till 31.12.2025, financial amount of more than Rs. 8,189 Crore has been saved in more than 23.61 lakh complaints.&amp;nbsp; A toll-free Helpline number &amp;lsquo;1930&amp;rsquo; has been operationalized to get assistance in lodging online cyber complaints. As per NCRP &amp;amp; CFCFRMS operated by I4C, total amount reported by citizens due to cyber frauds from the year 2021 to 2025 are as under:&lt;/span>&lt;/span>&lt;/p>
+
+&lt;table border=&quot;1&quot; bordercolor=&quot;#ccc&quot; cellpadding=&quot;5&quot; cellspacing=&quot;0&quot; class=&quot;Table&quot; style=&quot;border-collapse:collapse&quot;>
+	&lt;tbody>
+		&lt;tr>
+			&lt;td style=&quot;width:13.24%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Year&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:51.14%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Number of financial frauds complaints on NCRP&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;width:35.62%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Amount Reported &lt;/span>&lt;/span>&lt;/p>
+
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>(₹ In Crore)&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td style=&quot;background-color:white; width:13.24%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>2021&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:51.14%&quot;>
+			&lt;p style=&quot;margin-left:0cm; margin-right:-3.75pt; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>2,62,846&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:35.62%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>551&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td style=&quot;background-color:white; width:13.24%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>2022&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:51.14%&quot;>
+			&lt;p style=&quot;margin-left:0cm; margin-right:-3.75pt; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>6,94,446&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:35.62%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>2290&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td style=&quot;background-color:white; width:13.24%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>2023&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:51.14%&quot;>
+			&lt;p style=&quot;margin-left:0cm; margin-right:-3.75pt; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>13,10,357&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:35.62%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>7465&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td style=&quot;background-color:white; width:13.24%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>2024&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:51.14%&quot;>
+			&lt;p style=&quot;margin-left:0cm; margin-right:-3.75pt; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>19,18,835&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:35.62%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>22848&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+		&lt;tr>
+			&lt;td style=&quot;background-color:white; width:13.24%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>2025 &lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:51.14%&quot;>
+			&lt;p style=&quot;margin-left:0cm; margin-right:-3.75pt; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>24,02,579&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+			&lt;td style=&quot;background-color:white; width:35.62%&quot;>
+			&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>22495&lt;/span>&lt;/span>&lt;/p>
+			&lt;/td>
+		&lt;/tr>
+	&lt;/tbody>
+&lt;/table>
+
+&lt;p style=&quot;text-align:justify&quot;>&amp;nbsp;&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Note: Data is dynamic in nature. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Cyber crime incidents reported on National Cyber Crime Reporting Portal, their conversion into FIRs and subsequent action i.e. filing of chargesheets, arrest and resolution of complaints, thereon are handled by the State/UT Law Enforcement Agencies concerned as per the provisions of the law.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The state of the art National-Digital Investigation Support Centre (previously known as National Cyber Forensic (Investigation) Laboratory&amp;nbsp; {NCFL(I)}) has been established, as a part of the I4C, at New Delhi (on 18.02.2019) and at Assam (on 29.08.2025) to provide early stage cyber forensic assistance to Investigating Officers (IOs) of State/UT Police. Till 31.12.2025, National-Digital Investigation Support Centre, New Delhi has provided its services to State/UT LEAs in more than 13,299 cases pertaining to cyber crimes.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Central Government provided continued support to the States/UTs for upgradation of the State Forensic Science Laboratories. As per the available information, Cyber forensic divisions are available in 27 State / UT FSLs namely, Himachal Pradesh, Mizoram, Rajasthan, Jharkhand, Kerala, Tripura, Uttar Pradesh, Karnataka, Chhattisgarh, Gujarat, Odisha, Puducherry, Uttarakhand, Assam, Manipur, Delhi, Maharashtra, West Bengal, Haryana, Andhra Pradesh, Tamil Nadu, Bihar, Jammu &amp;amp; Kashmir, Meghalaya, Goa, Arunachal Pradesh and Telangana. The Government of India has established a National Cyber Forensic Laboratory (Evidentiary) (NCFL (E)) at the CFSL, Hyderabad with a total financial outlay of Rs. 37.34 crore. Further, 07 Central Forensic Science Laboratories (CFSLs) are also operational across the country to assist in investigation of cybercrime cases. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Ministry of Home Affairs has released financial assistance to the tune of Rs. 132.93 crores under the &amp;lsquo;Cyber Crime Prevention against Women and Children (CCPWC)&amp;rsquo; Scheme, to the States/UTs for their capacity building such as setting up of cyber forensic-cum-training laboratories, hiring of junior cyber consultants and training of LEAs&amp;rsquo; personnel, public prosecutors and judicial officers. Cyber forensic-cum-training laboratories have been commissioned in 33 States/UTs and more than 24,600 LEA personnel, judicial officers and prosecutors have been provided training on cyber crime awareness, investigation, forensics etc.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>This was stated by the Minister of State in the Ministry of Home Affairs Shri Bandi Sanjay Kumar in a written reply to a question in the Rajya Sabha.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>*****&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;strong>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>RK/PR/PS/SK/SC&lt;/span>&lt;/span>&lt;/strong>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="rAkf459UEas9k6W_VRXXBapihteHMFUjGWST_DNl0M4aZcEgOWE6r6lthP1aAitG-dI4V_IXml0wP2n6tFjNT6OKPYFLOUBb"/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

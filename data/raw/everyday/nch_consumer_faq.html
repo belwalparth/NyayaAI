@@ -1,0 +1,5561 @@
+<style>
+
+/* =========================================================
+   ACCESSIBILITY - FOCUS INDICATOR
+   WCAG 2.1 Non-text Contrast
+   Minimum required contrast: 3:1
+   ========================================================= */
+
+.accordion-button:focus {
+    outline: 3px solid #003E7E !important;
+    outline-offset: 2px !important;
+
+    /*
+     * Remove Bootstrap's default focus shadow
+     * which may produce a low-contrast #AFCAF0 color.
+     */
+    box-shadow: none !important;
+}
+
+
+/*
+ * Keyboard focus
+ */
+.accordion-button:focus-visible {
+    outline: 3px solid #003E7E !important;
+    outline-offset: 2px !important;
+
+    /*
+     * Important:
+     * Bootstrap default box-shadow is disabled.
+     */
+    box-shadow: none !important;
+}
+
+
+/* =========================================================
+   OPTIONAL - ACCORDION BUTTON HOVER
+   ========================================================= */
+
+.accordion-button:hover {
+    outline: none;
+}
+
+
+/* =========================================================
+   ACCORDION BUTTON
+   ========================================================= */
+
+.accordion-button {
+    position: relative;
+}
+
+
+/* =========================================================
+   VERY IMPORTANT
+   Remove Bootstrap's default focus shadow
+   ========================================================= */
+
+.accordion-button:not(.collapsed) {
+    box-shadow: none;
+}
+
+
+/* =========================================================
+   GENERAL FOCUS INDICATOR
+   ========================================================= */
+
+:focus-visible {
+    outline: 3px solid #003E7E;
+    outline-offset: 2px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 320px) {
+
+    .container-fluid {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+
+    .accordion-button {
+        padding: 0.75rem;
+        font-size: 0.9rem;
+    }
+
+    .accordion-body {
+        padding: 0.75rem;
+        font-size: 0.85rem;
+    }
+
+}
+
+</style>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Knowledge Base Details | National Consumer Helpline - NCH</title>
+
+    <link
+        rel="icon"
+        type="image/x-icon"
+        href="https://www.consumerhelpline.gov.in/public/assets/favicon-32x32.png"
+    >
+
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <link
+        href="https://www.consumerhelpline.gov.in/public/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <link
+        href="https://www.consumerhelpline.gov.in/public/css/style.css"
+        rel="stylesheet"
+    >
+
+    <script src="https://www.consumerhelpline.gov.in/public/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+
+    <script src="https://translation-plugin.bhashini.co.in/v3/website_translation_utility.js"></script>
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<header class="header">
+
+    <div class="header__top bg-light">
+
+        <div class="container">
+
+            <div class="row align-items-center">
+
+                     <div class="col-md-4 header__top--left"
+                     role="navigation"
+                     aria-label="Accessibility controls">
+
+                    
+                    <button
+                        class="header__link resize-btn"
+                        id="decrease"
+                        type="button"
+                        aria-label="Decrease font size"
+                        title="Decrease font size">
+
+                        <span aria-hidden="true">A -</span>
+
+                    </button>
+
+                    <span aria-hidden="true"> | </span>
+
+
+                    
+                    <button
+                        class="header__link resize-btn"
+                        id="reset"
+                        type="button"
+                        aria-label="Default font size"
+                        title="Default font size">
+
+                        <span aria-hidden="true">A</span>
+
+                    </button>
+
+                    <span aria-hidden="true"> | </span>
+
+
+                    
+                    <button
+                        class="header__link resize-btn"
+                        id="increase"
+                        type="button"
+                        aria-label="Increase font size"
+                        title="Increase font size">
+
+                        <span aria-hidden="true">A +</span>
+
+                    </button>
+
+                    <span aria-hidden="true"> | </span>
+
+
+                    
+                    <a href="https://www.consumerhelpline.gov.in/public/screenreader"
+                       class="header__link">
+
+                        Screen Reader
+
+                    </a>
+
+                    <span aria-hidden="true"> | </span>
+
+
+                    
+                    <a href="#main-content"
+                       class="header__link">
+
+                        Skip to main content
+
+                    </a>
+
+                </div>
+
+                <div class="col-md-2 header__top--right language-selector-wrapper">
+
+                    <span
+                        id="language-selector-label"
+                        class="language-selector-label">
+
+                        Language Selector
+
+                    </span>
+
+                    <div
+                        class="bhashini-plugin-container"
+                        aria-labelledby="language-selector-label">
+                    </div>
+
+                </div>
+
+                <div class="col-md-6 header__top--right text-end">
+
+                    <a
+                        href="https://consumerhelpline.gov.in/officiallogin/"
+                        class="header__link">
+
+                        <i class="fa fa-user"
+                           aria-hidden="true"></i>
+
+                        Official login
+
+                    </a>
+
+                    <span aria-hidden="true"> | </span>
+
+
+                    <a
+                        href="https://consumerhelpline.gov.in/user/"
+                        class="header__link">
+
+                        <i class="fa fa-user"
+                           aria-hidden="true"></i>
+
+                        Consumer login
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <nav
+        class="navbar navbar-expand-lg"
+        aria-label="Primary navigation">
+
+        <div class="container">
+
+
+            <div class="site-header-logo">
+
+                <img
+                    src="https://www.consumerhelpline.gov.in/public/assets/emblem-gold.png"
+                    alt="Government of India Emblem"
+                    width="65"
+                    height="90">
+
+
+                <div class="site-title">
+
+                    <p class="govt-text">
+                        Government of India
+                    </p>
+
+
+                               <p class="dept-text">
+                        Department of Consumer Affairs
+                    </p>
+
+
+                    <p class="portal-text">
+                        National Consumer Helpline (NCH) 2.0
+                    </p>
+
+                </div>
+
+            </div>
+
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarScroll"
+                aria-controls="navbarScroll"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+
+                <span
+                    class="navbar-toggler-icon"
+                    aria-hidden="true">
+                </span>
+
+            </button>
+
+
+            <div
+                class="collapse navbar-collapse"
+                id="navbarScroll">
+
+                <ul
+                    class="navbar-nav ms-auto mb-2 mb-lg-0 navbar-nav-scroll align-items-center">
+
+
+                    
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link active"
+                            aria-current="page"
+                            href="https://consumerhelpline.gov.in/public"
+                            aria-label="Home">
+
+                            <img
+                                src="https://www.consumerhelpline.gov.in/public/assets/home.png"
+                                alt=""
+                                aria-hidden="true">
+
+                        </a>
+
+                    </li>
+
+
+                    
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="/public/about">
+
+                            About Us
+
+                        </a>
+
+                    </li>
+
+
+                          <li class="nav-item dropdown">
+
+                        <a
+                            class="nav-link dropdown-toggle"
+                            href="#"
+                            id="convergencePartnersDropdown"
+                            role="button"
+                            aria-haspopup="true"
+                            aria-controls="convergencePartnersMenu"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false">
+
+                            Convergence Partners
+
+                        </a>
+
+
+                        <ul
+                            id="convergencePartnersMenu"
+                            class="dropdown-menu"
+                            role="menu"
+                            aria-labelledby="convergencePartnersDropdown">
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="https://www.consumerhelpline.gov.in/public/convergenceprogram">
+
+                                    What is Convergence Program ?
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="https://www.consumerhelpline.gov.in/public/convergenc-step-one">
+
+                                    Convergence Partner Registration
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="/public/convergencepartners">
+
+                                    Convergence Partners List
+
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="/public/knowledgebase">
+
+                            Knowledge Base
+
+                        </a>
+
+                    </li>
+
+
+                  
+
+                    <li class="nav-item dropdown">
+
+                        <a
+                            class="nav-link dropdown-toggle"
+                            href="#"
+                            id="importantLinksDropdown"
+                            role="button"
+                            aria-haspopup="true"
+                            aria-controls="importantLinksMenu"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false">
+
+                            Important Links
+
+                        </a>
+
+
+                        <ul
+                            id="importantLinksMenu"
+                            class="dropdown-menu important-links-menu"
+                            role="menu"
+                            aria-labelledby="importantLinksDropdown">
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="https://consumeraffairs.gov.in/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    Department of Consumer Affairs (Official Website)
+
+                                    <span class="visually-hidden">
+                                        opens in a new tab
+                                    </span>
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="http://ncdrc.nic.in/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    National Consumer Disputes Redressal Commission (NCDRC)
+
+                                    <span class="visually-hidden">
+                                        opens in a new tab
+                                    </span>
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="http://ncdrc.nic.in/statelist.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    State Consumer Commission
+
+                                    <span class="visually-hidden">
+                                        opens in a new tab
+                                    </span>
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="http://ncdrc.nic.in/districtlist.html"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    District Consumer Commission
+
+                                    <span class="visually-hidden">
+                                        opens in a new tab
+                                    </span>
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="http://e-jagriti.gov.in/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    e-Jagriti
+
+                                    <span class="visually-hidden">
+                                        opens in a new tab
+                                    </span>
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="https://www.bis.gov.in/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    Bureau of Indian Standards (BIS)
+
+                                    <span class="visually-hidden">
+                                        opens in a new tab
+                                    </span>
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="https://nth.gov.in/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    National Test House (NTH)
+
+                                    <span class="visually-hidden">
+                                        opens in a new tab
+                                    </span>
+
+                                </a>
+
+                            </li>
+
+
+                            <li role="none">
+
+                                <a
+                                    class="dropdown-item"
+                                    role="menuitem"
+                                    href="https://cybercrime.gov.in/"
+                                    target="_blank"
+                                    rel="noopener noreferrer">
+
+                                    Cyber Crime
+
+                                    <span class="visually-hidden">
+                                        opens in a new tab
+                                    </span>
+
+                                </a>
+
+                            </li>
+
+                        </ul>
+
+                    </li>
+
+
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="/public/contact">
+
+                            Contact
+
+                        </a>
+
+                    </li>
+
+
+                    
+                    <li class="nav-item">
+
+                        <a
+                            class="nav-link"
+                            href="https://www.consumerhelpline.gov.in/public/sitemap">
+
+                            Site Map
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+</header>
+
+<!-- Scheduled Maintenance Announcement
+<div class="nch-announcement" role="region"
+     aria-label="Scheduled maintenance announcement">
+
+    <div class="announcement-label">
+        <i class="fa fa-bullhorn" aria-hidden="true"></i>
+        Announcement
+    </div>
+
+    <div class="announcement-marquee">
+        <div class="announcement-text">
+            <strong>Important Notice:</strong>
+            National Consumer Helpline portal will be temporarily unavailable
+            on <strong> 24 October 2026, from
+            8:00 PM to 11:00 PM</strong>
+            due to scheduled maintenance.
+            We regret the inconvenience caused.
+        </div>
+    </div>
+
+</div>  -->
+<div
+    id="font-size-status"
+    class="visually-hidden"
+    role="status"
+    aria-live="polite"
+    aria-atomic="true">
+</div>
+<nav
+    class="float-wrapper"
+    aria-label="Contact options">
+
+    <div class="whats-float">
+
+        <a
+            href="https://api.whatsapp.com/send/?phone=918800001915&text&type=phone_number&app_absent=0"
+            target="_blank"
+            rel="noopener noreferrer"
+            tabindex="0"
+            title="Contact NCH on WhatsApp, opens in a new tab"
+            aria-label="Contact NCH on WhatsApp at 8800001915, opens in a new tab">
+
+            <i
+                class="fa fa-whatsapp"
+                aria-hidden="true">
+            </i>
+
+
+            <span>
+                WhatsApp<br>
+                +918800001915
+            </span>
+
+        </a>
+
+    </div>
+
+    <div class="call-float">
+
+        <a
+            href="tel:1915"
+            tabindex="0"
+            title="Call National Consumer Helpline toll free number 1915"
+            aria-label="Call National Consumer Helpline toll free number 1915, available 8 AM to 8 PM">
+
+            <i
+                class="fa fa-phone"
+                aria-hidden="true">
+            </i>
+
+
+            <span>
+                Toll Free<br>
+                1915<br>
+
+                <small>
+                    (8AM to 8PM)
+                </small>
+
+            </span>
+
+        </a>
+
+    </div>
+
+</nav>
+
+
+<script
+    id="gs-sdk"
+    src="https://web-widget.gupshup.io/v3/demo/static/js/sdk.js"
+    appId="6c04f366-6caf-4dda-a100-ea912b7c2377"
+    ref="ar">
+</script>
+
+<style>
+/* NCH Maintenance Announcement */
+
+.nch-announcement {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background: #fff3cd;
+    border-top: 1px solid #ffe69c;
+    border-bottom: 1px solid #ffe69c;
+    overflow: hidden;
+    min-height: 44px;
+}
+
+.announcement-label {
+    background: #b42318;
+    color: #ffffff;
+    padding: 12px 18px;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+    z-index: 2;
+}
+
+.announcement-label i {
+    margin-right: 6px;
+}
+
+.announcement-marquee {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.announcement-text {
+    display: inline-block;
+    white-space: nowrap;
+    padding-left: 100%;
+    font-size: 15px;
+    font-weight: 500;
+    color: #842029;
+    animation: nch-marquee 22s linear infinite;
+}
+
+@keyframes  nch-marquee {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+/* Pause on hover or keyboard focus */
+.announcement-marquee:hover .announcement-text,
+.announcement-marquee:focus-within .announcement-text {
+    animation-play-state: paused;
+}
+
+/* Mobile Responsive */
+@media (max-width: 767px) {
+    .announcement-label {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .announcement-text {
+        font-size: 13px;
+        animation-duration: 18s;
+    }
+}
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    .announcement-text {
+        animation: none;
+        padding-left: 10px;
+        white-space: normal;
+    }
+}
+    .language-selector-wrapper {
+        position: relative;
+        min-width: 0;
+    }
+
+    .language-selector-label {
+        display: inline-block;
+        font-size: 0.875rem;
+        font-weight: 600;
+        color: #212529;
+        margin-right: 0.35rem;
+        vertical-align: middle;
+        white-space: nowrap;
+    }
+
+    .bhashini-plugin-container {
+        display: inline-block;
+        max-width: 100%;
+        min-width: 0;
+        vertical-align: middle;
+    }
+
+
+    .important-links-menu {
+        max-width: min(24rem, 90vw);
+        min-width: 18rem;
+    }
+
+    .dropdown-menu[role="menu"] {
+        max-width: min(24rem, calc(100vw - 2rem));
+    }
+
+    .dropdown-menu[role="menu"] .dropdown-item,
+    .important-links-menu .dropdown-item {
+        white-space: normal !important;
+        overflow-wrap: anywhere !important;
+        word-break: normal !important;
+        line-height: 1.35 !important;
+    }
+
+    a:focus,
+    button:focus,
+    select:focus,
+    input:focus,
+    textarea:focus,
+    [tabindex]:focus,
+    [role="button"]:focus,
+    [role="menuitem"]:focus,
+    a:focus-visible,
+    button:focus-visible,
+    select:focus-visible,
+    input:focus-visible,
+    textarea:focus-visible,
+    [tabindex]:focus-visible,
+    [role="button"]:focus-visible,
+    [role="menuitem"]:focus-visible {
+
+        outline: 3px solid #000000 !important;
+        outline-offset: 3px !important;
+        box-shadow: none !important;
+
+    }
+
+    .resize-btn:focus-visible,
+    .header__link:focus-visible {
+
+        outline: 3px solid #000000 !important;
+        outline-offset: 3px !important;
+        position: relative;
+        z-index: 10001;
+
+    }
+
+
+    .float-wrapper {
+
+        position: fixed !important;
+
+        right: 0 !important;
+
+        top: 32% !important;
+
+        display: flex !important;
+
+        flex-direction: column !important;
+
+        align-items: flex-end !important;
+
+        gap: 1rem !important;
+
+        z-index: 9999 !important;
+
+        max-width: 100vw !important;
+
+        pointer-events: none !important;
+
+    }
+
+    .whats-float,
+    .call-float {
+
+        position: relative !important;
+
+        width: 10.625rem !important;
+
+        height: 3.6rem !important;
+
+        overflow: hidden !important;
+
+        border-radius: 10px 0 0 10px !important;
+
+        transform: translate(6.75rem, 0) !important;
+
+        transition: all 0.5s ease-in-out !important;
+
+        color: #ffffff !important;
+
+        border: none !important;
+
+        box-shadow: 0 4px 12px rgba(0,0,0,0.12) !important;
+
+        flex-shrink: 0 !important;
+
+        pointer-events: auto !important;
+
+    }
+
+
+    .whats-float {
+
+        background-color: #25d366 !important;
+
+    }
+
+
+    .call-float {
+
+        background-color: #007bff !important;
+
+    }
+
+    .whats-float:hover,
+    .whats-float:focus-within {
+
+        transform: translate(0, 0) !important;
+
+        background-color: #1da851 !important;
+
+    }
+
+
+    .call-float:hover,
+    .call-float:focus-within {
+
+        transform: translate(0, 0) !important;
+
+        background-color: #0069d9 !important;
+
+    }
+
+
+    .whats-float a,
+    .call-float a {
+
+        display: block !important;
+
+        width: 100% !important;
+
+        height: 100% !important;
+
+        text-decoration: none !important;
+
+        color: #ffffff !important;
+
+        position: relative !important;
+
+        padding: 0 !important;
+
+        margin: 0 !important;
+
+        border: 0 !important;
+
+        background: transparent !important;
+
+    }
+
+
+    .whats-float a:focus-visible,
+    .call-float a:focus-visible {
+
+        outline: 4px solid #000000 !important;
+
+        outline-offset: -4px !important;
+
+        border-radius: 10px 0 0 10px !important;
+
+        z-index: 10001 !important;
+
+    }
+
+    .whats-float i,
+    .call-float i {
+
+        position: absolute !important;
+
+        left: 0.6rem !important;
+
+        top: 50% !important;
+
+        transform: translateY(-50%) !important;
+
+        font-size: 1.5rem !important;
+
+        width: 1.5rem !important;
+
+        text-align: center !important;
+
+        color: #ffffff !important;
+
+        z-index: 2 !important;
+
+        line-height: 1 !important;
+
+    }
+
+    .whats-float a span,
+    .call-float a span {
+
+        position: absolute !important;
+
+        color: #ffffff !important;
+
+        font-size: 0.9375rem !important;
+
+        font-weight: bolder !important;
+
+        line-height: 1.1rem !important;
+
+        padding-left: 32% !important;
+
+        padding-top: 0.5rem !important;
+
+        padding-bottom: 0.625rem !important;
+
+        top: 0 !important;
+
+        left: 0 !important;
+
+        width: 100% !important;
+
+        height: 100% !important;
+
+        box-sizing: border-box !important;
+
+        display: flex !important;
+
+        flex-direction: column !important;
+
+        justify-content: center !important;
+
+        overflow-wrap: anywhere !important;
+
+    }
+
+
+    .whats-float a span small,
+    .call-float a span small {
+
+        font-size: 0.65rem !important;
+
+        font-weight: 400 !important;
+
+        opacity: 0.9 !important;
+
+        display: block !important;
+
+        margin-top: 0.05rem !important;
+
+        color: #ffffff !important;
+
+    }
+
+
+    .gupshup-focus-visible {
+
+        outline: 4px solid #000000 !important;
+
+        outline-offset: 4px !important;
+
+        border-radius: 50% !important;
+
+        box-shadow: 0 0 0 6px #ffffff !important;
+
+    }
+
+    #widget-open.tc-widget,
+    .tc-widget.widget-type.circular-widget {
+        max-width: 3.5rem !important;
+        max-height: 3.5rem !important;
+    }
+
+
+
+    @media (max-width: 767.98px) {
+
+        .navbar-nav .dropdown-menu {
+
+            position: static !important;
+
+        }
+
+        .language-selector-wrapper {
+
+            margin-top: 0.25rem;
+
+            margin-bottom: 0.25rem;
+
+            text-align: left;
+
+        }
+
+
+        .language-selector-label {
+
+            display: block;
+
+            margin-bottom: 0.25rem;
+
+        }
+
+
+        .important-links-menu {
+
+            width: min(100%, calc(100vw - 2rem)) !important;
+
+            max-width: calc(100vw - 2rem) !important;
+
+            min-width: 0 !important;
+
+        }
+
+
+        .important-links-menu .dropdown-item {
+
+            white-space: normal !important;
+
+            overflow-wrap: anywhere !important;
+
+            max-width: 100% !important;
+
+        }
+
+
+        .float-wrapper {
+
+            top: auto !important;
+
+            bottom: 1rem !important;
+
+            gap: 0.6rem !important;
+
+        }
+
+
+        .important-links-menu {
+
+            width: calc(100vw - 2rem) !important;
+
+            max-width: calc(100vw - 2rem) !important;
+
+        }
+
+
+        .important-links-menu .dropdown-item {
+
+            display: block !important;
+
+            width: 100% !important;
+
+            max-width: 100% !important;
+
+            white-space: normal !important;
+
+            overflow-wrap: anywhere !important;
+
+            word-break: normal !important;
+
+        }
+
+    }
+
+
+    @media (max-width: 480px) {
+
+        .float-wrapper {
+
+            top: auto !important;
+
+            bottom: 1rem !important;
+
+            gap: 0.8rem !important;
+
+        }
+
+        #widget-open.tc-widget,
+        .tc-widget.widget-type.circular-widget {
+            right: auto !important;
+            left: 1rem !important;
+            bottom: 1rem !important;
+            z-index: 9998 !important;
+        }
+
+
+        .whats-float,
+        .call-float {
+
+            width: min(9rem, calc(100vw - 5rem)) !important;
+
+            height: 2.8rem !important;
+
+            transform: none !important;
+
+        }
+
+
+        .whats-float i,
+        .call-float i {
+
+            font-size: 1.2rem !important;
+
+            width: 1.2rem !important;
+
+            left: 0.4rem !important;
+
+        }
+
+
+        .whats-float a span,
+        .call-float a span {
+
+            font-size: 0.75rem !important;
+
+            padding-top: 0.3rem !important;
+
+            padding-bottom: 0.4rem !important;
+
+            padding-left: 28% !important;
+
+            line-height: 0.9rem !important;
+
+        }
+
+
+        .whats-float a span small,
+        .call-float a span small {
+
+            font-size: 0.55rem !important;
+
+        }
+
+    }
+
+
+    @media (max-width: 360px) {
+
+        .float-wrapper {
+
+            top: auto !important;
+
+            bottom: 0.75rem !important;
+
+            gap: 0.6rem !important;
+
+        }
+
+
+        .whats-float,
+        .call-float {
+
+            width: min(7.5rem, calc(100vw - 5rem)) !important;
+
+            height: 2.2rem !important;
+
+            transform: none !important;
+
+            border-radius: 8px 0 0 8px !important;
+
+        }
+
+
+        .whats-float i,
+        .call-float i {
+
+            font-size: 1rem !important;
+
+            width: 1rem !important;
+
+            left: 0.3rem !important;
+
+        }
+
+
+        .whats-float a span,
+        .call-float a span {
+
+            font-size: 0.65rem !important;
+
+            padding-top: 0.2rem !important;
+
+            padding-bottom: 0.3rem !important;
+
+            padding-left: 24% !important;
+
+            line-height: 0.8rem !important;
+
+        }
+
+
+        .whats-float a span small,
+        .call-float a span small {
+
+            font-size: 0.45rem !important;
+
+        }
+
+
+        .whats-float a:focus-visible,
+        .call-float a:focus-visible {
+
+            outline-offset: -3px !important;
+
+        }
+
+    }
+
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .whats-float,
+        .call-float {
+
+            transition: none !important;
+
+        }
+
+    }
+
+</style>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function () {
+
+
+    const fontStatus = document.getElementById("font-size-status");
+
+    const decreaseBtn = document.getElementById("decrease");
+
+    const resetBtn = document.getElementById("reset");
+
+    const increaseBtn = document.getElementById("increase");
+
+
+    function announceFontChange(message) {
+
+        if (!fontStatus) {
+            return;
+        }
+        fontStatus.textContent = "";
+
+        window.setTimeout(function () {
+
+            fontStatus.textContent = message;
+
+        }, 50);
+
+    }
+
+
+    if (decreaseBtn) {
+
+        decreaseBtn.addEventListener("click", function () {
+
+            announceFontChange(
+                "Font size decreased."
+            );
+
+        });
+
+    }
+
+
+    if (resetBtn) {
+
+        resetBtn.addEventListener("click", function () {
+
+            announceFontChange(
+                "Font size reset to default."
+            );
+
+        });
+
+    }
+
+
+    if (increaseBtn) {
+
+        increaseBtn.addEventListener("click", function () {
+
+            announceFontChange(
+                "Font size increased."
+            );
+
+        });
+
+    }
+
+
+
+    function fixLanguageSelector() {
+
+        const container =
+            document.querySelector(
+                ".bhashini-plugin-container"
+            );
+
+        if (!container) {
+            return;
+        }
+
+
+        /*
+         * Find common interactive elements created by
+         * translation widgets.
+         */
+        const controls =
+            container.querySelectorAll(
+                "select, button, input, [role='button'], [tabindex]"
+            );
+
+
+        controls.forEach(function (control, index) {
+            if (
+                !control.getAttribute("aria-label") ||
+                control.getAttribute("aria-label")
+                    .toLowerCase()
+                    .includes("translator")
+            ) 
+
+        });
+
+    }
+
+    fixLanguageSelector();
+
+
+    const languageContainer =
+        document.querySelector(
+            ".bhashini-plugin-container"
+        );
+
+
+    if (languageContainer) {
+
+        const observer =
+            new MutationObserver(function () {
+
+                fixLanguageSelector();
+
+            });
+
+
+        observer.observe(
+            languageContainer,
+            {
+                childList: true,
+                subtree: true
+            }
+        );
+
+    }
+
+
+    function findJagritiWidget() {
+
+        const widget =
+            document.querySelector(
+                '#widget-open, .tc-widget.widget-type.circular-widget, iframe[src*="gupshup"], iframe[src*="web-widget"], iframe[title*="Gupshup"]'
+            );
+
+
+        if (!widget) {
+
+            return false;
+
+        }
+
+
+        widget.setAttribute(
+            "role",
+            "button"
+        );
+
+        widget.setAttribute(
+            "aria-label",
+            "Jagriti-chat bot"
+        );
+
+        widget.setAttribute(
+            "title",
+            "Jagriti-chat bot"
+        );
+
+        widget.setAttribute(
+            "tabindex",
+            "0"
+        );
+        widget.addEventListener(
+            "focus",
+            function () {
+
+                widget.classList.add(
+                    "gupshup-focus-visible"
+                );
+
+            }
+        );
+
+
+        widget.addEventListener(
+            "blur",
+            function () {
+
+                widget.classList.remove(
+                    "gupshup-focus-visible"
+                );
+
+            }
+        );
+
+
+        /*
+         * Keyboard activation
+         */
+        widget.addEventListener(
+            "keydown",
+            function (event) {
+
+                if (
+                    event.key === "Enter" ||
+                    event.key === " "
+                ) {
+
+                    event.preventDefault();
+
+                    try {
+
+                        widget.click();
+
+                    } catch (error) {
+
+                        console.warn(
+                            "Jagriti widget keyboard activation unavailable."
+                        );
+
+                    }
+
+                }
+
+            }
+        );
+
+
+        return true;
+
+    }
+
+
+    /*
+     * Gupshup loads asynchronously.
+     * Retry until the widget is available.
+     */
+
+    let jagritiAttempts = 0;
+
+    const jagritiRetry =
+        setInterval(function () {
+
+            jagritiAttempts++;
+
+            if (findJagritiWidget()) {
+
+                clearInterval(jagritiRetry);
+
+            }
+
+
+            /*
+             * Avoid endless polling.
+             */
+            if (jagritiAttempts >= 40) {
+
+                clearInterval(jagritiRetry);
+
+            }
+
+        }, 500);
+
+
+});
+
+</script>
+
+
+    <div class="banner">
+
+        <div
+            id="carouselExampleControls"
+            class="carousel slide"
+            data-bs-ride="carousel"
+            aria-roledescription="carousel"
+            aria-label="National Consumer Helpline contact options"
+        >
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+
+                    <div class="nch-banner">
+
+                        <ul class="nch-list">
+
+                            <li>
+                                <a
+                                    href="tel:1915"
+                                    class="nch-item" 
+                                  aria-label="Call Toll Free 1915">
+                                    <span
+                                        class="icon"
+                                        aria-hidden="true"
+                                    >
+                                        📞
+                                    </span>
+
+                                    <span class="text">
+                                        <span class="label">
+                                            Call Centre
+                                        </span>
+
+                                        <span class="value">
+                                            1915
+                                        </span>
+                                    </span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="sms:8800001915"
+                                    class="nch-item"
+                                >
+                                    <span
+                                        class="icon"
+                                        aria-hidden="true"
+                                    >
+                                        💬
+                                    </span>
+
+                                    <span class="text">
+                                        <span class="label">
+                                            SMS
+                                        </span>
+
+                                        <span class="value">
+                                            8800001915
+                                        </span>
+                                    </span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="https://consumerhelpline.gov.in/user/"
+                                    class="nch-item"
+                                >
+                                    <span
+                                        class="icon"
+                                        aria-hidden="true"
+                                    >
+                                        🌐
+                                    </span>
+
+                                    <span class="text">
+                                        <span class="label">
+                                            Web Portal
+                                        </span>
+                                    </span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="https://play.google.com/store/apps/details?id=mount.talent.mtcdev02.udaan"
+                                    class="nch-item"
+                                >
+                                    <span
+                                        class="icon"
+                                        aria-hidden="true"
+                                    >
+                                        📱
+                                    </span>
+
+                                    <span class="text">
+                                        <span class="label">
+                                            NCH App
+                                        </span>
+                                    </span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a
+                                    href="https://play.google.com/store/apps/details?id=in.gov.umang.negd.g2c&hl=en"
+                                    class="nch-item"
+                                >
+                                    <span
+                                        class="icon"
+                                        aria-hidden="true"
+                                    >
+                                        📲
+                                    </span>
+
+                                    <span class="text">
+                                        <span class="label">
+                                            UMANG App
+                                        </span>
+                                    </span>
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <main
+        id="main-content"
+        tabindex="-1"
+    >
+
+        
+        <div class="features">
+
+            <div class="container feature-sec-padding">
+
+                
+                <nav aria-label="Breadcrumb">
+
+                    <ol class="breadcrumb">
+
+                        <li class="breadcrumb-item">
+                            <a href="https://consumerhelpline.gov.in/public/">
+                                Home
+                            </a>
+                        </li>
+
+                        <li
+                            class="breadcrumb-item active"
+                            aria-current="page"
+                        >
+                                Knowledge Base Details
+                        </li>
+
+                    </ol>
+
+                </nav>
+
+
+                <div class="row align-items-center">
+
+                    <div class="col-md-12">
+
+                        <h1>
+                                Knowledge Base Details
+                        </h1>
+
+                        <hr
+                            class="section-divider"
+                            aria-hidden="true"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <div class="row">
+
+                    <div class="col-md-12">
+
+                        
+                            
+<div class="container-fluid px-2 px-md-3">
+
+    <div class="accordion" id="accordionExample">
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading0">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse0"
+                        aria-expanded="false"
+                        aria-controls="collapse0"
+                    >
+                        1.   When was Consumer Protection Act 2019 enacted?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse0"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading0"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >The
+Consumer Protection Act 2019 was notified on August 9</span><span >th </span><span >2019. However, it came into effect
+from July 20</span><span >th </span><span >2020.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading1">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse1"
+                        aria-expanded="false"
+                        aria-controls="collapse1"
+                    >
+                        2.   What are the main features of Consumer Protection Act 2019?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse1"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading1"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >While
+ retaining certain old provisions, the New Act has certain new provisions that
+ tightens the existing rules to further safeguard consumer rights and create
+ exhaustive consumer protection law.</span></p>
+ 
+ <p  ><span >New
+ provisions under Consumer Protection Act 2019</span></p>
+ 
+ <ul type="disc">
+   <li  ><span >Inclusion of E- commerce,
+       Direct selling</span><span ></span></li>
+   <li  ><span >Establishment of Central
+       Consumer Protection Authority (CCPA)</span><span ></span></li>
+   <li  ><span >Strict Norms for Misleading
+       Advertisement</span><span ></span></li>
+   <li  ><span >Strict Norms for product
+       liability</span><span ></span></li>
+   <li  ><span >Changes in the Pecuniary
+       Jurisdiction</span><span ></span></li>
+   <li  ><span >Greater ease to dispute
+       resolution </span><span ></span></li>
+   <li  ><span >Addition in the clause of
+       “Unfair Trade Practice”:</span><span ></span></li>
+   <li  ><span >Unfair Contract</span><span ></span></li>
+   <li  ><span >Alternate Dispute Resolution
+       through mediation</span><span ></span></li>
+  </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading2">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse2"
+                        aria-expanded="false"
+                        aria-controls="collapse2"
+                    >
+                        3    Who is a consumer?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse2"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading2"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >A
+person who buys any goods or services for a consideration, which has been paid
+or promised or partly paid and partly promised, or under any system of deferred
+payment also includes the user with approval of such goods or beneficiary of
+services.</span></p>
+
+<p  ><span >As
+per Consumer Protection Act 2019, the expression “buys any goods” and ‘hires or
+avails any services” includes offline or online transactions through electronic
+means or by teleshopping or direct selling or multi-level marketing.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading3">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse3"
+                        aria-expanded="false"
+                        aria-controls="collapse3"
+                    >
+                        4.    Who is a not a consumer?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse3"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading3"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <ul type="disc">
+   <li  ><span >A person who obtains;</span></li>
+   <li  ><span >goods free of charge</span></li>
+   <li  ><span >who avails services free of
+       charge</span></li>
+   <li  ><span >who obtains goods for resale
+       or for any commercial purposes</span></li>
+   <li  ><span >who avails services for any
+       commercial purposes</span></li>
+   <li  ><span >who avails services under
+       contract of service</span></li>
+  </ul>
+
+ 
+ <p  ><span >As
+ per the provisions of the Act, commercial purpose does not include use by a
+ person of goods bought and used by him exclusively for the purposes of earning
+ his livelihood by means of self-employment.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading4">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse4"
+                        aria-expanded="false"
+                        aria-controls="collapse4"
+                    >
+                        5.   What Consumers Rights are guaranteed under Consumer Protection Act, 2019?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse4"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading4"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Consumer is having the following six
+ consumer rights under the Act:</span></p>
+ 
+ <ul type="disc">
+   <li  ><span >Right to Safety</span></li>
+   <li  ><span >Right to be Informed</span></li>
+   <li  ><span >Right to Choose</span></li>
+   <li  ><span >Right to be heard</span></li>
+   <li  ><span >Right to seek Redressal</span></li>
+   <li  ><span >Right to Consumer Awareness</span></li>
+  </ul>
+
+
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading5">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse5"
+                        aria-expanded="false"
+                        aria-controls="collapse5"
+                    >
+                        6.   What are goods?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse5"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading5"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >"goods"
+means every kind of movable property and includes "food" as defined
+in clause&nbsp;</span><span >(j) of sub-section (1) of section 3 of the Food Safety and
+Standards Act, 2006;</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading6">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse6"
+                        aria-expanded="false"
+                        aria-controls="collapse6"
+                    >
+                        7.   Who can make complaint?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse6"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading6"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <ol start="1" type="i">
+ <li  ><span >a consumer; or</span></li>
+ <li  ><span >any voluntary consumer
+     association registered under any law for the time being in force; or</span></li>
+ <li  ><span >the Central Government or any
+     State Government; or</span></li>
+ <li  ><span >the Central Authority; or</span></li>
+ <li  ><span >one or more consumers, where
+     there are numerous consumers having the same interest; or</span></li>
+ <li  ><span >in case of death of a consumer,
+     his legal heir or legal representative; or</span></li>
+ <li  ><span >in case of a consumer being a
+     minor, his parent or legal guardian;</span></li>
+</ol>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading7">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse7"
+                        aria-expanded="false"
+                        aria-controls="collapse7"
+                    >
+                        8.    Can  a person buying goods or hiring services for business purpose make a complaint?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse7"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading7"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        No
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading8">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse8"
+                        aria-expanded="false"
+                        aria-controls="collapse8"
+                    >
+                        9.   What are Consumer Disputes Redressal Agencies?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse8"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading8"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >These
+ are quasi-judicial bodies established under the Act to provide simple, speedy
+ and inexpensive redressal to the grievances of the consumers. These have been
+ established at three levels: District, State and National known as:</span></p><p  ><span ><span >&nbsp;&nbsp;</span></span><span ></span></p>
+ 
+ <ul type="disc">
+   <li  ><span >District Consumer Disputes
+       Redressal Commission or District Commission</span></li>
+   <li  ><span >State Consumer Disputes
+       Redressal Commission or State Commission</span></li>
+   <li  ><span >National Consumer Disputes
+       Redressal Commission or National Commission.</span></li>
+  </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading9">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse9"
+                        aria-expanded="false"
+                        aria-controls="collapse9"
+                    >
+                        10.    What is the pecuniary jurisdiction of Commissions?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse9"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading9"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span ></span></p>
+
+<table  border="1" cellspacing="0" cellpadding="0">
+ <tbody><tr >
+  <td width="323" valign="top" >
+  <p  align="center" ><b><span >CPA2019</span></b><span ></span></p>
+  </td>
+ </tr>
+ <tr >
+  <td width="323" valign="top" >
+  <p  ><span >District Commission: Upto 1 cr</span><span ></span></p>
+  </td>
+ </tr>
+ <tr >
+  <td width="323" valign="top" >
+  <p  ><span >State Commission: 1 cr – 10 cr</span><span ></span></p>
+  </td>
+ </tr>
+ <tr >
+  <td width="323" valign="top" >
+  <p  ><span >National Commission: above 10 cr</span><span ></span></p>
+  </td>
+ </tr>
+</tbody></table>
+
+<p  ><b><span >&nbsp;</span></b></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading10">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse10"
+                        aria-expanded="false"
+                        aria-controls="collapse10"
+                    >
+                        11.	Where the complaint can be filed?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse10"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading10"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >A complaint shall be instituted in a
+ District Commission within the local limits of whose jurisdiction the:</span><span ><span >&nbsp; &nbsp;</span></span><span ></span></p>
+ 
+ <ul type="disc">
+   <li  ><span >Place of business or residence
+       of opposite parties, or</span></li>
+   <li  ><span >Place of business or residence
+       of complainant, or</span></li>
+   <li  ><span >where the cause of action,
+       wholly or in part, arises</span></li>
+
+ </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading11">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse11"
+                        aria-expanded="false"
+                        aria-controls="collapse11"
+                    >
+                        12.    What is meant by ‘deficiency’ under the Act?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse11"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading11"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >"Deficiency"
+means any fault, imperfection, shortcoming or inadequacy in the quality, nature
+and manner of performance which is required to be maintained by or under any
+law for the time being in force or has been undertaken to be performed by a
+person in pursuance of a contract or otherwise in relation to any service and
+includes—</span></p>
+
+<ol start="1" type="i">
+ <li  ><span >any act of negligence or
+     omission or commission by such person which causes loss or injury to the
+     consumer; and</span></li>
+ <li  ><span >deliberate withholding of
+     relevant information by such person to the consumer;</span></li>
+</ol>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading12">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse12"
+                        aria-expanded="false"
+                        aria-controls="collapse12"
+                    >
+                        13.    What is an unfair contract?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse12"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading12"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <div class="accordion-body"  > <p  > “Unfair contract” means a contract between a manufacturer, trader or service provider on one hand, and a consumer on the other, having such terms which cause significant change in the rights of such consumer, including the following: </p> <ol type="a"  > <li  > Requiring manifestly excessive security deposits to be given by a consumer for the performance of contractual obligations; or </li> <li  > Imposing any penalty on the consumer for the breach of contract thereof which is wholly disproportionate to the loss occurred due to such breach to the other party to the contract; or </li> <li  > Refusing to accept early repayment of debts on payment of the applicable penalty; or </li> <li  > Entitling a party to the contract to terminate such contract unilaterally, without reasonable cause; or </li> <li  > Permitting, or having the effect of permitting, one party to assign the contract to the detriment of the other party who is a consumer, without the consumer’s consent; or </li> <li  > Imposing on the consumer any unreasonable charge, obligation or condition which puts such consumer at a disadvantage. </li> </ol> </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading13">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse13"
+                        aria-expanded="false"
+                        aria-controls="collapse13"
+                    >
+                        14.    What is a misleading advertisement?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse13"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading13"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Misleading
+advertisement" in relation to any product or service, means an
+advertisement, which—</span></p>
+
+<ol start="1" type="a">
+ <li  ><span >falsely describes such product
+     or service; or</span></li>
+ <li  ><span >gives a false guarantee to, or
+     is likely to mislead the consumers as to the nature, substance, quantity
+     or quality of such product or service; or</span></li>
+ <li  ><span >conveys an express or implied
+     representation which, if made by the manufacturer or seller or service
+     provider thereof, would constitute an unfair trade practice; or</span></li>
+ <li  ><span >deliberately conceals important
+     information</span></li>
+</ol>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading14">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse14"
+                        aria-expanded="false"
+                        aria-controls="collapse14"
+                    >
+                        15.    Who all can be made liable for a misleading advertisement?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse14"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading14"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Manufacturers,
+advertising agencies, celebrity endorsers and publishers can be made liable.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading15">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse15"
+                        aria-expanded="false"
+                        aria-controls="collapse15"
+                    >
+                        16.    What is e- Commerce?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse15"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading15"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >E
+commerce under CP Act 2019 means buying or selling of goods or services
+Including digital products over digital or electronic network.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading16">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse16"
+                        aria-expanded="false"
+                        aria-controls="collapse16"
+                    >
+                        17.    What is an e commerce entity?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse16"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading16"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >“e-commerce
+entity” means any person who owns, operates or manages digital or electronic
+facility or platform for electronic commerce, but does not include a seller offering
+his goods or services for sale on a marketplace e-commerce entity;</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading17">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse17"
+                        aria-expanded="false"
+                        aria-controls="collapse17"
+                    >
+                        18.    What is CCPA?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse17"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading17"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >The
+New Act provides power to Central Government to establish Central Consumer
+Protection Authority (CCPA) to regulate matters relating to violation of rights
+of Consumers, unfair trade practices and false or misleading advertisements
+which are prejudicial to the interests of public and Consumer and to promote,
+protect and enforce the rights of Consumer as a Class.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading18">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse18"
+                        aria-expanded="false"
+                        aria-controls="collapse18"
+                    >
+                        19.    What is the Constitution of the Central Authority?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse18"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading18"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >The
+Central Authority shall consist of a Chief Commissioner and such number of
+other Commissioner to be appointed by the Central Government.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading19">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse19"
+                        aria-expanded="false"
+                        aria-controls="collapse19"
+                    >
+                        20.    Does the Central Authority have an Investigation Wing?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse19"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading19"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Yes,
+the Central Authority shall have an Investigation Wing headed by a Director
+General for the purpose of conducting inquiry or investigation.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading20">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse20"
+                        aria-expanded="false"
+                        aria-controls="collapse20"
+                    >
+                        21.    What are the powers of the Central Authority?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse20"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading20"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >The
+Central Authority shall protect, promote and enforce the rights of the
+consumers as a class, and prevent violation of Consumers Rights under the Act.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading21">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse21"
+                        aria-expanded="false"
+                        aria-controls="collapse21"
+                    >
+                        22.    Does the Central Authority have Suo motu powers?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse21"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading21"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Yes,
+the Central Authority may inquire or cause an inquiry or investigation to be
+made into violations of Consumer Rights, either Suo motu or on a complaint
+received or on the directions from the Central Government.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading22">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse22"
+                        aria-expanded="false"
+                        aria-controls="collapse22"
+                    >
+                        23.    Does the Central Authority have the power to file complaints?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse22"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading22"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Yes,
+the Central Authority can file complaints before the District Commission, the
+State Commission or the National Commission as the case may be.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading23">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse23"
+                        aria-expanded="false"
+                        aria-controls="collapse23"
+                    >
+                        24.    Is there an appeal against decisions of CCPA?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse23"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading23"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >A
+person aggrieved by any order passed by the Central Authority may file an
+appeal to the National Commission within a period of thirty days from the date
+of receipt of such order.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading24">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse24"
+                        aria-expanded="false"
+                        aria-controls="collapse24"
+                    >
+                        25.    Who is a product seller?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse24"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading24"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >"product
+seller is a person who, in the course of business, imports, sells, distributes,
+leases, installs, prepares, packages, labels, markets, repairs, maintains, or
+otherwise is involved in placing such product for commercial purpose and
+includes—</span></p>
+
+<ol start="1" type="i">
+ <li  ><span >a manufacturer who is also a
+     product seller; or</span><span ></span></li>
+ <li  ><span >a service provider, but does
+     not include—</span><span ></span></li>
+</ol>
+
+<ol start="1" type="a">
+ <li  ><span >a seller of immovable property,
+     unless such person is engaged in the sale of constructed house or in the
+     construction of homes or flats;</span><span ></span></li>
+ <li  ><span >a provider of professional
+     services in any transaction in which, the sale or use of a product is only
+     incidental thereto, but furnishing of opinion, skill or services being the
+     essence of such transaction;</span><span ></span></li>
+ <li  ><span >a person who—</span><span ></span></li>
+ <ol start="1" type="I">
+  <li  ><span >acts only in a financial capacity
+      with respect to the sale of the product;</span><span ></span></li>
+  <li  ><span >is not a manufacturer,
+      wholesaler, distributor, retailer, direct seller or an electronic service
+      provider;</span><span ></span></li>
+  <li  ><span >leases a product, without
+      having a reasonable opportunity to inspect and discover defects in the product,
+      under a lease arrangement in which the selection, possession,
+      maintenance, and operation of the product are controlled by a person
+      other than the lessor.</span><span ></span></li>
+ </ol>
+</ol>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading25">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse25"
+                        aria-expanded="false"
+                        aria-controls="collapse25"
+                    >
+                        26.    What is product liability?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse25"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading25"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >It
+means the responsibility of a product manufacturer or product seller, of any
+product or service, to compensate for any harm caused to a consumer by such
+defective product manufactured or sold or by deficiency in services relating
+thereto;</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading26">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse26"
+                        aria-expanded="false"
+                        aria-controls="collapse26"
+                    >
+                        27.    What is &quot;product liability action&quot;?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse26"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading26"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >It
+means a complaint filed by a person before a District Commission or State
+Commission or National Commission, as the case may be, for claiming
+compensation for the harm caused to him;</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading27">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse27"
+                        aria-expanded="false"
+                        aria-controls="collapse27"
+                    >
+                        28.    What is meant by ‘Harm’?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse27"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading27"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >"harm", in relation to a product liability
+includes—</span></p>
+
+<ol start="1" type="i">
+ <li  ><span >damage to any property, other
+     than the product itself;</span></li>
+ <li  ><span >personal injury, illness or
+     death;</span></li>
+ <li  ><span >mental agony or emotional
+     distress attendant to personal injury or illness or damage to property; or</span></li>
+ <li  ><span >any loss of consortium or
+     services or other loss resulting from a harm referred to in sub-clause (i)
+     or sub-clause (ii) or sub-clause (iii), but shall not include</span></li>
+</ol>
+
+<p  ><span >any
+harm caused to a product itself or any damage to the property on account of
+breach of warranty conditions or any commercial or economic loss, including any
+direct, incidental or consequential loss relating thereto.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading28">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse28"
+                        aria-expanded="false"
+                        aria-controls="collapse28"
+                    >
+                        29.    Can I claim compensation if the product itself is damaged?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse28"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading28"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >No, damage of the product itself cannot be the base for
+product liability compensation.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading29">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse29"
+                        aria-expanded="false"
+                        aria-controls="collapse29"
+                    >
+                        30.    Who all can be liable in a product liability action?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse29"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading29"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Manufacturer or a product service provider or a product
+seller,</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading30">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse30"
+                        aria-expanded="false"
+                        aria-controls="collapse30"
+                    >
+                        31.    What grounds can I claim compensation product manufacturer?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse30"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading30"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <ol type="1"  > <li  > <p  > A product manufacturer shall be liable in a product liability action, if: </p> <ol type="a"  > <li  > The product contains a manufacturing defect; or </li> <li  > The product is defective in design; or </li> <li  > There is a deviation from manufacturing specifications; or </li> <li  > The product does not conform to the express warranty; or </li> <li  > The product fails to contain adequate instructions for correct usage to prevent any harm, or any warning regarding improper or incorrect usage. </li> </ol> </li> <li  > A product manufacturer shall be liable in a product liability action even if the manufacturer proves that they were not negligent or fraudulent in making the express warranty of the product. </li> </ol>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading31">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse31"
+                        aria-expanded="false"
+                        aria-controls="collapse31"
+                    >
+                        32.    When can I claim compensation from product service provider?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse31"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading31"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >A product service provider shall be liable in a product
+liability action, if—</span></p>
+
+<ol start="1" type="a">
+ <li  ><span >the service provided by him was
+     faulty or imperfect or deficient or inadequate in quality, nature or
+     manner of performance which is required to be provided by or under any law
+     for the time being in force, or pursuant to any contract or otherwise; or</span></li>
+ <li  ><span >there was an act of omission or
+     commission or negligence or conscious withholding any information which
+     caused harm; or</span></li>
+ <li  ><span >the service provider did not
+     issue adequate instructions or warnings to prevent any harm; or</span></li>
+ <li  ><span >the service did not conform to
+     express warranty or the terms and conditions of the contract.</span></li>
+</ol>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading32">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse32"
+                        aria-expanded="false"
+                        aria-controls="collapse32"
+                    >
+                        33.    When can I claim compensation from seller?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse32"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading32"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >A product seller who is not a
+ product manufacturer shall be liable in a product liability action,</span></p>
+ 
+ <ul type="disc">
+   <li  ><span >if he has exercised
+       substantial control over the designing, testing, manufacturing, packaging
+       or labelling of a product that caused harm; or</span></li>
+   <li  ><span >he has altered or modified the
+       product and such alteration or modification was the substantial factor in
+       causing the harm; or</span></li>
+   <li  ><span >he has made an express
+       warranty of a product independent of any express warranty made by a
+       manufacturer and such product failed to conform to the express warranty
+       made by the product seller which caused the harm; or</span></li>
+   <li  ><span >the product has been sold by
+       him and the identity of product manufacturer of such product is not
+       known, or if known, the service of notice or process or warrant cannot be
+       effected on him or</span></li>
+   <li  ><span >he is not subject to the law
+       which is in force in India or the order, if any, passed or to be passed
+       cannot be enforced against him; or</span></li>
+   <li  ><span >he failed to exercise
+       reasonable care in assembling, inspecting or maintaining such product or
+       he did not pass on the warnings or instructions of the product
+       manufacturer regarding the dangers involved or proper usage of the
+       product while selling such product and such failure was the proximate
+       cause of the harm.</span></li>
+ </ul>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading33">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse33"
+                        aria-expanded="false"
+                        aria-controls="collapse33"
+                    >
+                        34.    What is the defence available in a product liability action?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse33"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading33"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <ul type="disc">
+    <li  ><span >The product was misused,
+        altered, or modified.</span><span ></span></li>
+    <li  ><span >A danger which is obvious or
+        commonly known to the user or consumer of such product or which, such
+        user or consumer, ought to have known, taking into account the
+        characteristics of such product.</span><span ></span></li>
+    <li  ><span >The product was purchased and
+        the product manufacturer had provided warnings or instructions to such
+        employer;</span><span ></span></li>
+    <li  ><span >The product was sold as a
+        component of an end product and necessary warnings or instructions were
+        given by the product manufacturer but the harm was caused to the
+        complainant by use of the end product in which such component or material
+        was used;</span><span ></span></li>
+    <li  ><span >The product was legally meant
+        to be used or dispensed only by or under the supervision of an expert and
+        the product manufacturer had employed reasonable means to give the
+        warnings or instructions for usage of such product to such expert or
+        class of experts; or</span><span ></span></li>
+    <li  ><span >The complainant, while using
+        such product, was under the influence of alcohol or any prescription drug
+        which had not been prescribed by a medical practitioner</span><span ></span></li>
+ 
+  </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading34">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse34"
+                        aria-expanded="false"
+                        aria-controls="collapse34"
+                    >
+                        35.   What is the  procedure  for  filing  the  complaint  before  Consumer Commission?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse34"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading34"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >A complaint:</span></p>
+ 
+ <ul type="disc">
+   <li  ><span >Should be in writing</span></li>
+   <li  ><span >Can be filed in a regular way
+       (offline)</span></li>
+   <li  ><span >Can be filed online – <span >http://edaakhil.nic.in/</span></span></li>
+  </ul>
+ 
+ <p  ><span >A
+ complaint can be presented <b>by the complainant in person or by his agent</b>.
+ It can even be sent by registered post along with the court fee.</span></p>
+ 
+ <span >Normally three copies of the complaint are
+ required to be submitted out of which one retained for the official purpose,
+ one is forwarded to the opposite party and one is the for the complainant. In
+ case the number of opposite parties is more correspondingly more copies of the
+ complaint are required</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading35">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse35"
+                        aria-expanded="false"
+                        aria-controls="collapse35"
+                    >
+                        36.    Can a consumer complaint be resolved through mediation?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse35"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading35"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Yes.
+Either at the first hearing after admission, or at later stage if the District
+Commission is of the view that, there exists an element of settlement, can
+refer the complaint to Mediation with the consent of the parties.</span></p>
+
+<p  ><span >Also, parties at any stage of the complaint can opt for
+settlement through mediation.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading36">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse36"
+                        aria-expanded="false"
+                        aria-controls="collapse36"
+                    >
+                        37.    Is there any fee to be paid for Mediation?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse36"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading36"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >No,
+There is no fee prescribed for Mediation.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading37">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse37"
+                        aria-expanded="false"
+                        aria-controls="collapse37"
+                    >
+                        38.    Can appeal be filed after settlement through mediation?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse37"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading37"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <span >No
+appeal lies after the settlement of dispute through mediation.</span><br>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading38">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse38"
+                        aria-expanded="false"
+                        aria-controls="collapse38"
+                    >
+                        39.   Does consumer need an advocate to represent his case in the Commission?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse38"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading38"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Consumer
+Commissions are quasi-judicial bodies to provide simple and speedy justice.
+These have been kept free from the complicated judicial procedures. The manner
+is quite informal and free from the shackles of the Civil Court. There is no
+need for an advocate or any other pleader and consumer can himself or through
+his representative file and represent his complaint.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading39">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse39"
+                        aria-expanded="false"
+                        aria-controls="collapse39"
+                    >
+                        40.    What particulars should be furnished in the complaint?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse39"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading39"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <ul type="disc">
+   <li  ><span >Name, description and address
+       of the complainant;</span></li>
+   <li  ><span >Name, description and address
+       of the opposite party or parties;</span></li>
+   <li  ><span >Facts relating the complaint
+       and when and where it arose;</span></li>
+   <li  ><span >Documents, if any in support
+       of allegations</span></li>
+ </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading40">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse40"
+                        aria-expanded="false"
+                        aria-controls="collapse40"
+                    >
+                        41.    What is the time limit for filing the complaint?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse40"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading40"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >The
+complaint shall be filed within two years from the date on which the cause of
+action has arisen. This would mean two years from the day the deficiency in
+service or defect in goods has arisen/detected. This is also known as the
+limitation period for filing the complaint.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading41">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse41"
+                        aria-expanded="false"
+                        aria-controls="collapse41"
+                    >
+                        42.    How to make the payment of the Court fee?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse41"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading41"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >Every
+complaint filed before District Commission/ State Commission/ National
+Commission shall be accompanied by a fee as specified, in the form of crossed
+Demand Draft drawn on a nationalized bank or through a crossed Indian Postal
+Order drawn in favour of the Registrar of the State Commission and payable at
+the respective place where the State Commission or the National Commission is
+situated. The concerned District Commission shall deposit the amount so
+received.</span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading42">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse42"
+                        aria-expanded="false"
+                        aria-controls="collapse42"
+                    >
+                        43.    What reliefs are provided by Consumer Commissions?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse42"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading42"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <ol start="1" type="i">
+ <li  ><span >Removal of defects from the
+     goods;</span></li>
+ <li  ><span >Replacement of the goods;</span></li>
+ <li  ><span >Refund of the price paid;</span></li>
+ <li  ><span >Removal of defects or
+     deficiencies in the services;</span></li>
+ <li  ><span >Award of compensation for the
+     loss or injury suffered;</span></li>
+ <li  ><span >Discontinue and not to repeat
+     unfair trade practice or restrictive trade practice;</span></li>
+ <li  ><span >To withdraw hazardous goods
+     from being offered for sale;</span></li>
+ <li  ><span >To cease manufacture of
+     hazardous goods and desist from offering services which are hazardous in
+     nature;</span></li>
+ <li  ><span >If the loss or injury has been
+     suffered by a large number of consumers who are not identifiable
+     conveniently, to pay such sum (not less than 25% of the value of such
+     defective goods or services provided) which shall be determined by the
+     Commission;</span></li>
+ <li  ><span >To issue corrective
+     advertisement to neutralize the effect of misleading advertisement;</span></li>
+ <li  ><span >To provide adequate costs to
+     parties.</span></li>
+</ol>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading43">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse43"
+                        aria-expanded="false"
+                        aria-controls="collapse43"
+                    >
+                        44.   What if the consumer is not satisfied with the order of the Consumer commission?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse43"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading43"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <section aria-labelledby="appeal-heading"  > <h2 id="appeal-heading"  > Appeal Against an Order </h2> <p > Any consumer who is aggrieved by the order of a Commission may file an appeal before the higher Commission within the prescribed time limit from the date of the order. </p> <ul > <li > <p > An order of the <strong>District Commission</strong> may be appealed before the <strong>State Commission</strong>. </p> <p  > <strong>Time limit:</strong> Within 30 days from the date of the order. </p> </li> <li > <p > An order of the <strong>State Commission</strong> may be appealed before the <strong>National Commission</strong>. </p> <p  > <strong>Time limit:</strong> Within 30 days from the date of the order. </p> </li> <li > <p > An order of the <strong>National Commission</strong> may be appealed before the <strong>Supreme Court of India</strong>. </p> <p  > <strong>Time limit:</strong> Within 45 days from the date of the order. </p> </li> </ul> </section>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading44">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse44"
+                        aria-expanded="false"
+                        aria-controls="collapse44"
+                    >
+                        45.    Is there any fee for filing a complaint with the Commissions?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse44"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading44"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        
+<section
+    aria-labelledby="complaint-fee-heading"
+    
+>
+
+
+    <p >
+        Every complaint filed shall be accompanied by a fee, as specified in
+        the table below. The fee may be paid through a crossed Demand Draft
+        drawn on a nationalised bank, a crossed Indian Postal Order, or an
+        electronic payment method arranged by the Commission concerned.
+    </p>
+
+    <p >
+        The Demand Draft or Indian Postal Order shall be drawn in favour of the
+        President of the District Commission, the Registrar of the State
+        Commission, or the Registrar of the National Commission, as applicable.
+        It shall be payable at the place where the respective Commission is
+        situated.
+    </p>
+
+    <div
+        role="region"
+        aria-label="Scrollable complaint filing fee table"
+        tabindex="0"
+        
+    >
+        <table
+            
+        >
+            <caption
+                
+            >
+                Court fee according to the value of goods or services paid as consideration
+            </caption>
+
+            <thead>
+                <tr>
+                    <th
+                        id="fee-col-serial"
+                        scope="col"
+                        
+                    >
+                        Sl. No.
+                    </th>
+
+                    <th
+                        id="fee-col-value"
+                        scope="col"
+                        
+                    >
+                        Value of Goods or Services Paid as Consideration
+                    </th>
+
+                    <th
+                        id="fee-col-amount"
+                        scope="col"
+                        
+                    >
+                        Court Fee
+                    </th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <th
+                        id="district-commission-group"
+                        scope="rowgroup"
+                        colspan="3"
+                        
+                    >
+                        District Commission
+                    </th>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="district-commission-group fee-col-serial"
+                        
+                    >
+                        1
+                    </td>
+
+                    <th
+                        id="fee-row-district-1"
+                        scope="row"
+                        headers="district-commission-group fee-col-value"
+                        
+                    >
+                        Up to 5 Lakh
+                    </th>
+
+                    <td
+                        headers="district-commission-group fee-row-district-1 fee-col-amount"
+                        
+                    >
+                        Nil
+                    </td>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="district-commission-group fee-col-serial"
+                        
+                    >
+                        2
+                    </td>
+
+                    <th
+                        id="fee-row-district-2"
+                        scope="row"
+                        headers="district-commission-group fee-col-value"
+                        
+                    >
+                        Above 5 Lakh and up to 10 Lakh
+                    </th>
+
+                    <td
+                        headers="district-commission-group fee-row-district-2 fee-col-amount"
+                        
+                    >
+                        ₹200
+                    </td>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="district-commission-group fee-col-serial"
+                        
+                    >
+                        3
+                    </td>
+
+                    <th
+                        id="fee-row-district-3"
+                        scope="row"
+                        headers="district-commission-group fee-col-value"
+                        
+                    >
+                        Above 10 Lakh and up to 20 Lakh
+                    </th>
+
+                    <td
+                        headers="district-commission-group fee-row-district-3 fee-col-amount"
+                        
+                    >
+                        ₹400
+                    </td>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="district-commission-group fee-col-serial"
+                        
+                    >
+                        4
+                    </td>
+
+                    <th
+                        id="fee-row-district-4"
+                        scope="row"
+                        headers="district-commission-group fee-col-value"
+                        
+                    >
+                        Above 20 Lakh and up to 50 Lakh
+                    </th>
+
+                    <td
+                        headers="district-commission-group fee-row-district-4 fee-col-amount"
+                        
+                    >
+                        ₹1,000
+                    </td>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="district-commission-group fee-col-serial"
+                        
+                    >
+                        5
+                    </td>
+
+                    <th
+                        id="fee-row-district-5"
+                        scope="row"
+                        headers="district-commission-group fee-col-value"
+                        
+                    >
+                        Above 50 Lakh and up to 1 Crore
+                    </th>
+
+                    <td
+                        headers="district-commission-group fee-row-district-5 fee-col-amount"
+                        
+                    >
+                        ₹2,000
+                    </td>
+                </tr>
+
+                <tr>
+                    <th
+                        id="state-commission-group"
+                        scope="rowgroup"
+                        colspan="3"
+                        
+                    >
+                        State Commission
+                    </th>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="state-commission-group fee-col-serial"
+                        
+                    >
+                        6
+                    </td>
+
+                    <th
+                        id="fee-row-state-1"
+                        scope="row"
+                        headers="state-commission-group fee-col-value"
+                        
+                    >
+                        Above 1 Crore and up to 2 Crore
+                    </th>
+
+                    <td
+                        headers="state-commission-group fee-row-state-1 fee-col-amount"
+                        
+                    >
+                        ₹2,500
+                    </td>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="state-commission-group fee-col-serial"
+                        
+                    >
+                        7
+                    </td>
+
+                    <th
+                        id="fee-row-state-2"
+                        scope="row"
+                        headers="state-commission-group fee-col-value"
+                        
+                    >
+                        Above 2 Crore and up to 4 Crore
+                    </th>
+
+                    <td
+                        headers="state-commission-group fee-row-state-2 fee-col-amount"
+                        
+                    >
+                        ₹3,000
+                    </td>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="state-commission-group fee-col-serial"
+                        
+                    >
+                        8
+                    </td>
+
+                    <th
+                        id="fee-row-state-3"
+                        scope="row"
+                        headers="state-commission-group fee-col-value"
+                        
+                    >
+                        Above 4 Crore and up to 6 Crore
+                    </th>
+
+                    <td
+                        headers="state-commission-group fee-row-state-3 fee-col-amount"
+                        
+                    >
+                        ₹4,000
+                    </td>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="state-commission-group fee-col-serial"
+                        
+                    >
+                        9
+                    </td>
+
+                    <th
+                        id="fee-row-state-4"
+                        scope="row"
+                        headers="state-commission-group fee-col-value"
+                        
+                    >
+                        Above 6 Crore and up to 8 Crore
+                    </th>
+
+                    <td
+                        headers="state-commission-group fee-row-state-4 fee-col-amount"
+                        
+                    >
+                        ₹5,000
+                    </td>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="state-commission-group fee-col-serial"
+                        
+                    >
+                        10
+                    </td>
+
+                    <th
+                        id="fee-row-state-5"
+                        scope="row"
+                        headers="state-commission-group fee-col-value"
+                        
+                    >
+                        Above 8 Crore and up to 10 Crore
+                    </th>
+
+                    <td
+                        headers="state-commission-group fee-row-state-5 fee-col-amount"
+                        
+                    >
+                        ₹6,000
+                    </td>
+                </tr>
+
+                <tr>
+                    <th
+                        id="national-commission-group"
+                        scope="rowgroup"
+                        colspan="3"
+                        
+                    >
+                        National Commission
+                    </th>
+                </tr>
+
+                <tr>
+                    <td
+                        headers="national-commission-group fee-col-serial"
+                        
+                    >
+                        11
+                    </td>
+
+                    <th
+                        id="fee-row-national-1"
+                        scope="row"
+                        headers="national-commission-group fee-col-value"
+                        
+                    >
+                        Above 10 Crore
+                    </th>
+
+                    <td
+                        headers="national-commission-group fee-row-national-1 fee-col-amount"
+                        
+                    >
+                        ₹7,500
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</section>
+
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+            <div class="accordion-item">
+
+                <h2 class="accordion-header" id="heading45">
+
+                    <button
+                        class="accordion-button collapsed"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#collapse45"
+                        aria-expanded="false"
+                        aria-controls="collapse45"
+                    >
+                        46.    Is there any change in the amount to be deposited for filing an appeal?
+                    </button>
+
+                </h2>
+
+
+                <div
+                    id="collapse45"
+                    class="accordion-collapse collapse"
+                    aria-labelledby="heading45"
+                    data-bs-parent="#accordionExample"
+                >
+
+                    <div class="accordion-body">
+
+                        <p  ><span >For
+appeal before State Commission and National Commission, 50% of the total award
+amount passed by the low.</span><span ></span><span ></span></p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        
+    </div>
+
+</div>
+
+
+                        
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <section
+            id="sectionGrievance"
+            class="ctmpadding-60"
+        >
+
+            <div class="container">
+
+                <h2 class="text-center fw-bold pb-4">
+                    Multiple ways to lodge grievances
+                </h2>
+
+
+                <div
+                    class="row row-cols-1 row-cols-md-4 g-4 justify-content-between"
+                >
+
+                    
+                    <div class="col Grievance-Lodging-card">
+
+                        <a
+                            href="https://consumerhelpline.gov.in/user/signup.php"
+                            class="card card-grievance-lodging h-100"
+                            aria-label="Lodge grievance through online portal"
+                        >
+
+                            <div class="text-center">
+
+                                <img
+                                    src="https://www.consumerhelpline.gov.in/public/assets/documents-1.svg"
+                                    alt=""
+                                    class="card-img-top"
+                                >
+
+                            </div>
+
+
+                            <div class="card-body">
+
+                                <span
+                                    class="d-flex justify-content-between align-items-center"
+                                >
+                                    Through Online Portal
+
+                                    <svg
+                                        aria-hidden="true"
+                                        focusable="false"
+                                        width="24"
+                                        height="24"
+                                    >
+                                        <line
+                                            x1="5"
+                                            y1="12"
+                                            x2="19"
+                                            y2="12"
+                                        />
+
+                                        <polyline
+                                            points="12 5 19 12 12 19"
+                                        />
+                                    </svg>
+                                </span>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+
+                    
+                    <div class="col Grievance-Lodging-card">
+
+                        <a
+                            href="https://play.google.com/store/apps/details?id=mount.talent.mtcdev02.udaan"
+                            class="card card-grievance-lodging h-100"
+                            aria-label="Lodge grievance through NCH App for Android and Apple"
+                        >
+
+                            <div
+                                class="d-flex justify-content-center align-items-center"
+                                aria-hidden="true"
+                            >
+
+                                <img
+                                    src="https://www.consumerhelpline.gov.in/public/assets/android.svg"
+                                    alt=""
+                                    class="card-img-top"
+                                >
+
+                                <img
+                                    src="https://www.consumerhelpline.gov.in/public/assets/apple.svg"
+                                    alt=""
+                                    class="card-img-top"
+                                >
+
+                            </div>
+
+
+                            <div class="card-body">
+
+                                <span
+                                    class="d-flex justify-content-between align-items-center"
+                                >
+                                    Through NCH App
+
+                                    <svg
+                                        aria-hidden="true"
+                                        focusable="false"
+                                        width="24"
+                                        height="24"
+                                    >
+                                        <line
+                                            x1="5"
+                                            y1="12"
+                                            x2="19"
+                                            y2="12"
+                                        />
+
+                                        <polyline
+                                            points="12 5 19 12 12 19"
+                                        />
+                                    </svg>
+                                </span>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+
+                    
+                    <div class="col Grievance-Lodging-card">
+
+                        <a
+                            href="https://play.google.com/store/apps/details?id=in.gov.umang.negd.g2c&hl=en"
+                            class="card card-grievance-lodging h-100"
+                            aria-label="Lodge grievance through UMANG App for Android and Apple"
+                        >
+
+                            <div
+                                class="d-flex justify-content-center align-items-center"
+                                aria-hidden="true"
+                            >
+
+                                <img
+                                    src="https://www.consumerhelpline.gov.in/public/assets/android.svg"
+                                    alt=""
+                                    class="card-img-top"
+                                >
+
+                                <img
+                                    src="https://www.consumerhelpline.gov.in/public/assets/apple.svg"
+                                    alt=""
+                                    class="card-img-top"
+                                >
+
+                            </div>
+
+
+                            <div class="card-body">
+
+                                <span
+                                    class="d-flex justify-content-between align-items-center"
+                                >
+                                    Through UMANG App
+
+                                    <svg
+                                        aria-hidden="true"
+                                        focusable="false"
+                                        width="24"
+                                        height="24"
+                                    >
+                                        <line
+                                            x1="5"
+                                            y1="12"
+                                            x2="19"
+                                            y2="12"
+                                        />
+
+                                        <polyline
+                                            points="12 5 19 12 12 19"
+                                        />
+                                    </svg>
+                                </span>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+
+                    
+                    <div class="col Grievance-Lodging-card">
+
+                        <a
+                            href="https://api.whatsapp.com/send/?phone=918800001915"
+                            class="card card-grievance-lodging h-100"
+                            aria-label="Lodge grievance through WhatsApp"
+                        >
+
+                            <div class="text-center">
+
+                                <img
+                                    src="https://www.consumerhelpline.gov.in/public/assets/whatsapp.svg"
+                                    alt=""
+                                    class="card-img-top"
+                                >
+
+                            </div>
+
+
+                            <div class="card-body">
+
+                                <span
+                                    class="d-flex justify-content-between align-items-center"
+                                >
+                                    Through WhatsApp
+
+                                    <svg
+                                        aria-hidden="true"
+                                        focusable="false"
+                                        width="24"
+                                        height="24"
+                                    >
+                                        <line
+                                            x1="5"
+                                            y1="12"
+                                            x2="19"
+                                            y2="12"
+                                        />
+
+                                        <polyline
+                                            points="12 5 19 12 12 19"
+                                        />
+                                    </svg>
+                                </span>
+
+                            </div>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+          <section
+            id="whatsapp-contact"
+            class="whatsapp-contact pt-5 pb-5"
+        >
+
+            <div
+                class="container d-flex flex-column flex-md-row justify-content-between align-items-center whatsapp-contact-main"
+            >
+
+                <div class="whatsapp-contact__left d-flex align-items-center">
+
+                    <img
+                        src="https://www.consumerhelpline.gov.in/public/assets/whatsapp-icon.svg"
+                        class="whatsapp-contact__icon me-3"
+                        alt=""
+                        aria-hidden="true"
+                    >
+
+                    <h2
+                        class="m-0 text-white whatsapp-contact__left-heading fs-4"
+                    >
+                        National Consumer Helpline,
+                        <br>
+
+                        <strong>
+                            Department of Consumer Affairs, GOI
+                        </strong>
+                    </h2>
+
+                </div>
+
+
+                <div class="mt-4 mt-md-0">
+
+                    <a
+                        class="btn btn-light whatsapp-contact__button"
+                        href="https://api.whatsapp.com/send/?phone=918800001915&text&type=phone_number&app_absent=0"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="Start WhatsApp chat with National Consumer Helpline"
+                    >
+                        Chat Now
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    
+    <script src="https://translation-plugin.bhashini.co.in/v3/website_translation_utility.js"></script>
+
+<footer id="footer"
+        class="footerPadding mt-5">
+
+    <div class="container">
+
+        <div class="row">
+
+            <!-- =====================================================
+                 LOGINS
+                 ===================================================== -->
+            <div class="col-md-4 footer__section">
+
+                <h2 class="footer__title"
+                    id="footer-logins-heading">
+                    Logins
+                </h2>
+
+                <ul class="list-unstyled footer__list"
+                    aria-labelledby="footer-logins-heading">
+
+                    <li>
+                        <a href="https://consumerhelpline.gov.in/user/"
+                           class="footer__link">
+                            Consumer Login
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://consumerhelpline.gov.in/company/index.php"
+                           class="footer__link">
+                            Company Login
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://consumerhelpline.gov.in/regulators/"
+                           class="footer__link">
+                            Regulators Login
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =====================================================
+                 OTHER
+                 ===================================================== -->
+            <div class="col-md-4 footer__section">
+
+                <h2 class="footer__title"
+                    id="footer-other-heading">
+                    Other
+                </h2>
+
+                <ul class="list-unstyled footer__list"
+                    aria-labelledby="footer-other-heading">
+
+                    <li>
+                        <a href="https://consumerhelpline.gov.in/user/track-complaint.php"
+                           class="footer__link">
+                            Track Grievance
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://consumerhelpline.gov.in/user/upload-docs.php"
+                           class="footer__link">
+                            Upload Docs
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://www.consumerhelpline.gov.in/public/feedback"
+                           class="footer__link">
+                            Leave a Feedback
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- =====================================================
+                 IMPORTANT LINKS
+                 ===================================================== -->
+            <div class="col-md-4 footer__section">
+
+                <h2 class="footer__title"
+                    id="footer-links-heading">
+                    Important Links
+                </h2>
+
+
+                <ul class="list-unstyled footer__list"
+                    aria-labelledby="footer-links-heading">
+
+                    <li>
+
+                        <a href="https://www.consumerhelpline.gov.in/public/convergenc-step-one"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer__link"
+                           aria-label="Convergence Partner, opens in a new tab">
+
+                            Convergence Partner
+
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 width="14"
+                                 height="14"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true"
+                                 class="ms-1"
+                                 focusable="false">
+
+                                <path d="M18 3h3v3"></path>
+
+                                <path d="M11 13L21 3"></path>
+
+                                <path d="M21 14v7H3V3h7"></path>
+
+                            </svg>
+
+                            <br>
+
+                            <small>
+                                To Register as a convergence Partner with NCH.
+                            </small>
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="https://www.consumerhelpline.gov.in/public/sitemap"
+                           class="footer__link">
+
+                            Site Map
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="https://www.consumerhelpline.gov.in/public/privacypolicy"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer__link"
+                           aria-label="Privacy Policy, opens in a new tab">
+
+                            Privacy Policy
+
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 width="14"
+                                 height="14"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true"
+                                 class="ms-1"
+                                 focusable="false">
+
+                                <path d="M18 3h3v3"></path>
+
+                                <path d="M11 13L21 3"></path>
+
+                                <path d="M21 14v7H3V3h7"></path>
+
+                            </svg>
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <a href="https://www.consumerhelpline.gov.in/public/disclaimer"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer__link"
+                           aria-label="Disclaimer, opens in a new tab">
+
+                            Disclaimer
+
+                            <svg xmlns="http://www.w3.org/2000/svg"
+                                 width="14"
+                                 height="14"
+                                 viewBox="0 0 24 24"
+                                 fill="none"
+                                 stroke="currentColor"
+                                 stroke-width="2"
+                                 stroke-linecap="round"
+                                 stroke-linejoin="round"
+                                 aria-hidden="true"
+                                 class="ms-1"
+                                 focusable="false">
+
+                                <path d="M18 3h3v3"></path>
+
+                                <path d="M11 13L21 3"></path>
+
+                                <path d="M21 14v7H3V3h7"></path>
+
+                            </svg>
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =========================================================
+         BOTTOM FOOTER
+         ========================================================= -->
+    <div class="container">
+
+        <div class="footer__bottom border-top pt-3 mt-3">
+
+
+            <!-- Copyright -->
+            <p class="footer__copyright mb-0">
+                &copy; 2016–2026 Copyright Department of Consumer Affairs
+            </p>
+
+
+            <!-- =================================================
+                 SOCIAL MEDIA
+
+                 WCAG FIX:
+                 Visually grouped links are now represented as
+                 a native unordered list.
+                 ================================================= -->
+            <nav class="footer__social-navigation"
+                 aria-label="Social media links">
+
+                <ul class="footer__social-icons"
+                    aria-label="Social media">
+
+                    <!-- Twitter -->
+                    <li>
+
+                        <a href="https://twitter.com/consaff"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer__social-link"
+                           aria-label="Twitter, opens in a new tab">
+
+                            <img src="https://www.consumerhelpline.gov.in/public/assets/logo-twitter.svg"
+                                 alt=""
+                                 aria-hidden="true"
+                                 class="footer__icon">
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- Facebook -->
+                    <li>
+
+                        <a href="https://www.facebook.com/ConsumerAdvocacy/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer__social-link"
+                           aria-label="Facebook, opens in a new tab">
+
+                            <img src="https://www.consumerhelpline.gov.in/public/assets/logo-facebook.svg"
+                                 alt=""
+                                 aria-hidden="true"
+                                 class="footer__icon">
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- Instagram -->
+                    <li>
+
+                        <a href="https://www.instagram.com/consumeraffairs_goi/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer__social-link"
+                           aria-label="Instagram, opens in a new tab">
+
+                            <img src="https://www.consumerhelpline.gov.in/public/assets/logo-instagram.svg"
+                                 alt=""
+                                 aria-hidden="true"
+                                 class="footer__icon">
+
+                        </a>
+
+                    </li>
+
+
+                    <!-- YouTube -->
+                    <li>
+
+                        <a href="https://www.youtube.com/channel/UCTyQpXH6_4xVR1CUyuPkm0Q"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="footer__social-link"
+                           aria-label="YouTube, opens in a new tab">
+
+                            <img src="https://www.consumerhelpline.gov.in/public/assets/youtube-svgrepo-com.svg"
+                                 alt=""
+                                 aria-hidden="true"
+                                 class="footer__icon">
+
+                        </a>
+
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<style>
+
+/* ============================================================
+   GLOBAL FOOTER FIXES
+   ============================================================ */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/*
+ * Do NOT force overflow-x:hidden on html/body.
+ *
+ * WCAG 1.4.10 Reflow testing should be able to detect
+ * actual horizontal overflow instead of having it hidden.
+ */
+.footerPadding {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+
+/* ============================================================
+   FOOTER SECTIONS
+   ============================================================ */
+
+.footer__section {
+    margin-bottom: 20px;
+    min-width: 0;
+}
+
+
+.footer__title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+
+    /*
+     * Allow heading to wrap at high zoom.
+     */
+    overflow-wrap: anywhere;
+    word-break: normal;
+}
+
+
+.footer__list {
+    margin-top: 0;
+    margin-bottom: 0;
+    padding-left: 0;
+}
+
+
+.footer__list li {
+    margin-bottom: 10px;
+    min-width: 0;
+}
+
+
+.footer__link {
+    display: inline-block;
+
+    text-decoration: none;
+
+    max-width: 100%;
+
+    /*
+     * Reflow / 400% zoom support.
+     */
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+
+    line-height: 1.4;
+}
+
+
+.footer__link:hover {
+    text-decoration: underline;
+}
+
+
+/* ============================================================
+   FOOTER LINK FOCUS
+   WCAG 2.4.7 / 2.4.11
+   ============================================================ */
+
+.footer__link:focus-visible {
+
+    outline: 3px solid #000000 !important;
+
+    outline-offset: 3px !important;
+
+    text-decoration: underline;
+
+    position: relative;
+
+    z-index: 10;
+}
+
+
+/* ============================================================
+   BOTTOM FOOTER
+   ============================================================ */
+
+.footer__bottom {
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 15px;
+
+    width: 100%;
+
+    max-width: 100%;
+
+    min-width: 0;
+}
+
+
+.footer__copyright {
+
+    margin: 0;
+
+    max-width: 100%;
+
+    overflow-wrap: anywhere;
+
+    word-break: normal;
+}
+
+
+.footer__visitors {
+
+    white-space: normal;
+
+    word-break: normal;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* ============================================================
+   SOCIAL MEDIA NAVIGATION
+   ============================================================ */
+
+.footer__social-navigation {
+
+    display: block;
+
+    max-width: 100%;
+
+    min-width: 0;
+}
+
+
+/*
+ * IMPORTANT:
+ * ul is now the actual semantic list.
+ *
+ * list-unstyled removes the browser bullets while preserving
+ * native <ul>/<li> accessibility semantics.
+ */
+.footer__social-icons {
+
+    list-style: none;
+
+    margin: 0;
+
+    padding: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-start;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    max-width: 100%;
+
+    min-width: 0;
+}
+
+
+/*
+ * Native list item.
+ */
+.footer__social-icons > li {
+
+    display: block;
+
+    margin: 0;
+
+    padding: 0;
+
+    flex: 0 0 auto;
+}
+
+
+/* ============================================================
+   SOCIAL MEDIA LINKS
+   ============================================================ */
+
+.footer__social-link {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    min-width: 44px;
+
+    min-height: 44px;
+
+    width: 44px;
+
+    height: 44px;
+
+    flex-shrink: 0;
+
+    text-decoration: none;
+
+    box-sizing: border-box;
+}
+
+
+/* ============================================================
+   SOCIAL LINK FOCUS
+   ============================================================ */
+
+.footer__social-link:focus-visible {
+
+    outline: 3px solid #000000 !important;
+
+    outline-offset: 3px !important;
+
+    border-radius: 4px;
+
+    position: relative;
+
+    z-index: 10;
+}
+
+
+/* ============================================================
+   SOCIAL ICON
+   ============================================================ */
+
+.footer__icon {
+
+    width: 24px;
+
+    height: 24px;
+
+    object-fit: contain;
+
+    display: block;
+
+    max-width: 100%;
+
+    flex-shrink: 0;
+}
+
+
+/* ============================================================
+   IMAGE FIXES
+   ============================================================ */
+
+.footerPadding img {
+
+    max-width: 100%;
+
+    height: auto;
+}
+
+
+.contact-graphic,
+.contact-us-graphic,
+.main-banner img {
+
+    width: 100%;
+
+    max-width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+}
+
+
+/* ============================================================
+   WHATSAPP FLOAT ICON
+   ============================================================ */
+
+.whatsapp-float,
+.whatsapp-icon {
+
+    position: fixed;
+
+    right: 15px;
+
+    bottom: 15px;
+
+    z-index: 9999;
+
+    width: 56px;
+
+    height: 56px;
+}
+
+
+.whatsapp-float img,
+.whatsapp-icon img {
+
+    width: 100%;
+
+    height: auto;
+
+    display: block;
+}
+
+
+/* ============================================================
+   WHATSAPP FOCUS
+   ============================================================ */
+
+.whatsapp-float a:focus-visible,
+.whatsapp-icon a:focus-visible {
+
+    outline: 3px solid #000000 !important;
+
+    outline-offset: 3px !important;
+
+}
+
+
+/* ============================================================
+   TABLET
+   ============================================================ */
+
+@media (max-width: 992px) {
+
+    .footer__bottom {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+    }
+
+
+    .footer__social-navigation {
+
+        width: 100%;
+
+    }
+
+
+    .footer__social-icons {
+
+        width: 100%;
+
+        justify-content: flex-start;
+
+    }
+
+}
+
+
+/* ============================================================
+   MOBILE / 400% ZOOM
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    /*
+     * Keep existing responsive appearance.
+     */
+    .footer__section {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        min-width: 0;
+
+    }
+
+
+    .footer__bottom {
+
+        flex-direction: column;
+
+        align-items: flex-start;
+
+        width: 100%;
+
+    }
+
+
+    .footer__copyright {
+
+        width: 100%;
+
+        max-width: 100%;
+
+    }
+
+
+    .footer__social-navigation {
+
+        width: 100%;
+
+        max-width: 100%;
+
+    }
+
+
+    .footer__social-icons {
+
+        width: 100%;
+
+        max-width: 100%;
+
+        justify-content: flex-start;
+
+        flex-wrap: wrap;
+
+    }
+
+
+    /*
+     * Floating WhatsApp remains accessible without
+     * covering the footer content excessively.
+     */
+    .whatsapp-float,
+    .whatsapp-icon {
+
+        width: 48px;
+
+        height: 48px;
+
+        right: 10px;
+
+        bottom: 10px;
+
+    }
+
+}
+
+
+/* ============================================================
+   VERY SMALL VIEW / EXTREME ZOOM
+   ============================================================ */
+
+@media (max-width: 320px) {
+
+    .footer__title {
+
+        font-size: 1rem;
+
+    }
+
+
+    .footer__link {
+
+        max-width: 100%;
+
+        overflow-wrap: anywhere;
+
+    }
+
+
+    .footer__social-icons {
+
+        flex-wrap: wrap;
+
+        gap: 8px;
+
+    }
+
+
+    .footer__social-link {
+
+        min-width: 44px;
+
+        min-height: 44px;
+
+        width: 44px;
+
+        height: 44px;
+
+    }
+
+}
+
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .footer__link,
+    .footer__social-link {
+
+        transition: none !important;
+
+    }
+
+}
+
+</style>
+
+
+    <script src="https://www.consumerhelpline.gov.in/public/js/custom.js?v=a11y-20260902"></script>
+
+
+    <style>
+        .nch-banner {
+            background: linear-gradient(135deg, #2f2f7f, #1c1c5a);
+            padding: 25px 15px;
+        }
+
+        .nch-list {
+            display: flex;
+            justify-content: center;
+            gap: 18px;
+            flex-wrap: wrap;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nch-list li {
+            margin: 0;
+        }
+
+        .nch-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 14px 82px;
+            border-radius: 50px;
+            text-decoration: none;
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition:
+                background-color 0.3s,
+                outline-color 0.3s;
+        }
+
+        .nch-item:hover {
+            color: #ffffff;
+            background: rgba(255, 255, 255, 0.18);
+        }
+
+        .nch-item:focus,
+        .nch-item:focus-visible {
+            color: #ffffff;
+            outline: 3px solid #ffcc00;
+            outline-offset: 3px;
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .nch-item .text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .nch-item .label {
+            font-size: 14px;
+        }
+
+        .nch-item .value {
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 1199.98px) {
+            .nch-item {
+                padding: 14px 35px;
+            }
+        }
+
+        @media (max-width: 767.98px) {
+            .nch-item {
+                width: 100%;
+                padding: 14px 25px;
+            }
+
+            .nch-list li {
+                width: 100%;
+            }
+        }
+    </style>
+
+</body>
+
+</html>

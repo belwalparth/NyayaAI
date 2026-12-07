@@ -1,0 +1,1203 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=2203027" /><meta property="og:description" content="“Public Health and Sanitation; Hospitals and Dispensaries’’ is placed in the State List of the Seventh Schedule to the Constitution of India, which includes mental health. Accordingly, the primary res" /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="eqcqealie6ie2jafaiabmeixgfvrnsis-f-ccaff13ef-clienttons-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":955,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"17f7792","ak.r":46749,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":57568,"ak.gh":"49.44.178.229","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1796655378","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==HoyBt5RD4ZMYiaprmfV0pdGjQIovQQV9wiwTaYvMO6eAG4XyitNxUwlLOVOZnbYKDmmVrD7xT8E4fwroVsif7vOQnqpcOZZjnMUN7jcv43u1nuWcQV9dIgy7HsunXie3S7+2meTkM1lutpPc8of4WjrUWlT1zPOLe6ixJKrnZryhvoTnem9Z8ivYWSL9y5gaNct5VdNGNNcwviO/IUir8c5D/AEDEjP4dJeHswECBWDhkLa0/K5hSSxW1jBgaPipYc+RsXYx8Ne52V+lyjlYs5iuSvnu2aM9yGVC6iNxckSgk6S7+pqA26A4HR9qOG+rwHlweF3JYWUammZW4YSv53Qbp6a37NW6CslMzi2oiuSLfxuiHr6fY2yR0Rb6gN3sM9nUyRKnf6fPUxcK8jbEinOvDuujb/o5izGDClNypl4=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=2203027&amp;lang=1&amp;reg=3" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="2Qaq7m2WtwQNIDtKtgiQrlCwFK19vFMeFUxLKuJdXDkNf/MH+m7QkA3d4EyYMCMC6f8io4Fe+w8+HUlm9oApUMCkA61XUBTfcsmy+04wCmuAiTSGpWo+kDbRUb01560jKe9PWpS58CS/GjFuadv4xZOM92fy64Oo6BNXzxLEVEWt5vJN2uXGMozCIJxrpgvq+LA9UNn44F4GR+Oas+3IbNbDoPQ9/yjuQ0Kk1mJrgP/DLBsi7vDsganHH66uIs+qXiVp3BjIW6mFUB2DmpzmbakW73A=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="2203027" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Women and Child Development
+                </div>
+                <div id="lg_g"><div class='log_oo'>  <img src='https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9768_20260902_10000501.png' alt='azadi ka amrit mahotsav' /> </div></div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              12 DEC 2025 4:39PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">&ldquo;Public Health and Sanitation; Hospitals and Dispensaries&rsquo;&rsquo; is placed in the State List of the Seventh Schedule to the Constitution of India, which includes mental health. Accordingly, the primary responsibility for provision and delivery of mental-health services, hospitals, community care and rehabilitation rests with the respective State Governments.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">However, the Government of India supports the State Government and has put in place a comprehensive, multi-pronged and convergent response that links rights-based mental-healthcare, tele-mental-health access, trauma-informed psychosocial support, statutory workplace protections, employer-led occupational health measures, gender-sensitive law-enforcement interfaces and socio-economic empowerment programmes in order to prevent, mitigate and manage stress among women across sectors.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Department of Personnel &amp; Training (DoPT) is the nodal department to issue instructions and guidelines for central government employees on prevention of harassment, gender-sensitisation, personnel management and flexible working arrangements wherever administratively feasible. Such measures, together with awareness campaigns, internal grievance mechanisms and prompt corrective action, contribute to safer work environments and reduction of harassment-related stress.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Central Government gives highest priority to the safety and security of women and girls and has taken several steps to assist the State Governments/ UT Administrations. These include operationalization of helplines such as Women Helpline -181, Child Helpline - 1098 and Emergency Response Support System (ERSS-112), concept of Zero FIR and e-FIR under the new criminal laws and provision of institutional support to the survivors.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Further, the Mental Health Care Act, 2017 is an act to provide for mental healthcare and services for persons with mental illness and to protect, promote and fulfil the rights of such persons during delivery of mental healthcare and services and for matter connected therewith or incidental thereto. The said Act also decriminalises attempt to die by suicide, thereby recognising that persons under severe stress require care and rehabilitation rather than penal action, and provides for registration and regulation of mental health establishments and oversight mechanisms to improve the quality and availability of services.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To address the burden of mental disorders, the Government of India is implementing the National Mental Health Programme (NMHP) in the country. The District Mental Health Programme (DMHP) component of the NMHP has been sanctioned for implementation in 767 districts for which support is provided to States/UTs through the National Health Mission. Facilities made available under DMHP at the Community Health Centre (CHC) and Primary Health Centre (PHC) levels, inter- alia, include outpatient services, assessment, counselling/ psycho-social interventions, continuing care and support to persons with severe mental disorders, drugs, outreach services, ambulance services etc.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In addition to the above, the Government is also taking steps to strengthen mental healthcare services at primary healthcare level. The Government has upgraded more than 1.81 lakh Sub Health Centres (SHCs) and Primary Health Centres (PHCs) to Ayushman Arogya Mandirs. Mental health services have been added in the packages of services under Comprehensive Primary Health Care provided at these Ayushman Arogya Mandirs. Operational guidelines and training manuals for various cadres on Mental, Neurological, and Substance Use Disorders (MNS) at Ayushman Arogya Mandirs have been released under the ambit of Ayushman Bharat.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Under the tertiary care component of NMHP, under Manpower Development Scheme-A, 25 Centres of Excellence have been sanctioned to increase the intake of students in PG departments in mental health specialities as well as to provide tertiary level treatment facilities. Further, the Government has also supported 19 Government medical colleges/institutions to strengthen 47 PG Departments in mental health specialties under Manpower Development Scheme-B.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">There are 47 Government run mental hospitals in the country, including 3 Central Mental Health Institutions, viz. National Institute of Mental Health and Neuro Sciences, Bengaluru, Lokopriya Gopinath Bordoloi Regional Institute of Mental Health, Tezpur, Assam and Central Institute of Psychiatry, Ranchi. Mental Health Services are also provisioned in all AIIMS.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Government has launched a &ldquo;National Tele Mental Health Programme&rdquo; on 10th October, 2022, to further improve access to quality mental health counselling and care services in the country. As on 27.11.2025, 36 States/ UTs have set up 53 Tele MANAS Cells. Tele-MANAS services are available in 20 languages based on language opted by States. More than 29,82,000 calls have been handled on the helpline number.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Government has also launched Tele MANAS Mobile Application on the occasion of World Mental Health Day - October 10, 2024. Tele-MANAS Mobile Application is a comprehensive mobile platform that has been developed to provide support for mental health issues ranging from well-being to mental disorders. In addition, a video consultation facility has been introduced under Tele-MANAS, as an upgrade to the existing audio calling service.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Recognising that gender-based violence, harassment and insecurity are major drivers of psychological trauma and chronic stress among women, the Government has established multiple mechanisms to provide immediate protection, holistic support and long-term rehabilitation. One Stop Centre (OSC) component of Mission Shakti Umbrella Scheme, which is fully funded by the central government is implemented across the country since 1st April, 2015. It provides integrated support and assistance under one roof to women affected by violence and those in distress, both in private and public spaces. It also provides an integrated range of services including medical aid, legal aid and advice, temporary shelter, police assistance, psycho-social counselling to needy women. 864 OSCs are operational across the country and over 12.67 lakh women have been assisted upto 30<sup>th</sup> September, 2025.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To ensure that the Police Stations are more women friendly and approachable, as they would be the first and single point of contact for any woman walking into a police station, 14,649 Women Help Desks (WHDs) have been set up, of which 14,653 are headed by women police officers.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To provide help and support to needy women and women in distress, Emergency Response Support System (ERSS-112) has been established in all 36 States and UTs for various emergencies, with computer aided dispatch of field/ police resources. In addition to ERSS, a fully functional dedicated Women helpline (WHL-181) is operational in 35 States/ UTs except West Bengal. The WHL has also been integrated with ERSS. Further, the Ministry of Women and Child Development also administers scheme &ldquo;Samarthya&rdquo; under Mission Shakti in which the component of Shakti Sadan is for relief and rehabilitation of women in difficult circumstances, including psycho-social counselling.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry has launched the &#39;Mission Shakti Portal&#39; with all functional features on January 22, 2025. This portal aims to enhance accessibility of various government services for women, establish quality mechanisms for rescue, protection, and rehabilitation, and build the capacity of functionaries and duty holders under various schemes and legislations.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To ensure safety of public places where women work and live, various components under Safe City Projects have been implemented in 8 Cities (namely Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Kolkata, Lucknow and Mumbai). To ensure safe transportation for women, rail and road transport projects like Integrated Emergency Response Management System (IERMS), Video Surveillance System at Konkan Railway, Artificial Intelligence (AI) based Facial Recognition System (FRS) integrated with Video surveillance Systems, including Command-and-Control Centre at 7 major railway stations and tabs for safety of women passengers on board the train by Ministry of Railways, and projects like Vehicle Tracking Platform with command and control centre across States/ UTs, and some State specific projects like Uttar Pradesh Road transport Corporation (UPSRTC), Bengaluru Metropolitan Transport Corporation (BMTC), Telangana State Road Transport Corporation (TSRTC), etc. by Ministry of Road Transport and Highways, have been implemented.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Bureau of Police Research and Development (BPR&amp;D) has undertaken several initiatives, which, inter-alia include training and skill development programs for Investigation Officers, Prosecution Officers and Medical Officers. BPR&amp;D has also prepared Standard Operating Procedures (SoPs) for &lsquo;Women Help Desk at Police Stations&rsquo; to ensure their smooth functioning. Emphasis has been laid upon appropriate behavioural and attitudinal skills of the police in course of prevention and detection of crime against women and children and interaction with victims of crime.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry of Women and Child Development has also launched the SHe-Box portal duly encompassing various provisions of &lsquo;the Sexual Harassment of Women at Workplace (Prevention, Prohibition, and Redressal) Act, 2013&rsquo; (PoSH Act). This portal provides a publicly available centralised repository of information related to Internal Committees (ICs) and Local Committees (LCs) formed across the country, whether in government or private sector. It also provides a common platform to file complaints and track the status of such complaints. The portal includes a feature where complaints registered on it will be automatically forwarded to the IC/ LC of the workplaces concerned within the Central Ministries/ Departments, States/ UTs and in Private sector. The portal provides for designating a nodal officer for every workplace who is required to ensure updation of data/ information on a regular basis for real time monitoring of complaints.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In order to encourage employment of women, the four Labour Codes - the Code on Wages, 2019, the Industrial Relations Code, 2020, the Code on Social Security, 2020 and the Occupational Safety, Health and Working Conditions Code, 2020 have been implemented with effect from 21st November 2025, rationalizing 29 erstwhile labour laws.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">On occupational and preventive health, under the Occupational Safety, Health and Working Conditions (OSH) Code, 2020, workplace equality and safety are given strong legal backing. Gender discrimination is explicitly prohibited, ensuring that women and men are treated with equal dignity and opportunity in every establishment. This principle is reinforced through the guarantee of equal pay for equal work, eliminating wage disparities and promoting fairness across all sectors. In a progressive step, women are permitted to work night shifts and in all categories of employment, including underground mining and heavy machinery operations, provided they give their prior consent and employers implement adequate safety measures.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To safeguard worker&rsquo;s health and productivity, the Code caps normal working hours at 8 hours per day and 48 hours per week. While all workers including women, have been permitted to work overtime only with their consent and mandating payment at twice the regular wage rate. Strengthening the focus on preventive healthcare, the Code also requires employers to provide free annual health check-ups along with maintaining proper health records for employees including women workers subject to fulfilling the prescribed conditions. Together, these provisions formalize worker rights, promote inclusivity, and embed occupational health and safety as a cornerstone of India&rsquo;s labour reforms.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Beyond immediate health, protection and workplace interventions, the Government pursues long-term socio-economic empowerment and resilience building as a critical strategy to address the structural determinants of stress among women. Initiatives under the Skill India and various livelihood and entrepreneurship programmes enhance employability, income security and economic independence for women, thereby reducing financial insecurity-related stress. Social campaigns and flagship programmes like Beti Bachao Beti Padhao, gender equality and social recognition of girls and women, addressing root causes of discrimination and long-term psychosocial burdens. Financial inclusion, micro-credit, self-help group promotion and convergence of women&rsquo;s welfare programmes are further instruments deployed to build economic resilience and reduce chronic stressors.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Implementation of the foregoing central programmes and schemes is carried out in close coordination with State Governments and Union Territory Administrations, which are the primary agencies for health service delivery; the Central Government supplements State action through policy guidance, capacity building, issuing technical guidelines, funding support under centrally sponsored schemes, periodic monitoring and facilitating inter-sectoral convergence among Ministries such as Health &amp; Family Welfare, Women &amp; Child Development, Home Affairs, Labour &amp; Employment and Personnel.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">These measures together seek to prevent and reduce stress, ensure timely access to mental-health care and support services, protect women from violence and harassment, and promote dignity, resilience and well-being across the life cycle.</span></span></p>
+
+<p><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">This information was given by the Minister of State for Women and Child Development Smt. Savitri Thakur in Lok Sabha in reply to a question today.</span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">**** </span></span></p>
+
+<p><strong><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">SS</span></span></strong></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 2203027)</span>
+                <span id="lblViews">Visitor Counter : 1717</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                <div class="ReleaseLang">Read this release in: 
+                
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2203305' target="_blank">
+                            Urdu </a>
+                    
+                        ,
+                    
+                        <a href='https://pib.gov.in/PressReleasePage.aspx?PRID=2203395' target="_blank">
+                            हिन्दी </a>
+                    
+                </div>
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2203027"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2203027"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2203027"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2203027"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d2203027"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Women and Child Development
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          12 DEC 2025 4:39PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">&ldquo;Public Health and Sanitation; Hospitals and Dispensaries&rsquo;&rsquo; is placed in the State List of the Seventh Schedule to the Constitution of India, which includes mental health. Accordingly, the primary responsibility for provision and delivery of mental-health services, hospitals, community care and rehabilitation rests with the respective State Governments.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">However, the Government of India supports the State Government and has put in place a comprehensive, multi-pronged and convergent response that links rights-based mental-healthcare, tele-mental-health access, trauma-informed psychosocial support, statutory workplace protections, employer-led occupational health measures, gender-sensitive law-enforcement interfaces and socio-economic empowerment programmes in order to prevent, mitigate and manage stress among women across sectors.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Department of Personnel &amp; Training (DoPT) is the nodal department to issue instructions and guidelines for central government employees on prevention of harassment, gender-sensitisation, personnel management and flexible working arrangements wherever administratively feasible. Such measures, together with awareness campaigns, internal grievance mechanisms and prompt corrective action, contribute to safer work environments and reduction of harassment-related stress.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Central Government gives highest priority to the safety and security of women and girls and has taken several steps to assist the State Governments/ UT Administrations. These include operationalization of helplines such as Women Helpline -181, Child Helpline - 1098 and Emergency Response Support System (ERSS-112), concept of Zero FIR and e-FIR under the new criminal laws and provision of institutional support to the survivors.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Further, the Mental Health Care Act, 2017 is an act to provide for mental healthcare and services for persons with mental illness and to protect, promote and fulfil the rights of such persons during delivery of mental healthcare and services and for matter connected therewith or incidental thereto. The said Act also decriminalises attempt to die by suicide, thereby recognising that persons under severe stress require care and rehabilitation rather than penal action, and provides for registration and regulation of mental health establishments and oversight mechanisms to improve the quality and availability of services.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To address the burden of mental disorders, the Government of India is implementing the National Mental Health Programme (NMHP) in the country. The District Mental Health Programme (DMHP) component of the NMHP has been sanctioned for implementation in 767 districts for which support is provided to States/UTs through the National Health Mission. Facilities made available under DMHP at the Community Health Centre (CHC) and Primary Health Centre (PHC) levels, inter- alia, include outpatient services, assessment, counselling/ psycho-social interventions, continuing care and support to persons with severe mental disorders, drugs, outreach services, ambulance services etc.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In addition to the above, the Government is also taking steps to strengthen mental healthcare services at primary healthcare level. The Government has upgraded more than 1.81 lakh Sub Health Centres (SHCs) and Primary Health Centres (PHCs) to Ayushman Arogya Mandirs. Mental health services have been added in the packages of services under Comprehensive Primary Health Care provided at these Ayushman Arogya Mandirs. Operational guidelines and training manuals for various cadres on Mental, Neurological, and Substance Use Disorders (MNS) at Ayushman Arogya Mandirs have been released under the ambit of Ayushman Bharat.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Under the tertiary care component of NMHP, under Manpower Development Scheme-A, 25 Centres of Excellence have been sanctioned to increase the intake of students in PG departments in mental health specialities as well as to provide tertiary level treatment facilities. Further, the Government has also supported 19 Government medical colleges/institutions to strengthen 47 PG Departments in mental health specialties under Manpower Development Scheme-B.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">There are 47 Government run mental hospitals in the country, including 3 Central Mental Health Institutions, viz. National Institute of Mental Health and Neuro Sciences, Bengaluru, Lokopriya Gopinath Bordoloi Regional Institute of Mental Health, Tezpur, Assam and Central Institute of Psychiatry, Ranchi. Mental Health Services are also provisioned in all AIIMS.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Government has launched a &ldquo;National Tele Mental Health Programme&rdquo; on 10th October, 2022, to further improve access to quality mental health counselling and care services in the country. As on 27.11.2025, 36 States/ UTs have set up 53 Tele MANAS Cells. Tele-MANAS services are available in 20 languages based on language opted by States. More than 29,82,000 calls have been handled on the helpline number.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Government has also launched Tele MANAS Mobile Application on the occasion of World Mental Health Day - October 10, 2024. Tele-MANAS Mobile Application is a comprehensive mobile platform that has been developed to provide support for mental health issues ranging from well-being to mental disorders. In addition, a video consultation facility has been introduced under Tele-MANAS, as an upgrade to the existing audio calling service.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Recognising that gender-based violence, harassment and insecurity are major drivers of psychological trauma and chronic stress among women, the Government has established multiple mechanisms to provide immediate protection, holistic support and long-term rehabilitation. One Stop Centre (OSC) component of Mission Shakti Umbrella Scheme, which is fully funded by the central government is implemented across the country since 1st April, 2015. It provides integrated support and assistance under one roof to women affected by violence and those in distress, both in private and public spaces. It also provides an integrated range of services including medical aid, legal aid and advice, temporary shelter, police assistance, psycho-social counselling to needy women. 864 OSCs are operational across the country and over 12.67 lakh women have been assisted upto 30<sup>th</sup> September, 2025.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To ensure that the Police Stations are more women friendly and approachable, as they would be the first and single point of contact for any woman walking into a police station, 14,649 Women Help Desks (WHDs) have been set up, of which 14,653 are headed by women police officers.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To provide help and support to needy women and women in distress, Emergency Response Support System (ERSS-112) has been established in all 36 States and UTs for various emergencies, with computer aided dispatch of field/ police resources. In addition to ERSS, a fully functional dedicated Women helpline (WHL-181) is operational in 35 States/ UTs except West Bengal. The WHL has also been integrated with ERSS. Further, the Ministry of Women and Child Development also administers scheme &ldquo;Samarthya&rdquo; under Mission Shakti in which the component of Shakti Sadan is for relief and rehabilitation of women in difficult circumstances, including psycho-social counselling.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry has launched the &#39;Mission Shakti Portal&#39; with all functional features on January 22, 2025. This portal aims to enhance accessibility of various government services for women, establish quality mechanisms for rescue, protection, and rehabilitation, and build the capacity of functionaries and duty holders under various schemes and legislations.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To ensure safety of public places where women work and live, various components under Safe City Projects have been implemented in 8 Cities (namely Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Kolkata, Lucknow and Mumbai). To ensure safe transportation for women, rail and road transport projects like Integrated Emergency Response Management System (IERMS), Video Surveillance System at Konkan Railway, Artificial Intelligence (AI) based Facial Recognition System (FRS) integrated with Video surveillance Systems, including Command-and-Control Centre at 7 major railway stations and tabs for safety of women passengers on board the train by Ministry of Railways, and projects like Vehicle Tracking Platform with command and control centre across States/ UTs, and some State specific projects like Uttar Pradesh Road transport Corporation (UPSRTC), Bengaluru Metropolitan Transport Corporation (BMTC), Telangana State Road Transport Corporation (TSRTC), etc. by Ministry of Road Transport and Highways, have been implemented.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Bureau of Police Research and Development (BPR&amp;D) has undertaken several initiatives, which, inter-alia include training and skill development programs for Investigation Officers, Prosecution Officers and Medical Officers. BPR&amp;D has also prepared Standard Operating Procedures (SoPs) for &lsquo;Women Help Desk at Police Stations&rsquo; to ensure their smooth functioning. Emphasis has been laid upon appropriate behavioural and attitudinal skills of the police in course of prevention and detection of crime against women and children and interaction with victims of crime.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry of Women and Child Development has also launched the SHe-Box portal duly encompassing various provisions of &lsquo;the Sexual Harassment of Women at Workplace (Prevention, Prohibition, and Redressal) Act, 2013&rsquo; (PoSH Act). This portal provides a publicly available centralised repository of information related to Internal Committees (ICs) and Local Committees (LCs) formed across the country, whether in government or private sector. It also provides a common platform to file complaints and track the status of such complaints. The portal includes a feature where complaints registered on it will be automatically forwarded to the IC/ LC of the workplaces concerned within the Central Ministries/ Departments, States/ UTs and in Private sector. The portal provides for designating a nodal officer for every workplace who is required to ensure updation of data/ information on a regular basis for real time monitoring of complaints.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">In order to encourage employment of women, the four Labour Codes - the Code on Wages, 2019, the Industrial Relations Code, 2020, the Code on Social Security, 2020 and the Occupational Safety, Health and Working Conditions Code, 2020 have been implemented with effect from 21st November 2025, rationalizing 29 erstwhile labour laws.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">On occupational and preventive health, under the Occupational Safety, Health and Working Conditions (OSH) Code, 2020, workplace equality and safety are given strong legal backing. Gender discrimination is explicitly prohibited, ensuring that women and men are treated with equal dignity and opportunity in every establishment. This principle is reinforced through the guarantee of equal pay for equal work, eliminating wage disparities and promoting fairness across all sectors. In a progressive step, women are permitted to work night shifts and in all categories of employment, including underground mining and heavy machinery operations, provided they give their prior consent and employers implement adequate safety measures.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">To safeguard worker&rsquo;s health and productivity, the Code caps normal working hours at 8 hours per day and 48 hours per week. While all workers including women, have been permitted to work overtime only with their consent and mandating payment at twice the regular wage rate. Strengthening the focus on preventive healthcare, the Code also requires employers to provide free annual health check-ups along with maintaining proper health records for employees including women workers subject to fulfilling the prescribed conditions. Together, these provisions formalize worker rights, promote inclusivity, and embed occupational health and safety as a cornerstone of India&rsquo;s labour reforms.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Beyond immediate health, protection and workplace interventions, the Government pursues long-term socio-economic empowerment and resilience building as a critical strategy to address the structural determinants of stress among women. Initiatives under the Skill India and various livelihood and entrepreneurship programmes enhance employability, income security and economic independence for women, thereby reducing financial insecurity-related stress. Social campaigns and flagship programmes like Beti Bachao Beti Padhao, gender equality and social recognition of girls and women, addressing root causes of discrimination and long-term psychosocial burdens. Financial inclusion, micro-credit, self-help group promotion and convergence of women&rsquo;s welfare programmes are further instruments deployed to build economic resilience and reduce chronic stressors.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Implementation of the foregoing central programmes and schemes is carried out in close coordination with State Governments and Union Territory Administrations, which are the primary agencies for health service delivery; the Central Government supplements State action through policy guidance, capacity building, issuing technical guidelines, funding support under centrally sponsored schemes, periodic monitoring and facilitating inter-sectoral convergence among Ministries such as Health &amp; Family Welfare, Women &amp; Child Development, Home Affairs, Labour &amp; Employment and Personnel.</span></span></p>
+
+<p style="margin-left:0cm; margin-right:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">These measures together seek to prevent and reduce stress, ensure timely access to mental-health care and support services, protect women from violence and harassment, and promote dignity, resilience and well-being across the life cycle.</span></span></p>
+
+<p><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">This information was given by the Minister of State for Women and Child Development Smt. Savitri Thakur in Lok Sabha in reply to a question today.</span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">**** </span></span></p>
+
+<p><strong><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">SS</span></span></strong></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 2203027)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027&text=Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027&title=Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027&text=Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors&body=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=2203027&title=Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="Government of India puts in place comprehensive, multi-pronged and convergent response to prevent, mitigate and manage stress among women across sectors" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>&amp;ldquo;Public Health and Sanitation; Hospitals and Dispensaries&amp;rsquo;&amp;rsquo; is placed in the State List of the Seventh Schedule to the Constitution of India, which includes mental health. Accordingly, the primary responsibility for provision and delivery of mental-health services, hospitals, community care and rehabilitation rests with the respective State Governments.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>However, the Government of India supports the State Government and has put in place a comprehensive, multi-pronged and convergent response that links rights-based mental-healthcare, tele-mental-health access, trauma-informed psychosocial support, statutory workplace protections, employer-led occupational health measures, gender-sensitive law-enforcement interfaces and socio-economic empowerment programmes in order to prevent, mitigate and manage stress among women across sectors.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Department of Personnel &amp;amp; Training (DoPT) is the nodal department to issue instructions and guidelines for central government employees on prevention of harassment, gender-sensitisation, personnel management and flexible working arrangements wherever administratively feasible. Such measures, together with awareness campaigns, internal grievance mechanisms and prompt corrective action, contribute to safer work environments and reduction of harassment-related stress.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Central Government gives highest priority to the safety and security of women and girls and has taken several steps to assist the State Governments/ UT Administrations. These include operationalization of helplines such as Women Helpline -181, Child Helpline - 1098 and Emergency Response Support System (ERSS-112), concept of Zero FIR and e-FIR under the new criminal laws and provision of institutional support to the survivors.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Further, the Mental Health Care Act, 2017 is an act to provide for mental healthcare and services for persons with mental illness and to protect, promote and fulfil the rights of such persons during delivery of mental healthcare and services and for matter connected therewith or incidental thereto. The said Act also decriminalises attempt to die by suicide, thereby recognising that persons under severe stress require care and rehabilitation rather than penal action, and provides for registration and regulation of mental health establishments and oversight mechanisms to improve the quality and availability of services.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>To address the burden of mental disorders, the Government of India is implementing the National Mental Health Programme (NMHP) in the country. The District Mental Health Programme (DMHP) component of the NMHP has been sanctioned for implementation in 767 districts for which support is provided to States/UTs through the National Health Mission. Facilities made available under DMHP at the Community Health Centre (CHC) and Primary Health Centre (PHC) levels, inter- alia, include outpatient services, assessment, counselling/ psycho-social interventions, continuing care and support to persons with severe mental disorders, drugs, outreach services, ambulance services etc.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In addition to the above, the Government is also taking steps to strengthen mental healthcare services at primary healthcare level. The Government has upgraded more than 1.81 lakh Sub Health Centres (SHCs) and Primary Health Centres (PHCs) to Ayushman Arogya Mandirs. Mental health services have been added in the packages of services under Comprehensive Primary Health Care provided at these Ayushman Arogya Mandirs. Operational guidelines and training manuals for various cadres on Mental, Neurological, and Substance Use Disorders (MNS) at Ayushman Arogya Mandirs have been released under the ambit of Ayushman Bharat.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Under the tertiary care component of NMHP, under Manpower Development Scheme-A, 25 Centres of Excellence have been sanctioned to increase the intake of students in PG departments in mental health specialities as well as to provide tertiary level treatment facilities. Further, the Government has also supported 19 Government medical colleges/institutions to strengthen 47 PG Departments in mental health specialties under Manpower Development Scheme-B.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>There are 47 Government run mental hospitals in the country, including 3 Central Mental Health Institutions, viz. National Institute of Mental Health and Neuro Sciences, Bengaluru, Lokopriya Gopinath Bordoloi Regional Institute of Mental Health, Tezpur, Assam and Central Institute of Psychiatry, Ranchi. Mental Health Services are also provisioned in all AIIMS.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Government has launched a &amp;ldquo;National Tele Mental Health Programme&amp;rdquo; on 10th October, 2022, to further improve access to quality mental health counselling and care services in the country. As on 27.11.2025, 36 States/ UTs have set up 53 Tele MANAS Cells. Tele-MANAS services are available in 20 languages based on language opted by States. More than 29,82,000 calls have been handled on the helpline number.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Government has also launched Tele MANAS Mobile Application on the occasion of World Mental Health Day - October 10, 2024. Tele-MANAS Mobile Application is a comprehensive mobile platform that has been developed to provide support for mental health issues ranging from well-being to mental disorders. In addition, a video consultation facility has been introduced under Tele-MANAS, as an upgrade to the existing audio calling service.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Recognising that gender-based violence, harassment and insecurity are major drivers of psychological trauma and chronic stress among women, the Government has established multiple mechanisms to provide immediate protection, holistic support and long-term rehabilitation. One Stop Centre (OSC) component of Mission Shakti Umbrella Scheme, which is fully funded by the central government is implemented across the country since 1st April, 2015. It provides integrated support and assistance under one roof to women affected by violence and those in distress, both in private and public spaces. It also provides an integrated range of services including medical aid, legal aid and advice, temporary shelter, police assistance, psycho-social counselling to needy women. 864 OSCs are operational across the country and over 12.67 lakh women have been assisted upto 30th September, 2025.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>To ensure that the Police Stations are more women friendly and approachable, as they would be the first and single point of contact for any woman walking into a police station, 14,649 Women Help Desks (WHDs) have been set up, of which 14,653 are headed by women police officers.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>To provide help and support to needy women and women in distress, Emergency Response Support System (ERSS-112) has been established in all 36 States and UTs for various emergencies, with computer aided dispatch of field/ police resources. In addition to ERSS, a fully functional dedicated Women helpline (WHL-181) is operational in 35 States/ UTs except West Bengal. The WHL has also been integrated with ERSS. Further, the Ministry of Women and Child Development also administers scheme &amp;ldquo;Samarthya&amp;rdquo; under Mission Shakti in which the component of Shakti Sadan is for relief and rehabilitation of women in difficult circumstances, including psycho-social counselling.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Ministry has launched the &amp;#39;Mission Shakti Portal&amp;#39; with all functional features on January 22, 2025. This portal aims to enhance accessibility of various government services for women, establish quality mechanisms for rescue, protection, and rehabilitation, and build the capacity of functionaries and duty holders under various schemes and legislations.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>To ensure safety of public places where women work and live, various components under Safe City Projects have been implemented in 8 Cities (namely Ahmedabad, Bengaluru, Chennai, Delhi, Hyderabad, Kolkata, Lucknow and Mumbai). To ensure safe transportation for women, rail and road transport projects like Integrated Emergency Response Management System (IERMS), Video Surveillance System at Konkan Railway, Artificial Intelligence (AI) based Facial Recognition System (FRS) integrated with Video surveillance Systems, including Command-and-Control Centre at 7 major railway stations and tabs for safety of women passengers on board the train by Ministry of Railways, and projects like Vehicle Tracking Platform with command and control centre across States/ UTs, and some State specific projects like Uttar Pradesh Road transport Corporation (UPSRTC), Bengaluru Metropolitan Transport Corporation (BMTC), Telangana State Road Transport Corporation (TSRTC), etc. by Ministry of Road Transport and Highways, have been implemented.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Bureau of Police Research and Development (BPR&amp;amp;D) has undertaken several initiatives, which, inter-alia include training and skill development programs for Investigation Officers, Prosecution Officers and Medical Officers. BPR&amp;amp;D has also prepared Standard Operating Procedures (SoPs) for &amp;lsquo;Women Help Desk at Police Stations&amp;rsquo; to ensure their smooth functioning. Emphasis has been laid upon appropriate behavioural and attitudinal skills of the police in course of prevention and detection of crime against women and children and interaction with victims of crime.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Ministry of Women and Child Development has also launched the SHe-Box portal duly encompassing various provisions of &amp;lsquo;the Sexual Harassment of Women at Workplace (Prevention, Prohibition, and Redressal) Act, 2013&amp;rsquo; (PoSH Act). This portal provides a publicly available centralised repository of information related to Internal Committees (ICs) and Local Committees (LCs) formed across the country, whether in government or private sector. It also provides a common platform to file complaints and track the status of such complaints. The portal includes a feature where complaints registered on it will be automatically forwarded to the IC/ LC of the workplaces concerned within the Central Ministries/ Departments, States/ UTs and in Private sector. The portal provides for designating a nodal officer for every workplace who is required to ensure updation of data/ information on a regular basis for real time monitoring of complaints.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>In order to encourage employment of women, the four Labour Codes - the Code on Wages, 2019, the Industrial Relations Code, 2020, the Code on Social Security, 2020 and the Occupational Safety, Health and Working Conditions Code, 2020 have been implemented with effect from 21st November 2025, rationalizing 29 erstwhile labour laws.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>On occupational and preventive health, under the Occupational Safety, Health and Working Conditions (OSH) Code, 2020, workplace equality and safety are given strong legal backing. Gender discrimination is explicitly prohibited, ensuring that women and men are treated with equal dignity and opportunity in every establishment. This principle is reinforced through the guarantee of equal pay for equal work, eliminating wage disparities and promoting fairness across all sectors. In a progressive step, women are permitted to work night shifts and in all categories of employment, including underground mining and heavy machinery operations, provided they give their prior consent and employers implement adequate safety measures.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>To safeguard worker&amp;rsquo;s health and productivity, the Code caps normal working hours at 8 hours per day and 48 hours per week. While all workers including women, have been permitted to work overtime only with their consent and mandating payment at twice the regular wage rate. Strengthening the focus on preventive healthcare, the Code also requires employers to provide free annual health check-ups along with maintaining proper health records for employees including women workers subject to fulfilling the prescribed conditions. Together, these provisions formalize worker rights, promote inclusivity, and embed occupational health and safety as a cornerstone of India&amp;rsquo;s labour reforms.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Beyond immediate health, protection and workplace interventions, the Government pursues long-term socio-economic empowerment and resilience building as a critical strategy to address the structural determinants of stress among women. Initiatives under the Skill India and various livelihood and entrepreneurship programmes enhance employability, income security and economic independence for women, thereby reducing financial insecurity-related stress. Social campaigns and flagship programmes like Beti Bachao Beti Padhao, gender equality and social recognition of girls and women, addressing root causes of discrimination and long-term psychosocial burdens. Financial inclusion, micro-credit, self-help group promotion and convergence of women&amp;rsquo;s welfare programmes are further instruments deployed to build economic resilience and reduce chronic stressors.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Implementation of the foregoing central programmes and schemes is carried out in close coordination with State Governments and Union Territory Administrations, which are the primary agencies for health service delivery; the Central Government supplements State action through policy guidance, capacity building, issuing technical guidelines, funding support under centrally sponsored schemes, periodic monitoring and facilitating inter-sectoral convergence among Ministries such as Health &amp;amp; Family Welfare, Women &amp;amp; Child Development, Home Affairs, Labour &amp;amp; Employment and Personnel.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; margin-right:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>These measures together seek to prevent and reduce stress, ensure timely access to mental-health care and support services, protect women from violence and harassment, and promote dignity, resilience and well-being across the life cycle.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>This information was given by the Minister of State for Women and Child Development Smt. Savitri Thakur in Lok Sabha in reply to a question today.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>**** &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p>&lt;strong>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>SS&lt;/span>&lt;/span>&lt;/strong>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+</form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>

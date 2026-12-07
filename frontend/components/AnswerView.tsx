@@ -9,7 +9,7 @@ export default function AnswerView({ result }: { result: Answer }) {
         {statement.evidence.map((ref) => {
           const source = sources.find((s) => s.id === ref.id);
           return source ? (
-            <a key={ref.id} href={`${source.url}#page=${source.pages[0] ?? 1}`}
+            <a key={ref.id} href={source.pages.length ? `${source.url}#page=${source.pages[0]}` : source.url}
               target="_blank" rel="noopener noreferrer" className="citation" title={source.title}>
               {source.provision}
             </a>
@@ -61,7 +61,7 @@ export default function AnswerView({ result }: { result: Answer }) {
                 {source.title}
               </a>
               <p>
-                {source.provision} · Page {source.pages.join(", ")}
+                {source.provision}{source.pages.length ? ` · Page ${source.pages.join(", ")}` : " · Official webpage"}
               </p>
               <p>{source.version_status}</p>
               <p>{source.effective_date_status}</p>

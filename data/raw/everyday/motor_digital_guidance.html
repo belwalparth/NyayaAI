@@ -1,0 +1,1082 @@
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head id="Head1"><title>
+	Press Release Page | Press Information Bureau
+</title><link href="css/style.css?v=1" rel="stylesheet" type="text/css" /><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="alternate stylesheet" href="css/change.css?v=1" media="screen" title="change" /><link rel="alternate stylesheet" href="css/green.css?v=1" media="screen" title="green" /><link rel="alternate stylesheet" href="css/yellow.css" media="screen" title="yellow" /><link rel="stylesheet" type="text/css" href="css/prtint.css" media="print" /><link rel="stylesheet" href="css/style3.1.css" type="text/css" /><link id="pibA11yCss" rel="stylesheet" href="/css/accessibility.css?v=7" type="text/css" />
+    <script type="text/javascript">
+        (function (d) {
+            var t = "";
+            try {
+                t = window.localStorage.getItem("pibStyle") || "";
+            } catch (e) {
+                t = "";
+            }
+            if (t === "orange") {
+                t = "yellow";
+            }
+            var c = t === "change" ? " pib-hc"
+                : t === "green" ? " pib-theme-green"
+                : t === "yellow" ? " pib-theme-yellow" : "";
+            d.documentElement.className += c + " pib-a11y-content";
+        }(document));
+    </script>
+
+    <script src="js/jquery.min.js" type="text/javascript"></script>
+    <script type="text/javascript" src="/js/accessibility.js?v=7"></script>
+
+    <script type="text/javascript">
+            $(document).ready(function () {
+                  function getParameterByName(name) {
+                        var url = window.location.href;
+                        name = name.replace(/[\[\]]/g, '\\$&');
+                        var regex = new RegExp('[?&]' + name + '(=([^&#]*)|&|#|$)'),
+                              results = regex.exec(url);
+                        if (!results) return null;
+                        if (!results[2]) return '';
+                        return decodeURIComponent(results[2].replace(/\+/g, ' '));
+                  }
+                  let prid = parseInt(getParameterByName('PRID'), 10);
+
+                  if (!isNaN(prid) && prid > 0) {
+                        $.ajax({
+                              type: "POST",
+                              url: "AjaxMethod.aspx/UpdatePRHitCount",
+                              async: false,
+                              data: JSON.stringify({ 'PermId': prid }),
+                              contentType: "application/json; charset=utf-8",
+                              dataType: "json",
+                              success: function (response) {
+                                    console.log(response);
+                              },
+                              error: function (error) {
+                                    console.log("Error in AJAX request", error);
+                              }
+                        });
+                  } else {
+                        console.log("Invalid parameters:", prid);
+                  }
+            });
+    </script>
+    <style type="text/css">
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+        }
+
+        .banner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #000;
+            color: #fff;
+            padding: 20px;
+        }
+
+        full-width {
+            width: 100%;
+        }
+
+        .logo-left, .logo-center, .countdown {
+            display: flex;
+            align-items: center;
+        }
+
+            .logo-left img, .logo-center img {
+                height: 70px;
+            }
+
+        .countdown {
+            text-align: center;
+            background-color: var(--dbim-text, #150202);
+            border-radius: 10px;
+            padding: 10px;
+            border: 2px solid grey;
+        }
+
+        .firstnumber {
+            color: #000000;
+            position: absolute;
+            top: 50px;
+            right: 90px;
+            font-size: 30px;
+        }
+
+        .secondnumber {
+            position: absolute;
+            color: #000000;
+            right: 45px;
+            top: 50px;
+            font-size: 30px;
+        }
+
+        .countdown .days {
+            font-size: 35px;
+            color: gold;
+        }
+
+        .countdown p {
+            margin: 0;
+        }
+
+        .countdown .text {
+            font-size: 16px;
+        }
+
+        a {
+            word-break: break-all;
+        }
+
+        iframe, img {
+            max-width: 100%;
+        }
+        .innner-page-main-about-us-content-right-part ul > li, .content-area ul > li {
+  /*list-style: none !important;*/
+}
+        /* === DBIM 3.0 Option 4 Separator Line & Reading Meta Styling === */
+        .pr-share--footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            border-top: 1px solid var(--dbim-border, #d1d5db);
+            padding-top: 16px;
+            margin-top: 24px;
+        }
+
+        .pr-share__left {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .pr-reading-meta {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 0.95rem;
+            color: var(--dbim-text-secondary, #475569);
+            font-weight: 500;
+            white-space: nowrap;
+            margin-left: auto;
+        }
+
+        .pr-reading-meta__item {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .pr-reading-meta__divider {
+            color: var(--dbim-border, #cbd5e1);
+            font-weight: 300;
+        }
+
+        .pib-hc .pr-reading-meta,
+        .pib-hc .pr-reading-meta svg {
+            color: currentColor !important;
+        }
+
+        @media (max-width: 680px) {
+            .pr-share--footer {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .pr-reading-meta {
+                margin-left: 0;
+                width: 100%;
+                justify-content: flex-start;
+            }
+        }
+
+        @media(max-width:1199px) {
+            .firstnumber {
+                top: 40px;
+                right: 72px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 35px;
+                top: 40px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:990px) {
+            .firstnumber {
+                top: 25px;
+                right: 54px;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 25px;
+                top: 25px;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:768px) {
+            .countdown, .days {
+                font-size: 12px !important;
+            }
+
+            .firstnumber {
+                top: 25%;
+                right: 8%;
+                font-size: 30px;
+            }
+
+            .secondnumber {
+                right: 4.5%;
+                top: 25%;
+                font-size: 30px;
+            }
+        }
+
+        @media(max-width:475px) {
+            .countdown, .days {
+                font-size: 10px !important;
+                top: 20%;
+            }
+
+            .bannerimgdiv {
+                padding: 0 !important;
+            }
+
+            .bannerimg {
+                width: 108% !important;
+            }
+        }
+    </style>
+    <script type="text/javascript">
+$(function () {
+    $("[id*=printPDF]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+$(function () {
+    $("[id*=printPDFEvent]").click(function () {
+        $("[id*=hfGridHtml]").val($("#PdfDiv").html());
+    });
+});
+</script>
+
+    <link id="pibConsentCss" href="/css/consent.css?v=8" rel="stylesheet" type="text/css" /><link id="pibFontsCss" href="/css/fonts-noto.css?v=6" rel="stylesheet" type="text/css" /><link id="pibDbimCss" href="/css/dbim.css?v=1120" rel="stylesheet" type="text/css" /><meta property="og:title" content="Penalties under Motor Vehicles (Amendment) Act" /><meta property="og:url" content="https://pib.gov.in/PressReleasePage.aspx?PRID=1595070" /><meta property="og:description" content="The Motor Vehicles (Amendment) Act, 2019 inter alia provides for enhancement of penalties for offences for ensuring greater compliance and enhancing deterrence for violation of traffic rules which is " /><meta property="og:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" /><meta property="og:type" content="article" /><meta name="twitter:card" content="summary_large_image" /><meta name="twitter:image" content="https://static.pib.gov.in/WriteReadData/specificdocs/photo/2026/sep/ph_9780_20260902_18024501.png" />
+                                <script>!function(e){var n="https://s.go-mpulse.net/boomerang/";if("False"=="True")e.BOOMR_config=e.BOOMR_config||{},e.BOOMR_config.PageParams=e.BOOMR_config.PageParams||{},e.BOOMR_config.PageParams.pci=!0,n="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="C4E7H-KSCMC-422L4-W3EM5-U36MF",function(){function e(){if(!i){var e=document.createElement("script");e.id="boomr-scr-as",e.src=window.BOOMR.url,e.async=!0,o.parentNode.appendChild(e),i=!0}}function t(e){i=!0;var n,t,a,r,d=document,O=window;if(window.BOOMR.snippetMethod=e?"if":"i",t=function(e,n){var t=d.createElement("script");t.id=n||"boomr-if-as",t.src=window.BOOMR.url,BOOMR_lstart=(new Date).getTime(),e=e||d.body,e.appendChild(t)},!window.addEventListener&&window.attachEvent&&navigator.userAgent.match(/MSIE [67]\./))return window.BOOMR.snippetMethod="s",void t(o.parentNode,"boomr-async");a=document.createElement("IFRAME"),a.src="about:blank",a.title="",a.role="presentation",a.loading="eager",r=(a.frameElement||a).style,r.width=0,r.height=0,r.border=0,r.display="none",o.parentNode.appendChild(a);try{O=a.contentWindow,d=O.document.open()}catch(_){n=document.domain,a.src="javascript:var d=document.open();d.domain='"+n+"';void(0);",O=a.contentWindow,d=O.document.open()}if(n)d._boomrl=function(){this.domain=n,t()},d.write("<bo"+"dy onload='document._boomrl();'>");else if(O._boomrl=function(){t()},O.addEventListener)O.addEventListener("load",O._boomrl,!1);else if(O.attachEvent)O.attachEvent("onload",O._boomrl);d.close()}function a(e){window.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!window.BOOMR||!window.BOOMR.version&&!window.BOOMR.snippetExecuted){window.BOOMR=window.BOOMR||{},window.BOOMR.snippetStart=(new Date).getTime(),window.BOOMR.snippetExecuted=!0,window.BOOMR.snippetVersion=12,window.BOOMR.url=n+"C4E7H-KSCMC-422L4-W3EM5-U36MF";var o=document.currentScript||document.getElementsByTagName("script")[0],i=!1,r=document.createElement("link");if(r.relList&&"function"==typeof r.relList.supports&&r.relList.supports("preload")&&"as"in r)window.BOOMR.snippetMethod="p",r.href=window.BOOMR.url,r.rel="preload",r.as="script",r.addEventListener("load",e),r.addEventListener("error",function(){t(!0)}),setTimeout(function(){if(!i)t(!0)},3e3),BOOMR_lstart=(new Date).getTime(),o.parentNode.appendChild(r);else t(!1);if(window.addEventListener)window.addEventListener("load",a,!1);else if(window.attachEvent)window.attachEvent("onload",a)}}(),"".length>0)if(e&&"performance"in e&&e.performance&&"function"==typeof e.performance.setResourceTimingBufferSize)e.performance.setResourceTimingBufferSize();!function(){if(BOOMR=e.BOOMR||{},BOOMR.plugins=BOOMR.plugins||{},!BOOMR.plugins.AK){var n=""=="true"?1:0,t="",a="eqcqealie6ie2jafaiabmeixgfvrnsip-f-873b0e50e-clienttons-s.akamaihd.net",o="false"=="true"?2:1,i={"ak.v":"41","ak.cp":"1825201","ak.ai":parseInt("1215205",10),"ak.ol":"0","ak.cr":720,"ak.ipv":6,"ak.proto":"http/1.1","ak.rid":"17f63b5","ak.r":46749,"ak.a2":n,"ak.m":"dscb","ak.n":"ff","ak.cport":57568,"ak.gh":"49.44.178.229","ak.quicv":"","ak.tlsv":"tls1.3","ak.0rtt":"","ak.0rtt.ed":"","ak.csrc":"-","ak.acc":"bbr","ak.t":"1796655375","ak.ak":"hOBiQwZUYzCg5VSAfCLimQ==Lnax/DWvVzSUCujdMJQu1ofoNKwlG5kAlVCKZEFMnU3wNlPWERB/ZidkFnkYQ9LWqD/H4RMmky2aBpuD60hWiUchgLXhWX/E5FWNW9oj45L2F3Z92foSeNWOFLdsY263f27hbd9rJGUsG7Ewd0ylgMFxxSoPHEMIeHV4dtnFP5BSMaDEccjuNOBrlQUTBmU38jnE8xUIZ8Q7N9nm082NXvx6WqKzwbRnYLpxope50IQA6QrG1GlFnKWOBWj1Me3n6DsOZau2WeD+z2bE0FzkAUxdhVgotccEo6p5RypW5nn/Ptg7UQyppy/kiIFeuFzVYaNXJAUa/1AhUnIHmYCm+PZOUp2vZ2pqL4Tgc19bajCeq9B/OxngCWmiYpflpQtLdcu7Rd8tUI94Eerbp0EvAur6ibq8crTTsiLFE2ncUtU=","ak.pv":"9","ak.dpoabenc":"","ak.tf":o};if(""!==t)i["ak.ruds"]=t;var r={i:!1,av:function(n){var t="http.initiator";if(n&&(!n[t]||"spa_hard"===n[t]))i["ak.feo"]=void 0!==e.aFeoApplied?1:0,BOOMR.addVar(i)},rv:function(){var e=["ak.cport","ak.cr","ak.csrc","ak.gh","ak.ipv","ak.m","ak.n","ak.ol","ak.proto","ak.quicv","ak.tlsv","ak.0rtt","ak.0rtt.ed","ak.r","ak.acc","ak.t","ak.tf"];BOOMR.removeVar(e)}};BOOMR.plugins.AK={akVars:i,akDNSPreFetchDomain:a,init:function(){if(!r.i){var e=BOOMR.subscribe;e("before_beacon",r.av,null,null),e("onbeacon",r.rv,null,null),r.i=!0}return this},is_complete:function(){return!0}}}}()}(window);</script></head>
+<body>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"
+     style="position:absolute;width:0;height:0;overflow:hidden" id="dbim-icon-sprite">
+    <defs>
+        <symbol id="icon-angle-double-left" viewBox="0 0 24 24"><path d="M11.6 4.6 4.2 12l7.4 7.4 2.2-2.2L8.6 12l5.2-5.2z"/><path d="M19 4.6 11.6 12 19 19.4l2.2-2.2L16 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-angle-double-right" viewBox="0 0 24 24"><path d="M12.4 4.6 10.2 6.8 15.4 12l-5.2 5.2 2.2 2.2L19.8 12z"/><path d="M5 4.6 2.8 6.8 8 12l-5.2 5.2L5 19.4 12.4 12z"/></symbol>
+        <symbol id="icon-arrow-left" viewBox="0 0 24 24"><path d="M20.8 10.6H9.6v2.8h11.2z"/><path d="M10.8 5.6 3.2 12l7.6 6.4z"/></symbol>
+        <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M3.2 10.6h11.2v2.8H3.2z"/><path d="M13.2 5.6 20.8 12l-7.6 6.4z"/></symbol>
+        <symbol id="icon-blogger" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6.4 2.4h11.2a4 4 0 0 1 4 4v11.2a4 4 0 0 1-4 4H6.4a4 4 0 0 1-4-4V6.4a4 4 0 0 1 4-4zm2.8 5.2a2 2 0 0 0 0 4h2.4a2 2 0 0 0 0-4zm0 5.6a2 2 0 0 0 0 4h5.6a2 2 0 0 0 0-4z"/></symbol>
+        <symbol id="icon-calendar" viewBox="0 0 24 24"><path d="M7.6 2.4H10v2.4H7.6z"/><path d="M14 2.4h2.4v2.4H14z"/><path fill-rule="evenodd" d="M4 4.8h16a1.6 1.6 0 0 1 1.6 1.6v13.2a1.6 1.6 0 0 1-1.6 1.6H4a1.6 1.6 0 0 1-1.6-1.6V6.4A1.6 1.6 0 0 1 4 4.8zm.4 5.6v8.4h15.2v-8.4z"/><path d="M6.4 12.4h3.2v3.2H6.4z"/></symbol>
+        <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="M15.4 4.6 8 12l7.4 7.4 2.2-2.2L12.4 12l5.2-5.2z"/></symbol>
+        <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="M8.6 4.6 6.4 6.8 11.6 12l-5.2 5.2 2.2 2.2L16 12z"/></symbol>
+        <symbol id="icon-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></symbol>
+        <symbol id="icon-download" viewBox="0 0 24 24"><path d="M10.8 3h2.4v7.6h3.4L12 16.6l-4.6-6h3.4z"/><path d="M4 17.2h2.4v2.4h11.2v-2.4H20v3.2a1.4 1.4 0 0 1-1.4 1.4H5.4A1.4 1.4 0 0 1 4 20.4z"/></symbol>
+        <symbol id="icon-facebook" viewBox="0 0 24 24"><path d="M13.6 21.6v-8.4h2.8l.42-3.3h-3.22V7.8c0-.95.27-1.6 1.64-1.6h1.74V3.26a23 23 0 0 0-2.54-.13c-2.5 0-4.22 1.53-4.22 4.34v2.43H7.4v3.3h2.82v8.4z"/></symbol>
+        <symbol id="icon-fact-check" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4 3.6 5.6v6.2c0 4.6 3.4 8.6 8.4 9.8 5-1.2 8.4-5.2 8.4-9.8V5.6zm-1 13.2-3.6-3.6 1.7-1.7 1.9 1.9 4.5-4.5 1.7 1.7z"/></symbol>
+        <symbol id="icon-hashtag" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M8.8 3h2.4l-1 6h3.2l1-6h2.4l-1 6h3.4v2.4h-3.8l-.6 3.2h3.6V17h-4l-1 5h-2.4l1-5h-3.2l-1 5H5.4l1-5H3V14.6h3.8l.6-3.2H3.8V9h4zm.6 8.4-.6 3.2h3.2l.6-3.2z"/></symbol>
+        <symbol id="icon-home" viewBox="0 0 24 24"><path d="M12 3.4 2.8 11.6h2.4v8.4a1 1 0 0 0 1 1h3.3v-5.4h5v5.4h3.3a1 1 0 0 0 1-1v-8.4h2.4z"/></symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7.6 2.4h8.8a5.2 5.2 0 0 1 5.2 5.2v8.8a5.2 5.2 0 0 1-5.2 5.2H7.6a5.2 5.2 0 0 1-5.2-5.2V7.6a5.2 5.2 0 0 1 5.2-5.2zm0 2.4a2.8 2.8 0 0 0-2.8 2.8v8.8a2.8 2.8 0 0 0 2.8 2.8h8.8a2.8 2.8 0 0 0 2.8-2.8V7.6a2.8 2.8 0 0 0-2.8-2.8z"/><path fill-rule="evenodd" d="M12 6.8a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 2.4a2.8 2.8 0 1 1 0 5.6 2.8 2.8 0 0 1 0-5.6z"/><circle cx="17.3" cy="6.7" r="1.3"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M4.8 8.8h3.6v12H4.8z"/><circle cx="6.6" cy="5.4" r="2.1"/><path d="M10.8 8.8h3.45v1.65h.05c.48-.9 1.65-1.85 3.4-1.85 3.63 0 4.3 2.35 4.3 5.4v6.6h-3.6v-5.85c0-1.4-.03-3.2-1.95-3.2-1.95 0-2.25 1.52-2.25 3.1v5.95h-3.6z"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><path d="M2.4 7.6v9.2a1.6 1.6 0 0 0 1.6 1.6h16a1.6 1.6 0 0 0 1.6-1.6V7.6L12 14z"/><path d="M21.2 5.4H2.8L12 11.8z"/></symbol>
+        <symbol id="icon-mail-open" viewBox="0 0 24 24"><path d="M2.4 9.8h19.2v9.6A1.6 1.6 0 0 1 20 21H4a1.6 1.6 0 0 1-1.6-1.6z"/><path d="M12 2.6 21.6 9.2h-3.8L12 5.3 6.2 9.2H2.4z"/><path d="m3.9 11.2 8.1 5.4 8.1-5.4 1.5 1.3-9.6 6.4-9.6-6.4z"/></symbol>
+        <symbol id="icon-map-marker" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a7 7 0 0 0-7 7c0 5.2 7 12.2 7 12.2s7-7 7-12.2a7 7 0 0 0-7-7zm0 9.6a2.6 2.6 0 1 1 0-5.2 2.6 2.6 0 0 1 0 5.2z"/></symbol>
+        <symbol id="icon-newspaper" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.8 4.4h14.8v15.2H2.8zm2 2v11.2h10.8V6.4z"/><path d="M6 7.6h8.4v1.6H6z"/><path d="M6 10.8h8.4v1.6H6z"/><path d="M6 14h5.2v1.6H6z"/><path d="M18.4 8.4h2.8v9.6a1.4 1.4 0 0 1-2.8 0z"/></symbol>
+        <symbol id="icon-pause" viewBox="0 0 24 24"><rect x="7.4" y="4" width="3.6" height="16" rx="0.9"/><rect x="13" y="4" width="3.6" height="16" rx="0.9"/></symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z"/></symbol>
+        <symbol id="icon-picture" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M2.4 5.2h19.2v13.6H2.4zm2 2v9.6h15.2V7.2z"/><path d="M5.6 16.4 10 11l2.6 3 2-2.2 4 4.6z"/><circle cx="8" cy="10.4" r="1.5"/></symbol>
+        <symbol id="icon-press-conference" viewBox="0 0 24 24"><circle cx="12" cy="5.2" r="2.6"/><path d="M7.6 12.2a4.4 4.4 0 0 1 8.8 0z"/><circle cx="4.9" cy="9.6" r="2.2"/><path d="M1.8 15.2a3.1 3.1 0 0 1 6.2 0z"/><circle cx="19.1" cy="9.6" r="2.2"/><path d="M16 15.2a3.1 3.1 0 0 1 6.2 0z"/><path d="M6.6 13.6h10.8l2.2 7.8H4.4z"/></symbol>
+        <symbol id="icon-print" viewBox="0 0 24 24"><path d="M6.4 2.8h11.2v4.4H6.4z"/><path d="M4 8.4h16a1.6 1.6 0 0 1 1.6 1.6v5.6a1.6 1.6 0 0 1-1.6 1.6h-1.6v-2.8H6v2.8H4a1.6 1.6 0 0 1-1.6-1.6V10A1.6 1.6 0 0 1 4 8.4z"/><path d="M7.2 15.6h9.6v5.6H7.2z"/></symbol>
+        <symbol id="icon-rss" viewBox="0 0 24 24"><circle cx="4.8" cy="19.2" r="2.4"/><path d="M2.4 11.2v3.2a6.4 6.4 0 0 1 6.4 6.4H12A9.6 9.6 0 0 0 2.4 11.2z"/><path d="M2.4 4.8V8A13.6 13.6 0 0 1 16 21.6h3.2A16.8 16.8 0 0 0 2.4 4.8z"/></symbol>
+        <symbol id="icon-search-plus" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M10 2.8a7.2 7.2 0 1 0 0 14.4 7.2 7.2 0 0 0 0-14.4zm0 2.4a4.8 4.8 0 1 1 0 9.6 4.8 4.8 0 0 1 0-9.6z"/><path d="M15.3 14.6 21.2 20.5l-1.5 1.5-5.9-5.9z"/><path d="M9.2 6.8h1.6v2.4h2.4v1.6h-2.4v2.4H9.2v-2.4H6.8V9.2h2.4z"/></symbol>
+        <symbol id="icon-share" viewBox="0 0 24 24"><circle cx="18" cy="5.6" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="18.4" r="3"/><path d="M8.3 10.9 15.7 7.2l.9 1.8-7.4 3.7z"/><path d="M9.2 13.1 16.6 16.8l-.9 1.8-7.4-3.7z"/></symbol>
+        <symbol id="icon-twitter" viewBox="0 0 24 24"><path d="M4.2 3h4.3l11.3 18h-4.3z"/><path d="M19.3 3h-2.6L4.2 21h2.6z"/></symbol>
+        <symbol id="icon-university" viewBox="0 0 24 24"><path d="M12 2.4 21.6 7.2v1.6H2.4V7.2z"/><path d="M4.8 10.4h2.4v8H4.8z"/><path d="M9.2 10.4h2.4v8H9.2z"/><path d="M13.4 10.4h2.4v8h-2.4z"/><path d="M17.6 10.4H20v8h-2.4z"/><path d="M3.2 19.8h17.6v1.8H3.2z"/></symbol>
+        <symbol id="icon-volume-up" viewBox="0 0 24 24"><path d="M3.2 9.2h3.3l5-4.2v14l-5-4.2H3.2z"/><path d="M14.6 8.4a5 5 0 0 1 0 7.2l1.6 1.6a7.2 7.2 0 0 0 0-10.4z"/><path d="M17.4 5.6a8.8 8.8 0 0 1 0 12.8l1.5 1.5a10.9 10.9 0 0 0 0-15.8z"/></symbol>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2.4a9.5 9.5 0 0 0-8.1 14.5L2.4 21.6l4.8-1.4A9.5 9.5 0 1 0 12 2.4zm0 2.2a7.3 7.3 0 1 1-3.8 13.5l-.4-.2-2.6.7.7-2.5-.3-.4A7.3 7.3 0 0 1 12 4.6z"/><path d="M9.4 7.8c-.2-.5-.4-.5-.6-.5h-.5a1 1 0 0 0-.7.3c-.3.3-.9.9-.9 2.1s.9 2.4 1 2.6c.1.2 1.7 2.8 4.3 3.8 2.1.8 2.6.7 3 .6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3-1.6-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6 6 0 0 1-1.8-1.1 6.6 6.6 0 0 1-1.2-1.6c-.1-.2 0-.4.1-.5l.4-.5.3-.5v-.5z"/></symbol>
+        <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M21.6 7.2a2.8 2.8 0 0 0-2-2C17.9 4.8 12 4.8 12 4.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 4.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-4.8zM10.2 15.1V8.9l5.1 3.1z"/></symbol>
+    </defs>
+</svg>
+
+    <form method="post" action="./PressReleasePage.aspx?PRID=1595070&amp;lang=2&amp;reg=3" id="form1">
+<div class="aspNetHidden">
+<input type="hidden" name="sc_HiddenField" id="sc_HiddenField" value="" />
+<input type="hidden" name="__EVENTTARGET" id="__EVENTTARGET" value="" />
+<input type="hidden" name="__EVENTARGUMENT" id="__EVENTARGUMENT" value="" />
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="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" />
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+var theForm = document.forms['form1'];
+if (!theForm) {
+    theForm = document.form1;
+}
+function __doPostBack(eventTarget, eventArgument) {
+    if (!theForm.onsubmit || (theForm.onsubmit() != false)) {
+        theForm.__EVENTTARGET.value = eventTarget;
+        theForm.__EVENTARGUMENT.value = eventArgument;
+        theForm.submit();
+    }
+}
+//]]>
+</script>
+
+
+<script src="/WebResource.axd?d=pynGkmcFUV13He1Qd6_TZPQet1wIx1Q48y3xJY2k25Y7qxH5RrQ9qQcN-OiTC9guZtri9w2&amp;t=639191042600000000" type="text/javascript"></script>
+
+
+<script src="/ScriptResource.axd?d=x6wALODbMJK5e0eRC_p1LdIxBJXt0U_WW5GWfJqHAqo6frgCmGRfEywglicTersO2OKrFhK1gAIp0Wk2al2YrpdR3uWqH6f4nfjBsCyRUfTUUVmb0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/ScriptResource.axd?d=P5lTttoqSeZXoYRLQMIScH645UK3RD852IErF2548Wz9Ssv0rLjB4fhVKnHcMpqkaMHpNAGOeWY02Lf4aBYN9-dVBme_SNK5KJwmFQNpMixYDZ7M0&amp;t=ffffffffecf8d3f2" type="text/javascript"></script>
+<script src="/PressReleasePage.aspx?_TSM_HiddenField_=sc_HiddenField&amp;_TSM_CombinedScripts_=%3b%3bAjaxControlToolkit%2c+Version%3d3.5.7.123%2c+Culture%3dneutral%2c+PublicKeyToken%3d28f01b0e84b6d53e%3aen-US%3a5a4df314-b4a2-4da2-a207-9284f1b1e96c%3ade1feab2%3af2c8e708%3a8613aea7%3af9cec9bc%3a3202a5a2%3aab09e3fe%3a87104b7c%3a720a52bf%3a589eaa30%3aa67c2700%3abe6fb298" type="text/javascript"></script>
+<div class="aspNetHidden">
+
+	<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="59B53027" />
+	<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+	<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="iPEkdZ/dTkb4jq4CzHVQp5J0EF49ZfXkeYEpikFDFSHTqyHKEL8rWCJ2ns21q+DhWXuLUg9kuILuqrwcgiB2nDdg6er21pCUXggDoNKntdv9i1uD3z9nfWzGar2r8qARZPPfyT65J/89Bc+xqN7H3RKgl4Q9gmn7zk8rc6lG0+07aC4pVyk9OWzza5idjk5u1xw6O24Fs5ke+coI5nlZCLbT7YWuqKqsjW7RGUl1eItaweZ2MUSLeHiqMZQlidBLs16oeaR0Pb6d0mBnC5xBtTTAnEk=" />
+</div>
+        
+        <div id="templateCss"></div>
+        <script type="text/javascript">
+//<![CDATA[
+Sys.WebForms.PageRequestManager._initialize('sc', 'form1', ['tupdate12','update12'], [], [], 90, '');
+//]]>
+</script>
+
+        <input type="hidden" name="hfGridHtml" id="hfGridHtml" />
+        <div class="container" style='margin-bottom: 50px;'>
+            <div id="accessories">
+                
+                <div class="pull-right" style="display: flex">
+                    <div id="voll"></div>
+                    <div id="vollDT"></div>
+                    
+
+<span class="print-icons">
+<input type="image" name="Print1$print" id="Print1_print" aria-label="Print" src="images/printer_icon.png" alt="print page button" style="padding: 5px 10px 5px 10px;" />
+</span>
+                </div>
+            </div>
+            <input type="hidden" name="hydpermid" id="hydpermid" value="1595070" />
+            
+
+            <div class="innner-page-main-about-us-content-right-part">
+                <div id="MinistryName" class="MinistryNameSubhead text-center">
+                    Ministry of Road Transport & Highways
+                </div>
+                <div id="lg_g">
+                </div>
+
+                <div class="text-center event-heading-background">
+                    
+                    <h1 id="Titleh2">
+                        Penalties under Motor Vehicles (Amendment) Act
+                    </h1>
+                    <h3 id="Subtitleh3">
+                        <span id="ltrSubtitle"></span>
+                    </h3>
+                    
+                    
+                </div>
+
+                
+                
+
+                <div id="PrDateTime" class="ReleaseDateSubHeaddateTime text-center pt20">
+                    Posted On:
+                              05 DEC 2019 3:48PM by PIB Delhi
+                </div>
+                
+                <div class='pt20'>
+                </div>
+                <input type="hidden" name="hydphotoUrl" id="hydphotoUrl" />
+                
+
+                <!-- Release content wrapper for client-side zero-reflow word count -->
+                <div id="pibReleaseBody">
+                    <p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Motor Vehicles (Amendment) Act, 2019 inter alia provides for enhancement of penalties for offences for ensuring greater compliance and enhancing deterrence for violation of traffic rules which is intended to provide for better Road Safety resulting in reduction of accidents and fatalities on roads. </span></span></p>
+
+<p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">As per section 200 of the Motor Vehicles Act, 1988 the State Government may, by notification in the official gazette, specify such amount for compounding of certain offences.</span></span></p>
+
+<p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Government has issued G.S.R 1081(E) dated 02.11.2019 to amend rule 139 of the Central Motor Vehicles Rules, 1989 vide which production of certificate of registration, insurance, fitness and permit, the driving license and any other relevant documents in electronic form has been made valid. </span></span></p>
+
+<p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Ministry vide letter dated 08.08.2018 and 19.11.2018 has issued advisory to all the States/UTs to accept the documents presented in electronic form in the Digilocker platform or the mParivahan App as valid under Motor Vehicles Act, 1988 and be treated at par with the certificates issued by transport authorities. Further, the Ministry vide letter dated 17.12.2018 has circulated an advisory containing the Standard Operating Procedures to be adopted by traffic/ transport related enforcement agencies to validate or impound documents in case the citizens produce documents in an electronic form as per the provisions of rule 139 of the Central Motor Vehicles Rules, 1989.</span></span></p>
+
+<p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry had received certain grievances after the implementation of fines related to traffic violations under new Motor Vehicle (Amendment) Act, 2019 where citizens have raised the concerns that the documents available in Digilocker or mParivahan App of this Ministry are not considered valid by enforcement agencies. An advisory dated 23.11.2019 has been issued by this Ministry to State/UTs, advising them to issue necessary directions to all the enforcement agencies to accept documents in electronic form which is also available on Ministry&rsquo;s website www.morth.nic.in. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">This information was given by Shri Nitin Gadkari, Union Minister of Road Transport &amp; Highways in reply to a question in Lok Sabha today. </span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">*****</span></span></p>
+
+<p><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">RCJ/MS/IA</span></span></p>
+
+                </div>
+
+                <div id="reel_pic">
+                </div>
+
+                <br />
+                <span id="ReleaseId">(Release ID: 1595070)</span>
+                <span id="lblViews">Visitor Counter : 1315</span>
+                <div>
+                    
+                </div>
+                
+
+                <span id="lblRefPhoto"></span>
+
+                <div class="BackgroundRelease">
+                    
+                </div>
+                <div>
+                    
+                </div>
+                
+                
+                
+
+                
+                
+
+                <div class="RelTag">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <div class="clear">
+                </div>
+
+                <!-- DBIM 3.0 Option 4: Separator Line with Left Share Rail & Right Reading Metrics -->
+                <div class="pr-share pr-share--footer" role="region" aria-label="Share and reading details">
+                    <div class="pr-share__left">
+                        <span class="pr-share__label" aria-hidden="true">Share</span>
+                        <ul class="pr-share__list">
+                            <li><a class="pr-share__btn pr-share__btn--facebook"
+                                href="https://www.facebook.com/sharer/sharer.php?u=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1595070"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on Facebook">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-facebook" xlink:href="#icon-facebook"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--twitter"
+                                href="https://twitter.com/intent/tweet?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1595070"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on X">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-twitter" xlink:href="#icon-twitter"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--whatsapp"
+                                href="https://api.whatsapp.com/send?text=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1595070"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on WhatsApp">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-whatsapp" xlink:href="#icon-whatsapp"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--linkedin"
+                                href="https://www.linkedin.com/sharing/share-offsite/?url=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1595070"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Share on LinkedIn">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-linkedin" xlink:href="#icon-linkedin"></use>
+                                </svg>
+                            </a></li>
+                            <li><a class="pr-share__btn pr-share__btn--mail"
+                                href="mailto:?subject=Press+release+from+PIB&amp;body=https%3a%2f%2fpib.gov.in%2fPressReleasePage.aspx%3fPRID%3d1595070"
+                                aria-label="Share by email">
+                                <svg class="dbim-icon dbim-icon-24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <use href="#icon-mail" xlink:href="#icon-mail"></use>
+                                </svg>
+                            </a></li>
+                        </ul>
+                    </div>
+                    <div class="pr-reading-meta" id="prReadingMeta" aria-label="Reading statistics">
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Document / Word Count Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                            <span id="prWordCount">-- words</span>
+                        </span>
+
+                        <span class="pr-reading-meta__divider" aria-hidden="true">|</span>
+
+                        <span class="pr-reading-meta__item">
+                            <!-- Modern Precision Clock / Read Time Icon -->
+                            <svg class="pr-reading-meta__icon" width="18" height="18" viewbox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false">
+                                <path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71z" />
+                                <path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16m7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0" />
+                            </svg>
+                            <span id="prReadTime">-- min read</span>
+                        </span>
+                    </div>
+                </div>
+
+                <div id="RelLink" class="RelLink">
+                    <ul>
+                        
+                    </ul>
+                </div>
+                <center>
+                    
+                </center>
+            </div>
+
+            <div id="update12">
+	
+                    
+                    <input type="hidden" name="Hidden" id="Hidden" />
+                    <div id="P_CategoryManagement" class="ModalWindow" style="border-width:0px;height:60%;width:60%;overflow:auto;display: none">
+		
+                        <div>
+                            <input type="image" name="btnClose" id="btnClose" src="images/close_flat_icon.png" />
+                        </div>
+                        <div id="description">
+                        </div>
+                        <div class="text-center">
+                            <h2>
+                                
+                                <br>
+                                
+                            </h2>
+                        </div>
+                        <br />
+                        <div class="clear">
+                        </div>
+                        
+                    
+	</div>
+                
+</div>
+        </div>
+
+        <div id="PdfDiv" style="display: none;">
+            <table width="100%">
+                <tr>
+                    <td style="font-weight: 200; text-align: center">
+                        Ministry of Road Transport & Highways
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            Penalties under Motor Vehicles (Amendment) Act
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: center; font-size: 30px;">
+                            
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="text-align: center; font-size: 14px;">
+                            Posted On:
+                                          05 DEC 2019 3:48PM by PIB Delhi
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 200; text-align: left; font-size: 16px;">
+                            <p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Motor Vehicles (Amendment) Act, 2019 inter alia provides for enhancement of penalties for offences for ensuring greater compliance and enhancing deterrence for violation of traffic rules which is intended to provide for better Road Safety resulting in reduction of accidents and fatalities on roads. </span></span></p>
+
+<p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">As per section 200 of the Motor Vehicles Act, 1988 the State Government may, by notification in the official gazette, specify such amount for compounding of certain offences.</span></span></p>
+
+<p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Government has issued G.S.R 1081(E) dated 02.11.2019 to amend rule 139 of the Central Motor Vehicles Rules, 1989 vide which production of certificate of registration, insurance, fitness and permit, the driving license and any other relevant documents in electronic form has been made valid. </span></span></p>
+
+<p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">Ministry vide letter dated 08.08.2018 and 19.11.2018 has issued advisory to all the States/UTs to accept the documents presented in electronic form in the Digilocker platform or the mParivahan App as valid under Motor Vehicles Act, 1988 and be treated at par with the certificates issued by transport authorities. Further, the Ministry vide letter dated 17.12.2018 has circulated an advisory containing the Standard Operating Procedures to be adopted by traffic/ transport related enforcement agencies to validate or impound documents in case the citizens produce documents in an electronic form as per the provisions of rule 139 of the Central Motor Vehicles Rules, 1989.</span></span></p>
+
+<p style="margin-left:0cm; text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">The Ministry had received certain grievances after the implementation of fines related to traffic violations under new Motor Vehicle (Amendment) Act, 2019 where citizens have raised the concerns that the documents available in Digilocker or mParivahan App of this Ministry are not considered valid by enforcement agencies. An advisory dated 23.11.2019 has been issued by this Ministry to State/UTs, advising them to issue necessary directions to all the enforcement agencies to accept documents in electronic form which is also available on Ministry&rsquo;s website www.morth.nic.in. </span></span></p>
+
+<p style="text-align:justify"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">This information was given by Shri Nitin Gadkari, Union Minister of Road Transport &amp; Highways in reply to a question in Lok Sabha today. </span></span></p>
+
+<p style="text-align:center"><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">*****</span></span></p>
+
+<p><span style="font-family:Times New Roman,Times,serif"><span style="font-size:16px">RCJ/MS/IA</span></span></p>
+
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                        <div style="font-weight: 100; text-align: left; font-size: 16px;">
+                            (Release ID: 1595070)
+                        </div>
+                        <div style="height: 30px; width: 100%;">
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td style="font-weight: 200; text-align: center; font-size: 24px;"></td>
+                </tr>
+            </table>
+        </div>
+        <div class="clearfix">
+        </div>
+
+        <div class="section1">
+            <div id="frst_t">
+                <div id="arr_rm"><div class='sticky-social_mb'><ul class='social_mb'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070&text=Penalties under Motor Vehicles (Amendment) Act' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Penalties under Motor Vehicles (Amendment) Act&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070&title=Penalties under Motor Vehicles (Amendment) Act&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+            <div id="second_t">
+                <div id="sndr_rm"><div class='sticky-social'><ul class='social'><a href='http://www.facebook.com/share.php?u=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070' target='_blank'><li class='fb_b'   ></li></a><a href='https://twitter.com/intent/tweet?url=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070&text=Penalties under Motor Vehicles (Amendment) Act' target='_blank'><li class='twitter_r'  > </li></a><a href='https://api.whatsapp.com/send?text=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070' target='_blank'><li class='whatsapp_r'  ></li></a><a href='https://mail.google.com/mail/?view=cm&fs=1&tf=1&to=&su=Penalties under Motor Vehicles (Amendment) Act&body=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070&ui=2&tf=1&pli=1' title='Share by Email' target='_blank'><li class='fa-envelope_r' ></li></a><a href='https://www.linkedin.com/shareArticle?mini=true&url=https://pib.gov.in/PressReleasePage.aspx?PRID=1595070&title=Penalties under Motor Vehicles (Amendment) Act&summary=My%20favorite%20developer%20program&source=LinkedIn' target='_blank'><li class='fa-linkedin_r'  ></li></a></ul></div></div>
+            </div>
+        </div>
+        <input type="hidden" name="ltrTitlee" id="ltrTitlee" value="Penalties under Motor Vehicles (Amendment) Act" />
+        <input type="hidden" name="ltrSubtitlee" id="ltrSubtitlee" />
+        <input type="hidden" name="ltrDescriptionn" id="ltrDescriptionn" value="&lt;p style=&quot;margin-left:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Motor Vehicles (Amendment) Act, 2019 inter alia provides for enhancement of penalties for offences for ensuring greater compliance and enhancing deterrence for violation of traffic rules which is intended to provide for better Road Safety resulting in reduction of accidents and fatalities on roads. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>As per section 200 of the Motor Vehicles Act, 1988 the State Government may, by notification in the official gazette, specify such amount for compounding of certain offences.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Government has issued G.S.R 1081(E) dated 02.11.2019 to amend rule 139 of the Central Motor Vehicles Rules, 1989 vide which production of certificate of registration, insurance, fitness and permit, the driving license and any other relevant documents in electronic form has been made valid. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>Ministry vide letter dated 08.08.2018 and 19.11.2018 has issued advisory to all the States/UTs to accept the documents presented in electronic form in the Digilocker platform or the mParivahan App as valid under Motor Vehicles Act, 1988 and be treated at par with the certificates issued by transport authorities. Further, the Ministry vide letter dated 17.12.2018 has circulated an advisory containing the Standard Operating Procedures to be adopted by traffic/ transport related enforcement agencies to validate or impound documents in case the citizens produce documents in an electronic form as per the provisions of rule 139 of the Central Motor Vehicles Rules, 1989.&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;margin-left:0cm; text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>The Ministry had received certain grievances after the implementation of fines related to traffic violations under new Motor Vehicle (Amendment) Act, 2019 where citizens have raised the concerns that the documents available in Digilocker or mParivahan App of this Ministry are not considered valid by enforcement agencies. An advisory dated 23.11.2019 has been issued by this Ministry to State/UTs, advising them to issue necessary directions to all the enforcement agencies to accept documents in electronic form which is also available on Ministry&amp;rsquo;s website www.morth.nic.in. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:justify&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>This information was given by Shri Nitin Gadkari, Union Minister of Road Transport &amp;amp; Highways in reply to a question in Lok Sabha today. &lt;/span>&lt;/span>&lt;/p>
+
+&lt;p style=&quot;text-align:center&quot;>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>*****&lt;/span>&lt;/span>&lt;/p>
+
+&lt;p>&lt;span style=&quot;font-family:Times New Roman,Times,serif&quot;>&lt;span style=&quot;font-size:16px&quot;>RCJ/MS/IA&lt;/span>&lt;/span>&lt;/p>
+" />
+        <script type="text/javascript">
+                  var mPlayer = document.getElementById("background_music");
+                  var mPlayAction = document.getElementById("playbutton");
+                  var isPlaying = false;
+
+                  function playAudio() {
+                        mPlayer.play();
+                        isPlaying = true;
+                        document.getElementById('stopA').style.display = "block";
+                        document.getElementById('playA').style.display = "none";
+                  }
+
+                  function pauseAudio() {
+                        mPlayer.pause();
+                        isPlaying = false;
+                        document.getElementById('playA').style.display = "block";
+                        document.getElementById('stopA').style.display = "none";
+                  }
+        </script>
+        <script type="text/javascript">
+                  var synth = window.speechSynthesis;
+
+                  function CleanHtml(html) {
+                        html = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+                        return html;
+                  }
+                  function stripHtml(html) {
+                        let tmp = document.createElement("DIV");
+                        tmp.innerHTML = CleanHtml(html);
+                        return tmp.textContent || tmp.innerText || "";
+                  }
+        </script>
+        <script type="text/javascript">
+                  $(document).ready(function () {
+                        $("table").each(function () {
+                              if (!$(this).closest(".table-responsive").length) {
+                                    $(this).wrap("<div class='table-responsive'></div>");
+                              }
+                        });
+
+                        var width = $(window).width();
+                        if (width < 768) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 991) {
+                              document.getElementById('frst_t').style.display = "block";
+                              document.getElementById('second_t').style.display = "none";
+                        } else if (width < 1199) {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        } else {
+                              document.getElementById('frst_t').style.display = "none";
+                              document.getElementById('second_t').style.display = "block";
+                        }
+                  });
+        </script>
+        <style type="text/css">
+            @media print {
+                .sticky-social, .sticky-social_mb, .pull-right, #printPDF {
+                    display: none !important;
+                }
+            }
+
+            .f_vl {
+                padding-right: 30px;
+                font-size: 17px;
+                cursor: pointer;
+            }
+
+            .log_oo {
+                display: flex;
+                justify-content: space-between;
+            }
+
+                .log_oo img {
+                    width: 150px;
+                }
+
+            .sticky-social_mb {
+                position: fixed;
+                bottom: 0px;
+                padding: 0px;
+                margin: 0px;
+                width: 100%;
+            }
+
+            .social_mb {
+                list-style: none;
+                display: flex;
+                width: 100%;
+                margin-bottom: -8px;
+            }
+
+                .social_mb a {
+                    padding: 8px 0px;
+                    font-size: 30px;
+                    transition: all 0.8s ease-in-out;
+                    width: 20% !important;
+                    text-align: center;
+                }
+        </style>
+        <style type="text/css">
+            .section1 {
+                position: relative;
+                padding: 10px 0px;
+                width: 100%;
+            }
+
+            .sticky-social {
+                position: fixed;
+                top: 20px;
+                left: 0px;
+                padding: 0px;
+                margin: 0px;
+            }
+
+            .social {
+                list-style: none;
+            }
+
+                .social a li {
+                    padding: 8px 12px;
+                    font-size: 25px;
+                    transition: all 0.8s ease-in-out;
+                }
+
+                    .social a li:hover {
+                        margin-right: -30px;
+                        box-shadow: 2px 5px 10px grey;
+                    }
+
+                        .social a li:hover .fa {
+                            margin-left: 20px;
+                        }
+
+            .fb_b {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .twitter_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .whatsapp_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-envelope_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+
+            .fa-linkedin_r {
+                background-color: var(--dbim-key, #0F5757);
+            }
+        </style>
+        <style type="text/css">
+            @media only screen and (max-device-width: 767px) {
+                p span img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                p img {
+                    max-width: 90% !important;
+                    height: auto !important;
+                }
+
+                h2 {
+                    font-size: var(--dbim-h2, 20px);
+                    font-weight: 600 !important;
+                }
+
+                h3 {
+                    font-size: var(--dbim-h3, 16px);
+                    font-weight: 600 !important;
+                }
+            }
+        </style>
+        <style type="text/css">
+            .film-roll-badge {
+                position: absolute;
+                top: 82%;
+                right: 20px;
+                width: 230px;
+                height: 70px;
+                background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 18px, var(--dbim-text, #150202) 18px, var(--dbim-text, #150202) 36px );
+                border-top: 8px solid var(--dbim-green-key, #0F5757);
+                border-bottom: 8px solid var(--dbim-green-key, #0F5757);
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+                animation: moveFilm 8s linear infinite;
+                z-index: 10;
+            }
+
+                .film-roll-badge::before,
+                .film-roll-badge::after {
+                    content: "";
+                    position: absolute;
+                    width: 100%;
+                    height: 10px;
+                    background: repeating-linear-gradient( to right, var(--dbim-green-key, #0F5757) 0px, var(--dbim-green-key, #0F5757) 10px, #fff 10px, #fff 20px );
+                    left: 0;
+                    z-index: 2;
+                }
+
+                .film-roll-badge::before {
+                    top: -4px;
+                }
+
+                .film-roll-badge::after {
+                    bottom: -4px;
+                }
+
+            .film-roll-inner {
+                position: relative;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                animation: flicker 2s infinite ease-in-out;
+            }
+
+            .countdown-text {
+                font-size: 1.3rem;
+                font-weight: 700;
+                color: #fff;
+                text-shadow: 0 0 6px rgba(255, 255, 255, 0.4), 0 0 10px #000;
+                white-space: nowrap;
+            }
+
+            @keyframes moveFilm {
+                0% {
+                    background-position: 0 0;
+                }
+
+                100% {
+                    background-position: 120px 0;
+                }
+            }
+
+            @keyframes flicker {
+                0%, 100% {
+                    opacity: 1;
+                }
+
+                50% {
+                    opacity: 0.9;
+                }
+
+                25% {
+                    opacity: 0.95;
+                }
+
+                75% {
+                    opacity: 0.85;
+                }
+            }
+
+            @media (max-width: 1500px) {
+                .film-roll-badge {
+                    top: 68%;
+                    right: 18px;
+                    height: 65px;
+                    font-size: 0.85rem;
+                }
+
+                .press-section {
+                    margin-top: 35px;
+                }
+            }
+
+            @media (max-width: 992px) {
+                .film-roll-badge {
+                    top: 52%;
+                    right: 10px;
+                    width: 200px;
+                    height: 60px;
+                }
+            }
+
+            @media (max-width: 768px) {
+                .film-roll-badge {
+                    top: 56%;
+                    right: 10px;
+                    width: 124px;
+                    height: 55px;
+                }
+
+                .countdown-text {
+                    font-size: 0.9rem;
+                }
+            }
+
+            @media (max-width: 576px) {
+                .film-roll-badge {
+                    top: 59%;
+                    right: 5px;
+                    height: 50px;
+                }
+
+                .countdown-text {
+                    font-size: 0.85rem;
+                }
+            }
+        </style>
+        <script type="text/javascript">
+                  const festivalStart = new Date("2025-11-20T00:00:00").getTime();
+                  const festivalEnd = new Date("2025-11-28T23:59:59").getTime();
+                  const countdownElement = document.getElementById("countdown");
+
+                  if (countdownElement) {
+                        const interval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < festivalStart) {
+                                    const diff = festivalStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+
+                                    countdownElement.innerHTML = `${days} Day${days !== 1 ? 's' : ''} ${hours} Hour${hours !== 1 ? 's' : ''} to go`;
+                              } else if (now >= festivalStart && now <= festivalEnd) {
+                                    const dayNumber = Math.floor((now - festivalStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    countdownElement.innerHTML = `56th IFFI - Day ${dayNumber}`;
+                              } else {
+                                    countdownElement.innerHTML = `✨ IFFI closes but never ends…`;
+                                    const elements = document.querySelectorAll('.film-roll-badge');
+                                    elements.forEach(el => el.style.width = "350px");
+                                    clearInterval(interval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+        <script type="text/javascript">
+                  const miffStart = new Date("2026-06-15T00:00:00").getTime();
+                  const miffEnd = new Date("2026-06-15T23:59:59").getTime();
+                  const miffElement = document.getElementById("miff");
+
+                  if (miffElement) {
+                        const miffInterval = setInterval(() => {
+                              const now = new Date().getTime();
+
+                              if (now < miffStart) {
+                                    const diff = miffStart - now;
+                                    const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                                    miffElement.innerHTML = `${days} Day${days === 1 ? '' : 's'} to MIFF ...`;
+                              } else if (now >= miffStart && now <= miffEnd) {
+                                    const dayNumber = Math.floor((now - miffStart) / (1000 * 60 * 60 * 24)) + 1;
+                                    miffElement.innerHTML = `19th MIFF - Day ${dayNumber}`;
+                              } else {
+                                    miffElement.innerHTML = `✨ MIFF concludes, cinema lives on...`;
+                                    document.querySelectorAll('.film-roll-badge').forEach(el => el.style.width = "350px");
+                                    clearInterval(miffInterval);
+                              }
+                        }, 1000);
+                  }
+        </script>
+    
+
+<script type="text/javascript">
+//<![CDATA[
+(function() {var fn = function() {$get("sc_HiddenField").value = '';Sys.Application.remove_init(fn);};Sys.Application.add_init(fn);})();Sys.Application.add_init(function() {
+    $create(Sys.Extended.UI.ModalPopupBehavior, {"BackgroundCssClass":"modalBackground","PopupControlID":"P_CategoryManagement","dynamicServicePath":"/PressReleasePage.aspx","id":"mpe"}, null, null, $get("Hidden"));
+});
+//]]>
+</script>
+<input type="hidden" name="__ncforminfo" value="rAkf459UEas9k6W_VRXXBapihteHMFUj4kc95Hn778WednaxAHVEL6DRWLu4qK1lIQAv1pWxCbVH5GRm7ewNIot2Tbj2oqIF_s9wS3O3-n-amE_EXLAU9w=="/></form>
+    
+
+<script type="application/json" id="pibConsentConfig">{"ga4Id":"G-Q414Y0X6EE,G-QJJ6LZ8LHV","policyUrl":"/CookiePolicy.aspx","text":{"bannerLabel":"Cookie consent","title":"Cookies on this website","body":"We use essential cookies to make this website work. We also set analytics cookies when you arrive, so we can see how the site is used and improve it - you can switch these off below or at any time from the Cookie Policy page. Cookies from embedded social media content are set only if you allow them.","policyLink":"Read our Cookie Policy","accept":"Accept all","reject":"Reject optional","customize":"Customise","prefsTitle":"Cookie preferences","prefsIntro":"Choose which cookies this website may set. Essential cookies cannot be switched off because the site does not work without them. Analytics cookies are on unless you turn them off. Social media cookies stay off until you allow them. You can change these choices at any time from the Cookie Policy page.","essentialName":"Essential cookies","essentialDesc":"Needed for the site to function. These remember your session, your language and region, your text size and colour theme, and verify the security check on forms. They are always on.","analyticsName":"Analytics cookies","analyticsDesc":"Help us understand how visitors use the site - which pages are read and how long people stay - so it can be improved. The information is collected in a form that does not directly identify you. These are on when you arrive; switching them off here stops them and deletes the ones already set.","socialName":"Social media cookies","socialDesc":"Set by content embedded from X, Facebook and YouTube, such as timelines and videos. These platforms may use them to track you across websites. They stay off until you allow them.","save":"Save preferences","cancel":"Cancel"}}</script>
+<script type="text/javascript" src='/js/consent.js?v=10'></script>
+
+<script type="text/javascript" src='/js/consent-embeds.js?v=10'></script>
+
+
+    <!-- Minimal O(N) Time and O(1) Auxiliary Space Word Count & Read Time Calculation -->
+    <script type="text/javascript">
+            (function () {
+                  function calculateReadingStats() {
+                        var bodyEl = document.getElementById("pibReleaseBody");
+                        if (!bodyEl) return;
+
+                        // textContent extracts text without triggering expensive layout/reflow computations
+                        var text = bodyEl.textContent || "";
+                        var words = 0;
+                        var inWord = false;
+
+                        // O(N) single pass character code scan: achieves O(1) space with zero array allocations
+                        for (var i = 0, len = text.length; i < len; i++) {
+                              var code = text.charCodeAt(i);
+                              // Delimits on ASCII whitespace, control characters, tabs, newlines, and non-breaking spaces (160)
+                              if (code <= 32 || code === 160) {
+                                    inWord = false;
+                              } else if (!inWord) {
+                                    inWord = true;
+                                    words++;
+                              }
+                        }
+
+                        // Standard 250 WPM reading speed (e.g., 612 words yields 2 min read)
+                        var minutes = Math.max(1, Math.round(words / 250));
+
+                        var elWords = document.getElementById("prWordCount");
+                        var elTime = document.getElementById("prReadTime");
+
+                        if (elWords) elWords.textContent = words + (words === 1 ? " word" : " words");
+                        if (elTime) elTime.textContent = minutes + " min read";
+                  }
+
+                  if (document.readyState === "loading") {
+                        document.addEventListener("DOMContentLoaded", calculateReadingStats);
+                  } else {
+                        calculateReadingStats();
+                  }
+            })();
+    </script>
+
+    <script type="text/javascript">
+(function () {
+    try {
+        if (window.self === window.top) { return; }
+    } catch (e) { return; }
+    var s = document.createElement("style");
+    s.textContent = ".sticky-social, .sticky-social_mb { display: none !important; }";
+    (document.head || document.documentElement).appendChild(s);
+}());
+    </script>
+</body>
+</html>
