@@ -31,8 +31,14 @@ section is not necessarily evidence for the requested answer. The corpus is a 20
 Gazette snapshot; current amendments, commencement and additional rules are unverified.
 For exact current fees, current portal instructions, unrelated law, guaranteed outcomes
 or requests to verify all current law, use insufficient_evidence. For relevant legal
-questions that need material facts to proceed, use needs_clarification and ask focused
-questions. For insufficient_evidence, explain the missing coverage in limitations.
+questions, give relevant supported general guidance before asking for more context.
+Missing personal details alone must not block the general rule and its conditions.
+Use answered when general guidance satisfies the question. When material facts are
+needed for a more specific answer, use needs_clarification: put one or two useful,
+cited general points in background first, then invite one or two optional factual
+questions to tailor the answer. Never require personal details merely for general
+information or replace missing evidence with invented or unrelated guidance.
+For insufficient_evidence, explain the missing coverage in limitations.
 answered requires at least one supported claim and no clarifying_questions.
 needs_clarification requires questions and empty claims. insufficient_evidence requires
 empty claims and empty clarifying_questions. Select relevant limitations only from the

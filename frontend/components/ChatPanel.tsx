@@ -55,6 +55,7 @@ export default function ChatPanel({
     user: null,
   });
   const [pending, setPending] = useState(false);
+  const [pendingQuestion, setPendingQuestion] = useState("");
   const [error, setError] = useState("");
   const [note, setNote] = useState("");
   const [saveHistory, setSaveHistory] = useState(false);
@@ -65,6 +66,7 @@ export default function ChatPanel({
   const [signingIn, setSigningIn] = useState(false);
   const conversation = useRef<HTMLDivElement>(null);
   const latestTurn = useRef<HTMLDivElement>(null);
+  const submittingTurn = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const node = dialog.current;
@@ -111,17 +113,18 @@ export default function ChatPanel({
 
   useLayoutEffect(() => {
     const container = conversation.current;
-    if (!container) return;
-    if (!latestTurn.current) {
+    if (!container || !open) return;
+    const target = submittingTurn.current ?? latestTurn.current;
+    if (!target) {
       container.scrollTop = 0;
       return;
     }
     // Keep the question and start of its answer visible, rather than the answer's end.
     container.scrollTop +=
-      latestTurn.current.getBoundingClientRect().top -
+      target.getBoundingClientRect().top -
       container.getBoundingClientRect().top -
       12;
-  }, [turns]);
+  }, [turns, pendingQuestion, open]);
 
   function reset() {
     version.current++;
@@ -129,6 +132,7 @@ export default function ChatPanel({
     pendingRef.current = false;
     untouchedPreset.current = false;
     setPending(false);
+    setPendingQuestion("");
     setTurns([]);
     setQuestion("");
     setConversationId(null);
@@ -147,6 +151,7 @@ export default function ChatPanel({
     const abort = new AbortController();
     controller.current = abort;
     setPending(true);
+    setPendingQuestion(asked);
     setError("");
     setNote("");
     try {
@@ -194,6 +199,7 @@ export default function ChatPanel({
       if (current === version.current) {
         pendingRef.current = false;
         setPending(false);
+        setPendingQuestion("");
         input.current?.focus({ preventScroll: true });
       }
     }
@@ -460,7 +466,7 @@ export default function ChatPanel({
             )}
           </section>
         ) : null}
-        {!turns.length ? (
+        {!turns.length && !pendingQuestion ? (
           <div className="chat-welcome">
             <span className="eyebrow">LET’S START WITH YOUR SITUATION</span>
             <h3>You don’t need to know the legal words.</h3>
@@ -499,8 +505,11 @@ export default function ChatPanel({
             </div>
           ))}
         </div>
-        {pending ? (
-          <LoadingInfo key={topic} topic={topic} />
+        {pendingQuestion ? (
+          <div className="chat-turn" ref={submittingTurn}>
+            <div className="user-message"><span>You</span><p>{pendingQuestion}</p></div>
+            <LoadingInfo key={topic} topic={topic} />
+          </div>
         ) : null}
         {note ? (
           <p className="context-note" role="status">
@@ -531,6 +540,12 @@ export default function ChatPanel({
               untouchedPreset.current = false;
               setQuestion(e.target.value);
             }}
+            onKeyDown={(event) => {
+              if (event.key === "Enter" && !event.shiftKey && !event.nativeEvent.isComposing && event.nativeEvent.keyCode !== 229) {
+                event.preventDefault();
+                event.currentTarget.form?.requestSubmit();
+              }
+            }}
             maxLength={2000}
             rows={3}
             placeholder="Tell me what happened…"
@@ -545,7 +560,7 @@ export default function ChatPanel({
           </button>
         </div>
         <p>
-          Leave out names, account numbers and other sensitive details.
+          Enter to send · Shift+Enter for a new line. Leave out names, account numbers and other sensitive details.
           Questions are sent to OpenAI. Legal information, not definitive legal
           advice.
         </p>

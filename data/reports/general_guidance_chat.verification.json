@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "environment": "local Docker services, Chrome at http://localhost:3000",
+  "generation_prompt_version": "7",
+  "checks": {
+    "backend_generation_citation_tests": { "passed": 110, "warnings": ["pytest could not write its optional cache"] },
+    "frontend_tests": { "passed": 14, "skipped": 2, "skip_reason": "Disposable PostgreSQL test connection was not supplied" },
+    "typecheck": "passed",
+    "lint": "passed",
+    "production_build": "passed",
+    "chrome_delayed_response_fixture": {
+      "shift_enter": "Inserted newline with zero POSTs",
+      "enter": "One POST with multiline question; question visible before response",
+      "repeated_submit": "Still one POST while pending",
+      "composition_enter": "No additional POST during IME composition",
+      "first_question_offset_px": 12.46875,
+      "second_question_offset_px": 11.96875,
+      "second_turn_scroll_top": 529,
+      "render_order": "Cited background before optional context questions",
+      "error": "Draft retained, loading removed, retry message shown",
+      "mobile": { "viewport": "390x844", "question_visible": true, "question_offset_px": 12.46875, "horizontal_overflow": false }
+    },
+    "real_generation_smoke": {
+      "requests": 1,
+      "fixture": "Synthetic defective-appliance Consumer scenario, asking for general options and useful context",
+      "observed": "Two cited general points followed by two optional factual questions",
+      "displayed_provisions": ["Section 39", "Section 83", "Section 86"],
+      "legal_support_independently_verified": false
+    }
+  },
+  "limits": [
+    "Prompt behaviour is not guaranteed across all questions.",
+    "No retrieval, source eligibility, public schema, model or production deployment change.",
+    "Synthetic interface fixtures do not validate real generation; one real smoke request is not an accuracy benchmark.",
+    "Citation traceability checks do not prove semantic legal support."
+  ]
+}

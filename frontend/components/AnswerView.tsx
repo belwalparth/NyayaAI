@@ -41,14 +41,14 @@ export default function AnswerView({ result }: { result: Answer }) {
       ))}
       {answer.clarifying_questions.length ? (
         <div className="clarifications">
-          <strong>A little more context would help</strong>
+          <strong>If you’d like a more specific answer</strong>
           <ul>
             {answer.clarifying_questions.map((q) => (
               <li key={q}>{q}</li>
             ))}
           </ul>
           <p>
-            Reply with the relevant facts below. Leave out identifying details.
+            You can share these details below. This is optional; leave out identifying details.
           </p>
         </div>
       ) : null}
