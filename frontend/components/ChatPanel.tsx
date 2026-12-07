@@ -12,6 +12,8 @@ import {
 } from "@/lib/contracts";
 import AnswerView from "./AnswerView";
 import Icon from "./Icon";
+import LoadingInfo from "./LoadingInfo";
+import { sectionFor } from "@/lib/life-sections";
 
 const authClient = createAuthClient();
 type Identity = {
@@ -23,10 +25,12 @@ type SavedChat = { id: string; title: string };
 
 export default function ChatPanel({
   prompt,
+  initialTopic = "auto",
   open,
   onClose,
 }: {
   prompt: string;
+  initialTopic?: Topic;
   open: boolean;
   onClose: () => void;
 }) {
@@ -37,6 +41,7 @@ export default function ChatPanel({
   const version = useRef(0);
   const pendingRef = useRef(false);
   const untouchedPreset = useRef(Boolean(prompt));
+  const appliedInitialTopic = useRef(false);
   const [question, setQuestion] = useState(prompt);
   const [topic, setTopic] = useState<Topic>("auto");
   const [topics, setTopics] = useState<
@@ -87,6 +92,10 @@ export default function ChatPanel({
           setTopics(parsed.data.topics);
           setLocalPreview(parsed.data.local_preview);
           setScopeNotice(parsed.data.scope_notice);
+          if (!appliedInitialTopic.current) {
+            if (parsed.data.topics.some((item) => item.id === initialTopic && item.available)) setTopic(initialTopic);
+            appliedInitialTopic.current = true;
+          }
         }
       })
       .catch(() => {});
@@ -96,7 +105,7 @@ export default function ChatPanel({
       document.body.style.overflow = originalOverflow;
       previous?.focus();
     };
-  }, [open]);
+  }, [open, initialTopic]);
 
   useEffect(() => () => controller.current?.abort(), []);
 
@@ -348,10 +357,9 @@ export default function ChatPanel({
             }}
           >
             <option value="auto">Automatic</option>
-            {topics.map((item) => (
-              <option key={item.id} value={item.id} disabled={!item.available}>
+            {topics.filter((item) => item.available).map((item) => (
+              <option key={item.id} value={item.id}>
                 {item.label}
-                {item.available ? "" : " (coming soon)"}
               </option>
             ))}
           </select>
@@ -362,12 +370,12 @@ export default function ChatPanel({
       </div>
       <p className="topic-hint">
         {topic === "auto"
-          ? "Automatic searches all available collections."
+          ? "Sources are matched to your question."
           : localPreview
-            ? "Searches all enabled sources, with a small preference for this section."
-            : "Searches only this topic’s reviewed sources."}{" "}
+            ? "Your section helps guide the source search."
+            : "Uses the available sources for this topic."}{" "}
         Changing topic starts a new chat.
-        {localPreview && " Local preview: broader source snapshots; current-law review is incomplete."}
+        {localPreview && " State rules, dates and your circumstances can affect applicability."}
       </p>
       {scopeNotice ? <p className="topic-hint" role="note">{scopeNotice}</p> : null}
       <div
@@ -390,18 +398,16 @@ export default function ChatPanel({
             </>
           ) : (
             <>
-              <p>Ask without an account. Sign in to save a chat.</p>
-              <button
+              <p>{identity.configured ? "Ask without an account. Sign in to save a chat." : "Ask without an account. Leave out identifying details."}</p>
+              {identity.configured ? <button
                 className="google-button"
                 onClick={signIn}
                 disabled={!identity.configured || signingIn}
               >
                 <Icon name="google" size={18} /> {signingIn ? "Opening Google…" : "Continue with Google"}
-              </button>
-              {!identity.configured ? (
-                <small>Google sign-in will be available after setup.</small>
-              ) : identity.unavailable ? (
-                <small>Account services could not be reached. You can try Google sign-in again.</small>
+              </button> : null}
+              {identity.unavailable ? (
+                <small>Account services could not be reached. You can still ask without an account.</small>
               ) : null}
             </>
           )}
@@ -459,12 +465,11 @@ export default function ChatPanel({
             <span className="eyebrow">LET’S START WITH YOUR SITUATION</span>
             <h3>You don’t need to know the legal words.</h3>
             <p>
-              Tell me what happened. I’ll explain what the selected consumer-law
-              sources say, and ask for any facts that are missing.
+              Tell me what happened. I’ll look for relevant information in the
+              available official sources and ask when important facts are missing.
             </p>
             <div className="chat-example">
-              “I bought a phone that stopped working. The seller won’t help.
-              What should I understand?”
+              {sectionFor(topic)?.questions[0].question ?? "I bought a phone that stopped working. The seller won’t help. What should I understand?"}
             </div>
           </div>
         ) : null}
@@ -495,9 +500,7 @@ export default function ChatPanel({
           ))}
         </div>
         {pending ? (
-          <p className="thinking" role="status">
-            Reading the selected sources…
-          </p>
+          <LoadingInfo key={topic} topic={topic} />
         ) : null}
         {note ? (
           <p className="context-note" role="status">

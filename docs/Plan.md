@@ -3,6 +3,15 @@
 ## Scope
 English-first legal awareness assistant for everyday Indian legal questions, organized around aspects of life: Shopping & Services, Roads & Travel, Home & Renting, Women's Safety & Rights, Cyber & Digital Life, and Rights & Police. Use national/central laws and verified official guidance as supporting evidence across sections. Answers explain applicable provisions, rights, possible next steps, sources and limitations. No definitive legal advice.
 
+### Frontend life sections and instant answers (2026-12-07)
+
+- [x] User approved the frontend direction and specified six common questions per section. Provide six life areas with 36 prepared, source-linked answers; clicking a question displays its answer immediately without sending a chat request. Preserve the existing visual style, chat drawer, fullscreen and outside-click dismissal. Remove planned/prototype marketing wording without claiming broader hosted retrieval coverage.
+- [x] Add restrained section/answer effects and an indeterminate chat-loading animation. During custom-answer latency, display separately labelled, sourced general information with an optional next-fact control. Respect reduced motion; do not invent progress percentages or present these facts as the requested answer.
+- [x] Keep FAQ content in a typed static catalogue with source and scope notes. Renting guidance explicitly depends on state/UT law; the Model Tenancy Act is not automatically applicable nationally. Do not restore the excluded Registration snapshot. Chat follows the selected topic only when the backend reports it available; otherwise use Automatic.
+- [x] Verification: all 16 frontend tests passed with database integration enabled, type-check/lint and production build passed. Local Chrome automation opened all 36 prepared answers with source links and zero chat POSTs. Verify mobile 390px layout, keyboard selection, fullscreen, outside-click closure, reduced motion, and unavailable-topic fallback. Delayed loading/fact switching/completion used a synthetic browser response, not a real generated legal answer. No paid model calls. Evidence: `data/reports/frontend_life_sections.verification.json`.
+- [x] Save on branch `frontend-life-sections` for local review at `http://localhost:3000`. Keep backend coverage and production unchanged; preserve previously staged PDFs and the private session transcript when committing task files.
+- [ ] Review frontend and prepared guidance before approving production deployment. Source links and automated checks do not establish complete legal/current-law accuracy or resolve the separate custom-answer retrieval issue. Maintenance and limits: [frontend life sections](frontend-life-sections.md).
+
 ### Known Registration scope issue contained (2026-12-07)
 
 - [x] User approved fixing the known scope issue first. Exclude the Rajasthan-amended Registration snapshot from general answer eligibility using its document ID and pinned PDF checksum. Preserve immutable source records and all seven archived vectors; do not claim to have corrected the source's full jurisdiction or verified a replacement.

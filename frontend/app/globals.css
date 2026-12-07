@@ -1276,3 +1276,114 @@ h1 {
 .site-footer {
   font-size: 0.875rem;
 }
+
+/* Life areas and immediate answers share the site's paper, ink and brass palette. */
+.life-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 28px; }
+.life-card { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 24px; text-align: left; border: 1px solid var(--line); border-radius: 10px; background: var(--white); overflow: hidden; animation: section-rise .45s ease-out both; animation-delay: calc(var(--card-index) * 45ms); transition: transform .2s, border-color .2s, box-shadow .2s, background .2s; }
+.life-card::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--section-accent); transform: scaleX(0); transform-origin: left; transition: transform .25s; }
+.life-card:hover { transform: translateY(-4px); box-shadow: 0 9px 28px #182c350a; border-color: var(--section-accent); }
+.life-card.is-selected { border-color: var(--section-accent); background: color-mix(in srgb, var(--section-accent) 6%, var(--white)); }
+.life-card.is-selected::after, .life-card:hover::after { transform: scaleX(1); }
+.life-card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
+.life-icon { display: grid; place-items: center; width: 45px; height: 45px; border: 1px solid color-mix(in srgb, var(--section-accent) 25%, transparent); border-radius: 12px; color: var(--section-accent); background: color-mix(in srgb, var(--section-accent) 8%, transparent); }
+.life-count { display: flex; gap: 9px; align-items: center; font-size: .75rem; color: var(--muted); }
+.life-count svg { transition: transform .2s; }
+.life-card:hover .life-count svg { transform: translateX(3px); }
+.life-label { font-family: var(--serif); font-size: 1.6rem; line-height: 1.1; }
+.life-description { color: var(--muted); font-size: .85rem; line-height: 1.55; max-width: 32ch; }
+.faq-panel { display: grid; grid-template-columns: minmax(0, .95fr) minmax(0, 1.25fr); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; background: var(--white); box-shadow: 0 12px 45px #182c3506; }
+.faq-picker { background: #f0f0e9; padding: 29px 25px 22px; border-right: 1px solid var(--line); }
+.faq-section-label { display: flex; gap: 9px; align-items: center; font-size: .78rem; color: var(--ink); }
+.faq-section-label svg { color: var(--section-accent); }
+.faq-picker > h3 { font-family: var(--serif); font-size: 2rem; line-height: 1.12; margin: 19px 0 24px; }
+.faq-list { margin: 0; padding: 0; list-style: none; }
+.faq-list li + li { margin-top: 5px; }
+.faq-list button { width: 100%; display: grid; grid-template-columns: 22px 1fr 17px; gap: 10px; align-items: center; text-align: left; padding: 14px 11px; border: 1px solid transparent; border-radius: 6px; background: transparent; font-size: .85rem; line-height: 1.5; transition: background .18s, border-color .18s; }
+.faq-list button:hover { background: #fffefa99; }
+.faq-list button.is-selected { background: var(--white); border-color: var(--line); box-shadow: 0 3px 12px #182c3505; }
+.faq-list button > svg { opacity: 0; color: var(--section-accent); transform: translateX(-4px); transition: opacity .18s, transform .18s; }
+.faq-list button.is-selected > svg, .faq-list button:hover > svg { opacity: 1; transform: translateX(0); }
+.faq-number { color: var(--muted); font-size: .7rem; font-variant-numeric: tabular-nums; }
+.quick-answer { padding: 34px; min-width: 0; scroll-margin-top: 24px; }
+.quick-answer-body { display: flex; flex-direction: column; min-height: 100%; animation: answer-arrive .24s ease-out both; }
+.quick-answer-label { display: flex; align-items: center; gap: 7px; color: #425b47; font-size: .63rem; font-weight: 600; letter-spacing: .1em; }
+.quick-answer-label > span:last-child { margin-left: auto; color: var(--muted); font-size: .75rem; font-weight: 400; letter-spacing: 0; }
+.status-dot { width: 6px; height: 6px; border-radius: 50%; background: #54775a; }
+.quick-answer h3 { font-family: var(--serif); font-size: 2.1rem; line-height: 1.14; margin: 27px 0 20px; text-wrap: balance; }
+.quick-answer-text { font-size: 1rem; line-height: 1.85; margin-bottom: 17px; }
+.quick-answer-scope { display: flex; align-items: flex-start; gap: 9px; color: var(--muted); background: #f5f4ee; border-left: 2px solid var(--section-accent); border-radius: 0 5px 5px 0; padding: 13px; margin: 6px 0 25px; font-size: .8rem; line-height: 1.65; }
+.quick-answer-scope svg { flex-shrink: 0; margin-top: 4px; }
+.quick-sources { display: flex; flex-direction: column; gap: 10px; padding-bottom: 28px; }
+.quick-sources .eyebrow { font-size: .61rem; margin-bottom: 2px; }
+.quick-sources a { display: flex; align-items: center; gap: 9px; font-size: .8rem; text-decoration: none; color: #5e491f; line-height: 1.5; }
+.quick-sources a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.quick-sources a svg { flex-shrink: 0; }
+.quick-answer-bottom { margin-top: auto; padding-top: 22px; border-top: 1px solid var(--line); display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
+.quick-answer-bottom > span { font-size: .69rem; color: var(--muted); line-height: 1.6; }
+.faq-followup { display: flex; align-items: center; gap: 8px; background: var(--navy); color: var(--white); border-radius: 5px; padding: 11px 14px; font-size: .8rem; margin-left: auto; }
+.faq-followup:hover { background: #2e454c; }
+.faq-footer-note { display: flex; align-items: flex-start; gap: 9px; max-width: 920px; margin: 22px auto 0; color: var(--muted); font-size: .78rem; line-height: 1.7; }
+.faq-footer-note svg { margin-top: 4px; }
+.domain-list { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; background: var(--line); overflow: hidden; }
+a.domain { text-decoration: none; }
+a.domain + a.domain { border: 0; }
+a.domain > span { display: flex; align-items: center; gap: 6px; }
+.loading-info { margin: 22px 0 8px; border: 1px solid var(--line); border-radius: 9px; overflow: hidden; background: var(--white); animation: answer-arrive .22s ease-out both; }
+.loading-heading { display: flex; align-items: center; gap: 13px; padding: 17px 18px; }
+.loading-heading strong { display: flex; gap: 8px; align-items: center; font-size: .85rem; font-weight: 500; }
+.loading-heading p { font-size: .74rem; color: var(--muted); margin-top: 2px; }
+.loading-emblem { display: grid; place-items: center; width: 39px; height: 39px; border: 1px solid #bca77d55; border-radius: 50%; color: var(--gold); animation: source-breathe 2.1s ease-in-out infinite; }
+.loading-dots { display: inline-flex; gap: 3px; }
+.loading-dots i { width: 3px; height: 3px; border-radius: 50%; background: var(--gold); animation: dot-breathe 1.4s infinite; }
+.loading-dots i:nth-child(2) { animation-delay: .18s; }
+.loading-dots i:nth-child(3) { animation-delay: .36s; }
+.loading-track { height: 2px; overflow: hidden; background: #e8e6dd; }
+.loading-track span { display: block; width: 32%; height: 100%; background: linear-gradient(90deg, transparent, var(--gold), transparent); animation: source-scan 2.2s ease-in-out infinite; }
+.waiting-fact { padding: 20px; background: #f3f3ec; }
+.waiting-fact > .eyebrow { font-size: .58rem; letter-spacing: .1em; }
+.waiting-fact h4 { font-family: var(--serif); font-weight: 400; font-size: 1.35rem; line-height: 1.25; margin: 11px 0; }
+.waiting-fact p { font-size: .83rem; line-height: 1.75; }
+.waiting-fact .waiting-scope { font-size: .72rem; margin-top: 11px; color: var(--muted); }
+.waiting-fact-bottom { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 15px 0 10px; }
+.waiting-fact-bottom > div { display: flex; flex-wrap: wrap; gap: 12px; }
+.waiting-fact-bottom a, .waiting-fact-bottom button { display: inline-flex; align-items: center; gap: 5px; font-size: .72rem; color: #5e491f; }
+.waiting-fact-bottom button { background: transparent; padding: 5px 0; text-decoration: underline; text-underline-offset: 4px; white-space: nowrap; }
+.waiting-fact > small { font-size: .66rem; line-height: 1.6; color: var(--muted); display: block; }
+@keyframes section-rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes answer-arrive { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes source-breathe { 0%, 100% { box-shadow: 0 0 0 0 #a4773518; } 50% { box-shadow: 0 0 0 6px #a4773500; } }
+@keyframes dot-breathe { 0%, 70%, 100% { opacity: .3; } 35% { opacity: 1; } }
+@keyframes source-scan { from { transform: translateX(-110%); } to { transform: translateX(420%); } }
+@media (max-width: 1000px) {
+  .life-card { padding: 20px; }
+  .life-label { font-size: 1.45rem; }
+  .faq-panel { grid-template-columns: 1fr 1.15fr; }
+  .quick-answer { padding: 26px; }
+  .quick-answer-bottom { align-items: flex-start; flex-direction: column; }
+  .faq-followup { margin-left: 0; }
+}
+@media (max-width: 760px) {
+  .life-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 20px; }
+  .life-card { padding: 17px 14px; gap: 8px; }
+  .life-card-top { align-items: flex-start; flex-direction: column; gap: 12px; }
+  .life-label { font-size: 1.4rem; }
+  .life-description { font-size: .75rem; }
+  .life-count { font-size: .66rem; }
+  .life-icon { width: 37px; height: 37px; border-radius: 9px; }
+  .life-icon svg { width: 22px; }
+  .faq-panel { grid-template-columns: minmax(0, 1fr); }
+  .faq-picker { padding: 24px 17px 19px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .faq-picker > h3 { font-size: 1.9rem; margin-bottom: 18px; }
+  .faq-list button { padding: 13px 10px; font-size: .84rem; }
+  .quick-answer { padding: 27px 20px; }
+  .quick-answer h3 { font-size: 1.9rem; margin-top: 25px; }
+  .quick-answer-label > span:last-child { font-size: .65rem; }
+  .quick-answer-text { font-size: .95rem; }
+  .faq-footer-note { font-size: .73rem; }
+  .domain-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .waiting-fact { padding: 17px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .life-card, .quick-answer-body, .loading-info, .loading-emblem, .loading-dots i, .loading-track span { animation: none; }
+  .life-card:hover { transform: none; }
+}

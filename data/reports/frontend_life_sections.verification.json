@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "branch": "frontend-life-sections",
+  "environment": "local Docker services and isolated Chrome automation at http://localhost:3000",
+  "catalogue": { "sections": 6, "questions_per_section": 6, "prepared_answers": 36 },
+  "checks": {
+    "frontend_tests": { "passed": 16, "skipped": 0, "database_integration": true },
+    "typecheck": "passed",
+    "lint": "passed",
+    "production_build": "passed",
+    "all_prepared_answers": "36 controls opened matching titles, answer text and source links",
+    "prepared_answer_chat_posts": 0,
+    "followup_topic": "Rights & Police selected when available",
+    "unavailable_topic": "Women topic omitted from synthetic Consumer-only coverage and follow-up selected Automatic",
+    "loading": "Synthetic delayed browser response showed preparation status and sourced general information; Another fact changed content; completion removed loading panel",
+    "reduced_motion": "Loading track and emblem animation-name none",
+    "fullscreen": "Dialog width matched 1440px viewport and Exit fullscreen control appeared",
+    "outside_click": "Pointer press/release on exposed homepage closed dialog and restored homepage URL; transform/display/overlay transition configured",
+    "mobile": { "viewport": "390x844", "horizontal_overflow": false, "faq_layout": "single 338px column", "keyboard": "Enter selected focused FAQ and updated answer/aria-expanded" }
+  },
+  "limits": [
+    "Loading test used a synthetic browser response, not a real RAG answer.",
+    "No paid model requests, new embeddings, backend coverage changes or production deployment.",
+    "Source references and UI tests are not complete legal or current-law validation.",
+    "Prepared guidance requires human review before production; separate retrieval failures remain unresolved."
+  ]
+}

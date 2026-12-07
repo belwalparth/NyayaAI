@@ -3,61 +3,21 @@
 import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 import Icon from "./Icon";
+import LifeExplorer from "./LifeExplorer";
+import type { Topic } from "@/lib/contracts";
+import { LIFE_SECTIONS, type LifeTopic } from "@/lib/life-sections";
 const ChatPanel = dynamic(() => import("./ChatPanel"), { ssr: false });
-const common = [
-  {
-    icon: "bag",
-    category: "PURCHASES",
-    title: "Bought something that doesn’t work?",
-    question:
-      "I bought a defective product for personal use. What consumer rights should I understand?",
-  },
-  {
-    icon: "receipt",
-    category: "REFUNDS",
-    title: "Still waiting for a promised refund?",
-    question:
-      "A seller promised me a refund but has not paid it. What facts matter when understanding my consumer rights?",
-  },
-  {
-    icon: "shield",
-    category: "ADVERTISEMENTS",
-    title: "Did the advertisement promise more?",
-    question:
-      "What does the Consumer Protection Act say about misleading advertisements and the relevant safeguards?",
-  },
-  {
-    icon: "book",
-    category: "THE BASICS",
-    title: "Am I considered a consumer?",
-    question:
-      "Who counts as a consumer under the Consumer Protection Act, and what qualifications apply?",
-  },
-  {
-    icon: "scales",
-    category: "COMPLAINTS",
-    title: "Thinking about making a complaint?",
-    question:
-      "What facts should I provide to understand whether a consumer complaint may be relevant to my situation?",
-  },
-  {
-    icon: "chat",
-    category: "RESOLVING A DISPUTE",
-    title: "Could mediation be an option?",
-    question:
-      "When can a consumer dispute be referred for mediation, and what facts would you need from me?",
-  },
-];
 
 export default function Home({
   initialOpen = false,
 }: {
   initialOpen?: boolean;
 }) {
-  const [chat, setChat] = useState<{ prompt: string; revision: number } | null>(
-    initialOpen ? { prompt: "", revision: 0 } : null,
+  const [chat, setChat] = useState<{ prompt: string; revision: number; topic: Topic } | null>(
+    initialOpen ? { prompt: "", revision: 0, topic: "auto" } : null,
   );
   const [chatOpen, setChatOpen] = useState(initialOpen);
+  const [activeSection, setActiveSection] = useState<LifeTopic>("consumer");
   useEffect(() => {
     if (initialOpen && !window.history.state?.nyayaChat) {
       const home = new URL(window.location.href);
@@ -71,8 +31,8 @@ export default function Home({
     window.addEventListener("popstate", navigate);
     return () => window.removeEventListener("popstate", navigate);
   }, [initialOpen]);
-  const ask = (prompt = "") => {
-    if (prompt || !chat) setChat((previous) => ({ prompt, revision: (previous?.revision ?? 0) + 1 }));
+  const ask = (prompt = "", topic: Topic = "auto") => {
+    if (prompt || !chat) setChat((previous) => ({ prompt, topic, revision: (previous?.revision ?? 0) + 1 }));
     if (!window.history.state?.nyayaChat) {
       const active = new URL(window.location.href);
       active.searchParams.set("chat", "1");
@@ -97,9 +57,9 @@ export default function Home({
           Nyaya<span>AI</span>
         </a>
         <nav aria-label="Main navigation">
-          <a href="#questions">Explore questions</a>
-          <a href="#approach">Our approach</a>
-          <a href="#coverage">Sources & coverage</a>
+          <a href="#questions">Explore life areas</a>
+          <a href="#approach">How it works</a>
+          <a href="#coverage">Our sources</a>
         </nav>
         <button className="header-ask" onClick={() => ask()}>
           Ask NyayaAI <Icon name="chat" size={18} />
@@ -142,8 +102,7 @@ export default function Home({
               </a>
             </div>
             <p className="hero-footnote">
-              <Icon name="shield" size={16} /> Starting with consumer rights in
-              India. No account needed to ask.
+              <Icon name="shield" size={16} /> 36 quick answers. Six areas of life. No account needed to ask.
             </p>
             <a
               className="preamble-source"
@@ -177,40 +136,7 @@ export default function Home({
             <Icon name="shield" size={19} /> Your questions, your choice
           </span>
         </div>
-        <section className="questions section-wrap" id="questions">
-          <div className="section-heading">
-            <div>
-              <span className="eyebrow">A GOOD PLACE TO START</span>
-              <h2>
-                Everyday questions.
-                <br />
-                <em>A little more clarity.</em>
-              </h2>
-            </div>
-            <p>
-              Start with a common concern, or ask a question in your own words.
-              These examples cover our current consumer-law collection.
-            </p>
-          </div>
-          <div className="question-grid">
-            {common.map((item) => (
-              <button
-                className="question-card"
-                key={item.category}
-                onClick={() => ask(item.question)}
-              >
-                <span className="card-icon">
-                  <Icon name={item.icon} size={26} />
-                </span>
-                <span className="card-category">{item.category}</span>
-                <h3>{item.title}</h3>
-                <span className="card-action">
-                  Explore this question <Icon name="chat" size={17} />
-                </span>
-              </button>
-            ))}
-          </div>
-        </section>
+        <LifeExplorer onAsk={ask} sectionId={activeSection} onSectionChange={setActiveSection} />
         <section className="approach section-wrap" id="approach">
           <div className="approach-intro">
             <span className="eyebrow">AWARENESS BEFORE ACTION</span>
@@ -261,48 +187,30 @@ export default function Home({
         <section className="coverage section-wrap" id="coverage">
           <div className="section-heading">
             <div>
-              <span className="eyebrow">GROWING CAREFULLY</span>
+              <span className="eyebrow">INFORMATION YOU CAN LOOK INTO</span>
               <h2>
-                A focused beginning.
+                Understand the answer.
                 <br />
-                <em>An honest scope.</em>
+                <em>Read the source.</em>
               </h2>
             </div>
             <p>
-              We’re starting small so you can see exactly what is covered. This
-              is a selected document collection, not a complete statement of
-              current law.
+              Our quick answers point to official information. Custom answers cite the
+              passages used, so you can check their context, conditions and scope.
             </p>
           </div>
           <div className="domain-list">
-            <div className="domain active">
-              <Icon name="bag" />
-              <h3>Consumer rights</h3>
-              <span>Available now</span>
-            </div>
-            <div className="domain">
-              <Icon name="receipt" />
-              <h3>Motor & traffic</h3>
-              <span>Planned</span>
-            </div>
-            <div className="domain">
-              <Icon name="book" />
-              <h3>Basic rights</h3>
-              <span>Planned</span>
-            </div>
-            <div className="domain">
-              <Icon name="shield" />
-              <h3>Rental housing</h3>
-              <span>Planned</span>
-            </div>
+            {LIFE_SECTIONS.map((section) => <a className="domain active" href="#questions" key={section.id} onClick={() => setActiveSection(section.id)}>
+              <Icon name={section.icon} /><h3>{section.label}</h3><span>Explore quick answers <Icon name="arrow" size={14} /></span>
+            </a>)}
           </div>
           <details className="collection-details">
-            <summary>What’s in the current collection?</summary>
+            <summary>How should I use these sources?</summary>
             <p>
-              The Consumer Protection Act, 2019, plus selected correction,
-              commencement, jurisdiction, fee and appointment instruments.
-              Historical amendments, judgments and case-specific applicability
-              may be missing.
+              Quick answers are prepared general information, not decisions on your
+              circumstances. The assistant searches the source collections available
+              for your selected topic. State rules, changes in law and your facts can
+              affect applicability. Check the source and seek qualified help when needed.
             </p>
             <div>
               <a
@@ -351,7 +259,7 @@ export default function Home({
           </a>
         </div>
         <p>
-          An independent learning project. Not a government service.
+          Independent legal awareness. Not a government service.
           <br />
           Legal information, not definitive legal advice.
         </p>
@@ -366,7 +274,7 @@ export default function Home({
         <span>Ask NyayaAI</span>
       </button>
       {chat ? (
-        <ChatPanel key={chat.revision} prompt={chat.prompt} open={chatOpen} onClose={minimize} />
+        <ChatPanel key={chat.revision} prompt={chat.prompt} initialTopic={chat.topic} open={chatOpen} onClose={minimize} />
       ) : null}
     </>
   );

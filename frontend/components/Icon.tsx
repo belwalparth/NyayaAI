@@ -6,6 +6,13 @@ export default function Icon({
   size?: number;
 }) {
   const paths: Record<string, React.ReactNode> = {
+    arrow: <path d="M4 12h15m-6-6 6 6-6 6" />,
+    external: <><path d="M14 3h7v7m0-7L10 14" /><path d="M10 3H3v18h18v-7" /></>,
+    info: <><circle cx="12" cy="12" r="9" /><path d="M12 11v6m0-10v.5" /></>,
+    home: <><path d="m2 11 10-8 10 8M5 9v12h14V9" /><path d="M10 21v-7h4v7" /></>,
+    road: <><path d="m7 3-4 18m14-18 4 18M12 3v3m0 5v3m0 5v2" /></>,
+    digital: <><rect x="4" y="2" width="16" height="20" rx="3" /><path d="M9 18h6m-3-12 4 3-4 3-4-3 4-3Z" /></>,
+    "heart-shield": <><path d="m12 2 9 4v6c0 5-5 8-9 10-4-2-9-5-9-10V6l9-4Z" /><path d="M12 16s-5-3-5-6a2.5 2.5 0 0 1 5-1 2.5 2.5 0 0 1 5 1c0 3-5 6-5 6Z" /></>,
     scales: (
       <>
         <path d="M12 3v18M5 21h14M4 7h16M5 7l-4 7h8L5 7Zm14 0-4 7h8l-4-7Z" />
