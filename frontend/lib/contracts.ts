@@ -13,6 +13,7 @@ export const topicSchema = z.enum([
 export type Topic = z.infer<typeof topicSchema>;
 export const topicCatalogSchema = z.object({
   local_preview: z.boolean().default(false),
+  scope_notice: z.string().default(""),
   topics: z.array(
     z.object({
       id: topicSchema,

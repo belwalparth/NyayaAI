@@ -9,6 +9,7 @@ from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_ope
 from backend.generation.answers import (
     Evidence, GenerationError, constrained_answer_schema, display_result, validate_answer,
 )
+from backend.retrieval.source_scope import require_answer_source
 
 
 DEFAULT_OLLAMA_MODEL = "qwen2.5:3b"
@@ -70,6 +71,8 @@ def build_messages(question: str, evidence: tuple[Evidence, ...]) -> list[dict]:
         raise GenerationError("Provide a nonempty question of at most 100,000 characters.")
     if not evidence:
         raise GenerationError("No evidence is available for generation.")
+    for item in evidence:
+        require_answer_source(item.source.get("document_id", ""), item.source.get("sha256", ""))
     return [{"role": "system", "content": SYSTEM_PROMPT},
                 {"role": "user", "content": json.dumps({"question": question,
                     "evidence": [asdict(item) for item in evidence]}, ensure_ascii=False)}]

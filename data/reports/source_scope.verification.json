@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "local_only": true,
+  "excluded_document_id": "registration_1908",
+  "archived_corpus_id": "43a7134cc97aaa2435461e9df3187404689d46a0e607c891f150f5b9009354d3",
+  "archived_chunks_preserved": 7,
+  "archived_vectors_preserved": 7,
+  "active_snapshots": 36,
+  "active_chunks": 371,
+  "read_only_database_probe": true,
+  "raw_search_would_select_excluded_snapshot": true,
+  "active_search_and_generation_evidence_exclude_snapshot": true,
+  "running_api_coverage_excludes_snapshot": true,
+  "running_api_ready": true,
+  "scope_notice": "The Registration Act source is temporarily unavailable while we check its state-specific changes. Renting coverage is limited.",
+  "embedding_requests": 0,
+  "generation_requests": 0,
+  "limits": [
+    "Scope isolation proof, not semantic answer or current-law validation.",
+    "Archived source metadata and vectors remain unchanged; replacement/reclassification is pending.",
+    "Other source snapshots have not received a comprehensive jurisdiction review."
+  ]
+}

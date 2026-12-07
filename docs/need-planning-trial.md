@@ -1,6 +1,6 @@
 # Automatic need planning and grouped answer trial
 
-Recorded 6 December 2026. The proposed pipeline was tested locally on the existing ten synthetic questions. It is **not ready for live chat**: the revised planner produced valid structures, but retrieval did not improve overall and the central incident/privacy cases still failed.
+Recorded 6 December 2026. The proposed pipeline was tested locally on the existing ten synthetic questions. It is **not ready for live chat**: the revised planner produced valid structures, but retrieval did not improve overall and the central incident/privacy cases still failed. Follow-up on 7 December: the identified Registration snapshot was [excluded from new answers](source-scope-containment.md); permanent source review/replacement remains pending.
 
 ## What was tested
 

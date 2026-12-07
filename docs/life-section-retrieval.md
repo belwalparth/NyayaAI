@@ -1,6 +1,6 @@
 # Life sections and supporting evidence
 
-The API validates the chosen section before any paid request, but passes **all enabled collections** to retrieval. In local preview that is 37 snapshots / 378 chunks. The default hosted configuration still enables only the reviewed Consumer collection. A section cannot activate another source.
+The API validates the chosen section before any paid request, but passes **all enabled collections** to retrieval. As of 7 December 2026, local preview enables 36 snapshots / 371 chunks; the known Registration snapshot's seven chunks remain archived but excluded pending jurisdiction review. The default hosted configuration still enables only the reviewed Consumer collection. A section cannot activate another source. See [source scope containment](source-scope-containment.md).
 
 Data flow: question and recent user context → one query embedding → global cosine search → up to 20 candidate chunks → five ranked chunks → complete parent provisions → Consumer update links and bounded supporting provisions → existing span/citation validation → readable answer.
 

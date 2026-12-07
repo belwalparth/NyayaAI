@@ -30,15 +30,16 @@ def test_default_coverage_remains_consumer_only(monkeypatch):
     assert {t["id"] for t in info["topics"]} == {"consumer", "motor_traffic", "rental", "basic_rights", "criminal"}
 
 
-def test_local_chat_includes_all_pinned_vectors_and_manual_sections(monkeypatch):
+def test_local_chat_includes_eligible_pinned_vectors_and_manual_sections(monkeypatch):
     monkeypatch.setenv("API_ENABLE_LOCAL_CORPUS", "1")
     monkeypatch.setenv("DATABASE_URL", "postgresql://example:unused@db/test")
     monkeypatch.delenv("RENDER", raising=False)
     monkeypatch.delenv("VERCEL", raising=False)
     selected = reviewed_collections()
     corpora = {c.corpus_id: c for collection in selected for c in collection.corpora}
-    assert len(corpora) == 37
-    assert sum(len(c.chunks) for c in corpora.values()) == 378
+    assert len(corpora) == 36
+    assert sum(len(c.chunks) for c in corpora.values()) == 371
+    assert all(p.source.document_id != "registration_1908" for c in corpora.values() for p in c.sections)
     assert select_collections("auto", selected) == selected
     for topic, required, excluded in [
         ("women_safety", "posh_2013", "motor_vehicles_1988_historical"),
@@ -52,7 +53,9 @@ def test_local_chat_includes_all_pinned_vectors_and_manual_sections(monkeypatch)
     info = coverage()
     assert info["local_preview"] and len(info["topics"]) == 6
     assert all(t["available"] for t in info["topics"])
-    assert len(info["documents"]) == 37
+    assert len(info["documents"]) == 36
+    assert "state-specific changes" in info["scope_notice"]
+    assert next(t for t in info["topics"] if t["id"] == "rental")["document_count"] == 1
 
 
 def test_cert_in_sources_render_without_allowing_lookalike_hosts():

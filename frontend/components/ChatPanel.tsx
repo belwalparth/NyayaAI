@@ -43,6 +43,7 @@ export default function ChatPanel({
     { id: Topic; label: string; available: boolean }[]
   >([]);
   const [localPreview, setLocalPreview] = useState(false);
+  const [scopeNotice, setScopeNotice] = useState("");
   const [turns, setTurns] = useState<Turn[]>([]);
   const [identity, setIdentity] = useState<Identity>({
     configured: false,
@@ -85,6 +86,7 @@ export default function ChatPanel({
         if (active && parsed.success) {
           setTopics(parsed.data.topics);
           setLocalPreview(parsed.data.local_preview);
+          setScopeNotice(parsed.data.scope_notice);
         }
       })
       .catch(() => {});
@@ -367,6 +369,7 @@ export default function ChatPanel({
         Changing topic starts a new chat.
         {localPreview && " Local preview: broader source snapshots; current-law review is incomplete."}
       </p>
+      {scopeNotice ? <p className="topic-hint" role="note">{scopeNotice}</p> : null}
       <div
         ref={conversation}
         className="chat-scroll"

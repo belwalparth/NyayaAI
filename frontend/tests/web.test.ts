@@ -85,6 +85,9 @@ test("local section IDs and CERT-In citations preserve the public contract", () 
   assert.equal(topicSchema.parse("women_safety"), "women_safety");
   assert.equal(topicSchema.parse("cyber_digital"), "cyber_digital");
   assert.equal(topicCatalogSchema.parse({ topics: [] }).local_preview, false);
+  assert.equal(topicCatalogSchema.parse({ topics: [] }).scope_notice, "");
+  assert.equal(topicCatalogSchema.parse({ topics: [], scope_notice: "Renting coverage is limited." }).scope_notice,
+    "Renting coverage is limited.");
   const answer = structuredClone(fixture);
   answer.sources[0].url = "https://cert-in.org.in/PDF/Dos_and_Donts.pdf";
   assert.equal(answerSchema.safeParse(answer).success, true);

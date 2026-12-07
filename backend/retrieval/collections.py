@@ -16,6 +16,7 @@ from backend.retrieval.corpus import Corpus, RetrievalError
 from backend.retrieval.embeddings import Embedder, EmbeddingSpec
 from backend.retrieval.search import SearchResult
 from backend.retrieval.supporting_context import add_supporting_context
+from backend.retrieval.source_scope import exclusion_reason, require_answer_source
 
 
 Topic = Literal["auto", "consumer", "motor_traffic", "basic_rights", "rental", "criminal",
@@ -57,6 +58,9 @@ class LegalCollection:
             raise RetrievalError("A legal collection needs a reviewed topic and sources.")
         if self.consumer_links and self.topic != "consumer":
             raise RetrievalError("Consumer links cannot be applied to another legal topic.")
+        for corpus in self.corpora:
+            for parent in corpus.sections:
+                require_answer_source(parent.source.document_id, parent.source.sha256)
 
 
 def reviewed_collections() -> tuple[LegalCollection, ...]:
@@ -75,6 +79,8 @@ def _local_collections() -> tuple[LegalCollection, ...]:
     original, updates = consumer_collection()
     corpora = (*load_awareness_corpora(for_indexing=True),
                *load_awareness_corpora(Path("data/raw/awareness/rights_police.manifest.json"), for_indexing=True))
+    corpora = tuple(c for c in corpora if not any(
+        exclusion_reason(p.source.document_id, p.source.sha256) for p in c.sections))
     def choose(predicate):
         return tuple(c for c in corpora if predicate(c.sections[0].source.document_id))
     rights = {"constitution", "bns_2023", "bnss_2023", "bsa_2023", "legal_services_1987"}

@@ -7,6 +7,7 @@ import pytest
 
 from backend.retrieval.collections import _local_collections
 from backend.retrieval.search import Match, SearchResult
+from backend.retrieval.source_scope import exclusion_reason
 from scripts.compare_retrieval_strategies import FIXTURES, add_trial_links, key, select_needs, summarize
 
 
@@ -29,17 +30,19 @@ def enabled():
     return {p.section_id: asdict(p) for c in corpora.values() for p in c.sections}
 
 
-def test_all_manual_fixture_targets_exist_and_queries_are_bounded(enabled):
+def test_historical_targets_are_enabled_or_explicitly_excluded(enabled):
     cases = json.loads(FIXTURES.read_text(encoding="utf-8"))["cases"]
     present = {key(p) for p in enabled.values()}
     assert len(cases) == len({c["id"] for c in cases}) == 10
     for case in cases:
         assert 1 <= len(case["queries"]) <= 3
-        assert all(tuple(target) in present for group in case["targets"].values() for target in group)
+        assert all(tuple(target) in present or exclusion_reason(target[0], "")
+                   for group in case["targets"].values() for target in group)
         assert case["constraints"]
     unknown = next(c for c in cases if c["id"] == "park_unknown")
     assert "Do not infer gender" in unknown["constraints"]
     assert unknown["unknowns"] and unknown["unresolved"]
+    assert ("registration_1908", "Section 17") not in present
 
 
 def anchor_result(enabled, anchor_key):

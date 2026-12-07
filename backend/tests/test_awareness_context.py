@@ -57,7 +57,6 @@ def test_missing_context_is_flagged_without_reaching_into_unselected_sources(doc
     ("posh_2013", "Section 12", {"Section 2", "Section 9"}),
     ("pocso_2012", "Section 21", {"Section 2", "Section 19", "Section 24"}),
     ("transfer_property_1882", "Section 108", {"Section 105", "Section 106", "Section 117"}),
-    ("registration_1908", "Section 49", {"Section 17"}),
     ("it_2000", "Section 66", {"Section 43"}),
     ("bsa_2023", "Section 61", {"Section 62", "Section 63"}),
 ])

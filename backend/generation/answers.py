@@ -5,6 +5,7 @@ from copy import deepcopy
 import json
 
 from backend.retrieval.search import SearchResult
+from backend.retrieval.source_scope import require_answer_source
 
 
 class GenerationError(ValueError):
@@ -28,6 +29,7 @@ def make_evidence(result: SearchResult) -> tuple[Evidence, ...]:
     evidence = []
     seen = set()
     for parent in result.parent_sections:
+        require_answer_source(parent["source"].get("document_id", ""), parent["source"].get("sha256", ""))
         if parent["section_id"] in seen:
             continue
         seen.add(parent["section_id"])
