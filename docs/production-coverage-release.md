@@ -43,3 +43,22 @@ area at 1,440×900. These interface checks made no model requests.
 Outside-pointer dismissal completes its 260ms transition, reopening retains the
 draft, and the 390×844 mobile viewport has a 390px drawer, 518.95px reading area
 and no horizontal overflow.
+
+## Render source-byte correction
+
+The developer's Render build log subsequently identified a build-time failure in
+`load_web_guidance`: saved raw HTML hashes differed from their pinned manifests.
+Seven committed snapshots had normalized LF endings; the approved originals had
+mixed line endings. Extracted visible text still matched, but raw-byte provenance
+correctly rejected the altered files. The earlier working-tree Docker build did
+not prove that the Git checkout had identical bytes.
+
+Commit `35f5f25` restores those seven exact originals recovered from the previously
+verified production image. All nine webpage Git blobs now match their existing
+manifest hashes; no metadata, corpus/chunk IDs, source meaning or stored vectors
+were changed. The existing `-text` attribute preserves the restored bytes.
+`scripts.verify_git_web_snapshots` checks HEAD or the staged index and detects the
+old commit's failure. Focused ingestion/release tests: 22 passed. Production Docker
+build from a clean Git export passes: 52 snapshots, 471 chunks, 60 public evidence
+files, with exact file hashes and corpus identities verified. Render activation
+and an expanded hosted answer remain pending until the corrected release is live.

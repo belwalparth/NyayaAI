@@ -212,3 +212,10 @@ The original Consumer page artifact and expanded question input keep exact bytes
 in Git (`-text` attributes) because their approved checksums include their original
 line endings. This repairs checkout normalization without changing legal text,
 section IDs, corpus IDs or existing embeddings. Motor JSONL remains LF as before.
+
+Web snapshot release preflight: run `python -m scripts.verify_git_web_snapshots`
+against HEAD (or `--staged` before committing). Adding a `-text` attribute does
+not repair already-normalized Git blobs: restore the approved original bytes,
+then stage them with the attribute active. Do not silently repin the manifest
+or weaken checksums. Build the production image from a clean `git archive` export
+before pushing; working-tree-only Docker success cannot verify committed bytes.
