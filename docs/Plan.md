@@ -3,6 +3,13 @@
 ## Scope
 English-first legal awareness assistant for everyday Indian legal questions, organized around aspects of life: Shopping & Services, Roads & Travel, Home & Renting, Women's Safety & Rights, Cyber & Digital Life, and Rights & Police. Use national/central laws and verified official guidance as supporting evidence across sections. Answers explain applicable provisions, rights, possible next steps, sources and limitations. No definitive legal advice.
 
+### Roomier chat reading layout (2026-12-09)
+
+- [x] User requested a larger chat window and a layout change. Widen the desktop drawer from a 590px cap to `min(1040px, 88vw)`, keep a centred 760px reading column and 16px answer text / 28px line spacing. Preserve the exposed homepage and fullscreen toggle. Mobile remains full width.
+- [x] Slim the header/toolbar, move source hints and the complete scope notice into an accessible expandable section, and compact the composer to two rows while preserving Enter/Shift+Enter and privacy/provider disclosure. Keep the conversation independently scrollable, with account controls inside that scroll area.
+- [x] Type-check, lint and production build passed. Chrome synthetic long-answer check: 1440x900 drawer 1040px, answer 760px, scroll area approximately 537px high; 390x844 mobile scroll area approximately 519px with no horizontal overflow. Source details expand, fullscreen reaches viewport width, outside click closes with the existing slide transition, and reopening preserves the draft and answer. One mocked chat POST; zero paid model calls. Proof: `data/reports/chat_reading_layout.verification.json`.
+- [ ] Review locally at `http://localhost:3000` before production deployment. Backend/retrieval/source behaviour unchanged. Save task files on the existing review branch, preserving unrelated staged files.
+
 ### Everyday sources indexed and connected locally (2026-12-09)
 
 - [x] User requested indexing the saved progress, resuming the approved coverage milestone. Validate and pin 100 complete excerpts from 16 of the 19 acquired sources. Include 30 Model Tenancy Act clauses/schedule units, selected e-commerce provisions, three usable cyber brochures and nine official practical-guidance webpages. Exclude image-only job/manual PDFs and the 2026 e-commerce PDF's incomplete extracted dates/numbers; exclude stale NCH fee/jurisdiction tables. Metadata records snapshot scope and uncertainty, not blanket legal/current-law certification.

@@ -335,7 +335,7 @@ export default function ChatPanel({
         </div>
         <div>
           <h2 id="chat-title">NyayaAI</h2>
-          <p>A clearer understanding of your rights</p>
+          <p>Your everyday rights, explained clearly</p>
         </div>
         <button
           onClick={() => setFullscreen((value) => !value)}
@@ -374,6 +374,8 @@ export default function ChatPanel({
           <Icon name="plus" size={16} /> New question
         </button>
       </div>
+      <details className="chat-context">
+      <summary>About this chat &amp; source coverage</summary>
       <p className="topic-hint">
         {topic === "auto"
           ? "Sources are matched to your question."
@@ -384,6 +386,7 @@ export default function ChatPanel({
         {localPreview && " State rules, dates and your circumstances can affect applicability."}
       </p>
       {scopeNotice ? <p className="topic-hint" role="note">{scopeNotice}</p> : null}
+      </details>
       <div
         ref={conversation}
         className="chat-scroll"
@@ -547,7 +550,7 @@ export default function ChatPanel({
               }
             }}
             maxLength={2000}
-            rows={3}
+            rows={2}
             placeholder="Tell me what happened…"
             disabled={pending}
           />
@@ -560,9 +563,8 @@ export default function ChatPanel({
           </button>
         </div>
         <p>
-          Enter to send · Shift+Enter for a new line. Leave out names, account numbers and other sensitive details.
-          Questions are sent to OpenAI. Legal information, not definitive legal
-          advice.
+          <span className="keyboard-hint">Enter to send · Shift+Enter for a new line. </span>
+          Keep identifying details out. Sent to OpenAI · Legal information, not legal advice.
         </p>
       </form>
     </dialog>

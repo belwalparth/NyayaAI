@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "environment": "Local Chrome at http://localhost:3000 with a synthetic long-answer response",
+  "checks": {
+    "typecheck": "passed",
+    "lint": "passed",
+    "production_build": "passed",
+    "desktop": { "viewport": "1440x900", "drawer_width_px": 1040, "answer_width_px": 760, "answer_font_px": 16, "answer_line_height_px": 28, "reading_height_px": 536.859375, "horizontal_overflow": false, "long_answer_scrollable": true },
+    "mobile": { "viewport": "390x844", "drawer_width_px": 390, "reading_height_px": 518.953125, "horizontal_overflow": false },
+    "source_details": "Collapsed by default; expands to show full hints and scope notice",
+    "fullscreen": "1440px dialog width; reading column remains 760px",
+    "outside_click": "Closes dialog and restores homepage URL; transform/display/overlay transition retained",
+    "reopening": "Answer and synthetic draft retained",
+    "mocked_chat_posts": 1,
+    "paid_model_requests": 0
+  },
+  "limits": ["Visual/layout interaction check, not real legal generation validation", "Local frontend refreshed; no production deployment or backend changes"]
+}
