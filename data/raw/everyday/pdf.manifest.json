@@ -1,0 +1,745 @@
+{
+  "version": "awareness-excerpts-1",
+  "documents": [
+    {
+      "source": {
+        "document_id": "model_tenancy_2021",
+        "title": "Model Tenancy Act, 2021 - nonbinding model for State/UT adoption",
+        "act_number": "Curated source instrument",
+        "jurisdiction": "India - nonbinding model only; no State/UT adoption or applicability to an individual tenancy established",
+        "source_url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+        "source_listing_url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+        "local_filename": "everyday/model_tenancy_2021.pdf",
+        "sha256": "e83830bf8826328bb6f421a83b8def8b793d4bc8ab2603932ab179544036982c",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "2021 model text on official government archive; NOT an enacted nationwide tenancy law; clauses and schedules are illustrations only",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "expected_pages": 28,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Model clause 1 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 4,
+              "start": 452,
+              "end": 898
+            }
+          ],
+          "text_sha256": "49206b245f402a0c6b97d85d6afbe30c0d073f35f188e50b5924a7039c238ad7"
+        },
+        {
+          "provision_label": "Model clause 2 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 4,
+              "start": 898,
+              "end": 2209
+            },
+            {
+              "page": 5,
+              "start": 0,
+              "end": 2466
+            },
+            {
+              "page": 6,
+              "start": 0,
+              "end": 38
+            }
+          ],
+          "text_sha256": "0547ad4157d3284455a27ebd78ec5df056660d59c75906e5834bc3125634f10b"
+        },
+        {
+          "provision_label": "Model clause 3 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 6,
+              "start": 38,
+              "end": 1407
+            }
+          ],
+          "text_sha256": "6674a9b14aef7641cefb13a458dbecb57060fa1637679e54f0c68d36148cc100"
+        },
+        {
+          "provision_label": "Model clause 4 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 6,
+              "start": 1407,
+              "end": 2613
+            },
+            {
+              "page": 7,
+              "start": 0,
+              "end": 868
+            }
+          ],
+          "text_sha256": "20cd7c0d58d1738e3202b682e60581281520367959648e9e138e061f1782e120"
+        },
+        {
+          "provision_label": "Model clause 5 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 7,
+              "start": 868,
+              "end": 2343
+            }
+          ],
+          "text_sha256": "bbb78a3fe1f130b9d5aa75dc1afc9fba558b11a02b9c60c103790d3bbf5b4e35"
+        },
+        {
+          "provision_label": "Model clause 6 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 7,
+              "start": 2343,
+              "end": 2668
+            },
+            {
+              "page": 8,
+              "start": 0,
+              "end": 117
+            }
+          ],
+          "text_sha256": "95bbc36a9f0fdbd37aae5e81d31b2b2960c187c7a9720dcec19afac49371d595"
+        },
+        {
+          "provision_label": "Model clause 7 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 8,
+              "start": 117,
+              "end": 785
+            }
+          ],
+          "text_sha256": "24ad8b018b44da7c956c25d863123aa0ccd2a9675e6bb71c56e2ccf515fe259b"
+        },
+        {
+          "provision_label": "Model clause 8 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 8,
+              "start": 785,
+              "end": 949
+            }
+          ],
+          "text_sha256": "e52c1cb12a37b58a85eb5d6865cb06bf8760eee5c2cc47ed7de2253d1bbb2db0"
+        },
+        {
+          "provision_label": "Model clause 9 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 8,
+              "start": 949,
+              "end": 1656
+            }
+          ],
+          "text_sha256": "4e000c16175507c312d633c2811871d352dedb8832c8f9e2be73d99aaa028c99"
+        },
+        {
+          "provision_label": "Model clause 10 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 8,
+              "start": 1656,
+              "end": 1948
+            }
+          ],
+          "text_sha256": "1944572aed2790734db971ceb789d1bf778ad78c8c09a68d9f52c5c971ff7a6c"
+        },
+        {
+          "provision_label": "Model clause 11 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 8,
+              "start": 1948,
+              "end": 2303
+            },
+            {
+              "page": 9,
+              "start": 0,
+              "end": 416
+            }
+          ],
+          "text_sha256": "b8a468501f3eb2535dd626a907ceb760a05180be6842341d44121d0aa6603088"
+        },
+        {
+          "provision_label": "Model clause 12 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 9,
+              "start": 416,
+              "end": 605
+            }
+          ],
+          "text_sha256": "12833fddc35dc689f5bcdd7a01f9066815ccb583185b0e48f8732eeb5f3ce1d5"
+        },
+        {
+          "provision_label": "Model clause 13 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 9,
+              "start": 605,
+              "end": 1214
+            }
+          ],
+          "text_sha256": "ebbb953d5b74bb48063536ace450b7feccf2bf3dd01607c74e7a584aefa72588"
+        },
+        {
+          "provision_label": "Model clause 14 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 9,
+              "start": 1214,
+              "end": 2378
+            },
+            {
+              "page": 10,
+              "start": 0,
+              "end": 253
+            }
+          ],
+          "text_sha256": "4ca2971dd6e31f379db301c99f157edd196163f947330df6d012dd5a13b18829"
+        },
+        {
+          "provision_label": "Model clause 15 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 10,
+              "start": 253,
+              "end": 2779
+            },
+            {
+              "page": 11,
+              "start": 0,
+              "end": 607
+            }
+          ],
+          "text_sha256": "8a828f0d60e163debb7f406d17383e423a24822faef6c217595b7d9554062e38"
+        },
+        {
+          "provision_label": "Model clause 16 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 11,
+              "start": 607,
+              "end": 1050
+            }
+          ],
+          "text_sha256": "6e2bdf136a5cfe50ede27d6fb5172af7c81e44f4a3cd9ef5b38606b17efcfe8a"
+        },
+        {
+          "provision_label": "Model clause 17 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 11,
+              "start": 1050,
+              "end": 2140
+            },
+            {
+              "page": 12,
+              "start": 0,
+              "end": 14
+            }
+          ],
+          "text_sha256": "f205995bdbe2dcb32fbee0270d1a15daed602580e221a0518f660ec7ae01a632"
+        },
+        {
+          "provision_label": "Model clause 18 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 12,
+              "start": 14,
+              "end": 575
+            }
+          ],
+          "text_sha256": "e1a0d622c63763e55ebf72c6236967aac20686273546d88ef636c44c7e1a3d87"
+        },
+        {
+          "provision_label": "Model clause 19 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 12,
+              "start": 575,
+              "end": 1714
+            }
+          ],
+          "text_sha256": "064da5949a0f7759df92682c4ff74632485c8e77ce6813b90ecdf8bb084dccab"
+        },
+        {
+          "provision_label": "Model clause 20 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 12,
+              "start": 1714,
+              "end": 2141
+            },
+            {
+              "page": 13,
+              "start": 0,
+              "end": 1200
+            }
+          ],
+          "text_sha256": "61feac49fd8876242acc84a65256b7e28350e114c43d9cb32acb13fa4b067d6b"
+        },
+        {
+          "provision_label": "Model clause 21 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 13,
+              "start": 1200,
+              "end": 2461
+            },
+            {
+              "page": 14,
+              "start": 0,
+              "end": 2459
+            },
+            {
+              "page": 15,
+              "start": 0,
+              "end": 770
+            }
+          ],
+          "text_sha256": "5aa59a65adc192e45f4f128cc817d9288c494ed1c120a9045bd2df462f3b8c60"
+        },
+        {
+          "provision_label": "Model clause 22 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 15,
+              "start": 770,
+              "end": 1661
+            }
+          ],
+          "text_sha256": "eb3418b1eba698a432733a0f4327be2b44a37aa87db7ef7dc60ffa51e18785c0"
+        },
+        {
+          "provision_label": "Model clause 23 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 15,
+              "start": 1661,
+              "end": 2161
+            }
+          ],
+          "text_sha256": "9e2790a5ba38d1d27bf18ce0385a56276781d57b574572bea44525fe8df8467c"
+        },
+        {
+          "provision_label": "Model clause 24 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 15,
+              "start": 2161,
+              "end": 2611
+            },
+            {
+              "page": 16,
+              "start": 0,
+              "end": 153
+            }
+          ],
+          "text_sha256": "c7ffe53fee932d52f32aace8d61b9b260e91279fa12e8f7f44375d5adeb54a01"
+        },
+        {
+          "provision_label": "Model clause 25 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 16,
+              "start": 153,
+              "end": 780
+            }
+          ],
+          "text_sha256": "4f43dd72cc6bd8774361026ca4581c5f876793380ee4e56f25a76c472ccdfb1a"
+        },
+        {
+          "provision_label": "Model clause 26 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 16,
+              "start": 780,
+              "end": 1975
+            }
+          ],
+          "text_sha256": "4a55ec1415d553ff340b2850a11e7e00d3393e28c8f7b1b38e8d7b9798273740"
+        },
+        {
+          "provision_label": "Model clause 27 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 16,
+              "start": 1975,
+              "end": 2636
+            },
+            {
+              "page": 17,
+              "start": 0,
+              "end": 635
+            }
+          ],
+          "text_sha256": "e516c21c298715a792729e559a51e572bf8b88b6af8bb7c48aedee049d33fc16"
+        },
+        {
+          "provision_label": "Model clause 28 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 17,
+              "start": 635,
+              "end": 1277
+            }
+          ],
+          "text_sha256": "2786314fab952e4a1eb749a454fbc2a34eca2e195f432deb9e77a76512cc1e7a"
+        },
+        {
+          "provision_label": "Model clause 29 (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 17,
+              "start": 1277,
+              "end": 1795
+            }
+          ],
+          "text_sha256": "c279af88a2dea044bbe6443b69d72f770eada5ecfa6f26732a738c4f4c58661d"
+        },
+        {
+          "provision_label": "Model Second Schedule - repair responsibilities (State/UT adoption required)",
+          "parts": [
+            {
+              "page": 28,
+              "start": 0,
+              "end": 1271
+            }
+          ],
+          "text_sha256": "2eb5244c9a87c61722f389ce32ea545c3618eb2d9e431217deca288c22f0e54e"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "consumer_ecommerce_2020",
+        "title": "Consumer Protection (E-Commerce) Rules, 2020 - selected unaffected scope and consumer duties",
+        "act_number": "Curated source instrument",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+        "source_listing_url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+        "local_filename": "everyday/consumer_ecommerce_2020.pdf",
+        "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "2020 Gazette snapshot, selected rule 2 and rules 6(1)-(4), 7(2)-(5); later 2021/2026 instruments are not silently consolidated; no current-law guarantee",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "expected_pages": 11,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "2020 E-Commerce Rule 2 - scope and exceptions",
+          "parts": [
+            {
+              "page": 7,
+              "start": 2107,
+              "end": 3085
+            }
+          ],
+          "text_sha256": "48ec0786643add3176ad66016048a51ee00897d904ad5c8734f9e3125436e3cb"
+        },
+        {
+          "provision_label": "2020 E-Commerce Rule 6(1)-(4) - seller complaints and defective or late goods",
+          "parts": [
+            {
+              "page": 10,
+              "start": 1268,
+              "end": 3247
+            }
+          ],
+          "text_sha256": "1445aaa55dc94c4c4ae0c588ddebc4d42944a9e83bc93094a397fbdc40ce3d1a"
+        },
+        {
+          "provision_label": "2020 E-Commerce Rule 7(2)-(5) - inventory sales, returns and delay exception",
+          "parts": [
+            {
+              "page": 11,
+              "start": 1696,
+              "end": 2947
+            }
+          ],
+          "text_sha256": "7339b4c1bccf871d8578c3b45f5c7f6f8b3aa15a37cb476c6181a5c41b8fe591"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "consumer_ecommerce_2021",
+        "title": "Consumer Protection (E-Commerce) (Amendment) Rules, 2021",
+        "act_number": "Curated source instrument",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20(E-Commerce)%20(Amendment)%20Rules,%202021_1732704241.pdf",
+        "source_listing_url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20(E-Commerce)%20(Amendment)%20Rules,%202021_1732704241.pdf",
+        "local_filename": "everyday/consumer_ecommerce_2021.pdf",
+        "sha256": "a7db1f7a8c900e0bc9c7fcb1f2921130ff85e6fac517fb5222efcf76cf559654",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "expected_pages": 2,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "2021 amendment - rule 4(1)",
+          "parts": [
+            {
+              "page": 2,
+              "start": 423,
+              "end": 2320
+            }
+          ],
+          "text_sha256": "2053924d7207f1da539ef0dc0a34e69d2c368bf7d7f2412b78e009b0e54f984e"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "consumer_ecommerce_corrigendum",
+        "title": "Consumer Protection (E-Commerce) Rules, 2020 - August 2020 corrigendum",
+        "act_number": "Curated source instrument",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://consumeraffairs.gov.in/public/upload/files/Corrigendum%20to%20e%20commerce%20rules_1732704181.pdf",
+        "source_listing_url": "https://consumeraffairs.gov.in/public/upload/files/Corrigendum%20to%20e%20commerce%20rules_1732704181.pdf",
+        "local_filename": "everyday/consumer_ecommerce_corrigendum.pdf",
+        "sha256": "47f56d66c0df51a58694acb8b2833714bd65a85bd781161535708dfa59fb2086",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "expected_pages": 1,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "2020 English lettering corrections",
+          "parts": [
+            {
+              "page": 1,
+              "start": 214,
+              "end": 1493
+            }
+          ],
+          "text_sha256": "e51cb9d6e21f3fe7e9a70634efd326e3834358b54f7073ad8da05a9d55acd5b9"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "cyber_financial_fraud",
+        "title": "MHA/I4C financial-fraud prevention brochure hosted by NCH",
+        "act_number": "Curated source instrument",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Financial%20Fraud%20Brochures%20final%2001.pdf",
+        "source_listing_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Financial%20Fraud%20Brochures%20final%2001.pdf",
+        "local_filename": "everyday/cyber_financial_fraud.pdf",
+        "sha256": "02657b3685fdf1445fd198d7a4570b1f5545a86dd8aea85cb466e5c6aa4a9344",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "expected_pages": 10,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Official safety guidance - physical page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 958
+            }
+          ],
+          "text_sha256": "528831176252e8eadd41e335721f29755077a832814446bc2b118b637567bc6c"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 5",
+          "parts": [
+            {
+              "page": 5,
+              "start": 0,
+              "end": 1146
+            }
+          ],
+          "text_sha256": "176f92af0352913c8512f237f0d993acace2371a128a3a87e0b18994363560ca"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 6",
+          "parts": [
+            {
+              "page": 6,
+              "start": 0,
+              "end": 995
+            }
+          ],
+          "text_sha256": "bf751e7450c6faa2d5c2feffbc9ab3c2f3f2f258057d2ed964d6339831245e26"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 7",
+          "parts": [
+            {
+              "page": 7,
+              "start": 0,
+              "end": 868
+            }
+          ],
+          "text_sha256": "f8dacd560a27b5a4b9a1b61aaa6413d0e7c022ad59a128f36720ea5ae02e893a"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 8",
+          "parts": [
+            {
+              "page": 8,
+              "start": 0,
+              "end": 1127
+            }
+          ],
+          "text_sha256": "25c645d0d9cb156553e60e08f73cf13847cc8984ca99bbca879d33b0c70e34f5"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 9",
+          "parts": [
+            {
+              "page": 9,
+              "start": 0,
+              "end": 1029
+            }
+          ],
+          "text_sha256": "7bf7303545d214f326a4da39584e1c227ad2994494988dbb8899fd7193a50c02"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "cyber_matrimonial_fraud",
+        "title": "MHA/I4C matrimonial-fraud awareness brochure hosted by NCH",
+        "act_number": "Curated source instrument",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Matrimonial%20fraud%20brochure%20final%2003.pdf",
+        "source_listing_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Matrimonial%20fraud%20brochure%20final%2003.pdf",
+        "local_filename": "everyday/cyber_matrimonial_fraud.pdf",
+        "sha256": "bf0982afbd3147dcc59f81035f250f759b2e7d15e2d6044c4ddd39f407db1e42",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "expected_pages": 7,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Official safety guidance - physical page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 615
+            }
+          ],
+          "text_sha256": "61b6115130807c1a2a69efa16d557b2fb2d32156c162c2bca5aac5d37106ab45"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 3",
+          "parts": [
+            {
+              "page": 3,
+              "start": 0,
+              "end": 470
+            }
+          ],
+          "text_sha256": "265321640d8555c2629af39537371dc36b1ad1656884175a69a2db4bdbd67ba9"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 5",
+          "parts": [
+            {
+              "page": 5,
+              "start": 0,
+              "end": 921
+            }
+          ],
+          "text_sha256": "d61b58e6cfc5dc9e675c7f811d2ad5a9952650ca41a0629d45c25abe9decce80"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 6",
+          "parts": [
+            {
+              "page": 6,
+              "start": 0,
+              "end": 740
+            }
+          ],
+          "text_sha256": "a40a2ba8c72a5746f7b2bafce32b509a89ca22c206656a86b078938f276c4edf"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "cyber_social_media",
+        "title": "MHA/I4C safe use of social media brochure hosted by NCH",
+        "act_number": "Curated source instrument",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Safe%20Use%20of%20social%20Media%20Platform%20Brochure%20final%2004.pdf",
+        "source_listing_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Safe%20Use%20of%20social%20Media%20Platform%20Brochure%20final%2004.pdf",
+        "local_filename": "everyday/cyber_social_media.pdf",
+        "sha256": "2eff46550a77c2208afb193c6af21b12d40944b48ee5972c638c58783ea59199",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "expected_pages": 6,
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "units": [
+        {
+          "provision_label": "Official safety guidance - physical page 2",
+          "parts": [
+            {
+              "page": 2,
+              "start": 0,
+              "end": 576
+            }
+          ],
+          "text_sha256": "7bc529fb43f85eca6094b7aafae75714b359bed434090dfa7205ffe02adbc630"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 3",
+          "parts": [
+            {
+              "page": 3,
+              "start": 0,
+              "end": 803
+            }
+          ],
+          "text_sha256": "e9f83719345537144f316be63391706a654697f6fa59ae7686c16f291fecb5aa"
+        },
+        {
+          "provision_label": "Official safety guidance - physical page 5",
+          "parts": [
+            {
+              "page": 5,
+              "start": 0,
+              "end": 683
+            }
+          ],
+          "text_sha256": "1e824f87b61ce6ac04e07144fdd8c72eef0052fb93933a4e5adf7e72c9672d91"
+        }
+      ]
+    }
+  ]
+}

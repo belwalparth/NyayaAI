@@ -1,0 +1,8 @@
+{
+  "recorded_at": "2026-12-09T05:49:20.987406+00:00",
+  "excluded": {
+    "consumer_ecommerce_2026.pdf": "Extracted provision numbers and commencement date are incomplete; not eligible until visual/text reconciliation. Base selections avoid the known altered subrules; no current-law consolidation claimed.",
+    "cyber_job_fraud.pdf": "No machine-readable text; no OCR performed.",
+    "cyber_reporting_manual.pdf": "No machine-readable text; no OCR performed."
+  }
+}

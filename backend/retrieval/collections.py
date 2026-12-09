@@ -75,24 +75,28 @@ def reviewed_collections() -> tuple[LegalCollection, ...]:
 def _local_collections() -> tuple[LegalCollection, ...]:
     """Load pinned PDFs once at local startup, retaining existing citation checks."""
     from backend.ingestion.awareness import load_awareness_corpora
+    from backend.ingestion.everyday import TOPICS as EVERYDAY_TOPICS, load_everyday_corpora
 
     original, updates = consumer_collection()
     corpora = (*load_awareness_corpora(for_indexing=True),
                *load_awareness_corpora(Path("data/raw/awareness/rights_police.manifest.json"), for_indexing=True))
     corpora = tuple(c for c in corpora if not any(
         exclusion_reason(p.source.document_id, p.source.sha256) for p in c.sections))
+    everyday = load_everyday_corpora()
+    def extra(topic):
+        return tuple(c for c in everyday if topic in EVERYDAY_TOPICS[c.sections[0].source.document_id])
     def choose(predicate):
         return tuple(c for c in corpora if predicate(c.sections[0].source.document_id))
     rights = {"constitution", "bns_2023", "bnss_2023", "bsa_2023", "legal_services_1987"}
     women = {"posh_2013", "posh_rules_2013", "domestic_violence_2005", "domestic_violence_rules_2006",
              "pocso_2012", "pocso_rules_2020", "bns_2023", "bnss_2023", "legal_services_1987"}
     cyber = {"it_2000", "cyber_dos_donts", "bns_2023", "bnss_2023", "bsa_2023", "pocso_2012", "pocso_rules_2020"}
-    return (LegalCollection("consumer", (original, *updates), consumer_links=True),
-            LegalCollection("motor_traffic", choose(lambda name: name.startswith("motor_"))),
-            LegalCollection("rental", choose(lambda name: name in {"transfer_property_1882", "registration_1908"})),
-            LegalCollection("women_safety", choose(lambda name: name in women)),
-            LegalCollection("cyber_digital", choose(lambda name: name in cyber)),
-            LegalCollection("criminal", choose(lambda name: name in rights)))
+    return (LegalCollection("consumer", (original, *updates, *extra("consumer")), consumer_links=True),
+            LegalCollection("motor_traffic", (*choose(lambda name: name.startswith("motor_")), *extra("motor_traffic"))),
+            LegalCollection("rental", (*choose(lambda name: name in {"transfer_property_1882", "registration_1908"}), *extra("rental"))),
+            LegalCollection("women_safety", (*choose(lambda name: name in women), *extra("women_safety"))),
+            LegalCollection("cyber_digital", (*choose(lambda name: name in cyber), *extra("cyber_digital"))),
+            LegalCollection("criminal", (*choose(lambda name: name in rights), *extra("criminal"))))
 
 
 def select_collections(topic: Topic, available: tuple[LegalCollection, ...]) -> tuple[LegalCollection, ...]:

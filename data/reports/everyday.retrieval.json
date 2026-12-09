@@ -1,0 +1,697 @@
+{
+  "recorded_at_utc": "2026-12-09T05:56:58.040885+00:00",
+  "active_snapshots": 52,
+  "active_chunks": 471,
+  "query_embedding_requests": 14,
+  "query_embedding_tokens": 223,
+  "generation_requests": 0,
+  "cases": [
+    {
+      "id": "deposit_scope",
+      "topic": "auto",
+      "expected_document": "model_tenancy_2021",
+      "expected_provision_prefix": "Model clause 11 ",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 11 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 14 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 4 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 23 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 20 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 1 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 2 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 3 (State/UT adoption required)"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "linked_awareness_context_added",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "deposit_details",
+      "topic": "rental",
+      "expected_document": "model_tenancy_2021",
+      "expected_provision_prefix": "Model clause 11 ",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 11 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 15 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 14 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 24 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 8 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 1 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 2 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 3 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model Second Schedule - repair responsibilities (State/UT adoption required)"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "linked_awareness_context_added",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence"
+      ]
+    },
+    {
+      "id": "rental_repairs",
+      "topic": "rental",
+      "expected_document": "model_tenancy_2021",
+      "expected_provision_prefix": "Model clause 15 ",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model Second Schedule - repair responsibilities (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 15 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 16 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 8 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 9 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 1 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 2 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 3 (State/UT adoption required)"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "linked_awareness_context_added",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence"
+      ]
+    },
+    {
+      "id": "rental_entry",
+      "topic": "rental",
+      "expected_document": "model_tenancy_2021",
+      "expected_provision_prefix": "Model clause 17 ",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 17 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 26 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 20 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 15 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 4 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 1 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 2 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model clause 3 (State/UT adoption required)"
+        },
+        {
+          "document_id": "model_tenancy_2021",
+          "provision": "Model Second Schedule - repair responsibilities (State/UT adoption required)"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "linked_awareness_context_added",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence"
+      ]
+    },
+    {
+      "id": "online_returns",
+      "topic": "consumer",
+      "expected_document": "consumer_ecommerce_2020",
+      "expected_provision_prefix": "2020 E-Commerce Rule 6",
+      "candidate_included": false,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "nch_consumer_faq",
+          "provision": "NCH FAQ 43 - What reliefs are provided by Consumer Commissions?"
+        },
+        {
+          "document_id": "nch_consumer_faq",
+          "provision": "NCH FAQ 33 - When can I claim compensation from seller?"
+        },
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "provision": "83"
+        },
+        {
+          "document_id": "consumer_ecommerce_2020",
+          "provision": "2020 E-Commerce Rule 7(2)-(5) - inventory sales, returns and delay exception"
+        },
+        {
+          "document_id": "nch_consumer_faq",
+          "provision": "NCH FAQ 34 - What is the defence available in a product liability action?"
+        },
+        {
+          "document_id": "consumer_ecommerce_2020",
+          "provision": "2020 E-Commerce Rule 2 - scope and exceptions"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "layout_artifacts_retained",
+        "legal_boundaries_not_independently_verified",
+        "linked_awareness_context_added",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "consumer_grievance",
+      "topic": "consumer",
+      "expected_document": "nch_help",
+      "expected_provision_prefix": "NCH grievance FAQ",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "nch_help",
+          "provision": "NCH grievance FAQ 3"
+        },
+        {
+          "document_id": "nch_help",
+          "provision": "NCH grievance FAQ 2"
+        },
+        {
+          "document_id": "nch_consumer_faq",
+          "provision": "NCH FAQ 35 - What is the procedure for filing the complaint before Consumer Commission?"
+        },
+        {
+          "document_id": "nch_help",
+          "provision": "NCH grievance FAQ 5"
+        },
+        {
+          "document_id": "consumer_protection_act_2019_gazette",
+          "provision": "35"
+        },
+        {
+          "document_id": "consumer_update_commencement_2351",
+          "provision": "S.O. 2351(E): commencement table and exclusions"
+        },
+        {
+          "document_id": "consumer_update_fees_2023",
+          "provision": "G.S.R. 606(E), amending Rule 2 and replacement Rule 7(2) fee table"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "layout_artifacts_retained",
+        "legal_boundaries_not_independently_verified",
+        "linked_consumer_sources_added",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "bank_otp",
+      "topic": "cyber_digital",
+      "expected_document": "cyber_financial_fraud",
+      "expected_provision_prefix": "",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "cyber_financial_fraud",
+          "provision": "Official safety guidance - physical page 2"
+        },
+        {
+          "document_id": "cyber_financial_fraud",
+          "provision": "Official safety guidance - physical page 6"
+        },
+        {
+          "document_id": "cyber_financial_fraud",
+          "provision": "Official safety guidance - physical page 7"
+        },
+        {
+          "document_id": "cyber_financial_fraud",
+          "provision": "Official safety guidance - physical page 5"
+        },
+        {
+          "document_id": "cyber_dos_donts",
+          "provision": "CERT-In security guidance - page 7"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "cyber_reporting",
+      "topic": "cyber_digital",
+      "expected_document": "cyber_reporting_guidance",
+      "expected_provision_prefix": "",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "cyber_reporting_guidance",
+          "provision": "Financial cyber-fraud immediate reporting system"
+        },
+        {
+          "document_id": "cyber_financial_fraud",
+          "provision": "Official safety guidance - physical page 8"
+        },
+        {
+          "document_id": "cyber_financial_fraud",
+          "provision": "Official safety guidance - physical page 5"
+        },
+        {
+          "document_id": "cyber_financial_fraud",
+          "provision": "Official safety guidance - physical page 9"
+        },
+        {
+          "document_id": "cyber_reporting_guidance",
+          "provision": "Cyber helpline 1930"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "layout_artifacts_retained",
+        "legal_boundaries_not_independently_verified",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "social_impersonation",
+      "topic": "cyber_digital",
+      "expected_document": "cyber_social_media",
+      "expected_provision_prefix": "",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "cyber_social_media",
+          "provision": "Official safety guidance - physical page 3"
+        },
+        {
+          "document_id": "cyber_social_media",
+          "provision": "Official safety guidance - physical page 2"
+        },
+        {
+          "document_id": "cyber_dos_donts",
+          "provision": "CERT-In security guidance - page 7"
+        },
+        {
+          "document_id": "cyber_social_media",
+          "provision": "Official safety guidance - physical page 5"
+        },
+        {
+          "document_id": "cyber_matrimonial_fraud",
+          "provision": "Official safety guidance - physical page 6"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence"
+      ]
+    },
+    {
+      "id": "workplace_online",
+      "topic": "women_safety",
+      "expected_document": "women_workplace_guidance",
+      "expected_provision_prefix": "SHe-Box",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "women_workplace_guidance",
+          "provision": "SHe-Box complaint routing and tracking"
+        },
+        {
+          "document_id": "posh_rules_2013",
+          "provision": "2013 Central Rules - Rule 6"
+        },
+        {
+          "document_id": "posh_2013",
+          "provision": "Section 9"
+        },
+        {
+          "document_id": "posh_2013",
+          "provision": "Section 2"
+        },
+        {
+          "document_id": "posh_2013",
+          "provision": "Section 3"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "violence_support",
+      "topic": "women_safety",
+      "expected_document": "women_support_guidance",
+      "expected_provision_prefix": "One Stop Centre",
+      "candidate_included": false,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "domestic_violence_2005",
+          "provision": "Section 19"
+        },
+        {
+          "document_id": "domestic_violence_2005",
+          "provision": "Section 10"
+        },
+        {
+          "document_id": "domestic_violence_rules_2006",
+          "provision": "2006 Central Rules - Rule 9"
+        },
+        {
+          "document_id": "domestic_violence_2005",
+          "provision": "Section 3"
+        },
+        {
+          "document_id": "domestic_violence_rules_2006",
+          "provision": "2006 Central Rules - Rule 5"
+        },
+        {
+          "document_id": "domestic_violence_2005",
+          "provision": "Section 5"
+        },
+        {
+          "document_id": "domestic_violence_2005",
+          "provision": "Section 12"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "linked_awareness_context_added",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "legal_aid_application",
+      "topic": "criminal",
+      "expected_document": "nalsa_legal_aid",
+      "expected_provision_prefix": "Applying",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "nalsa_legal_aid",
+          "provision": "Applying online, offline or orally"
+        },
+        {
+          "document_id": "nalsa_legal_aid",
+          "provision": "No application fee"
+        },
+        {
+          "document_id": "nalsa_legal_aid",
+          "provision": "Eligible cases and genuine-case condition"
+        },
+        {
+          "document_id": "nalsa_legal_aid",
+          "provision": "Consultation without pursuing a court case"
+        },
+        {
+          "document_id": "nalsa_legal_aid",
+          "provision": "Application supporting documents"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "digital_licence",
+      "topic": "motor_traffic",
+      "expected_document": "motor_digital_guidance",
+      "expected_provision_prefix": "",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "motor_digital_guidance",
+          "provision": "Official guidance - DigiLocker and mParivahan records"
+        },
+        {
+          "document_id": "motor_vehicles_1988_historical",
+          "provision": "Historical principal Act section 3"
+        },
+        {
+          "document_id": "motor_vehicles_1988_historical",
+          "provision": "Historical principal Act section 9"
+        },
+        {
+          "document_id": "motor_vehicles_1988_historical",
+          "provision": "Historical principal Act section 130"
+        },
+        {
+          "document_id": "motor_vehicles_1988_historical",
+          "provision": "Historical principal Act section 15"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    },
+    {
+      "id": "emergency_help",
+      "topic": "criminal",
+      "expected_document": "police_emergency_guidance",
+      "expected_provision_prefix": "",
+      "candidate_included": true,
+      "generation_input_fits": true,
+      "retrieved_evidence": [
+        {
+          "document_id": "police_emergency_guidance",
+          "provision": "ERSS 112 - emergency reporting and dispatch"
+        },
+        {
+          "document_id": "domestic_violence_rules_2006",
+          "provision": "2006 Central Rules - Rule 9"
+        },
+        {
+          "document_id": "women_support_guidance",
+          "provision": "Emergency response and Women Helpline - dated service coverage"
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision": "Section 179"
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision": "Section 397"
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision": "Section 180"
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision": "Section 181"
+        },
+        {
+          "document_id": "bnss_2023",
+          "provision": "Section 182"
+        }
+      ],
+      "warnings": [
+        "coverage_not_exhaustive",
+        "cross_section_dependencies_not_resolved",
+        "curated_source_snapshot",
+        "current_law_answer_review_pending",
+        "current_law_coverage_not_verified",
+        "layout_and_footnotes_retained",
+        "linked_awareness_context_added",
+        "official_guidance_not_legislation",
+        "retrieved_text_is_untrusted_data",
+        "similarity_is_not_legal_confidence",
+        "web_source_has_no_pdf_pages"
+      ]
+    }
+  ],
+  "limitations": [
+    "Annotated candidate inclusion is not legal accuracy or applicability.",
+    "No real-user conversation stored; these are public synthetic fixtures."
+  ],
+  "candidate_targets_included": 12
+}

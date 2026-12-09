@@ -1,0 +1,209 @@
+{
+  "recorded_at_utc": "2026-12-09T05:51:03.089022+00:00",
+  "documents": [
+    {
+      "document_id": "model_tenancy_2021",
+      "corpus_id": "bf2f1c73f8434db441b1257dded2531020fd23687a24c67c07f814f79311f82b",
+      "sha256": "e83830bf8826328bb6f421a83b8def8b793d4bc8ab2603932ab179544036982c",
+      "source_url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+      "units": 30,
+      "input_tokens": 7762,
+      "max_chunk_tokens": 1006,
+      "topics": [
+        "rental"
+      ]
+    },
+    {
+      "document_id": "consumer_ecommerce_2020",
+      "corpus_id": "10e47d97abe15a41aa2e82e95a2c2990ab8edf21af6cd40f02db6840ba16d590",
+      "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c",
+      "source_url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+      "units": 3,
+      "input_tokens": 841,
+      "max_chunk_tokens": 402,
+      "topics": [
+        "consumer"
+      ]
+    },
+    {
+      "document_id": "consumer_ecommerce_2021",
+      "corpus_id": "960502471035370e9dcd2e89fca467863eb5a5d28d807c9bb77c087cccac0acc",
+      "sha256": "a7db1f7a8c900e0bc9c7fcb1f2921130ff85e6fac517fb5222efcf76cf559654",
+      "source_url": "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20(E-Commerce)%20(Amendment)%20Rules,%202021_1732704241.pdf",
+      "units": 1,
+      "input_tokens": 544,
+      "max_chunk_tokens": 544,
+      "topics": [
+        "consumer"
+      ]
+    },
+    {
+      "document_id": "consumer_ecommerce_corrigendum",
+      "corpus_id": "01fcda33aafea042f99db5cd3e77620624b30c20e10eb94e4c3247d2619ad068",
+      "sha256": "47f56d66c0df51a58694acb8b2833714bd65a85bd781161535708dfa59fb2086",
+      "source_url": "https://consumeraffairs.gov.in/public/upload/files/Corrigendum%20to%20e%20commerce%20rules_1732704181.pdf",
+      "units": 1,
+      "input_tokens": 537,
+      "max_chunk_tokens": 537,
+      "topics": [
+        "consumer"
+      ]
+    },
+    {
+      "document_id": "cyber_financial_fraud",
+      "corpus_id": "e35b0d761fbccfd90140d5b0717030239e901f2c1a72314bbf9b0ea58cc0c82e",
+      "sha256": "02657b3685fdf1445fd198d7a4570b1f5545a86dd8aea85cb466e5c6aa4a9344",
+      "source_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Financial%20Fraud%20Brochures%20final%2001.pdf",
+      "units": 6,
+      "input_tokens": 1357,
+      "max_chunk_tokens": 256,
+      "topics": [
+        "cyber_digital",
+        "consumer"
+      ]
+    },
+    {
+      "document_id": "cyber_matrimonial_fraud",
+      "corpus_id": "208dd0f5a48ff146140726f9394ef90ec9538cfacb2c43813eacce98f15e3bce",
+      "sha256": "bf0982afbd3147dcc59f81035f250f759b2e7d15e2d6044c4ddd39f407db1e42",
+      "source_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Matrimonial%20fraud%20brochure%20final%2003.pdf",
+      "units": 4,
+      "input_tokens": 632,
+      "max_chunk_tokens": 198,
+      "topics": [
+        "cyber_digital",
+        "women_safety"
+      ]
+    },
+    {
+      "document_id": "cyber_social_media",
+      "corpus_id": "f1b4ff7a7c51baacbf4811e1a4e9109927dcb8199e6d101effcddc43425674e5",
+      "sha256": "2eff46550a77c2208afb193c6af21b12d40944b48ee5972c638c58783ea59199",
+      "source_url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Safe%20Use%20of%20social%20Media%20Platform%20Brochure%20final%2004.pdf",
+      "units": 3,
+      "input_tokens": 460,
+      "max_chunk_tokens": 178,
+      "topics": [
+        "cyber_digital"
+      ]
+    },
+    {
+      "document_id": "tenancy_scope",
+      "corpus_id": "bfc20047fb51947f3fbab4fbc4720f9cedc89c8a08bcb4296ea90c912c566dcf",
+      "sha256": "5c281173424480202f33410a216fd2f58f037aff51cefcdf5bb61854efe13b2d",
+      "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1779681&lang=1&reg=3",
+      "units": 1,
+      "input_tokens": 265,
+      "max_chunk_tokens": 265,
+      "topics": [
+        "rental"
+      ]
+    },
+    {
+      "document_id": "nch_consumer_faq",
+      "corpus_id": "30bd60a08bfaaaa9cacef64ce8d40708f26745c66de5b4f026407a66dafc178b",
+      "sha256": "c54ac87fcd7f434df35ece383f76a1444605400038fa9aeb54a2858b424e7cdf",
+      "source_url": "https://www.consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+      "units": 29,
+      "input_tokens": 2783,
+      "max_chunk_tokens": 241,
+      "topics": [
+        "consumer"
+      ]
+    },
+    {
+      "document_id": "nch_help",
+      "corpus_id": "38eb5f1bd8ecec5cafe9aa1d60b10dd90695036cbc0d7a7c91196538633d1055",
+      "sha256": "daf28d7037fac84f8a9859d093b8f5f082528432a15a3096b68d469a83504c3d",
+      "source_url": "https://www.consumerhelpline.gov.in/public/about",
+      "units": 6,
+      "input_tokens": 523,
+      "max_chunk_tokens": 220,
+      "topics": [
+        "consumer"
+      ]
+    },
+    {
+      "document_id": "motor_digital_guidance",
+      "corpus_id": "66330123f7eea610e32bf14a4fa5d924570f26af45335cf3337dc8b1d51baaeb",
+      "sha256": "f78070cd36df2cc9a8f39be3d12675c8548815c71419b8c35edc71d94a088171",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1595070&lang=2&reg=3",
+      "units": 1,
+      "input_tokens": 256,
+      "max_chunk_tokens": 256,
+      "topics": [
+        "motor_traffic"
+      ]
+    },
+    {
+      "document_id": "cyber_reporting_guidance",
+      "corpus_id": "d21e0cc4075e086c2f69775f1191c37e9b91e24ed98da904a612e44cf50f2f5c",
+      "sha256": "1ccc0d492689be38c199c64774730b518099519def90879ca19127574f51c2b7",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226441&lang=1&reg=1",
+      "units": 3,
+      "input_tokens": 137,
+      "max_chunk_tokens": 61,
+      "topics": [
+        "cyber_digital"
+      ]
+    },
+    {
+      "document_id": "women_support_guidance",
+      "corpus_id": "3e527d2bbf3bc5826b6d948b43ee0924a86c11b07bf6228d0dea6106f99cf17b",
+      "sha256": "69c483ac62d7e98bd3727738509164606a2b5bba02b01377f6abab471625a409",
+      "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203027&lang=1&reg=3",
+      "units": 2,
+      "input_tokens": 188,
+      "max_chunk_tokens": 96,
+      "topics": [
+        "women_safety",
+        "criminal"
+      ]
+    },
+    {
+      "document_id": "women_workplace_guidance",
+      "corpus_id": "9145ecf68bf58cae844fe5a09fed0a051359ad3c68001cdf377362565f27bb01",
+      "sha256": "a953525c0ef0738f0baf64db467821a719ff00a028b7d230af9541a5916e9655",
+      "source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157323&id=157323&lang=1&reg=3",
+      "units": 2,
+      "input_tokens": 464,
+      "max_chunk_tokens": 364,
+      "topics": [
+        "women_safety"
+      ]
+    },
+    {
+      "document_id": "nalsa_legal_aid",
+      "corpus_id": "ea35d1c3c76a91bd3ef1345646883d4623665b923f679ef71a140219ad979717",
+      "sha256": "c2a0d42813da9d7661d838c8afe53baf705cf71ebde5a319fe64dd66f64b36f5",
+      "source_url": "https://nalsa.gov.in/legal-aid/",
+      "units": 7,
+      "input_tokens": 1007,
+      "max_chunk_tokens": 292,
+      "topics": [
+        "criminal",
+        "women_safety"
+      ]
+    },
+    {
+      "document_id": "police_emergency_guidance",
+      "corpus_id": "3e42650d0c36dbacf116f55eef1f392bf739f937a128c094d8565ca2512439c4",
+      "sha256": "59ae03b5778c40fa4172dd91b1d6a91e94774ced6c94c28dd4f1c59186e3916e",
+      "source_url": "https://www.mha.gov.in/index.php/hi/nirbhayaerss-section",
+      "units": 1,
+      "input_tokens": 279,
+      "max_chunk_tokens": 279,
+      "topics": [
+        "criminal",
+        "women_safety"
+      ]
+    }
+  ],
+  "total_documents": 16,
+  "total_units": 100,
+  "input_tokens": 18035,
+  "new_embedding_requests": 0,
+  "database_imported": false,
+  "embedding_complete": false,
+  "public_activation": false
+}

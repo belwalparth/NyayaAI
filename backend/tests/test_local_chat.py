@@ -37,8 +37,8 @@ def test_local_chat_includes_eligible_pinned_vectors_and_manual_sections(monkeyp
     monkeypatch.delenv("VERCEL", raising=False)
     selected = reviewed_collections()
     corpora = {c.corpus_id: c for collection in selected for c in collection.corpora}
-    assert len(corpora) == 36
-    assert sum(len(c.chunks) for c in corpora.values()) == 371
+    assert len(corpora) == 52
+    assert sum(len(c.chunks) for c in corpora.values()) == 471
     assert all(p.source.document_id != "registration_1908" for c in corpora.values() for p in c.sections)
     assert select_collections("auto", selected) == selected
     for topic, required, excluded in [
@@ -53,9 +53,10 @@ def test_local_chat_includes_eligible_pinned_vectors_and_manual_sections(monkeyp
     info = coverage()
     assert info["local_preview"] and len(info["topics"]) == 6
     assert all(t["available"] for t in info["topics"])
-    assert len(info["documents"]) == 36
-    assert "state-specific changes" in info["scope_notice"]
-    assert next(t for t in info["topics"] if t["id"] == "rental")["document_count"] == 1
+    assert len(info["documents"]) == 52
+    assert "nonbinding tenancy model" in info["scope_notice"]
+    assert "state-specific review" in info["scope_notice"]
+    assert next(t for t in info["topics"] if t["id"] == "rental")["document_count"] == 3
 
 
 def test_cert_in_sources_render_without_allowing_lookalike_hosts():

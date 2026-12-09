@@ -98,7 +98,7 @@ def coverage() -> dict:
     documents = {c.corpus_id: c.sections[0].source for collection in collections for c in collection.corpora}
     return {
         "local_preview": preview,
-        "scope_notice": ("The Registration Act source is temporarily unavailable while we check its state-specific changes. Renting coverage is limited."
+        "scope_notice": ("Renting sources include a nonbinding tenancy model; state/UT law and your agreement determine applicability. The Registration Act source remains unavailable pending its state-specific review."
                          if preview else ""),
         "active_domains": list(active), "planned_domains": [t for t in topics if t not in active],
         "topics": [{"id": topic, "label": label, "available": topic in active,

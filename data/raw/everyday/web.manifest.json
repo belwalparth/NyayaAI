@@ -1,0 +1,506 @@
+{
+  "version": "official-web-guidance-1",
+  "documents": [
+    {
+      "source": {
+        "document_id": "tenancy_scope",
+        "title": "MoHUA/PIB - State/UT tenancy laws and Model Tenancy Act adoption",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - general State/UT governance and model-law distinction; not a state-specific deposit rule",
+        "source_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1779681&lang=1&reg=3",
+        "source_listing_url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1779681&lang=1&reg=3",
+        "local_filename": "everyday/tenancy_scope.html",
+        "sha256": "5c281173424480202f33410a216fd2f58f037aff51cefcdf5bb61854efe13b2d",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "5a6c12bd718a4c9fe5cfe19ca09017a92926e24751eed06c12d045334bd9b065",
+      "units": [
+        {
+          "provision_label": "Official scope guidance - tenancy remains governed by State/UT law",
+          "start": 1541,
+          "end": 2853,
+          "text_sha256": "654c4abecc8dd42c79abab24ebbeb2fde66330bde3936326321a16daddbb272c"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "nch_consumer_faq",
+        "title": "National Consumer Helpline - selected Consumer Protection FAQs",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+        "source_listing_url": "https://www.consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+        "local_filename": "everyday/nch_consumer_faq.html",
+        "sha256": "c54ac87fcd7f434df35ece383f76a1444605400038fa9aeb54a2858b424e7cdf",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "9be116101fade7fa3b78598acd893bdabe220ccc30b8565c1e3ea77fa152bfb1",
+      "units": [
+        {
+          "provision_label": "NCH FAQ 3 - Who is a consumer?",
+          "start": 1827,
+          "end": 2328,
+          "text_sha256": "ffa612f61bb41932aee1ad686bfd64d238cb879ff364c5dee0eabb2a4b68279c"
+        },
+        {
+          "provision_label": "NCH FAQ 4 - Who is a not a consumer?",
+          "start": 2328,
+          "end": 2790,
+          "text_sha256": "d7bf1b6e78c382f447f1ae828c9f847f90fc14799d717308bb81c2019682b2d1"
+        },
+        {
+          "provision_label": "NCH FAQ 5 - What Consumers Rights are guaranteed under Consumer Protection Act, 2019?",
+          "start": 2790,
+          "end": 3058,
+          "text_sha256": "10ae82e1f999abcc56a568c5f954c3659bea9d77efa349404176dc6d363933d7"
+        },
+        {
+          "provision_label": "NCH FAQ 6 - What are goods?",
+          "start": 3058,
+          "end": 3243,
+          "text_sha256": "673216f7d4ed1e75181f7be3c4665834feef1dbe221cd118f3481721efd85075"
+        },
+        {
+          "provision_label": "NCH FAQ 7 - Who can make complaint?",
+          "start": 3243,
+          "end": 3683,
+          "text_sha256": "e9c3995d195860869400a67762f87625c59671b5aba5efb86febc5faf3c2007c"
+        },
+        {
+          "provision_label": "NCH FAQ 11 - Where the complaint can be filed?",
+          "start": 4419,
+          "end": 4723,
+          "text_sha256": "fec82f8b2f2bf72de193229c9f9af5336bda7cfc9a4dbbcaccaad8302516fc75"
+        },
+        {
+          "provision_label": "NCH FAQ 12 - What is meant by ‘deficiency’ under the Act?",
+          "start": 4723,
+          "end": 5297,
+          "text_sha256": "1c9b37f2018e581284149d7d1fbe3888523350f192be015b56537d105d3ffa84"
+        },
+        {
+          "provision_label": "NCH FAQ 13 - What is an unfair contract?",
+          "start": 5297,
+          "end": 6351,
+          "text_sha256": "f085b501dc49495c5abcba2d891069e85a9bdf9fc3fa97eaa0e984cefe60fd91"
+        },
+        {
+          "provision_label": "NCH FAQ 14 - What is a misleading advertisement?",
+          "start": 6351,
+          "end": 6888,
+          "text_sha256": "cfb48a0627da19f530e8b347be29d7c1fa30422f618addde425518d95e111006"
+        },
+        {
+          "provision_label": "NCH FAQ 16 - What is e- Commerce?",
+          "start": 7043,
+          "end": 7205,
+          "text_sha256": "339223f39bd9f46048b897bdbe69e34ca4d24a0c97d2097571495c86217f8169"
+        },
+        {
+          "provision_label": "NCH FAQ 17 - What is an e commerce entity?",
+          "start": 7205,
+          "end": 7480,
+          "text_sha256": "809d9a82e7bdad99c52867b3f30d80bb6f357f18f2076fc918e1d48f95f07d66"
+        },
+        {
+          "provision_label": "NCH FAQ 25 - Who is a product seller?",
+          "start": 9183,
+          "end": 10351,
+          "text_sha256": "4aada075b48aae44ceda735a92ba9b06506d1b75b423bbd51f47ce78bdfff858"
+        },
+        {
+          "provision_label": "NCH FAQ 26 - What is product liability?",
+          "start": 10351,
+          "end": 10624,
+          "text_sha256": "cc1810666b82d86ddb117d3c1de1a7cdd669c0a6290a9d417742107a921fa42d"
+        },
+        {
+          "provision_label": "NCH FAQ 27 - What is \"product liability action\"?",
+          "start": 10624,
+          "end": 10850,
+          "text_sha256": "f0c5b7e98b75b98d3728af08aa713c9e7cd0db9a2cd5511535a355492ee3ca79"
+        },
+        {
+          "provision_label": "NCH FAQ 28 - What is meant by ‘Harm’?",
+          "start": 10850,
+          "end": 11505,
+          "text_sha256": "33c75bb6765026bb8e86430c517a1ca095cbe2a16fb3c311e3568e5444878cf0"
+        },
+        {
+          "provision_label": "NCH FAQ 29 - Can I claim compensation if the product itself is damaged?",
+          "start": 11505,
+          "end": 11656,
+          "text_sha256": "4f2395549bc598bed0eaaf45a31fdfbd0738b4e149108fa5684ecf46f5d990fb"
+        },
+        {
+          "provision_label": "NCH FAQ 30 - Who all can be liable in a product liability action?",
+          "start": 11656,
+          "end": 11777,
+          "text_sha256": "da192ee585c11242150caf02ae987e9366a528e8682b00d8f67420afd8414d7c"
+        },
+        {
+          "provision_label": "NCH FAQ 31 - What grounds can I claim compensation product manufacturer?",
+          "start": 11777,
+          "end": 12453,
+          "text_sha256": "e1cda44d0e26301f1a12a2af2c3b58df908551ebbfe45bba5ca7583145ea34df"
+        },
+        {
+          "provision_label": "NCH FAQ 32 - When can I claim compensation from product service provider?",
+          "start": 12453,
+          "end": 13152,
+          "text_sha256": "e5298d90b5f75a71015a26f24c8eed0827ac356e4fd19c9f16df7d0c8b989dd7"
+        },
+        {
+          "provision_label": "NCH FAQ 33 - When can I claim compensation from seller?",
+          "start": 13152,
+          "end": 14420,
+          "text_sha256": "762b56f08b5834506623abe9cd17a78e13ca258fa9c5825bf69476981c22ea6a"
+        },
+        {
+          "provision_label": "NCH FAQ 34 - What is the defence available in a product liability action?",
+          "start": 14420,
+          "end": 15505,
+          "text_sha256": "4bdb3a221fe7de57fb39401e9d107333564a2b205899bd7e57e9f29b1739b36f"
+        },
+        {
+          "provision_label": "NCH FAQ 35 - What is the procedure for filing the complaint before Consumer Commission?",
+          "start": 15505,
+          "end": 16145,
+          "text_sha256": "e3a5f1e6ae5fc368d7a2f73132418dca26fd6397dec8c56f2dbdfa59d1fc7ba3"
+        },
+        {
+          "provision_label": "NCH FAQ 36 - Can a consumer complaint be resolved through mediation?",
+          "start": 16145,
+          "end": 16516,
+          "text_sha256": "44dece416cc54d12675b890da4f8d6bb79f75a48a2e70c4496e13db324714515"
+        },
+        {
+          "provision_label": "NCH FAQ 37 - Is there any fee to be paid for Mediation?",
+          "start": 16516,
+          "end": 16609,
+          "text_sha256": "8147cea16aa9b5e866be247012a3c1f9cb943aeae6c297addb4f01d1f99698d5"
+        },
+        {
+          "provision_label": "NCH FAQ 38 - Can appeal be filed after settlement through mediation?",
+          "start": 16609,
+          "end": 16735,
+          "text_sha256": "65eecd1dd1661fea95f4312ae8780513c2f292a7107c34702b93dce962c48581"
+        },
+        {
+          "provision_label": "NCH FAQ 39 - Does consumer need an advocate to represent his case in the Commission?",
+          "start": 16735,
+          "end": 17183,
+          "text_sha256": "87038b7c10e1d420004f01e2b27e288b980e25e8e0f1dbd4db8ad5fc74024c2f"
+        },
+        {
+          "provision_label": "NCH FAQ 40 - What particulars should be furnished in the complaint?",
+          "start": 17183,
+          "end": 17458,
+          "text_sha256": "e56d45c562ef7da087f9e42d31347ac93ab1b4ce46a5837d9298f160820536eb"
+        },
+        {
+          "provision_label": "NCH FAQ 41 - What is the time limit for filing the complaint?",
+          "start": 17458,
+          "end": 17787,
+          "text_sha256": "9851a197cf7f34fd8e332be0a713c89ab9b46e57a4f19e71b7c68d60e3141669"
+        },
+        {
+          "provision_label": "NCH FAQ 43 - What reliefs are provided by Consumer Commissions?",
+          "start": 18303,
+          "end": 19172,
+          "text_sha256": "5a145c666e86fbba51efd1647c5884e642bd50c58c79c9acf0f18460a9b050f8"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "nch_help",
+        "title": "National Consumer Helpline - complaints, tracking and limits",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.consumerhelpline.gov.in/public/about",
+        "source_listing_url": "https://www.consumerhelpline.gov.in/public/about",
+        "local_filename": "everyday/nch_help.html",
+        "sha256": "daf28d7037fac84f8a9859d093b8f5f082528432a15a3096b68d469a83504c3d",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "4efe62122d747c2ba23c2afe0aa3af82d20d753dab6b767eb43c073c2bf9c4f8",
+      "units": [
+        {
+          "provision_label": "NCH grievance FAQ 2",
+          "start": 2225,
+          "end": 2333,
+          "text_sha256": "c8ce9c31f42017f246d791e32acc2be8776b83d54fce7ed8d5dab403043f297a"
+        },
+        {
+          "provision_label": "NCH grievance FAQ 3",
+          "start": 2333,
+          "end": 3318,
+          "text_sha256": "ab479c78431f39849613ea27c4228c6e744c8a449e50458e77df7bb4260babf0"
+        },
+        {
+          "provision_label": "NCH grievance FAQ 5",
+          "start": 4111,
+          "end": 4564,
+          "text_sha256": "b7a0262b7aaf42223dc7a28aec425dd8b2c4b8f11933446d244bb2700123a8aa"
+        },
+        {
+          "provision_label": "NCH grievance FAQ 6",
+          "start": 4564,
+          "end": 4740,
+          "text_sha256": "eb4221d57db2568d73adfa01ab9197605c7de868c923dcce15fa09d834336ebc"
+        },
+        {
+          "provision_label": "NCH grievance FAQ 7",
+          "start": 4740,
+          "end": 5003,
+          "text_sha256": "3a6beeee4bcf3c36d16792543c05e3697caeac94243816bae1db2e0f2f592f44"
+        },
+        {
+          "provision_label": "NCH grievance FAQ 8",
+          "start": 5003,
+          "end": 5422,
+          "text_sha256": "992564af2002dc5ea1e0694fcb4e3f2a76f584d8c323adf086ee1a4f1cbbbfda"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "motor_digital_guidance",
+        "title": "MoRTH/PIB - recognition and validation of digital driving documents",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1595070&lang=2&reg=3",
+        "source_listing_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1595070&lang=2&reg=3",
+        "local_filename": "everyday/motor_digital_guidance.html",
+        "sha256": "f78070cd36df2cc9a8f39be3d12675c8548815c71419b8c35edc71d94a088171",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "a7777e274cdfa308d0f14ab8850399e16b6bf20aba415e0c40b2f29e735992ba",
+      "units": [
+        {
+          "provision_label": "Official guidance - DigiLocker and mParivahan records",
+          "start": 948,
+          "end": 2199,
+          "text_sha256": "0bb2c5e23da031516b622da17909b1f4c850194b9fa14730456f4090057afec3"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "cyber_reporting_guidance",
+        "title": "MHA/PIB - cybercrime reporting and 1930, 11 February 2026",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226441&lang=1&reg=1",
+        "source_listing_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226441&lang=1&reg=1",
+        "local_filename": "everyday/cyber_reporting_guidance.html",
+        "sha256": "1ccc0d492689be38c199c64774730b518099519def90879ca19127574f51c2b7",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "aeaa5f5d6924b47ba0ad8d0a85dbb5842b62986e6f33ebe697a70f7db579a8e0",
+      "units": [
+        {
+          "provision_label": "NCRP reporting route",
+          "start": 822,
+          "end": 1083,
+          "text_sha256": "a0f03135f759b62796729e35205c957f65b9c55bed19e5d9951ec1a6b84c2ea3"
+        },
+        {
+          "provision_label": "Financial cyber-fraud immediate reporting system",
+          "start": 1083,
+          "end": 1299,
+          "text_sha256": "99324fb025c55c0a7f80bf3d192c1a5324d82c7afc567a232b05c0ba20f4ab7e"
+        },
+        {
+          "provision_label": "Cyber helpline 1930",
+          "start": 1445,
+          "end": 1559,
+          "text_sha256": "24f8cba9d9e526ea1011f2377c3dbb4c7cc085d685f0eeeffff80441e9d717eb"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "women_support_guidance",
+        "title": "MWCD/PIB - One Stop Centres and women in distress, 12 December 2025",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203027&lang=1&reg=3",
+        "source_listing_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203027&lang=1&reg=3",
+        "local_filename": "everyday/women_support_guidance.html",
+        "sha256": "69c483ac62d7e98bd3727738509164606a2b5bba02b01377f6abab471625a409",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "7d416df8b6ba4a26f722410b42027a37d98e8c53b8ae300995efd31669c067e3",
+      "units": [
+        {
+          "provision_label": "One Stop Centre - medical, legal, shelter, police and counselling support",
+          "start": 5889,
+          "end": 6384,
+          "text_sha256": "d53713b7a4ad0e26058f9ec7505198c4c356e2c374f1d1b5d897f66507c6ea8f"
+        },
+        {
+          "provision_label": "Emergency response and Women Helpline - dated service coverage",
+          "start": 6780,
+          "end": 7191,
+          "text_sha256": "d1c258025c2d352da7bdd2ef8a765c4c677921f2b1f1c526cada717382190d59"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "women_workplace_guidance",
+        "title": "MWCD/PIB - workplace protections and SHe-Box official explainer",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157323&id=157323&lang=1&reg=3",
+        "source_listing_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157323&id=157323&lang=1&reg=3",
+        "local_filename": "everyday/women_workplace_guidance.html",
+        "sha256": "a953525c0ef0738f0baf64db467821a719ff00a028b7d230af9541a5916e9655",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "d975bfc393e1e7e5465a7cd21fe396ba034f3f9742efec840a015f8e212d730b",
+      "units": [
+        {
+          "provision_label": "Employer prevention and awareness duties",
+          "start": 5727,
+          "end": 6323,
+          "text_sha256": "98ac583afb7bebc6d118196b8be5a7c432aeb018b79794270c5b7e9812a78832"
+        },
+        {
+          "provision_label": "SHe-Box complaint routing and tracking",
+          "start": 9080,
+          "end": 11031,
+          "text_sha256": "d523423649da810222f4864857d5b8c14f7ac4072660bfebaf1ac0843440538b"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "nalsa_legal_aid",
+        "title": "NALSA - practical legal-aid services and application guidance",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://nalsa.gov.in/legal-aid/",
+        "source_listing_url": "https://nalsa.gov.in/legal-aid/",
+        "local_filename": "everyday/nalsa_legal_aid.html",
+        "sha256": "c2a0d42813da9d7661d838c8afe53baf705cf71ebde5a319fe64dd66f64b36f5",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "473d531affb6490bc2b23316cedcabb4b68966b6362c34408faeb86bba470226",
+      "units": [
+        {
+          "provision_label": "Services included in legal aid",
+          "start": 3425,
+          "end": 5021,
+          "text_sha256": "4e12d7300fb73fc8fb9519ecdfeba9b14ee5620aba872eb2e6f3f186196edc4b"
+        },
+        {
+          "provision_label": "Eligible cases and genuine-case condition",
+          "start": 5436,
+          "end": 5956,
+          "text_sha256": "4fc089b06acfed85c219c02e65f13da28bb78028dd43d58fb17e732347b56a4a"
+        },
+        {
+          "provision_label": "Consultation without pursuing a court case",
+          "start": 6496,
+          "end": 6680,
+          "text_sha256": "a035231dc35050fd045b5213a8776b07725486c6c54fae9aa21bfb6247cc1319"
+        },
+        {
+          "provision_label": "Where to approach for legal aid",
+          "start": 11686,
+          "end": 12701,
+          "text_sha256": "5d457ee40b9dd951abfa702562cd6d95a0981f82624c1b4900e823f641b172e8"
+        },
+        {
+          "provision_label": "Applying online, offline or orally",
+          "start": 12701,
+          "end": 13812,
+          "text_sha256": "784c4d4a75ddf17d1a3e9215417f102d8c5609eadac5b6ce93634a44147d9fdc"
+        },
+        {
+          "provision_label": "Application supporting documents",
+          "start": 13812,
+          "end": 14275,
+          "text_sha256": "3e24510e77bf72868e2d300591b3bbdd8c4067f4431a71147ff53981cd8678e8"
+        },
+        {
+          "provision_label": "No application fee",
+          "start": 14275,
+          "end": 14658,
+          "text_sha256": "79b4bd0a0d1f120696cedfeabc801c249375ba0f5d12410cfe14ea32c13761a7"
+        }
+      ]
+    },
+    {
+      "source": {
+        "document_id": "police_emergency_guidance",
+        "title": "Ministry of Home Affairs - Emergency Response Support System 112",
+        "act_number": "Official guidance",
+        "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+        "source_url": "https://www.mha.gov.in/index.php/hi/nirbhayaerss-section",
+        "source_listing_url": "https://www.mha.gov.in/index.php/hi/nirbhayaerss-section",
+        "local_filename": "everyday/police_emergency_guidance.html",
+        "sha256": "59ae03b5778c40fa4172dd91b1d6a91e94774ced6c94c28dd4f1c59186e3916e",
+        "acquired_at": null,
+        "verified_at": "2026-12-09T05:49:20.987406+00:00",
+        "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+        "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established"
+      },
+      "index_ready": true,
+      "answer_activation_approved": false,
+      "text_sha256": "cc65ee3c4b4be16284b13af03cbd46f8e055906cc37e84efc040325439d9544e",
+      "units": [
+        {
+          "provision_label": "ERSS 112 - emergency reporting and dispatch",
+          "start": 828,
+          "end": 2213,
+          "text_sha256": "ec3b8d48643d1e6888bf13756ebbb91cd2ec3c3bbb4c9a83f9e352e69c82f570"
+        }
+      ]
+    }
+  ]
+}

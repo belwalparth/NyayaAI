@@ -17,6 +17,12 @@ class ContextRule:
 
 
 RULES = (
+    ContextRule("model_tenancy_2021", (), ("Model clause 1 (State/UT adoption required)",
+                                         "Model clause 2 (State/UT adoption required)",
+                                         "Model clause 3 (State/UT adoption required)")),
+    ContextRule("model_tenancy_2021", ("Model clause 15 (State/UT adoption required)",),
+                ("Model Second Schedule - repair responsibilities (State/UT adoption required)",)),
+    ContextRule("consumer_ecommerce_2020", (), ("2020 E-Commerce Rule 2 - scope and exceptions",)),
     ContextRule("domestic_violence_2005", (), ("Section 3", "Section 5", "Section 12")),
     ContextRule("posh_2013", (), ("Section 2", "Section 9")),
     ContextRule("pocso_2012", (), ("Section 2", "Section 19", "Section 24")),

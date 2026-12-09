@@ -1,4 +1,6 @@
 *.pdf binary
+# Web snapshot checksums must survive checkout without newline conversion.
+data/raw/everyday/*.html -text
 data/processed/motor_vehicles*.jsonl text eol=lf
 # Preserve the exact bytes used in approved corpus and benchmark checksums.
 data/processed/consumer_protection_2019.pages.jsonl -text whitespace=trailing-space,space-before-tab,cr-at-eol

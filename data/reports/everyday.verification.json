@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-09",
+  "environment": "Local Docker API/frontend, PostgreSQL/pgvector and Chrome at http://localhost:3000",
+  "active_snapshots": 52,
+  "active_chunks": 471,
+  "new_snapshots": 16,
+  "new_vectors": 100,
+  "source_embedding_input_tokens": 18035,
+  "source_embedding_requests": 100,
+  "stored_recheck": { "complete": true, "pending": 0, "new_embedding_requests": 0 },
+  "tests": { "backend_passed": 178, "backend_database_integration": true, "frontend_passed": 14, "frontend_skipped": 2, "frontend_skip_reason": "Disposable test account database connection not supplied", "typecheck": "passed", "lint": "passed", "production_build": "passed" },
+  "retrieval": { "synthetic_cases": 14, "query_embedding_tokens": 223, "annotated_new_candidates_found": 12, "all_generation_inputs_fit": true, "misses": ["online_returns: inventory-sale provision instead of annotated seller provision", "violence_support: existing DV sources instead of new OSC excerpt"], "report": "everyday.retrieval.json" },
+  "browser": {
+    "coverage_status": 200,
+    "real_synthetic_generation_requests": 3,
+    "deposit_general_scope": "Cited model guidance distinguishes two-month model limit from nationwide obligation",
+    "deposit_missing_location": "Cited general model/state-adoption guidance, no individual state-law verdict",
+    "digital_documents": "Answered with official DigiLocker/mParivahan webpage citation, no PDF page fragment, Official webpage label",
+    "submitted_question_offset_px": 12.46875,
+    "reported_embedding_tokens": 62,
+    "reported_generation_input_tokens": 26582,
+    "reported_generation_output_tokens": 703,
+    "claim_support_independently_verified": false
+  },
+  "limitations": [
+    "A first retrieval probe was interrupted by service refresh before producing a report; it is not counted as a completed result.",
+    "Initial tests inherited runtime preview/proxy-secret settings; final combined suite explicitly isolated both and passed.",
+    "Image-only job/manual PDFs and incomplete-extraction 2026 e-commerce PDF remain excluded.",
+    "No state-specific tenancy corpus, full current-law consolidation, general legal-accuracy benchmark or resolution of all retrieval failures.",
+    "No new production deployment, hosted activation or raw real-user conversation storage."
+  ]
+}

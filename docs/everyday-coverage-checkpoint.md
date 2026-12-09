@@ -1,5 +1,7 @@
 # Everyday coverage expansion checkpoint — paused 2026-12-07
 
+**Resumed 2026-12-09:** the user requested indexing the saved progress. The usable batch is now indexed and connected locally; see [everyday local index](everyday-local-index.md) and the latest Plan entry. The text below preserves the historical pause state and research findings.
+
 User requested a substantial everyday-coverage increase, then explicitly asked to save and stop for low context. Do not resume source/index/model work until asked. This is partial work, not a completed milestone or a claim that the local deposit question is fixed.
 
 ## Confirmed diagnosis and baseline

@@ -1,6 +1,5 @@
 """Checksum-pinned official webpages, with exact extracted-text offsets, not PDF pages."""
 
-from dataclasses import asdict
 from hashlib import sha256
 from html.parser import HTMLParser
 import json
@@ -56,6 +55,8 @@ def load_web_guidance(path: Path = MANIFEST) -> tuple[Corpus, ...]:
             if source.document_id in seen or entry["answer_activation_approved"] is not False:
                 raise RetrievalError("Duplicate web source or public activation is not allowed.")
             seen.add(source.document_id)
+            if entry.get("index_ready") is not True:
+                raise RetrievalError("Web source boundaries are not approved for indexing.")
             for url in (source.source_url, source.source_listing_url):
                 parsed = urlsplit(url)
                 if parsed.scheme != "https" or not (parsed.hostname or "").endswith((".gov.in", ".nic.in")) or parsed.username or parsed.password:
@@ -64,6 +65,8 @@ def load_web_guidance(path: Path = MANIFEST) -> tuple[Corpus, ...]:
             if not filename.is_relative_to(root) or filename.suffix != ".html":
                 raise RetrievalError("Web snapshots must stay inside the raw source directory.")
             raw = filename.read_bytes()
+            if len(raw) > 5_000_000:
+                raise RetrievalError("Web snapshot exceeds the ingestion size limit.")
             text = html_text(raw)
             digest = sha256(text.encode()).hexdigest()
             if sha256(raw).hexdigest() != source.sha256 or digest != entry["text_sha256"]:
