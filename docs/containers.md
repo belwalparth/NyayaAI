@@ -177,11 +177,13 @@ blank. The final Docker target is now production; Compose explicitly selects
 `development` so local extraction/tests keep their existing behavior. A manual
 development build needs `--target development`.
 
-The production image installs locked runtime dependencies without pytest, runs
-as the non-root app user and contains only the seven active Consumer documents
-and their required artifacts. It builds without runtime credentials or a local
-volume mount. `scripts.verify_production` loads the complete Consumer bundle and
-checks that no extra data/private configuration ships. A failed source hash or
+The production image installs locked runtime dependencies without pytest and runs
+as the non-root app user. Release `everyday-2026-12-09` bundles 52 eligible snapshots
+and 471 chunks across six life sections. A separate build stage filters the public
+evidence allowlist, excluding the quarantined Registration snapshot and unusable
+downloads. It builds without runtime credentials or a local volume mount.
+`scripts.verify_production` verifies the exact file set, every file hash and all
+loaded corpus identities/counts. A failed source hash or
 missing artifact fails the image build rather than failing on the first chat.
 
 The default command is `python -m scripts.start_api`. It starts Uvicorn on
@@ -195,10 +197,16 @@ list from `.env.example` into the Render service.
 
 Set the Render health check path to `/api/health`. This proves only that the
 process is alive: its response deliberately says `readiness_checked: false`.
-`/api/coverage` must load the seven reviewed sources; working answers additionally
+`/api/coverage` must load all 52 enabled snapshots; working answers additionally
 require the Neon corpus tables and embeddings to be transferred and verified.
 The image does not migrate databases, index documents or call OpenAI at startup.
 `API_PROXY_SECRET` protects the question endpoint from direct quota bypass.
+
+The Docker stage sets `API_CORPUS_RELEASE=everyday-2026-12-09`; it requires the
+matching bundled `data/release.json`. Unknown releases and mismatched identities
+fail closed. Leave this variable empty for Consumer-only behavior. Keep
+`API_ENABLE_LOCAL_CORPUS=0` on hosted runtimes; its local-only restriction remains.
+The tenancy model remains nonbinding and state/UT applicability is qualified.
 
 The original Consumer page artifact and expanded question input keep exact bytes
 in Git (`-text` attributes) because their approved checksums include their original

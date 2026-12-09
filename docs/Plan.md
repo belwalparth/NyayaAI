@@ -429,3 +429,10 @@ Paid API reruns: follow the developer's instruction to rerun only required/affec
 
 ## Deferred
 Fine-tuning, multi-agent systems, GraphRAG, automated legal updates, Hindi support, document upload, comprehensive case law, state-specific expansion and Kubernetes. Revisit only after the core system works.
+
+## Production coverage release — 2026-12-09
+
+- [x] Developer approved deploying the larger chat layout and expanded everyday coverage. Frontend deployment `dpl_4GnMac3Lr1Lz5ZrubCPLWZu6k1Bd` is Ready on `https://nyaya-ai-brown.vercel.app`.
+- [x] Prepare an explicit production evidence release (`everyday-2026-12-09`): 52 snapshots, 469 parent sections and 471 chunks/vectors. Preserve local-only preview restrictions, Registration quarantine, unusable-download exclusions and nonbinding/state-specific scope notices. No re-embedding or automatic indexing at startup.
+- [x] Release checks: 55 focused tests passed, five DB-dependent cases skipped; production Docker build passed exact file/hash/identity audit. Network-disabled image exposes all six sections with local preview false. Production image passes read-only readiness against local PostgreSQL for all 52 snapshots. Public-only transfer export contains 52 documents, 469 sections, 471 chunks and 471 existing vectors; zero embedding calls.
+- [ ] Confirm hosted transfer transaction, Render activation and public coverage/answer checks; record actual deployment evidence before marking rollout complete. This release does not establish comprehensive legal coverage or semantic claim-support verification.

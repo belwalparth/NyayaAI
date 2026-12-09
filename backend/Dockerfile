@@ -29,20 +29,20 @@ COPY scripts/ ./scripts/
 USER nyaya
 CMD ["python", "-m", "scripts.extract_document"]
 
-# Render builds the final target by default. Only curated public evidence ships.
-FROM base AS production
+# Assemble the public allowlist separately; rejected snapshots never enter runtime.
+FROM base AS evidence
 COPY backend/ ./backend/
 COPY scripts/ ./scripts/
-COPY ["data/raw/CP Act 2019_1732700731.pdf", "data/raw/consumer_protection_2019.source.json", "./data/raw/"]
-COPY data/raw/consumer_updates/manifest.json \
-     data/raw/consumer_updates/corrigendum-2020.pdf \
-     data/raw/consumer_updates/corrigendum-2020.transcript.txt \
-     data/raw/consumer_updates/commencement-2351.pdf \
-     data/raw/consumer_updates/commencement-2421.pdf \
-     data/raw/consumer_updates/jurisdiction-2021.pdf \
-     data/raw/consumer_updates/fees-2023.pdf \
-     data/raw/consumer_updates/appointments-2026.pdf ./data/raw/consumer_updates/
-COPY data/processed/consumer_protection_2019.pages.jsonl data/processed/consumer_protection_2019.sections.jsonl data/processed/consumer_protection_2019.chunks.jsonl ./data/processed/
+COPY data/raw/ ./data/raw/
+COPY data/processed/ ./data/processed/
+RUN python -m scripts.bundle_production /bundle/data
+
+# Render builds the final target by default. No indexing/model calls at startup.
+FROM base AS production
+ENV API_CORPUS_RELEASE=everyday-2026-12-09
+COPY backend/ ./backend/
+COPY scripts/ ./scripts/
+COPY --from=evidence /bundle/data ./data
 USER nyaya
 RUN python -m scripts.verify_production
 EXPOSE 10000

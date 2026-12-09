@@ -25,7 +25,7 @@ from backend.api.contracts import QuestionRequest, QuestionResponse
 from backend.api.service import AnswerService, ServiceUnavailable, coverage, readiness
 from backend.generation.answers import GenerationError
 from backend.retrieval.corpus import RetrievalError
-from backend.retrieval.collections import TopicUnavailable, local_preview_enabled, reviewed_collections
+from backend.retrieval.collections import TopicUnavailable, expanded_coverage_enabled, reviewed_collections
 
 
 @dataclass(frozen=True)
@@ -154,8 +154,8 @@ def create_app(*, settings: APISettings | None = None, service=None) -> FastAPI:
 
     @asynccontextmanager
     async def lifespan(app):
-        if local_preview_enabled():
-            # Validate/cache pinned local snapshots before accepting browser requests.
+        if expanded_coverage_enabled():
+            # Validate/cache pinned enabled snapshots before accepting browser requests.
             await asyncio.to_thread(reviewed_collections)
         # Explicit worker limit; no unbounded background queue on timed-out requests.
         with ThreadPoolExecutor(max_workers=settings.max_concurrent, thread_name_prefix="nyaya-answer") as pool:

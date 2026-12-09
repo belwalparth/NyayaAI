@@ -12,7 +12,7 @@ from backend.generation.openai_provider import OpenAIGenerator, OpenAISettings
 from backend.retrieval.database import connect_database, register_types
 from backend.retrieval.embeddings import EmbeddingSpec, OpenAIEmbedder, token_counts
 from backend.retrieval.collections import (LOCAL_TOPICS, PUBLIC_TOPICS, local_preview_enabled,
-    reviewed_collections, select_collections, search_collections)
+    expanded_coverage_enabled, reviewed_collections, select_collections, search_collections)
 from backend.retrieval.search import require_ready
 from backend.retrieval.corpus import RetrievalError
 
@@ -93,13 +93,14 @@ class AnswerService:
 def coverage() -> dict:
     collections = reviewed_collections()
     preview = local_preview_enabled()
-    topics = LOCAL_TOPICS if preview else PUBLIC_TOPICS
+    expanded = expanded_coverage_enabled()
+    topics = LOCAL_TOPICS if expanded else PUBLIC_TOPICS
     active = {c.topic: c for c in collections}
     documents = {c.corpus_id: c.sections[0].source for collection in collections for c in collection.corpora}
     return {
         "local_preview": preview,
         "scope_notice": ("Renting sources include a nonbinding tenancy model; state/UT law and your agreement determine applicability. The Registration Act source remains unavailable pending its state-specific review."
-                         if preview else ""),
+                         if expanded else ""),
         "active_domains": list(active), "planned_domains": [t for t in topics if t not in active],
         "topics": [{"id": topic, "label": label, "available": topic in active,
                     "document_count": len(active[topic].corpora) if topic in active else 0}

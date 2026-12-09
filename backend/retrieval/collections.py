@@ -28,6 +28,28 @@ TOPICS.update(women_safety="Women's Safety & Rights", cyber_digital="Cyber & Dig
 LOCAL_TOPICS = {"consumer": "Shopping & Services", "motor_traffic": "Roads & Travel",
                 "rental": "Home & Renting", "women_safety": "Women's Safety & Rights",
                 "cyber_digital": "Cyber & Digital Life", "criminal": "Rights & Police"}
+PRODUCTION_RELEASE = "everyday-2026-12-09"
+RELEASE_PATH = Path("data/release.json")
+
+
+def production_release_enabled() -> bool:
+    """An explicit, bundled production release; never relax the local-preview guard."""
+    release = os.environ.get("API_CORPUS_RELEASE", "")
+    if not release:
+        return False
+    if release != PRODUCTION_RELEASE:
+        raise RetrievalError("Unknown production corpus release.")
+    try:
+        manifest = json.loads(RELEASE_PATH.read_text(encoding="utf-8"))
+        if manifest["release"] != release or len(manifest["corpus_ids"]) != 52 or manifest["chunks"] != 471:
+            raise RetrievalError("Production corpus release manifest differs from the approved bundle.")
+    except (OSError, ValueError, KeyError, TypeError) as exc:
+        raise RetrievalError("Production corpus release requires its verified evidence bundle.") from exc
+    return True
+
+
+def expanded_coverage_enabled() -> bool:
+    return production_release_enabled() or local_preview_enabled()
 
 
 def local_preview_enabled() -> bool:
@@ -64,16 +86,22 @@ class LegalCollection:
 
 
 def reviewed_collections() -> tuple[LegalCollection, ...]:
-    """Reviewed public coverage by default; explicit local preview adds snapshots."""
-    if local_preview_enabled():
-        return _local_collections()
+    """Consumer by default; explicit local preview or bundled release adds sources."""
+    if expanded_coverage_enabled():
+        collections = _local_collections()
+        if production_release_enabled():
+            manifest = json.loads(RELEASE_PATH.read_text(encoding="utf-8"))
+            corpora = {c.corpus_id: c for group in collections for c in group.corpora}
+            if set(corpora) != set(manifest["corpus_ids"]) or sum(len(c.chunks) for c in corpora.values()) != manifest["chunks"]:
+                raise RetrievalError("Loaded sources differ from the approved production release.")
+        return collections
     original, updates = consumer_collection()
     return (LegalCollection("consumer", (original, *updates), consumer_links=True),)
 
 
 @lru_cache(maxsize=1)
 def _local_collections() -> tuple[LegalCollection, ...]:
-    """Load pinned PDFs once at local startup, retaining existing citation checks."""
+    """Load pinned evidence once, retaining source exclusions and citation checks."""
     from backend.ingestion.awareness import load_awareness_corpora
     from backend.ingestion.everyday import TOPICS as EVERYDAY_TOPICS, load_everyday_corpora
 

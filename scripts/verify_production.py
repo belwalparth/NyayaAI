@@ -1,36 +1,30 @@
-"""Offline build-time verification of the curated production evidence bundle."""
+"""Offline checksum and exact-membership audit of the production evidence bundle."""
 
 from pathlib import Path
 from hashlib import sha256
+import json
 
-from backend.answering import consumer_collection
+from backend.retrieval.collections import production_release_enabled, reviewed_collections
 
 
 def main() -> None:
-    original, updates = consumer_collection()
-    if sha256(Path("data/raw/CP Act 2019_1732700731.pdf").read_bytes()).hexdigest() != original.sections[0].source.sha256:
-        raise RuntimeError("Bundled original Consumer PDF checksum changed.")
-    if len(original.chunks) != 110 or len(updates) != 6:
-        raise RuntimeError("Production Consumer collection differs from the reviewed bundle.")
+    if not production_release_enabled():
+        raise RuntimeError("Production image needs an explicit verified evidence release.")
     data = Path("data")
-    approved = {
-        "raw/CP Act 2019_1732700731.pdf", "raw/consumer_protection_2019.source.json",
-        "raw/consumer_updates/manifest.json", "raw/consumer_updates/corrigendum-2020.pdf",
-        "raw/consumer_updates/corrigendum-2020.transcript.txt",
-        "raw/consumer_updates/commencement-2351.pdf", "raw/consumer_updates/commencement-2421.pdf",
-        "raw/consumer_updates/jurisdiction-2021.pdf", "raw/consumer_updates/fees-2023.pdf",
-        "raw/consumer_updates/appointments-2026.pdf",
-        "processed/consumer_protection_2019.pages.jsonl",
-        "processed/consumer_protection_2019.sections.jsonl",
-        "processed/consumer_protection_2019.chunks.jsonl",
-    }
+    manifest = json.loads((data / "release.json").read_text(encoding="utf-8"))
     actual = {p.relative_to(data).as_posix() for p in data.rglob("*") if p.is_file()}
-    if actual != approved:
+    if actual != set(manifest["files"]) | {"release.json"}:
         raise RuntimeError("Production image contains missing or unexpected data files.")
+    for name, checksum in manifest["files"].items():
+        path = (data / name).resolve()
+        if not path.is_relative_to(data.resolve()) or sha256(path.read_bytes()).hexdigest() != checksum:
+            raise RuntimeError("Production evidence checksum mismatch.")
+    collections = reviewed_collections()
+    corpora = {c.corpus_id: c for g in collections for c in g.corpora}
     if any(p.name.startswith(".env") or p.suffix in {".pem", ".key"}
            for p in Path("/app").rglob("*") if p.is_file()):
-        raise RuntimeError("Production app directory contains a private configuration/key file.")
-    print(f"PASS: 7 Consumer documents load offline; original corpus {original.corpus_id}; no extra data files.")
+        raise RuntimeError("Production app directory contains private configuration/key files.")
+    print(f"PASS: {len(corpora)} snapshots, {sum(len(c.chunks) for c in corpora.values())} chunks; exact public file allowlist and checksums verified.")
 
 
 if __name__ == "__main__":

@@ -45,3 +45,14 @@
 !data/processed/consumer_protection_2019.pages.jsonl
 !data/processed/consumer_protection_2019.sections.jsonl
 !data/processed/consumer_protection_2019.chunks.jsonl
+
+# Public inputs for the offline builder; only its allowlist enters runtime.
+!data/raw/Motor Vehicles (Amendment) Act, 2019.pdf
+!data/raw/a1988-59.pdf
+!data/raw/awareness/
+!data/raw/awareness/*.pdf
+!data/raw/awareness/*.json
+!data/raw/everyday/
+!data/raw/everyday/*.pdf
+!data/raw/everyday/*.html
+!data/raw/everyday/*.json

@@ -7,7 +7,7 @@ from urllib.parse import urlsplit
 from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 import tiktoken
 
-from backend.retrieval.collections import Topic, local_preview_enabled
+from backend.retrieval.collections import Topic, expanded_coverage_enabled
 
 
 class StrictModel(BaseModel):
@@ -139,8 +139,8 @@ def public_response(result: dict) -> QuestionResponse:
             "verified_at": source["verified_at"],
         })
     answer = dict(result["answer"])
-    if not local_preview_enabled():
-        # Keep the hosted response compatible until the preview is approved there.
+    if not expanded_coverage_enabled():
+        # Preserve the older Consumer-only response when expanded coverage is disabled.
         answer.pop("supportive_opening", None)
     return QuestionResponse.model_validate({"answer": answer, "sources": sources,
         "notice": result["notice"], "validation": result["validation"]})
