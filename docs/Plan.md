@@ -430,6 +430,12 @@ Paid API reruns: follow the developer's instruction to rerun only required/affec
 ## Deferred
 Fine-tuning, multi-agent systems, GraphRAG, automated legal updates, Hindi support, document upload, comprehensive case law, state-specific expansion and Kubernetes. Revisit only after the core system works.
 
+## Everyday refusal diagnosis - 2026-12-10
+
+- [x] Confirm expanded production coverage: public Render coverage returns HTTP 200, 52 snapshots and all six life sections with local preview false. This supersedes the earlier seven-document observation; protected readiness and a successful expanded hosted answer remain separate checks.
+- [x] Trace three reported everyday refusals using fresh offline exact-cosine replay of the verified 471-vector public export. Three query embeddings / 42 input tokens; zero generation, source re-embedding or database writes. Demonstrated irrelevant top-five selection and context-link amplification; dedicated anti-corruption/police-misconduct guidance is missing. Read projection/proxy/render code; no hidden-answer defect established. Original model/API traces are unavailable, so do not claim a completed generation or hosted end-to-end diagnosis. See [failure checkpoint](everyday-answer-failures.md) and [measurements](../data/reports/everyday-refusals.trace.json).
+- [ ] Review the next bounded retrieval milestone: action-focused query reformulation, relevance/applicability selection before context linking, targeted missing official guidance and supported partial answers. Compare failures plus successful controls before deployment; preserve citation/scope safeguards. No fix or deployment is included in this documentation checkpoint.
+
 ## Production coverage release — 2026-12-09
 
 - [x] Developer approved deploying the larger chat layout and expanded everyday coverage. Frontend deployment `dpl_4GnMac3Lr1Lz5ZrubCPLWZu6k1Bd` is Ready on `https://nyaya-ai-brown.vercel.app`.

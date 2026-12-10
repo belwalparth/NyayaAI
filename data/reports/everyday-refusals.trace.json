@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "status": "diagnostic_only_no_fix",
+  "privacy": "Case labels/generalized descriptions only; raw user questions and conversations omitted.",
+  "production_coverage": {"http_status": 200, "snapshots": 52, "active_domains": ["consumer", "motor_traffic", "rental", "women_safety", "cyber_digital", "criminal"], "local_preview": false},
+  "replay": {
+    "method": "Offline exact cosine on the verified public export; float32 query; Automatic; no history; actual context expansion and generation-input guard",
+    "export_sha256": "fb933a7b4f1de33a60a03248f10cb585d80d006a043d0e322f814b6ec469ae87",
+    "snapshots": 52, "parent_sections": 469, "chunks": 471, "vectors": 471,
+    "query_embedding_requests": 3, "query_embedding_input_tokens": 42,
+    "generation_requests": 0, "source_embedding_requests": 0, "database_writes": 0,
+    "original_hosted_trace_captured": false
+  },
+  "cases": [
+    {
+      "id": "police_force", "query_embedding_input_tokens": 15,
+      "top_five": [
+        {"document": "domestic_violence_2005", "provision": "Section 5", "similarity": 0.3864},
+        {"document": "domestic_violence_rules_2006", "provision": "2006 Central Rules - Rule 17", "similarity": 0.3562},
+        {"document": "domestic_violence_rules_2006", "provision": "2006 Central Rules - Rule 5", "similarity": 0.3495},
+        {"document": "domestic_violence_rules_2006", "provision": "2006 Central Rules - Rule 9", "similarity": 0.3453},
+        {"document": "bnss_2023", "provision": "Section 396", "similarity": 0.3439}
+      ],
+      "other_candidates": [{"rank": 15, "document": "bnss_2023", "provision": "Section 173", "similarity": 0.3208}, {"rank": 19, "document": "bnss_2023", "provision": "Section 175", "similarity": 0.3168}],
+      "context_added": [{"document": "domestic_violence_2005", "provision": "Section 3"}, {"document": "domestic_violence_2005", "provision": "Section 12"}],
+      "final_parent_count": 7, "generation_input_guard": "passed"
+    },
+    {
+      "id": "bribery", "query_embedding_input_tokens": 12,
+      "top_five": [
+        {"document": "bnss_2023", "provision": "Section 182", "similarity": 0.5083},
+        {"document": "bnss_2023", "provision": "Section 179", "similarity": 0.4374},
+        {"document": "bnss_2023", "provision": "Section 180", "similarity": 0.4351},
+        {"document": "bnss_2023", "provision": "Section 175", "similarity": 0.4343},
+        {"document": "bnss_2023", "provision": "Section 106", "similarity": 0.421}
+      ],
+      "dedicated_anti_corruption_source_present": false,
+      "context_added": [{"document": "bnss_2023", "provision": "Section 181"}],
+      "final_parent_count": 6, "generation_input_guard": "passed"
+    },
+    {
+      "id": "vegetarian_meal", "query_embedding_input_tokens": 15,
+      "top_five": [
+        {"document": "nch_consumer_faq", "provision": "NCH FAQ 6 - What are goods?", "similarity": 0.221},
+        {"document": "domestic_violence_rules_2006", "provision": "2006 Central Rules - Rule 17", "similarity": 0.2181},
+        {"document": "nch_help", "provision": "NCH grievance FAQ 7", "similarity": 0.2123},
+        {"document": "posh_2013", "provision": "Section 12", "similarity": 0.2046},
+        {"document": "posh_rules_2013", "provision": "2013 Central Rules - Rule 9", "similarity": 0.2031}
+      ],
+      "existing_nch_faq_3_and_8_in_top_twenty": false,
+      "context_added": [{"document": "posh_2013", "provision": "Section 2"}, {"document": "posh_2013", "provision": "Section 9"}],
+      "final_parent_count": 7, "generation_input_guard": "passed"
+    }
+  ],
+  "display_code_review": "Renderer shows the insufficient_evidence message plus any supplied claims/background; no hidden-answer defect demonstrated.",
+  "limitations": [
+    "Fresh replay, not the original request or historical PostgreSQL/model trace; original topic/history unknown.",
+    "Generalized case descriptions are not the exact replay inputs; scores are specific to those inputs.",
+    "No new generation or browser answer test; original model/API output not captured.",
+    "Similarity is not legal confidence; no claim-support or legal-accuracy benchmark established.",
+    "Proposed retrieval/source changes are unimplemented and unverified."
+  ]
+}
