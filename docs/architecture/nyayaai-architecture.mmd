@@ -1,0 +1,45 @@
+%% Implemented code at 900d6e2. This is the live application path, not recovery experiments.
+%% The shared store serves both phases. Cluster edges preserve readable LR lanes.
+flowchart TB
+  subgraph OFFLINE["01  OFFLINE DATA INGESTION"]
+    direction LR
+    SOURCES["Official sources<br/>Curated PDFs + webpages"]
+    PARSE["Parse + verify<br/>PyMuPDF · HTMLParser"]
+    CHUNKS["Parent-child chunking<br/>Provisions + chunks"]
+    EMBED["OpenAI embeddings<br/>text-embedding-3-small"]
+    STORE[("PostgreSQL + pgvector<br/>Parents · chunks<br/>vectors · provenance")]
+    SOURCES --> PARSE --> CHUNKS --> EMBED --> STORE
+    CHUNKS -.->|Records| STORE
+  end
+
+  subgraph REQUEST["02A  ONLINE RAG · REQUEST & RETRIEVAL"]
+    direction LR
+    WEB["01 Next.js<br/>Chat + API proxy"]
+    API["02 FastAPI<br/>Docker on Render"]
+    QUERY["03 Embed query<br/>OpenAI"]
+    SEARCH["04 Exact retrieval<br/>Top 20 → 5 chunks"]
+    WEB --> API --> QUERY --> SEARCH
+  end
+
+  subgraph RESPONSE["02B  ONLINE RAG · CONTEXT & RESPONSE"]
+    direction LR
+    CONTEXT["05 Parent context<br/>Full legal provisions<br/>+ context expansion"]
+    LLM["06 LLM generation<br/>OpenAI · gpt-6-luna"]
+    CHECK["07 Citation checks<br/>Span IDs · exact quotes<br/>+ JSON schema"]
+    ANSWER["08 Cited response<br/>or scoped abstention"]
+    CONTEXT --> LLM --> CHECK --> ANSWER
+  end
+
+  OFFLINE -->|Read evidence| REQUEST
+  REQUEST -->|Selected parents| RESPONSE
+
+  classDef card fill:#f8f6f0,stroke:#dcdcd3,color:#182c35,stroke-width:1px,rx:12,ry:12;
+  classDef model fill:#e0d2ac,stroke:#a47735,color:#182c35,stroke-width:1.5px,rx:12,ry:12;
+  classDef store fill:#e0d2ac,stroke:#a47735,color:#182c35,stroke-width:2px;
+  class SOURCES,PARSE,CHUNKS,WEB,API,SEARCH,CONTEXT,CHECK,ANSWER card;
+  class EMBED,QUERY,LLM model;
+  class STORE store;
+  style OFFLINE fill:#203a44,stroke:#48616a,stroke-width:1px,color:#f8f6f0;
+  style REQUEST fill:#203a44,stroke:#48616a,stroke-width:1px,color:#f8f6f0;
+  style RESPONSE fill:#203a44,stroke:#48616a,stroke-width:1px,color:#f8f6f0;
+  linkStyle default stroke:#c7a565,stroke-width:2px;

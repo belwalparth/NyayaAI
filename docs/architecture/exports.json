@@ -1,0 +1,37 @@
+{
+  "source_commit": "900d6e2df67ac137e704f4a58e5c1df3419dd87b",
+  "mermaid_cli": "12.2.0",
+  "svg_viewbox": [
+    0,
+    0,
+    1920,
+    1080
+  ],
+  "png_pixels": [
+    3840,
+    2160
+  ],
+  "aspect_ratio": "16:9",
+  "graph_nodes": 13,
+  "directed_edges": 13,
+  "svg_foreign_objects": 0,
+  "application_logic_changed": false,
+  "files": {
+    "nyayaai-architecture.mmd": {
+      "bytes": 2105,
+      "sha256": "58ec17b6c5dce8656fe65dd67d7ccae457377ac6ccff1fb9d800f4235c47156f"
+    },
+    "mermaid-config.json": {
+      "bytes": 998,
+      "sha256": "18799c130dc10a3576eda32ba5dccc64baedd3c2fda40e09c03399605430663e"
+    },
+    "nyayaai-architecture.svg": {
+      "bytes": 46427,
+      "sha256": "e59efe1e593925c7872aaa3024b49010f6711baef4f1d2b188821a659f35b6e9"
+    },
+    "nyayaai-architecture.png": {
+      "bytes": 406742,
+      "sha256": "183d53b8f49c7e8c8093e3bfcdcef018ef5443d57186bd45ed198c05cf3112be"
+    }
+  }
+}

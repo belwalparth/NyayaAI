@@ -3,6 +3,13 @@
 ## Scope
 English-first legal awareness assistant for everyday Indian legal questions, organized around aspects of life: Shopping & Services, Roads & Travel, Home & Renting, Women's Safety & Rights, Cyber & Digital Life, and Rights & Police. Use national/central laws and verified official guidance as supporting evidence across sections. Answers explain applicable provisions, rights, possible next steps, sources and limitations. No definitive legal advice.
 
+### Architecture publication artwork (2026-12-11)
+
+- [x] User requested a LinkedIn-ready 16:9 diagram of the implemented system. Inspect actual ingestion, chunk/parent storage, exact retrieval, current context expansion, OpenAI generation, source-span validation and UI/API/container paths. Keep application logic and the recovery experiment branch unchanged.
+- [x] Save editable Mermaid, branded vector SVG and 3840x2160 PNG under `docs/architecture/`, with the existing dark teal/cream/muted-gold palette. Separate offline ingestion from two connected online-inference rows; show shared PostgreSQL/pgvector, Next.js, FastAPI and Docker. Distinguish production hosts from local Compose and traceability checks from legal correctness.
+- [x] Include source mapping and reproducible documentation-only Mermaid/Chrome export tooling. Renderer dependencies stay in ignored `.cache`; no application dependencies, corpus changes, model requests or deployments. Save only artwork/documentation on `docs-architecture`, preserving unrelated staged files.
+- [x] Visually inspect the final artwork and verify PNG 3840x2160, SVG viewBox 1920x1080, all 13 graph nodes and 13 directed arrows, and portable SVG text without HTML foreign objects. Node syntax check and task diff checks pass; application logic remains unchanged.
+
 ### Roomier chat reading layout (2026-12-09)
 
 - [x] User requested a larger chat window and a layout change. Widen the desktop drawer from a 590px cap to `min(1040px, 88vw)`, keep a centred 760px reading column and 16px answer text / 28px line spacing. Preserve the exposed homepage and fullscreen toggle. Mobile remains full width.

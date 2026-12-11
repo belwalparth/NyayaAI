@@ -1,0 +1,33 @@
+{
+  "theme": "base",
+  "htmlLabels": false,
+  "fontFamily": "Arial, Helvetica, sans-serif",
+  "fontSize": 26,
+  "themeVariables": {
+    "background": "#182c35",
+    "primaryColor": "#f8f6f0",
+    "primaryTextColor": "#182c35",
+    "primaryBorderColor": "#dcdcd3",
+    "lineColor": "#c7a565",
+    "secondaryColor": "#e0d2ac",
+    "tertiaryColor": "#203a44",
+    "clusterBkg": "#203a44",
+    "clusterBorder": "#48616a",
+    "edgeLabelBackground": "#182c35",
+    "nodeTextColor": "#182c35",
+    "titleColor": "#f8f6f0",
+    "fontSize": "26px"
+  },
+  "flowchart": {
+    "htmlLabels": false,
+    "useMaxWidth": false,
+    "curve": "linear",
+    "wrappingWidth": 320,
+    "minNodeWidth": 260,
+    "nodeSpacing": 26,
+    "rankSpacing": 44,
+    "padding": 18,
+    "diagramPadding": 20
+  },
+  "themeCSS": ".cluster-label text { fill: #f8f6f0 !important; font-weight: 700; letter-spacing: 1.8px; } .edgeLabel text { fill: #e0d2ac !important; font-size: 21px !important; } .node text { font-weight: 500; }"
+}
