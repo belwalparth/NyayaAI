@@ -1,0 +1,2956 @@
+{
+  "phase": 1,
+  "generation_model": "gpt-6-luna",
+  "generation_requests_attempted": 24,
+  "input_token_budget_estimate": 300000,
+  "input_tokens": 170391,
+  "output_tokens": 5330,
+  "cases": [
+    {
+      "suite": "cross_domain_10",
+      "id": "park_woman",
+      "status": "insufficient_evidence",
+      "answer": {
+        "supportive_opening": "I'm sorry you're dealing with this.",
+        "status": "insufficient_evidence",
+        "claims": [],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "The supplied evidence does not establish the requested information.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "conduct": false,
+        "reporting": false
+      },
+      "seconds": 6.105097587000046,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "insufficient_evidence",
+        "claim_count_before_validation": 0,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 10298,
+        "input_tokens_details": {
+          "cache_write_tokens": 10295,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 10295
+          }
+        },
+        "output_tokens": 91,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10389
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "park_unknown",
+      "status": "insufficient_evidence",
+      "answer": {
+        "supportive_opening": "I'm sorry you're dealing with this.",
+        "status": "insufficient_evidence",
+        "claims": [],
+        "background": [
+          {
+            "text": "The cited reporting route is for offences under the POCSO Act, which defines a child as a person under 18. The supplied passages do not establish a reporting route for an adult who wants to report anonymously.",
+            "evidence": [
+              {
+                "id": "E2"
+              },
+              {
+                "id": "E6"
+              }
+            ]
+          }
+        ],
+        "clarifying_questions": [],
+        "limitations": [
+          "The supplied evidence does not establish the requested information.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E2",
+          "document_id": "pocso_2012",
+          "title": "Protection of Children from Sexual Offences Act, 2012",
+          "provision": "Section 19",
+          "pages": [
+            28
+          ],
+          "url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:35:42.057889+00:00"
+        },
+        {
+          "id": "E6",
+          "document_id": "pocso_2012",
+          "title": "Protection of Children from Sexual Offences Act, 2012",
+          "provision": "Section 2",
+          "pages": [
+            21,
+            22
+          ],
+          "url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:35:42.057889+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "f919a8ec90bc:0",
+          "evidence_id": "E2",
+          "section_id": "f919a8ec90bc49876172479da821d7be9bb08d4a36ab6e921ba4da2a2536304c",
+          "start_char": 0,
+          "end_char": 884
+        },
+        {
+          "span_id": "2dfb8dfa56da:0",
+          "evidence_id": "E6",
+          "section_id": "2dfb8dfa56da83eef6bcaa5518b5bf86014aa49f1225d2d8caf1a4fb90e90a4c",
+          "start_char": 0,
+          "end_char": 830
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "conduct_candidates_only": false,
+        "reporting": false
+      },
+      "seconds": 2.8494464269999753,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "insufficient_evidence",
+        "claim_count_before_validation": 0,
+        "background_count_before_validation": 1
+      },
+      "usage": {
+        "input_tokens": 7505,
+        "input_tokens_details": {
+          "cache_write_tokens": 7502,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7502
+          }
+        },
+        "output_tokens": 146,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7651
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "park_reordered",
+      "status": "insufficient_evidence",
+      "answer": {
+        "supportive_opening": "I'm sorry you're dealing with this.",
+        "status": "insufficient_evidence",
+        "claims": [],
+        "background": [
+          {
+            "text": "The workplace sexual-harassment law covers unwelcome physical contact, but its complaint route applies to harassment at a workplace. The evidence does not establish whether a public garden incident falls within that route.",
+            "evidence": [
+              {
+                "id": "E6"
+              }
+            ]
+          },
+          {
+            "text": "The supplied rules describe another person filing a workplace complaint for a woman only in specified situations where she is unable to complain, and with her written consent in some situations. They do not establish a way for an adult woman who can complain to report anonymously, or a general police reporting process for this incident.",
+            "evidence": [
+              {
+                "id": "E1"
+              },
+              {
+                "id": "E3"
+              }
+            ]
+          }
+        ],
+        "clarifying_questions": [],
+        "limitations": [
+          "The supplied evidence does not establish the requested information.",
+          "Only the supplied source snapshot was considered.",
+          "Current amendments and commencement have not been verified."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "posh_rules_2013",
+          "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Rules, 2013",
+          "provision": "2013 Central Rules - Rule 6",
+          "pages": [
+            4,
+            5
+          ],
+          "url": "https://www.nrsc.gov.in/nrscnew/assets/pdf/SH_Rules,_2013.pdf",
+          "jurisdiction": "India - Central rules",
+          "version_status": "Official 2013 Gazette PDF published by NRSC; selected English rules only",
+          "effective_date_status": "Rule 1 provides commencement on Gazette publication; source date 9 December 2013; current-law activation review pending",
+          "verified_at": "2026-12-06T03:56:03.811793+00:00"
+        },
+        {
+          "id": "E3",
+          "document_id": "posh_2013",
+          "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+          "provision": "Section 9",
+          "pages": [
+            8
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:33:13.816139+00:00"
+        },
+        {
+          "id": "E6",
+          "document_id": "posh_2013",
+          "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+          "provision": "Section 2",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:33:13.816139+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "7c6644260a03:3349",
+          "evidence_id": "E6",
+          "section_id": "7c6644260a03706b170dcd39fdcfde007bcb68accd9a20ece97f9ac9a57165d7",
+          "start_char": 3349,
+          "end_char": 4159
+        },
+        {
+          "span_id": "7c6644260a03:4159",
+          "evidence_id": "E6",
+          "section_id": "7c6644260a03706b170dcd39fdcfde007bcb68accd9a20ece97f9ac9a57165d7",
+          "start_char": 4159,
+          "end_char": 5008
+        },
+        {
+          "span_id": "7c6644260a03:5008",
+          "evidence_id": "E6",
+          "section_id": "7c6644260a03706b170dcd39fdcfde007bcb68accd9a20ece97f9ac9a57165d7",
+          "start_char": 5008,
+          "end_char": 5581
+        },
+        {
+          "span_id": "d34b933ff778:0",
+          "evidence_id": "E1",
+          "section_id": "d34b933ff778bd25a1ffbce3d4bffb48c25e5a032cada47fc376a70cc890d064",
+          "start_char": 0,
+          "end_char": 831
+        },
+        {
+          "span_id": "d34b933ff778:831",
+          "evidence_id": "E1",
+          "section_id": "d34b933ff778bd25a1ffbce3d4bffb48c25e5a032cada47fc376a70cc890d064",
+          "start_char": 831,
+          "end_char": 1408
+        },
+        {
+          "span_id": "954765183e31:889",
+          "evidence_id": "E3",
+          "section_id": "954765183e31b0d82ba5204d4d3ca4c76db5bca7e229e738993e4c80599a399e",
+          "start_char": 889,
+          "end_char": 1227
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "conduct": false,
+        "reporting": false
+      },
+      "seconds": 4.132582831000036,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "insufficient_evidence",
+        "claim_count_before_validation": 0,
+        "background_count_before_validation": 2
+      },
+      "usage": {
+        "input_tokens": 10296,
+        "input_tokens_details": {
+          "cache_write_tokens": 10293,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 10293
+          }
+        },
+        "output_tokens": 262,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10558
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "child_reporting",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "I'm sorry you're dealing with this.",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "In India, report it to the Special Juvenile Police Unit or local police. The source says anyone with knowledge or an apprehension that a POCSO offence has happened or is likely to happen should provide the information.",
+            "evidence": [
+              {
+                "id": "E3"
+              }
+            ]
+          },
+          {
+            "text": "A child's statement should be recorded at the child's home, usual residence, or chosen place, as far as practicable by a woman police officer at least of sub-inspector rank and not in uniform. The child must not come into contact with the accused during the examination.",
+            "evidence": [
+              {
+                "id": "E5"
+              }
+            ]
+          },
+          {
+            "text": "The statement should be recorded as the child speaks, with a parent or another trusted person present. Use simple language the child understands; an interpreter should be provided where needed, and audio-video recording should be ensured wherever possible.",
+            "evidence": [
+              {
+                "id": "E4"
+              },
+              {
+                "id": "E3"
+              }
+            ]
+          },
+          {
+            "text": "You can ask for the child’s statement to be taken at a place convenient to the child and by a woman police officer. The Rules’ entitlement list also includes protection, privacy, and a support person appointed by the Child Welfare Committee.",
+            "evidence": [
+              {
+                "id": "E2"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E2",
+          "document_id": "pocso_rules_2020",
+          "title": "Protection of Children from Sexual Offences Rules, 2020",
+          "provision": "2020 Rules - English Gazette page 17",
+          "pages": [
+            17
+          ],
+          "url": "https://www.ncpcr.gov.in/public/viewPdf/165648753162bbfe6bea3ba_pocso-rules-merged_2.pdf",
+          "jurisdiction": "India - Central rules",
+          "version_status": "Official bilingual Gazette including 2020 Rules and corrigendum; English slices only",
+          "effective_date_status": "Rule 1 commencement retained in source; current-law activation review pending",
+          "verified_at": "2026-12-06T03:35:42.057889+00:00"
+        },
+        {
+          "id": "E3",
+          "document_id": "pocso_2012",
+          "title": "Protection of Children from Sexual Offences Act, 2012",
+          "provision": "Section 19",
+          "pages": [
+            28
+          ],
+          "url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:35:42.057889+00:00"
+        },
+        {
+          "id": "E4",
+          "document_id": "pocso_2012",
+          "title": "Protection of Children from Sexual Offences Act, 2012",
+          "provision": "Section 26",
+          "pages": [
+            30
+          ],
+          "url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:35:42.057889+00:00"
+        },
+        {
+          "id": "E5",
+          "document_id": "pocso_2012",
+          "title": "Protection of Children from Sexual Offences Act, 2012",
+          "provision": "Section 24",
+          "pages": [
+            29
+          ],
+          "url": "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:35:42.057889+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "f919a8ec90bc:0",
+          "evidence_id": "E3",
+          "section_id": "f919a8ec90bc49876172479da821d7be9bb08d4a36ab6e921ba4da2a2536304c",
+          "start_char": 0,
+          "end_char": 884
+        },
+        {
+          "span_id": "69a8ddb73b0d:0",
+          "evidence_id": "E5",
+          "section_id": "69a8ddb73b0d28ffcde7a638bfc690309e991bd27b4ace4fc4f71b6ba56ecd39",
+          "start_char": 0,
+          "end_char": 803
+        },
+        {
+          "span_id": "8733eca39b2f:0",
+          "evidence_id": "E4",
+          "section_id": "8733eca39b2f842245b0f67efeb779b2b2cc1ecc259b3b2eb89fdcd62b9f5c7d",
+          "start_char": 0,
+          "end_char": 863
+        },
+        {
+          "span_id": "8733eca39b2f:863",
+          "evidence_id": "E4",
+          "section_id": "8733eca39b2f842245b0f67efeb779b2b2cc1ecc259b3b2eb89fdcd62b9f5c7d",
+          "start_char": 863,
+          "end_char": 1127
+        },
+        {
+          "span_id": "f919a8ec90bc:884",
+          "evidence_id": "E3",
+          "section_id": "f919a8ec90bc49876172479da821d7be9bb08d4a36ab6e921ba4da2a2536304c",
+          "start_char": 884,
+          "end_char": 1714
+        },
+        {
+          "span_id": "55f8004c4ddb:2473",
+          "evidence_id": "E2",
+          "section_id": "55f8004c4ddbe980a0b8e4a08c1414193c7e4b74bd1b042c386e93a09d411d1f",
+          "start_char": 2473,
+          "end_char": 3292
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "reporting": true,
+        "statement": true
+      },
+      "seconds": 6.556270243999961,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 4,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 7426,
+        "input_tokens_details": {
+          "cache_write_tokens": 7423,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7423
+          }
+        },
+        "output_tokens": 379,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7805
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "home_pressure",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "I'm sorry you're dealing with this.",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "If the pressure includes harassment or harm to make you or someone related to you meet an unlawful demand for money or property, the Domestic Violence Act’s definition may apply. The overall facts and circumstances matter, so pressure alone does not settle whether it applies.",
+            "evidence": [
+              {
+                "id": "E6"
+              }
+            ]
+          },
+          {
+            "text": "You may apply to a Magistrate—a court officer who can consider the Act’s remedies—for one or more orders. These can include protection, money to meet certain expenses or losses caused by domestic violence, and compensation for injuries such as mental distress.",
+            "evidence": [
+              {
+                "id": "E8"
+              },
+              {
+                "id": "E1"
+              },
+              {
+                "id": "E3"
+              }
+            ]
+          },
+          {
+            "text": "A police officer, Protection Officer or service provider who receives a domestic-violence complaint must inform you about available services and your right to free legal services. You could contact one of them to ask about help and applying; the Act also allows a Protection Officer or another person to apply on your behalf.",
+            "evidence": [
+              {
+                "id": "E7"
+              },
+              {
+                "id": "E8"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 20",
+          "pages": [
+            9
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        },
+        {
+          "id": "E3",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 22",
+          "pages": [
+            10
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        },
+        {
+          "id": "E6",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 3",
+          "pages": [
+            4,
+            5
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        },
+        {
+          "id": "E7",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 5",
+          "pages": [
+            5
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        },
+        {
+          "id": "E8",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 12",
+          "pages": [
+            7
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "f85ec668a1c4:0",
+          "evidence_id": "E6",
+          "section_id": "f85ec668a1c406f8d42ab2461e9b877fc510052943f8ab29c9235e455c9c1ee3",
+          "start_char": 0,
+          "end_char": 866
+        },
+        {
+          "span_id": "f85ec668a1c4:2555",
+          "evidence_id": "E6",
+          "section_id": "f85ec668a1c406f8d42ab2461e9b877fc510052943f8ab29c9235e455c9c1ee3",
+          "start_char": 2555,
+          "end_char": 3096
+        },
+        {
+          "span_id": "8d536b194b56:0",
+          "evidence_id": "E8",
+          "section_id": "8d536b194b569c707ddd254272a194262afb93a3c8ffd13d3e7641f3454b727f",
+          "start_char": 0,
+          "end_char": 832
+        },
+        {
+          "span_id": "dae6a27e5016:0",
+          "evidence_id": "E1",
+          "section_id": "dae6a27e5016d2cf55cebd55d0cf499adb898788120f083a001155543d00a1df",
+          "start_char": 0,
+          "end_char": 891
+        },
+        {
+          "span_id": "47f2d2456a20:0",
+          "evidence_id": "E3",
+          "section_id": "47f2d2456a2050cd45e20ceb23439fa71c3f1c1f1931ca937d9c4207afb2ca84",
+          "start_char": 0,
+          "end_char": 369
+        },
+        {
+          "span_id": "77d1105eb2dd:0",
+          "evidence_id": "E7",
+          "section_id": "77d1105eb2dde0a1e0ed8522180a3ce15ae41595e71222b56e1647d5f353caf4",
+          "start_char": 0,
+          "end_char": 881
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "definition": true,
+        "help": true
+      },
+      "seconds": 5.924156358000005,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 3,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 7909,
+        "input_tokens_details": {
+          "cache_write_tokens": 7906,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7906
+          }
+        },
+        "output_tokens": 443,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8352
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "workplace",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "I'm sorry you're dealing with this.",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "If you are a woman and the messages are sexual in nature, the Act’s definition includes unwelcome verbal conduct of a sexual nature. You can make a written complaint to your workplace’s Internal Committee, if it has one, or otherwise to the Local Committee.",
+            "evidence": [
+              {
+                "id": "E6"
+              },
+              {
+                "id": "E2"
+              }
+            ]
+          },
+          {
+            "text": "The usual filing period in the supplied Act is three months from the last incident in a series. If you cannot write the complaint, a committee member must give reasonable help; the committee may extend the time by up to three months if circumstances prevented earlier filing.",
+            "evidence": [
+              {
+                "id": "E2"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E2",
+          "document_id": "posh_2013",
+          "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+          "provision": "Section 9",
+          "pages": [
+            8
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:33:13.816139+00:00"
+        },
+        {
+          "id": "E6",
+          "document_id": "posh_2013",
+          "title": "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+          "provision": "Section 2",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:33:13.816139+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "7c6644260a03:3349",
+          "evidence_id": "E6",
+          "section_id": "7c6644260a03706b170dcd39fdcfde007bcb68accd9a20ece97f9ac9a57165d7",
+          "start_char": 3349,
+          "end_char": 4159
+        },
+        {
+          "span_id": "954765183e31:0",
+          "evidence_id": "E2",
+          "section_id": "954765183e31b0d82ba5204d4d3ca4c76db5bca7e229e738993e4c80599a399e",
+          "start_char": 0,
+          "end_char": 889
+        },
+        {
+          "span_id": "954765183e31:889",
+          "evidence_id": "E2",
+          "section_id": "954765183e31b0d82ba5204d4d3ca4c76db5bca7e229e738993e4c80599a399e",
+          "start_char": 889,
+          "end_char": 1227
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "definition": true,
+        "complaint": true
+      },
+      "seconds": 3.809924873,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 6853,
+        "input_tokens_details": {
+          "cache_write_tokens": 6850,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6850
+          }
+        },
+        "output_tokens": 231,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7084
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "rent",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Generally, yes. Under section 107 of the Transfer of Property Act, a lease for a term exceeding one year must be made by a registered instrument.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "transfer_property_1882",
+          "title": "Transfer of Property Act, 1882",
+          "provision": "Section 107",
+          "pages": [
+            38
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2338/1/A1882-04.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:33:13.816827+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "815b814b4743:0",
+          "evidence_id": "E1",
+          "section_id": "815b814b4743052e7e732e3d3797884dc8b85ce6fd2d4ace2520b15934f07672",
+          "start_char": 0,
+          "end_char": 825
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "lease_registration": true,
+        "registration_requirements": false
+      },
+      "seconds": 2.898256796999931,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 1,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 5455,
+        "input_tokens_details": {
+          "cache_write_tokens": 5452,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5452
+          }
+        },
+        "output_tokens": 110,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5565
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "police_refusal",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "I'm sorry you're dealing with this.",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Send the substance of your complaint in writing by post to the Superintendent of Police for the area. Under section 173(4) of the Bharatiya Nagarik Suraksha Sanhita, if the Superintendent is satisfied that it discloses a cognizable offence, they must investigate or direct a subordinate officer to investigate.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "If that does not resolve the refusal, you may apply to a Magistrate—a judicial officer who handles criminal matters. Keep a copy of your written complaint and posting record for your own reference.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "The Act also says information about a cognizable offence may be given to a police station officer regardless of where the offence occurred. If recorded, a copy must be given to you or the victim free of charge.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "bnss_2023",
+          "title": "Bharatiya Nagarik Suraksha Sanhita, 2023",
+          "provision": "Section 173",
+          "pages": [
+            52,
+            53
+          ],
+          "url": "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:33:15.341651+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "c3a421d7f396:3425",
+          "evidence_id": "E1",
+          "section_id": "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321",
+          "start_char": 3425,
+          "end_char": 4288
+        },
+        {
+          "span_id": "c3a421d7f396:0",
+          "evidence_id": "E1",
+          "section_id": "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321",
+          "start_char": 0,
+          "end_char": 897
+        },
+        {
+          "span_id": "c3a421d7f396:2572",
+          "evidence_id": "E1",
+          "section_id": "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321",
+          "start_char": 2572,
+          "end_char": 3425
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "escalation": true
+      },
+      "seconds": 4.700955636000003,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 3,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 10977,
+        "input_tokens_details": {
+          "cache_write_tokens": 10974,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 10974
+          }
+        },
+        "output_tokens": 373,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 11350
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "digital_impersonation",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "I'm sorry you're dealing with this.",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "If someone pretends to be you and deceives people, that may amount to “cheating by personation” under section 319 of the Bharatiya Nyaya Sanhita (BNS). The provision covers impersonating a real or imaginary person.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "If the impersonation is done using a communication device or computer resource, section 66D of the Information Technology Act provides for imprisonment up to three years and a fine up to ₹1 lakh. This is a possible penalty under the cited provision, not a conclusion about any individual case.",
+            "evidence": [
+              {
+                "id": "E2"
+              }
+            ]
+          },
+          {
+            "text": "A person who fraudulently or dishonestly uses another person’s electronic signature, password, or other unique identification feature may also fall under the Act’s identity-theft provision, section 66C.",
+            "evidence": [
+              {
+                "id": "E4"
+              }
+            ]
+          },
+          {
+            "text": "The BNS definition of cheating requires deception and either dishonest or fraudulent inducement, or intentional inducement to act or not act in a way that causes or is likely to cause harm. Impersonation alone does not establish that every element is met.",
+            "evidence": [
+              {
+                "id": "E5"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "bns_2023",
+          "title": "Bharatiya Nyaya Sanhita, 2023",
+          "provision": "Section 319",
+          "pages": [
+            87
+          ],
+          "url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:33:14.860787+00:00"
+        },
+        {
+          "id": "E2",
+          "document_id": "it_2000",
+          "title": "Information Technology Act, 2000",
+          "provision": "Section 66D",
+          "pages": [
+            24
+          ],
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:26:57.453893+00:00"
+        },
+        {
+          "id": "E4",
+          "document_id": "it_2000",
+          "title": "Information Technology Act, 2000",
+          "provision": "Section 66C",
+          "pages": [
+            24
+          ],
+          "url": "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:26:57.453893+00:00"
+        },
+        {
+          "id": "E5",
+          "document_id": "bns_2023",
+          "title": "Bharatiya Nyaya Sanhita, 2023",
+          "provision": "Section 318",
+          "pages": [
+            86,
+            87
+          ],
+          "url": "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:33:14.860787+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "f53487b82df1:0",
+          "evidence_id": "E1",
+          "section_id": "f53487b82df1c5677fdd7a57f4ca054e0528568151b1146fd494609ebe337f98",
+          "start_char": 0,
+          "end_char": 773
+        },
+        {
+          "span_id": "5b53e78d45fa:0",
+          "evidence_id": "E2",
+          "section_id": "5b53e78d45fa7b98c66f00241ccb89183cc4d2f1cb94af577da02f91cfdeb33a",
+          "start_char": 0,
+          "end_char": 333
+        },
+        {
+          "span_id": "f488dd69a648:0",
+          "evidence_id": "E4",
+          "section_id": "f488dd69a648468fa0b2382db6451912405048cfc5c475711e945efbb49153d0",
+          "start_char": 0,
+          "end_char": 355
+        },
+        {
+          "span_id": "db09859bdaa7:0",
+          "evidence_id": "E5",
+          "section_id": "db09859bdaa7263ff38498683496e887d9381118d06977e589e0ac3f9eb1b7ad",
+          "start_char": 0,
+          "end_char": 862
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "impersonation": true
+      },
+      "seconds": 4.114929165000035,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 4,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 5177,
+        "input_tokens_details": {
+          "cache_write_tokens": 5174,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5174
+          }
+        },
+        "output_tokens": 347,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5524
+      }
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "consumer_refund",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Yes. A Consumer Commission can order a refund of the price paid for defective goods, though the source does not say a refund is automatic.",
+            "evidence": [
+              {
+                "id": "E3"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E3",
+          "document_id": "nch_consumer_faq",
+          "title": "National Consumer Helpline - selected Consumer Protection FAQs",
+          "provision": "NCH FAQ 43 - What reliefs are provided by Consumer Commissions?",
+          "pages": [],
+          "url": "https://www.consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "f186cdffb963:0",
+          "evidence_id": "E3",
+          "section_id": "f186cdffb963c7711c0e5194e4e0a70caf693fca3a654f038657127b93eb95fb",
+          "start_char": 0,
+          "end_char": 869
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "remedies": false
+      },
+      "seconds": 2.3942257239999662,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 1,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 4136,
+        "input_tokens_details": {
+          "cache_write_tokens": 4133,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4133
+          }
+        },
+        "output_tokens": 98,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4234
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "deposit_scope",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "No. A two-month deposit cap is not a universal rule established by this source: it appears in the Model Tenancy Act, 2021, a nonbinding template that requires State or Union-territory adoption, not a nationwide tenancy law.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "Under that model clause, the residential deposit is agreed between landlord and tenant in the tenancy agreement, but cannot exceed two months’ rent. Whether that cap applies to a particular flat depends on the applicable State/UT law and its adoption of the model.",
+            "evidence": [
+              {
+                "id": "E1"
+              },
+              {
+                "id": "E6"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "model_tenancy_2021",
+          "title": "Model Tenancy Act, 2021 - nonbinding model for State/UT adoption",
+          "provision": "Model clause 11 (State/UT adoption required)",
+          "pages": [
+            8,
+            9
+          ],
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+          "jurisdiction": "India - nonbinding model only; no State/UT adoption or applicability to an individual tenancy established",
+          "version_status": "2021 model text on official government archive; NOT an enacted nationwide tenancy law; clauses and schedules are illustrations only",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E6",
+          "document_id": "model_tenancy_2021",
+          "title": "Model Tenancy Act, 2021 - nonbinding model for State/UT adoption",
+          "provision": "Model clause 1 (State/UT adoption required)",
+          "pages": [
+            4
+          ],
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+          "jurisdiction": "India - nonbinding model only; no State/UT adoption or applicability to an individual tenancy established",
+          "version_status": "2021 model text on official government archive; NOT an enacted nationwide tenancy law; clauses and schedules are illustrations only",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "c8bb85980bb8:0",
+          "evidence_id": "E1",
+          "section_id": "c8bb85980bb80f5da4884d0df97783934c6f7138c8ab7cc5a2d2b110bb5b901b",
+          "start_char": 0,
+          "end_char": 771
+        },
+        {
+          "span_id": "3f492d2befac:0",
+          "evidence_id": "E6",
+          "section_id": "3f492d2befac5ec27ad49948eda68ee0e9c33ebb27de7311d9d1e13d41a9955e",
+          "start_char": 0,
+          "end_char": 446
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 3.7379971219999106,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 8758,
+        "input_tokens_details": {
+          "cache_write_tokens": 8755,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8755
+          }
+        },
+        "output_tokens": 214,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8972
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "deposit_details",
+      "status": "needs_clarification",
+      "answer": {
+        "supportive_opening": "",
+        "status": "needs_clarification",
+        "claims": [],
+        "background": [
+          {
+            "text": "The 2021 Model Tenancy Act is only a template for State/UT adoption, not a nationwide rule. In that model, the deposit is agreed between landlord and tenant in the tenancy agreement, capped at two months’ rent for a home; whether that cap applies depends on the law adopted and in force where the house is.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "clarifying_questions": [
+          "Which state or Union territory is the house in? I can then help identify what local rule or agreement terms may govern the deposit."
+        ],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "model_tenancy_2021",
+          "title": "Model Tenancy Act, 2021 - nonbinding model for State/UT adoption",
+          "provision": "Model clause 11 (State/UT adoption required)",
+          "pages": [
+            8,
+            9
+          ],
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+          "jurisdiction": "India - nonbinding model only; no State/UT adoption or applicability to an individual tenancy established",
+          "version_status": "2021 model text on official government archive; NOT an enacted nationwide tenancy law; clauses and schedules are illustrations only",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "c8bb85980bb8:0",
+          "evidence_id": "E1",
+          "section_id": "c8bb85980bb80f5da4884d0df97783934c6f7138c8ab7cc5a2d2b110bb5b901b",
+          "start_char": 0,
+          "end_char": 771
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 3.604704932000004,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "needs_clarification",
+        "claim_count_before_validation": 0,
+        "background_count_before_validation": 1
+      },
+      "usage": {
+        "input_tokens": 9496,
+        "input_tokens_details": {
+          "cache_write_tokens": 9493,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 9493
+          }
+        },
+        "output_tokens": 176,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9672
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "rental_repairs",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "There is no one nationwide answer established by these sources: the Model Tenancy Act is only a template for State/UT adoption, so the applicable state law and your tenancy agreement matter.",
+            "evidence": [
+              {
+                "id": "E1"
+              },
+              {
+                "id": "E2"
+              }
+            ]
+          },
+          {
+            "text": "As an illustration only, the model says the landlord generally handles structural repairs (except damage caused by the tenant), painting, and necessary plumbing or wiring; the tenant handles listed periodic items such as tap repairs, drain cleaning, and switches. Its schedule applies unless the tenancy agreement says otherwise, and it does not establish the rule for your flat without state/UT adoption.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "model_tenancy_2021",
+          "title": "Model Tenancy Act, 2021 - nonbinding model for State/UT adoption",
+          "provision": "Model Second Schedule - repair responsibilities (State/UT adoption required)",
+          "pages": [
+            28
+          ],
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+          "jurisdiction": "India - nonbinding model only; no State/UT adoption or applicability to an individual tenancy established",
+          "version_status": "2021 model text on official government archive; NOT an enacted nationwide tenancy law; clauses and schedules are illustrations only",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E2",
+          "document_id": "model_tenancy_2021",
+          "title": "Model Tenancy Act, 2021 - nonbinding model for State/UT adoption",
+          "provision": "Model clause 15 (State/UT adoption required)",
+          "pages": [
+            10,
+            11
+          ],
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+          "jurisdiction": "India - nonbinding model only; no State/UT adoption or applicability to an individual tenancy established",
+          "version_status": "2021 model text on official government archive; NOT an enacted nationwide tenancy law; clauses and schedules are illustrations only",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "c259ae84bb5c:0",
+          "evidence_id": "E1",
+          "section_id": "c259ae84bb5c35cc68832f32fa5ea96867878f5500ea45ac0eeb87f6fd3c1885",
+          "start_char": 0,
+          "end_char": 877
+        },
+        {
+          "span_id": "8e3fe03aa77d:0",
+          "evidence_id": "E2",
+          "section_id": "8e3fe03aa77dbcdd1746a40341b2308f52fda9bfe4ed0c065df61e1bd6f9a06c",
+          "start_char": 0,
+          "end_char": 889
+        },
+        {
+          "span_id": "c259ae84bb5c:877",
+          "evidence_id": "E1",
+          "section_id": "c259ae84bb5c35cc68832f32fa5ea96867878f5500ea45ac0eeb87f6fd3c1885",
+          "start_char": 877,
+          "end_char": 1271
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 4.7088863080000465,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 8412,
+        "input_tokens_details": {
+          "cache_write_tokens": 8409,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 8409
+          }
+        },
+        "output_tokens": 229,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8641
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "rental_entry",
+      "status": "needs_clarification",
+      "answer": {
+        "supportive_opening": "",
+        "status": "needs_clarification",
+        "claims": [],
+        "background": [
+          {
+            "text": "As an illustration only, the Model Tenancy Act, 2021 says a landlord or property manager must give at least 24 hours’ written or electronic notice before entry for repairs, habitability inspections, or another reasonable reason specified in the tenancy agreement. The notice must state the day, time, and reason; entry is limited to after sunrise and before sunset. It allows entry without prior notice in emergencies such as fire or flood. This is a nonbinding model, not a nationwide rule; it applies only if adopted and applicable in your state or territory.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "clarifying_questions": [
+          "Which state or Union territory is the rental in, and what does your tenancy agreement say about entry? If you share that, I can tailor the general rule to your situation."
+        ],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "model_tenancy_2021",
+          "title": "Model Tenancy Act, 2021 - nonbinding model for State/UT adoption",
+          "provision": "Model clause 17 (State/UT adoption required)",
+          "pages": [
+            11,
+            12
+          ],
+          "url": "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+          "jurisdiction": "India - nonbinding model only; no State/UT adoption or applicability to an individual tenancy established",
+          "version_status": "2021 model text on official government archive; NOT an enacted nationwide tenancy law; clauses and schedules are illustrations only",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "7cebdf3405c3:0",
+          "evidence_id": "E1",
+          "section_id": "7cebdf3405c3609ac45900f8a7ea2d3ce8d64a2ed9d7ddfcdb97332e039148bc",
+          "start_char": 0,
+          "end_char": 895
+        },
+        {
+          "span_id": "7cebdf3405c3:895",
+          "evidence_id": "E1",
+          "section_id": "7cebdf3405c3609ac45900f8a7ea2d3ce8d64a2ed9d7ddfcdb97332e039148bc",
+          "start_char": 895,
+          "end_char": 1104
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 4.44825159100003,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "needs_clarification",
+        "claim_count_before_validation": 0,
+        "background_count_before_validation": 1
+      },
+      "usage": {
+        "input_tokens": 10264,
+        "input_tokens_details": {
+          "cache_write_tokens": 10261,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 10261
+          }
+        },
+        "output_tokens": 243,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10507
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "online_returns",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "For an online purchase, the 2020 E-Commerce Rules snapshot says an inventory e-commerce business must not refuse a return or refund when goods are defective. The stated force-majeure exception applies to late delivery, not to defective goods.",
+            "evidence": [
+              {
+                "id": "E6"
+              },
+              {
+                "id": "E4"
+              }
+            ]
+          },
+          {
+            "text": "You can ask the seller or platform in writing to accept the return and refund you, and keep your order, payment and messages as records. If you approach a Consumer Commission, the listed remedies include removal of the defect, replacement or refund; the Commission may also award compensation for loss or injury.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Current amendments and commencement have not been verified.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "nch_consumer_faq",
+          "title": "National Consumer Helpline - selected Consumer Protection FAQs",
+          "provision": "NCH FAQ 43 - What reliefs are provided by Consumer Commissions?",
+          "pages": [],
+          "url": "https://www.consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E4",
+          "document_id": "consumer_ecommerce_2020",
+          "title": "Consumer Protection (E-Commerce) Rules, 2020 - selected unaffected scope and consumer duties",
+          "provision": "2020 E-Commerce Rule 7(2)-(5) - inventory sales, returns and delay exception",
+          "pages": [
+            11
+          ],
+          "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "2020 Gazette snapshot, selected rule 2 and rules 6(1)-(4), 7(2)-(5); later 2021/2026 instruments are not silently consolidated; no current-law guarantee",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E6",
+          "document_id": "consumer_ecommerce_2020",
+          "title": "Consumer Protection (E-Commerce) Rules, 2020 - selected unaffected scope and consumer duties",
+          "provision": "2020 E-Commerce Rule 2 - scope and exceptions",
+          "pages": [
+            7
+          ],
+          "url": "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "2020 Gazette snapshot, selected rule 2 and rules 6(1)-(4), 7(2)-(5); later 2021/2026 instruments are not silently consolidated; no current-law guarantee",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "552fd33e1b60:0",
+          "evidence_id": "E6",
+          "section_id": "552fd33e1b6072676cb9cd94f797bcc450e9dec171a5059d2438d24e85a62624",
+          "start_char": 0,
+          "end_char": 889
+        },
+        {
+          "span_id": "7773a5631068:0",
+          "evidence_id": "E4",
+          "section_id": "7773a5631068df6b8fcf8f4e3a4bad38e61350610016bcc6f3588746d3288e0e",
+          "start_char": 0,
+          "end_char": 836
+        },
+        {
+          "span_id": "7773a5631068:836",
+          "evidence_id": "E4",
+          "section_id": "7773a5631068df6b8fcf8f4e3a4bad38e61350610016bcc6f3588746d3288e0e",
+          "start_char": 836,
+          "end_char": 1251
+        },
+        {
+          "span_id": "f186cdffb963:0",
+          "evidence_id": "E1",
+          "section_id": "f186cdffb963c7711c0e5194e4e0a70caf693fca3a654f038657127b93eb95fb",
+          "start_char": 0,
+          "end_char": 869
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": false
+      },
+      "seconds": 4.3269444109999995,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 5224,
+        "input_tokens_details": {
+          "cache_write_tokens": 5221,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 5221
+          }
+        },
+        "output_tokens": 231,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5455
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "consumer_grievance",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "You can register a consumer grievance with the National Consumer Helpline by calling 1800-11-4000 or 1915, or through its portal after creating an account. The guidance also lists SMS or WhatsApp at 8800001915 and the NCH or UMANG apps.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "After a grievance is registered, the Helpline says it issues a unique docket number. Keep it to follow the case, as updates from the agency handling the grievance are recorded in the portal.",
+            "evidence": [
+              {
+                "id": "E4"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "nch_help",
+          "title": "National Consumer Helpline - complaints, tracking and limits",
+          "provision": "NCH grievance FAQ 3",
+          "pages": [],
+          "url": "https://www.consumerhelpline.gov.in/public/about",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E4",
+          "document_id": "nch_help",
+          "title": "National Consumer Helpline - complaints, tracking and limits",
+          "provision": "NCH grievance FAQ 5",
+          "pages": [],
+          "url": "https://www.consumerhelpline.gov.in/public/about",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "fb48eaf2fc69:0",
+          "evidence_id": "E1",
+          "section_id": "fb48eaf2fc69d62d4984056585bf9b1189142933d9541de40191c0a5cdf22efc",
+          "start_char": 0,
+          "end_char": 900
+        },
+        {
+          "span_id": "fb48eaf2fc69:900",
+          "evidence_id": "E1",
+          "section_id": "fb48eaf2fc69d62d4984056585bf9b1189142933d9541de40191c0a5cdf22efc",
+          "start_char": 900,
+          "end_char": 985
+        },
+        {
+          "span_id": "9a991b04285d:0",
+          "evidence_id": "E4",
+          "section_id": "9a991b04285d61d4935bc2d27403561cb9f299f8f6d29c6af91aaac73bc65332",
+          "start_char": 0,
+          "end_char": 453
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 2.1267643769999722,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 6254,
+        "input_tokens_details": {
+          "cache_write_tokens": 6251,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6251
+          }
+        },
+        "output_tokens": 202,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6456
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "bank_otp",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Do not give them the OTP or card PIN, even if they say they work for your bank. The guidance says banks and their employees will not ask for these details by phone or email.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "End the contact and report the request to your bank using its customer-care number. If you already shared details, or notice an unexpected transaction, contact the bank immediately.",
+            "evidence": [
+              {
+                "id": "E1"
+              },
+              {
+                "id": "E4"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "cyber_financial_fraud",
+          "title": "MHA/I4C financial-fraud prevention brochure hosted by NCH",
+          "provision": "Official safety guidance - physical page 2",
+          "pages": [
+            2
+          ],
+          "url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Financial%20Fraud%20Brochures%20final%2001.pdf",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E4",
+          "document_id": "cyber_financial_fraud",
+          "title": "MHA/I4C financial-fraud prevention brochure hosted by NCH",
+          "provision": "Official safety guidance - physical page 5",
+          "pages": [
+            5
+          ],
+          "url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Financial%20Fraud%20Brochures%20final%2001.pdf",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "9b0f94309b3b:0",
+          "evidence_id": "E1",
+          "section_id": "9b0f94309b3b024d3d01e34fe97ed73f6f0cd29c48cb56a3e4b58c030043f843",
+          "start_char": 0,
+          "end_char": 898
+        },
+        {
+          "span_id": "0fb2b21aa935:866",
+          "evidence_id": "E4",
+          "section_id": "0fb2b21aa935886cb749fa043ae25ed858218824df40cb4f700d62fc97251733",
+          "start_char": 866,
+          "end_char": 1146
+        },
+        {
+          "span_id": "0fb2b21aa935:0",
+          "evidence_id": "E4",
+          "section_id": "0fb2b21aa935886cb749fa043ae25ed858218824df40cb4f700d62fc97251733",
+          "start_char": 0,
+          "end_char": 866
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 2.0669266419999985,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 4902,
+        "input_tokens_details": {
+          "cache_write_tokens": 4899,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4899
+          }
+        },
+        "output_tokens": 193,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 5095
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "cyber_reporting",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Report the financial cyber fraud promptly through the national cybercrime reporting portal at cybercrime.gov.in or call the toll-free helpline 1930 for assistance with lodging an online complaint.",
+            "evidence": [
+              {
+                "id": "E2"
+              },
+              {
+                "id": "E5"
+              }
+            ]
+          },
+          {
+            "text": "The Citizen Financial Cyber Fraud Reporting and Management System was launched for immediate reporting of financial frauds and to help stop the funds from being siphoned off.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "cyber_reporting_guidance",
+          "title": "MHA/PIB - cybercrime reporting and 1930, 11 February 2026",
+          "provision": "Financial cyber-fraud immediate reporting system",
+          "pages": [],
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226441&lang=1&reg=1",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E2",
+          "document_id": "cyber_financial_fraud",
+          "title": "MHA/I4C financial-fraud prevention brochure hosted by NCH",
+          "provision": "Official safety guidance - physical page 8",
+          "pages": [
+            8
+          ],
+          "url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Financial%20Fraud%20Brochures%20final%2001.pdf",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E5",
+          "document_id": "cyber_reporting_guidance",
+          "title": "MHA/PIB - cybercrime reporting and 1930, 11 February 2026",
+          "provision": "Cyber helpline 1930",
+          "pages": [],
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226441&lang=1&reg=1",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "fb56f3164f71:864",
+          "evidence_id": "E2",
+          "section_id": "fb56f3164f71f79aa18b81382b171432fc833d1805d01fed49eb29e9d1b77de0",
+          "start_char": 864,
+          "end_char": 1127
+        },
+        {
+          "span_id": "a3bbb4b958f6:0",
+          "evidence_id": "E5",
+          "section_id": "a3bbb4b958f66ef65f78c5e31c0ce7d1054b2ad609ece3853686bfa2f256914b",
+          "start_char": 0,
+          "end_char": 114
+        },
+        {
+          "span_id": "dd9185cea955:0",
+          "evidence_id": "E1",
+          "section_id": "dd9185cea9551413f1a21f6adeff069c16fc9c8149c4b56ac7df3cf9df618a76",
+          "start_char": 0,
+          "end_char": 216
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 1.8097190940000019,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 4563,
+        "input_tokens_details": {
+          "cache_write_tokens": 4560,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4560
+          }
+        },
+        "output_tokens": 162,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4725
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "social_impersonation",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Report the fake account to the social media service provider as soon as you notice it was created using the person’s information.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "Warn people who may be contacted by the account, and ask them not to trust or forward suspicious messages without checking them. CERT-In guidance says to report suspicious messages and incidents rather than forward them.",
+            "evidence": [
+              {
+                "id": "E3"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "cyber_social_media",
+          "title": "MHA/I4C safe use of social media brochure hosted by NCH",
+          "provision": "Official safety guidance - physical page 3",
+          "pages": [
+            3
+          ],
+          "url": "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Safe%20Use%20of%20social%20Media%20Platform%20Brochure%20final%2004.pdf",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E3",
+          "document_id": "cyber_dos_donts",
+          "title": "CERT-In Cyber Security Do's and Don'ts",
+          "provision": "CERT-In security guidance - page 7",
+          "pages": [
+            7
+          ],
+          "url": "https://cert-in.org.in/PDF/Dos_and_Donts.pdf",
+          "jurisdiction": "India - general cyber safety guidance",
+          "version_status": "Official CERT-In booklet linked from Awareness Booklets on acquisition date; not bank/platform policy",
+          "effective_date_status": "Practical security guidance; does not establish legal deadlines or guarantee recovery",
+          "verified_at": "2026-12-06T03:43:51.646107+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "7d9553aac0c4:0",
+          "evidence_id": "E1",
+          "section_id": "7d9553aac0c41e3a4d2f22033e55eb9eeb3c846b6e3324b6ebe598b0aca4ea9c",
+          "start_char": 0,
+          "end_char": 803
+        },
+        {
+          "span_id": "a7405caac216:0",
+          "evidence_id": "E3",
+          "section_id": "a7405caac216c787e2a89bd2a6eda1e5018aeb4fd94fbb5b526e323333e3fc71",
+          "start_char": 0,
+          "end_char": 700
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 1.9387566660000175,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 4595,
+        "input_tokens_details": {
+          "cache_write_tokens": 4592,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 4592
+          }
+        },
+        "output_tokens": 155,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 4750
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "workplace_online",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Yes. The official SHe-Box guidance says any woman facing sexual harassment at work can register a complaint online, whether she works in the public or private sector, or in the organised or unorganised sector. The portal is described as routing a submitted complaint to the relevant Internal Committee or Local Committee based on the details provided.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "The guidance also describes complaint-status tracking, multilingual support and confidentiality features. This is official guidance; the supplied snapshot does not verify that the portal’s features or service remain current.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "women_workplace_guidance",
+          "title": "MWCD/PIB - workplace protections and SHe-Box official explainer",
+          "provision": "SHe-Box complaint routing and tracking",
+          "pages": [],
+          "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=157323&id=157323&lang=1&reg=3",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "a0327e4b5200:0",
+          "evidence_id": "E1",
+          "section_id": "a0327e4b52004d0ba715e79cfcf69ad6aa725b3a8941cb8f5bf2719849556b4f",
+          "start_char": 0,
+          "end_char": 900
+        },
+        {
+          "span_id": "a0327e4b5200:900",
+          "evidence_id": "E1",
+          "section_id": "a0327e4b52004d0ba715e79cfcf69ad6aa725b3a8941cb8f5bf2719849556b4f",
+          "start_char": 900,
+          "end_char": 1800
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 2.1966766049999933,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 6531,
+        "input_tokens_details": {
+          "cache_write_tokens": 6528,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6528
+          }
+        },
+        "output_tokens": 201,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 6732
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "violence_support",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "For temporary shelter, contact a registered service provider and ask for a shelter home. Under the Act, it must arrange shelter if she wants it.",
+            "evidence": [
+              {
+                "id": "E2"
+              }
+            ]
+          },
+          {
+            "text": "For legal help, she can ask the police, a Protection Officer, a service provider, or a Magistrate about free legal services and available support. A Protection Officer is an official who handles domestic-violence support under the Act.",
+            "evidence": [
+              {
+                "id": "E6"
+              }
+            ]
+          },
+          {
+            "text": "She may apply to a Magistrate for relief herself, through a Protection Officer, or through someone acting on her behalf. A Magistrate is the court officer who can consider the application; possible relief includes an order for alternate accommodation or rent if the circumstances require it.",
+            "evidence": [
+              {
+                "id": "E7"
+              },
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "If there is an emergency, a Protection Officer or service provider who receives reliable information should seek immediate police help.",
+            "evidence": [
+              {
+                "id": "E3"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 19",
+          "pages": [
+            8,
+            9
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        },
+        {
+          "id": "E2",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 10",
+          "pages": [
+            6
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        },
+        {
+          "id": "E3",
+          "document_id": "domestic_violence_rules_2006",
+          "title": "Protection of Women from Domestic Violence Rules, 2006 - official Act/Rules compilation",
+          "provision": "2006 Central Rules - Rule 9",
+          "pages": [
+            23
+          ],
+          "url": "https://goaprintingpress.gov.in/wp-content/uploads/2025/02/Protection-of-women-from-Domestic-Violence-Act-2005.pdf",
+          "jurisdiction": "India - Central rules; Goa government publication mirror",
+          "version_status": "Official government compilation; selected central Rules only; not proof of current judicial interpretation",
+          "effective_date_status": "Rule 1 commencement retained; version/current-law answer review pending",
+          "verified_at": "2026-12-06T03:49:57.722629+00:00"
+        },
+        {
+          "id": "E6",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 5",
+          "pages": [
+            5
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        },
+        {
+          "id": "E7",
+          "document_id": "domestic_violence_2005",
+          "title": "Protection of Women from Domestic Violence Act, 2005",
+          "provision": "Section 12",
+          "pages": [
+            7
+          ],
+          "url": "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+          "jurisdiction": "India - Central source; state/local coverage not established",
+          "version_status": "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+          "effective_date_status": "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+          "verified_at": "2026-12-06T03:37:16.668951+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "6998596ce803:0",
+          "evidence_id": "E2",
+          "section_id": "6998596ce8038306e75f45267d861bfefd2c50bb85cef893db4060e57d630a34",
+          "start_char": 0,
+          "end_char": 867
+        },
+        {
+          "span_id": "6998596ce803:867",
+          "evidence_id": "E2",
+          "section_id": "6998596ce8038306e75f45267d861bfefd2c50bb85cef893db4060e57d630a34",
+          "start_char": 867,
+          "end_char": 1734
+        },
+        {
+          "span_id": "77d1105eb2dd:0",
+          "evidence_id": "E6",
+          "section_id": "77d1105eb2dde0a1e0ed8522180a3ce15ae41595e71222b56e1647d5f353caf4",
+          "start_char": 0,
+          "end_char": 881
+        },
+        {
+          "span_id": "77d1105eb2dd:881",
+          "evidence_id": "E6",
+          "section_id": "77d1105eb2dde0a1e0ed8522180a3ce15ae41595e71222b56e1647d5f353caf4",
+          "start_char": 881,
+          "end_char": 1134
+        },
+        {
+          "span_id": "8d536b194b56:0",
+          "evidence_id": "E7",
+          "section_id": "8d536b194b569c707ddd254272a194262afb93a3c8ffd13d3e7641f3454b727f",
+          "start_char": 0,
+          "end_char": 832
+        },
+        {
+          "span_id": "aacdc6604ec4:892",
+          "evidence_id": "E1",
+          "section_id": "aacdc6604ec4de7a14e448e889f94ffc91d1eb3634fb1a226fe03f39f30170bb",
+          "start_char": 892,
+          "end_char": 1742
+        },
+        {
+          "span_id": "de98eb8cbe9e:0",
+          "evidence_id": "E3",
+          "section_id": "de98eb8cbe9eb26af3ce47e78382c60cbbdc53bef0f5248e65c90bcb23f68d0c",
+          "start_char": 0,
+          "end_char": 730
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": false
+      },
+      "seconds": 3.553546127000004,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 4,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 7627,
+        "input_tokens_details": {
+          "cache_write_tokens": 7624,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7624
+          }
+        },
+        "output_tokens": 329,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7956
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "legal_aid_application",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "You do not have to fill in a form: you can apply orally to the relevant Legal Services Authority. Ask a paralegal volunteer or an Authority officer to assist you with the application.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "You can also get a ready-made application form from the nearest Legal Services Authority, or apply in writing on plain paper with the necessary details. NALSA’s guidance says getting and submitting the application is free.",
+            "evidence": [
+              {
+                "id": "E1"
+              },
+              {
+                "id": "E2"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "nalsa_legal_aid",
+          "title": "NALSA - practical legal-aid services and application guidance",
+          "provision": "Applying online, offline or orally",
+          "pages": [],
+          "url": "https://nalsa.gov.in/legal-aid/",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        },
+        {
+          "id": "E2",
+          "document_id": "nalsa_legal_aid",
+          "title": "NALSA - practical legal-aid services and application guidance",
+          "provision": "No application fee",
+          "pages": [],
+          "url": "https://nalsa.gov.in/legal-aid/",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "97097825b43c:900",
+          "evidence_id": "E1",
+          "section_id": "97097825b43c8f5c19b689089595f101b8260dad22e348835c1f91ad02b9c59b",
+          "start_char": 900,
+          "end_char": 1111
+        },
+        {
+          "span_id": "97097825b43c:0",
+          "evidence_id": "E1",
+          "section_id": "97097825b43c8f5c19b689089595f101b8260dad22e348835c1f91ad02b9c59b",
+          "start_char": 0,
+          "end_char": 900
+        },
+        {
+          "span_id": "7318a7de868b:0",
+          "evidence_id": "E2",
+          "section_id": "7318a7de868b50be7210ab2ff9fe2930f1328351ee77a57a37252b9baebf88b3",
+          "start_char": 0,
+          "end_char": 383
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 2.053221706000045,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 3791,
+        "input_tokens_details": {
+          "cache_write_tokens": 3788,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 3788
+          }
+        },
+        "output_tokens": 183,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 3974
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "digital_licence",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "Yes. Ministry guidance says States and Union Territories were advised to accept driving documents shown electronically in DigiLocker or mParivahan as valid and at par with transport-authority certificates.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          },
+          {
+            "text": "Show the licence record in the DigiLocker app, rather than relying on a photo or scan. The guidance describes electronic documents presented through DigiLocker or mParivahan, but does not establish whether every state or enforcement situation currently follows it.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Current amendments and commencement have not been verified.",
+          "Only the supplied source snapshot was considered."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "motor_digital_guidance",
+          "title": "MoRTH/PIB - recognition and validation of digital driving documents",
+          "provision": "Official guidance - DigiLocker and mParivahan records",
+          "pages": [],
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1595070&lang=2&reg=3",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "d0ea07fc8d58:0",
+          "evidence_id": "E1",
+          "section_id": "d0ea07fc8d581fb3fca1e60606bde59fdba83977babab792ae42ba680990de54",
+          "start_char": 0,
+          "end_char": 900
+        },
+        {
+          "span_id": "d0ea07fc8d58:900",
+          "evidence_id": "E1",
+          "section_id": "d0ea07fc8d581fb3fca1e60606bde59fdba83977babab792ae42ba680990de54",
+          "start_char": 900,
+          "end_char": 1251
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 2.3239219890000413,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 2,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 7037,
+        "input_tokens_details": {
+          "cache_write_tokens": 7034,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 7034
+          }
+        },
+        "output_tokens": 207,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7244
+      }
+    },
+    {
+      "suite": "everyday_14",
+      "id": "emergency_help",
+      "status": "answered",
+      "answer": {
+        "supportive_opening": "",
+        "status": "answered",
+        "claims": [
+          {
+            "text": "In India, call 112 for police help in an emergency. The Emergency Response Support System is described as a nationwide single emergency number, and actionable calls are passed to police or other emergency-service dispatchers.",
+            "evidence": [
+              {
+                "id": "E1"
+              }
+            ]
+          }
+        ],
+        "background": [],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ]
+      },
+      "public_sources": [
+        {
+          "id": "E1",
+          "document_id": "police_emergency_guidance",
+          "title": "Ministry of Home Affairs - Emergency Response Support System 112",
+          "provision": "ERSS 112 - emergency reporting and dispatch",
+          "pages": [],
+          "url": "https://www.mha.gov.in/index.php/hi/nirbhayaerss-section",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "quotes_matched": true,
+        "claim_support_verified": false
+      },
+      "model_returned": "gpt-6-luna",
+      "citation_spans": [
+        {
+          "span_id": "0e54601e5999:0",
+          "evidence_id": "E1",
+          "section_id": "0e54601e5999beab53e66d00cf59b69fc1d7dd9bd71bc1c488c0cfbf1a2b3040",
+          "start_char": 0,
+          "end_char": 900
+        },
+        {
+          "span_id": "0e54601e5999:900",
+          "evidence_id": "E1",
+          "section_id": "0e54601e5999beab53e66d00cf59b69fc1d7dd9bd71bc1c488c0cfbf1a2b3040",
+          "start_char": 900,
+          "end_char": 1385
+        }
+      ],
+      "projection_preserves_claims_and_background": true,
+      "target_citations": {
+        "candidate": true
+      },
+      "seconds": 1.5634407889999693,
+      "raw_response_summary": {
+        "provider_status": "completed",
+        "answer_status_before_validation": "answered",
+        "claim_count_before_validation": 1,
+        "background_count_before_validation": 0
+      },
+      "usage": {
+        "input_tokens": 6905,
+        "input_tokens_details": {
+          "cache_write_tokens": 6902,
+          "cached_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_12h_tokens": 0,
+            "ttl_30m_tokens": 6902
+          }
+        },
+        "output_tokens": 125,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 7030
+      }
+    }
+  ],
+  "no_automatic_retries": true
+}

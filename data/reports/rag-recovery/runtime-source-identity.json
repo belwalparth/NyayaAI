@@ -1,0 +1,388 @@
+{
+  "baseline_commit": "900d6e2df67ac137e704f4a58e5c1df3419dd87b",
+  "method": "Compare every baseline backend/scripts Python AST with the verified production image; ignores checkout-only CRLF changes. Does not attest the live Render commit.",
+  "checked": 95,
+  "all_match": true,
+  "files": [
+    {
+      "path": "backend/__init__.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/answering.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/api/__init__.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/api/app.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/api/contracts.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/api/service.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/generation/__init__.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/generation/answers.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/generation/ollama.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/generation/openai_provider.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/generation/openrouter_provider.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/generation/replay.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/generation/spans.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/ingestion/__init__.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/ingestion/awareness.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/ingestion/chunking.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/ingestion/consumer_updates.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/ingestion/everyday.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/ingestion/extraction.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/ingestion/motor.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/ingestion/web_guidance.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/query_planning.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/__init__.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/collections.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/consumer_updates.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/corpus.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/database.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/embeddings.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/evaluation.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/hybrid.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/indexing.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/reranking.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/search.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/source_scope.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/retrieval/supporting_context.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/conftest.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_api.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_app_setup.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_awareness.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_awareness_context.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_chunking.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_collections.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_consumer_updates.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_evaluation.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_everyday.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_expanded_generation.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_extraction.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_generation.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_hybrid.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_local_chat.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_motor.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_openai_generation.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_openrouter_generation.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_production_release.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_production_start.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_query_planning.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_reranking.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_retrieval.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_retrieval_database.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_rights_police.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_source_scope.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_source_spans.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "backend/tests/test_strategy_comparison.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/__init__.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/answer_question.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/bundle_production.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/check_life_section_retrieval.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/chunk_document.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/compare_awareness_hybrid.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/compare_generation.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/compare_retrieval_strategies.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/configure_app.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/configure_local_db.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/evaluate_consumer_updates.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/evaluate_generation.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/evaluate_generation_expanded.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/evaluate_hybrid.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/evaluate_reranker.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/evaluate_retrieval.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/evaluate_rights_police.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/extract_document.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/index_awareness.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/index_consumer_updates.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/index_corpus.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/index_everyday.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/prepare_awareness.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/prepare_motor.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/search_corpus.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/start_api.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/test_need_planning.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/verify_container.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/verify_everyday.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/verify_git_web_snapshots.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/verify_production.py",
+      "same_python_ast": true
+    },
+    {
+      "path": "scripts/verify_source_scope.py",
+      "same_python_ast": true
+    }
+  ]
+}

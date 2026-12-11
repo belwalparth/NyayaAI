@@ -1,0 +1,60 @@
+﻿{
+  "case_id": "consumer_refund",
+  "rendered": "Yes. A Consumer Commission may order a refund of the price paid, and it may also order defective goods to be repaired or replaced. The appropriate relief depends on the case; the guidance does not say that every defect automatically entitles you to a refund.\n\nNCH FAQ 43 - What reliefs are provided by Consumer Commissions?\nRead the official sources (1)\nSource coverage & limitations",
+  "sourceLinks": [
+    {
+      "href": "https://www.consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+      "text": "NCH FAQ 43 - What reliefs are provided by Consumer Commissions?"
+    }
+  ],
+  "synthetic_fixture_only": true,
+  "trace": {
+    "error": null,
+    "history_messages": 0,
+    "http_status": 200,
+    "result": {
+      "answer": {
+        "background": [],
+        "claims": [
+          {
+            "evidence": [
+              {
+                "id": "E3"
+              }
+            ],
+            "text": "Yes. A Consumer Commission may order a refund of the price paid, and it may also order defective goods to be repaired or replaced. The appropriate relief depends on the case; the guidance does not say that every defect automatically entitles you to a refund."
+          }
+        ],
+        "clarifying_questions": [],
+        "limitations": [
+          "Only the supplied source snapshot was considered.",
+          "Legal information, not definitive legal advice."
+        ],
+        "status": "answered"
+      },
+      "notice": "Legal information from the selected source snapshot, not definitive legal advice. This is not a verified current-law compilation; corrections, amendments, commencement notifications and supporting rules may be missing.",
+      "sources": [
+        {
+          "document_id": "nch_consumer_faq",
+          "effective_date_status": "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+          "id": "E3",
+          "jurisdiction": "India - central official guidance; state/local applicability must be checked",
+          "pages": [],
+          "provision": "NCH FAQ 43 - What reliefs are provided by Consumer Commissions?",
+          "title": "National Consumer Helpline - selected Consumer Protection FAQs",
+          "url": "https://www.consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+          "verified_at": "2026-12-09T05:49:20.987406+00:00",
+          "version_status": "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification"
+        }
+      ],
+      "validation": {
+        "citation_ids_checked": true,
+        "claim_support_verified": false,
+        "quotes_matched": true
+      }
+    },
+    "saveHistory": false,
+    "seconds": 13.23289999997616,
+    "topic": "auto"
+  }
+}

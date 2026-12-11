@@ -1,0 +1,857 @@
+{
+  "phase": 1,
+  "suites": {
+    "cross_domain_10": {
+      "questions": 10,
+      "target_groups": 17,
+      "eligible_groups": 16,
+      "excluded_or_absent_groups": 1,
+      "stage_group_inclusion": {
+        "candidate_top20": 14,
+        "final_top5": 6,
+        "parent_dedup": 6,
+        "consumer_expansion": 6,
+        "context_expansion": 9,
+        "generation_evidence": 9,
+        "source_spans": 9
+      },
+      "groups_cited": 9,
+      "groups_recovered_by_expansion": 3,
+      "answer_statuses": {
+        "insufficient_evidence": 3,
+        "answered": 7
+      },
+      "retrieval_seconds": {
+        "count": 10,
+        "mean": 1.62518695010001,
+        "median": 1.0940011460000392,
+        "p95_nearest_rank": 6.876252538000017,
+        "max": 6.876252538000017
+      },
+      "embedding_seconds": {
+        "count": 10,
+        "mean": 1.1212002588999894,
+        "median": 0.585245670000063,
+        "p95_nearest_rank": 5.986084909999931,
+        "max": 5.986084909999931
+      },
+      "generation_seconds": {
+        "count": 10,
+        "mean": 4.348584564199996,
+        "median": 4.123755998000036,
+        "p95_nearest_rank": 6.556270243999961,
+        "max": 6.556270243999961
+      },
+      "provider_input_tokens": 76032,
+      "provider_output_tokens": 2480
+    },
+    "everyday_14": {
+      "questions": 14,
+      "target_groups": 14,
+      "eligible_groups": 14,
+      "excluded_or_absent_groups": 0,
+      "stage_group_inclusion": {
+        "candidate_top20": 14,
+        "final_top5": 12,
+        "parent_dedup": 12,
+        "consumer_expansion": 12,
+        "context_expansion": 12,
+        "generation_evidence": 12,
+        "source_spans": 12
+      },
+      "groups_cited": 12,
+      "groups_recovered_by_expansion": 0,
+      "answer_statuses": {
+        "answered": 12,
+        "needs_clarification": 2
+      },
+      "retrieval_seconds": {
+        "count": 14,
+        "mean": 0.9907862212142992,
+        "median": 0.8284665460000156,
+        "p95_nearest_rank": 1.7898582210000313,
+        "max": 1.7898582210000313
+      },
+      "embedding_seconds": {
+        "count": 14,
+        "mean": 0.6194574909285636,
+        "median": 0.4380628004999494,
+        "p95_nearest_rank": 1.4239494640000885,
+        "max": 1.4239494640000885
+      },
+      "generation_seconds": {
+        "count": 14,
+        "mean": 2.889982739928574,
+        "median": 2.2602992970000173,
+        "p95_nearest_rank": 4.7088863080000465,
+        "max": 4.7088863080000465
+      },
+      "provider_input_tokens": 94359,
+      "provider_output_tokens": 2850
+    }
+  },
+  "cases": [
+    {
+      "suite": "cross_domain_10",
+      "id": "park_woman",
+      "targets": {
+        "conduct": {
+          "eligible": true,
+          "first_gap": "candidate_top20_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "candidate_top20_target_missing",
+          "rank_positions": {
+            "3681f7da6d29315be69607e3dab3538f05058aa9a90dd748c85b0e2162769d8d": 22,
+            "abd6db02e401254cde0a33c46afd745943590733a33aa7e9c2667ba179f8dba8": 30
+          }
+        },
+        "reporting": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "final_top5_target_missing",
+          "rank_positions": {
+            "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321": 12
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 9,
+      "generation_evidence_count": 9,
+      "source_span_count": 24,
+      "status": "insufficient_evidence",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "park_unknown",
+      "targets": {
+        "conduct_candidates_only": {
+          "eligible": true,
+          "first_gap": "candidate_top20_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "candidate_top20_target_missing",
+          "rank_positions": {
+            "3681f7da6d29315be69607e3dab3538f05058aa9a90dd748c85b0e2162769d8d": 41,
+            "abd6db02e401254cde0a33c46afd745943590733a33aa7e9c2667ba179f8dba8": 31
+          }
+        },
+        "reporting": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "final_top5_target_missing",
+          "rank_positions": {
+            "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321": 10
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 7,
+      "generation_evidence_count": 7,
+      "source_span_count": 14,
+      "status": "insufficient_evidence",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "park_reordered",
+      "targets": {
+        "conduct": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "final_top5_target_missing",
+          "rank_positions": {
+            "3681f7da6d29315be69607e3dab3538f05058aa9a90dd748c85b0e2162769d8d": 7,
+            "abd6db02e401254cde0a33c46afd745943590733a33aa7e9c2667ba179f8dba8": 17
+          }
+        },
+        "reporting": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "final_top5_target_missing",
+          "rank_positions": {
+            "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321": 19
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 9,
+      "generation_evidence_count": 9,
+      "source_span_count": 24,
+      "status": "insufficient_evidence",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "child_reporting",
+      "targets": {
+        "reporting": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "f919a8ec90bc49876172479da821d7be9bb08d4a36ab6e921ba4da2a2536304c": 3
+          }
+        },
+        "statement": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "69a8ddb73b0d28ffcde7a638bfc690309e991bd27b4ace4fc4f71b6ba56ecd39": 5
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 6,
+      "generation_evidence_count": 6,
+      "source_span_count": 16,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "home_pressure",
+      "targets": {
+        "definition": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": true,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "recovered_by_existing_expansion",
+          "rank_positions": {
+            "f85ec668a1c406f8d42ab2461e9b877fc510052943f8ab29c9235e455c9c1ee3": 16
+          }
+        },
+        "help": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": true,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "recovered_by_existing_expansion",
+          "rank_positions": {
+            "77d1105eb2dde0a1e0ed8522180a3ce15ae41595e71222b56e1647d5f353caf4": 14,
+            "8d536b194b569c707ddd254272a194262afb93a3c8ffd13d3e7641f3454b727f": 28
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 8,
+      "generation_evidence_count": 8,
+      "source_span_count": 17,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "workplace",
+      "targets": {
+        "definition": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": true,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "recovered_by_existing_expansion",
+          "rank_positions": {
+            "7c6644260a03706b170dcd39fdcfde007bcb68accd9a20ece97f9ac9a57165d7": 6
+          }
+        },
+        "complaint": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "954765183e31b0d82ba5204d4d3ca4c76db5bca7e229e738993e4c80599a399e": 2
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 6,
+      "generation_evidence_count": 6,
+      "source_span_count": 14,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "rent",
+      "targets": {
+        "lease_registration": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "815b814b4743052e7e732e3d3797884dc8b85ce6fd2d4ace2520b15934f07672": 1
+          }
+        },
+        "registration_requirements": {
+          "eligible": false,
+          "first_gap": "policy_excluded_target",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "policy_excluded_target",
+          "rank_positions": {}
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 6,
+      "generation_evidence_count": 6,
+      "source_span_count": 9,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "police_refusal",
+      "targets": {
+        "escalation": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "c3a421d7f396b26a42fe8b5756fe6a2eb9dd3385a4d5c8911bc34c4bee3d1321": 1
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 10,
+      "generation_evidence_count": 10,
+      "source_span_count": 27,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "digital_impersonation",
+      "targets": {
+        "impersonation": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "f53487b82df1c5677fdd7a57f4ca054e0528568151b1146fd494609ebe337f98": 1,
+            "5b53e78d45fa7b98c66f00241ccb89183cc4d2f1cb94af577da02f91cfdeb33a": 2
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 5,
+      "generation_evidence_count": 5,
+      "source_span_count": 9,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "cross_domain_10",
+      "id": "consumer_refund",
+      "targets": {
+        "remedies": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "final_top5_target_missing",
+          "rank_positions": {
+            "7e44ca7ac9442abdb45e22d410ccc633c2275e70b979707b3900f8b33cc9acc2": 10
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 5,
+      "generation_evidence_count": 5,
+      "source_span_count": 6,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "deposit_scope",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "c8bb85980bb80f5da4884d0df97783934c6f7138c8ab7cc5a2d2b110bb5b901b": 1
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 8,
+      "generation_evidence_count": 8,
+      "source_span_count": 17,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "deposit_details",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "c8bb85980bb80f5da4884d0df97783934c6f7138c8ab7cc5a2d2b110bb5b901b": 1
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 9,
+      "generation_evidence_count": 9,
+      "source_span_count": 19,
+      "status": "needs_clarification",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "rental_repairs",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "8e3fe03aa77dbcdd1746a40341b2308f52fda9bfe4ed0c065df61e1bd6f9a06c": 2
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 8,
+      "generation_evidence_count": 8,
+      "source_span_count": 17,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "rental_entry",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "7cebdf3405c3609ac45900f8a7ea2d3ce8d64a2ed9d7ddfcdb97332e039148bc": 1
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 9,
+      "generation_evidence_count": 9,
+      "source_span_count": 23,
+      "status": "needs_clarification",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "online_returns",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "final_top5_target_missing",
+          "rank_positions": {
+            "2cd1c0e7fd1ec017b37fdcbb5717e220d967002f1dd2620fe479a9f99350bc72": 13
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 6,
+      "generation_evidence_count": 6,
+      "source_span_count": 10,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "consumer_grievance",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "c322ecbb77f13852106b3e00494d757ec9355ba85c8b74fb7430822e62130ef7": 2,
+            "fb48eaf2fc69d62d4984056585bf9b1189142933d9541de40191c0a5cdf22efc": 1,
+            "9a991b04285d61d4935bc2d27403561cb9f299f8f6d29c6af91aaac73bc65332": 4,
+            "5526a0449832b83076ff2f9a85b556ca1a5e56fa4cb90c4e6f59804c8b4c948e": 10,
+            "35e0b7e6eb45e791ef17540806041ec2ee5e93ba097170f7def37f3c62a7c4ad": 14,
+            "c65e0982ff9771df9f4cd585e8d7c33868a2fdcc87659c204580ffe48b050e2f": 9
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 7,
+      "generation_evidence_count": 7,
+      "source_span_count": 12,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "bank_otp",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "9b0f94309b3b024d3d01e34fe97ed73f6f0cd29c48cb56a3e4b58c030043f843": 1,
+            "0fb2b21aa935886cb749fa043ae25ed858218824df40cb4f700d62fc97251733": 4,
+            "09a96ee51911fab5c99f9e19d02b6157bb111a90323c5db067a51a661cad401b": 2,
+            "d8438252f1bdfc3f0fb79cb6c9fd83eba4a327ef1101edf41906894fc9666e2e": 3,
+            "fb56f3164f71f79aa18b81382b171432fc833d1805d01fed49eb29e9d1b77de0": 6,
+            "6cc5c9db4c0f47bc721445491243fc3aecc8a548a44a0645ec83cff8ddbac5db": 7
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 5,
+      "generation_evidence_count": 5,
+      "source_span_count": 8,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "cyber_reporting",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "2e7e268fdcf0e48fe6f179842f062a12f8af5eb9b720173195502ec947b396d1": 8,
+            "dd9185cea9551413f1a21f6adeff069c16fc9c8149c4b56ac7df3cf9df618a76": 1,
+            "a3bbb4b958f66ef65f78c5e31c0ce7d1054b2ad609ece3853686bfa2f256914b": 5
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 5,
+      "generation_evidence_count": 5,
+      "source_span_count": 8,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "social_impersonation",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "4bc4be01d39bce6e69e74793c3fd82c3a4b177a6cd4b6b4ea96739ca3faf6128": 2,
+            "7d9553aac0c41e3a4d2f22033e55eb9eeb3c846b6e3324b6ebe598b0aca4ea9c": 1,
+            "cfaf070138c10b94a75bc82e030f26711163ed2e257083f64e26e7bffab5cdf3": 4
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 5,
+      "generation_evidence_count": 5,
+      "source_span_count": 5,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "workplace_online",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "a0327e4b52004d0ba715e79cfcf69ad6aa725b3a8941cb8f5bf2719849556b4f": 1
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 5,
+      "generation_evidence_count": 5,
+      "source_span_count": 15,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "violence_support",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "final_top5_target_missing",
+          "recovered_by_expansion": false,
+          "in_generation_input": false,
+          "cited": false,
+          "attribution": "final_top5_target_missing",
+          "rank_positions": {
+            "bb9323f445cad368a1a48ca171dd867814b24872ea96e318754221d77994ebbf": 11
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 7,
+      "generation_evidence_count": 7,
+      "source_span_count": 16,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "legal_aid_application",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "97097825b43c8f5c19b689089595f101b8260dad22e348835c1f91ad02b9c59b": 1
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 5,
+      "generation_evidence_count": 5,
+      "source_span_count": 6,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "digital_licence",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "d0ea07fc8d581fb3fca1e60606bde59fdba83977babab792ae42ba680990de54": 1
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 5,
+      "generation_evidence_count": 5,
+      "source_span_count": 18,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    },
+    {
+      "suite": "everyday_14",
+      "id": "emergency_help",
+      "targets": {
+        "candidate": {
+          "eligible": true,
+          "first_gap": "retained_in_generation_input",
+          "recovered_by_expansion": false,
+          "in_generation_input": true,
+          "cited": true,
+          "attribution": "target_retained_and_cited",
+          "rank_positions": {
+            "0e54601e5999beab53e66d00cf59b69fc1d7dd9bd71bc1c488c0cfbf1a2b3040": 1
+          }
+        }
+      },
+      "selected_chunk_count": 5,
+      "unique_seed_parent_count": 5,
+      "expanded_parent_count": 8,
+      "generation_evidence_count": 8,
+      "source_span_count": 13,
+      "status": "answered",
+      "preparation_or_validation_error": null,
+      "projection_preserves_claims_and_background": true,
+      "raw_status_preserved": true
+    }
+  ],
+  "everyday_historical_target_inclusion": 12,
+  "everyday_current_target_inclusion": 12,
+  "everyday_per_case_reproduction_matches": true,
+  "duplicate_parent_slots_in_final_top5": 0,
+  "duplicate_parent_slots_in_initial_top20": 0,
+  "generation_input_rejections": 0,
+  "generation_errors": 0,
+  "generation_validation_failures": 0,
+  "all_api_projections_preserve_claims_and_background": true,
+  "all_raw_statuses_preserved": true,
+  "comparative_experiments": [
+    {
+      "id": 1,
+      "arm": "disable existing automatic expansion",
+      "status": "not_run_phase_2_requires_review"
+    },
+    {
+      "id": 2,
+      "arm": "broad exact search then unique-parent selection",
+      "status": "not_run_phase_2_requires_review"
+    },
+    {
+      "id": 3,
+      "arm": "manually verified oracle evidence",
+      "status": "not_run_phase_2_requires_review"
+    },
+    {
+      "id": 4,
+      "arm": "full-domain long context with limits",
+      "status": "not_run_phase_2_requires_review"
+    },
+    {
+      "id": 5,
+      "arm": "LLM listwise evidence selection",
+      "status": "not_run_phase_2_requires_review"
+    }
+  ],
+  "not_measured": [
+    "independent semantic/legal claim support",
+    "real-world user outcomes",
+    "current provider dollar pricing",
+    "original historical request traces"
+  ],
+  "interpretation": "Candidate-target inclusion and source-span validation are not legal accuracy. A first gap can be recovered by expansion. An uncited annotated target can have a valid alternative source."
+}

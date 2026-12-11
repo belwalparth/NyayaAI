@@ -1,0 +1,485 @@
+﻿{
+    "local_preview":  false,
+    "documents":  52,
+    "topics":  [
+                   "consumer",
+                   "motor_traffic",
+                   "rental",
+                   "women_safety",
+                   "cyber_digital",
+                   "criminal"
+               ],
+    "coverage":  {
+                     "local_preview":  false,
+                     "scope_notice":  "Renting sources include a nonbinding tenancy model; state/UT law and your agreement determine applicability. The Registration Act source remains unavailable pending its state-specific review.",
+                     "active_domains":  [
+                                            "consumer",
+                                            "motor_traffic",
+                                            "rental",
+                                            "women_safety",
+                                            "cyber_digital",
+                                            "criminal"
+                                        ],
+                     "planned_domains":  [
+
+                                         ],
+                     "topics":  [
+                                    {
+                                        "id":  "consumer",
+                                        "label":  "Shopping \u0026 Services",
+                                        "available":  true,
+                                        "document_count":  13
+                                    },
+                                    {
+                                        "id":  "motor_traffic",
+                                        "label":  "Roads \u0026 Travel",
+                                        "available":  true,
+                                        "document_count":  14
+                                    },
+                                    {
+                                        "id":  "rental",
+                                        "label":  "Home \u0026 Renting",
+                                        "available":  true,
+                                        "document_count":  3
+                                    },
+                                    {
+                                        "id":  "women_safety",
+                                        "label":  "Women\u0027s Safety \u0026 Rights",
+                                        "available":  true,
+                                        "document_count":  16
+                                    },
+                                    {
+                                        "id":  "cyber_digital",
+                                        "label":  "Cyber \u0026 Digital Life",
+                                        "available":  true,
+                                        "document_count":  13
+                                    },
+                                    {
+                                        "id":  "criminal",
+                                        "label":  "Rights \u0026 Police",
+                                        "available":  true,
+                                        "document_count":  10
+                                    }
+                                ],
+                     "current_law_complete":  false,
+                     "notice":  "Selected reviewed national legal sources only; amendments, judgments and territorial or transitional applicability may be missing. Legal information, not definitive legal advice.",
+                     "documents":  [
+                                       {
+                                           "document_id":  "consumer_protection_act_2019_gazette",
+                                           "title":  "The Consumer Protection Act, 2019",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019_1732700731.pdf",
+                                           "version_status":  "Official Gazette publication dated 9 August 2019; current amendments and corrigendum not reconciled",
+                                           "effective_date_status":  "Unverified; provision-specific commencement notifications not reconciled",
+                                           "verified_at":  "2026-12-02T03:41:30.5188069Z"
+                                       },
+                                       {
+                                           "document_id":  "consumer_update_corrigendum_2020",
+                                           "title":  "Consumer Protection Act corrigendum, 24 April 2020",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/CP%20Act%202019-corrigendum_1732702741.pdf",
+                                           "version_status":  "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+                                           "effective_date_status":  "Published 2020-04-24; retrospective effect not separately adjudicated.",
+                                           "verified_at":  "2026-12-03T13:35:28.250417+00:00"
+                                       },
+                                       {
+                                           "document_id":  "consumer_update_commencement_2351",
+                                           "title":  "S.O. 2351(E), 15 July 2020",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/Act%20into%20force_1732702865.pdf",
+                                           "version_status":  "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+                                           "effective_date_status":  "Appointed date 2020-07-20 for specified provisions/exclusions.",
+                                           "verified_at":  "2026-12-03T13:35:28.250417+00:00"
+                                       },
+                                       {
+                                           "document_id":  "consumer_update_commencement_2421",
+                                           "title":  "S.O. 2421(E), 23 July 2020",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/Provisions%20of%20Act%20comes%20into%20force_1732703035.pdf",
+                                           "version_status":  "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+                                           "effective_date_status":  "Appointed date 2020-07-24 for specified provisions.",
+                                           "verified_at":  "2026-12-03T13:35:28.250417+00:00"
+                                       },
+                                       {
+                                           "document_id":  "consumer_update_jurisdiction_2021",
+                                           "title":  "Consumer Protection Jurisdiction Rules, 2021; G.S.R. 912(E)",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/232278_1732705029.pdf",
+                                           "version_status":  "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+                                           "effective_date_status":  "Date of Gazette publication, per rule 1(2); notification dated 2021-12-30.",
+                                           "verified_at":  "2026-12-03T13:35:28.250417+00:00"
+                                       },
+                                       {
+                                           "document_id":  "consumer_update_fees_2023",
+                                           "title":  "Consumer Disputes Redressal Commissions Amendment Rules, 2023; G.S.R. 606(E)",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/CDRC%20Amendment%20Rules%202023-1_1732707073.pdf",
+                                           "version_status":  "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+                                           "effective_date_status":  "Date of Gazette publication, 2023-08-17, per rule 1(2).",
+                                           "verified_at":  "2026-12-03T13:35:28.250417+00:00"
+                                       },
+                                       {
+                                           "document_id":  "consumer_update_appointments_2026",
+                                           "title":  "Official published Tribunals Reforms Act, 2026 compilation, Act 17 of 2026",
+                                           "url":  "https://www.legalaffairs.gov.in/static/uploads/2026/11/0679768caf7ab8afc7c22004ae7aa5e8.pdf",
+                                           "version_status":  "Reviewed official named instrument/excerpts; not an exhaustive current-law consolidation.",
+                                           "effective_date_status":  "Published compilation records 2026-08-25 commencement via S.O. 4713(E); judicial/transitional effects not exhaustively reconciled.",
+                                           "verified_at":  "2026-12-03T13:35:28.250417+00:00"
+                                       },
+                                       {
+                                           "document_id":  "consumer_ecommerce_2020",
+                                           "title":  "Consumer Protection (E-Commerce) Rules, 2020 - selected unaffected scope and consumer duties",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/E%20commerce%20rules_1732703966.pdf",
+                                           "version_status":  "2020 Gazette snapshot, selected rule 2 and rules 6(1)-(4), 7(2)-(5); later 2021/2026 instruments are not silently consolidated; no current-law guarantee",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "consumer_ecommerce_2021",
+                                           "title":  "Consumer Protection (E-Commerce) (Amendment) Rules, 2021",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/Consumer%20Protection%20(E-Commerce)%20(Amendment)%20Rules,%202021_1732704241.pdf",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "consumer_ecommerce_corrigendum",
+                                           "title":  "Consumer Protection (E-Commerce) Rules, 2020 - August 2020 corrigendum",
+                                           "url":  "https://consumeraffairs.gov.in/public/upload/files/Corrigendum%20to%20e%20commerce%20rules_1732704181.pdf",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "cyber_financial_fraud",
+                                           "title":  "MHA/I4C financial-fraud prevention brochure hosted by NCH",
+                                           "url":  "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Financial%20Fraud%20Brochures%20final%2001.pdf",
+                                           "version_status":  "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "nch_consumer_faq",
+                                           "title":  "National Consumer Helpline - selected Consumer Protection FAQs",
+                                           "url":  "https://www.consumerhelpline.gov.in/public/knowledgebasedetails/Consumer%20Protection%20Act%202019",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "nch_help",
+                                           "title":  "National Consumer Helpline - complaints, tracking and limits",
+                                           "url":  "https://www.consumerhelpline.gov.in/public/about",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_vehicles_1988_historical",
+                                           "title":  "The Motor Vehicles Act, 1988",
+                                           "url":  "https://transport.delhi.gov.in/sites/default/files/Transport/generic_multiple_files/mv_act_1988.pdf",
+                                           "version_status":  "Historical consolidation of unknown cutoff; byte-identical to the previously downloaded official Delhi Transport mirror. Omits the 2019 amendments; not a current-law source.",
+                                           "effective_date_status":  "Unverified; staged commencement and applicable dates must be checked before answers",
+                                           "verified_at":  "2026-12-04T04:43:09.750961+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_vehicles_amendment_2019",
+                                           "title":  "The Motor Vehicles (Amendment) Act, 2019",
+                                           "url":  "https://egazette.gov.in/WriteReadData/2019/210413.pdf",
+                                           "version_status":  "Official 2019 Gazette amendment; exact remote PDF hash reconfirmed 2026-12-05; separate from principal Act",
+                                           "effective_date_status":  "Unverified; staged commencement and applicable dates must be checked before answers",
+                                           "verified_at":  "2026-12-04T04:43:09.750961+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_2019",
+                                           "title":  "Motor Vehicles Act - commencement 2019",
+                                           "url":  "https://cgtransport.gov.in/GadgetPDF_File/28082019_S.O.%203110%28E%29%20dated%2028%20august%202019%20regarding%20implementation%20of%20certain%20sections%20of%20Motor%20Vehicles%20%28Amendment%29%20Act%2C%202019.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:00:02.380641+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_section_1",
+                                           "title":  "Motor Vehicles Act - commencement section 1",
+                                           "url":  "https://cgtransport.gov.in/GadgetPDF_File/30082019_S.O.%203147%28E%29%20dated%2030%20August%202019%20regarding%20implementation%20of%20Section%201%20of%20the%20MV%20%28Amendment%29%20Act%2C%202019.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:00:12.490689+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_2020_gazette",
+                                           "title":  "Motor Vehicles Act - commencement 2020 gazette",
+                                           "url":  "https://egazette.gov.in/WriteReadData/2020/222015.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:02:34.726704+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_recall_2021_gazette",
+                                           "title":  "Motor Vehicles Act - commencement recall 2021 gazette",
+                                           "url":  "https://egazette.gov.in/WriteReadData/2021/225940.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:02:34.727788+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_2021_gazette",
+                                           "title":  "Motor Vehicles Act - commencement 2021 gazette",
+                                           "url":  "https://egazette.gov.in/WriteReadData/2021/226325.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:00:04.480877+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_helmet_2022_gazette",
+                                           "title":  "Motor Vehicles Act - commencement helmet 2022 gazette",
+                                           "url":  "https://egazette.gov.in/WriteReadData/2022/233439.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:02:34.727788+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_2022_gazette",
+                                           "title":  "Motor Vehicles Act - commencement 2022 gazette",
+                                           "url":  "https://egazette.gov.in/WriteReadData/2022/233754.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:00:07.147588+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_jan_vishwas_2023",
+                                           "title":  "Motor Vehicles Act - jan vishwas 2023",
+                                           "url":  "https://www.pci.gov.in/media/documents/19-1_circular_25102023.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:00:02.383321+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_2025_gazette",
+                                           "title":  "Motor Vehicles Act - commencement 2025 gazette",
+                                           "url":  "https://egazette.gov.in/WriteReadData/2025/260182.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:00:09.408670+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_jan_vishwas_2026",
+                                           "title":  "Motor Vehicles Act - jan vishwas 2026",
+                                           "url":  "https://coal.gov.in/sites/default/files/2026-06/29-06-2026d-act.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:00:14.235133+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_commencement_2026_gazette",
+                                           "title":  "Motor Vehicles Act - commencement 2026 gazette",
+                                           "url":  "https://egazette.gov.in/WriteReadData/2026/274798.pdf",
+                                           "version_status":  "Official amendment/notification snapshot; not an automatic consolidation",
+                                           "effective_date_status":  "Separate commencement evidence; applies only to the listed provisions, not the whole principal Act",
+                                           "verified_at":  "2026-12-05T18:00:09.929270+00:00"
+                                       },
+                                       {
+                                           "document_id":  "motor_digital_guidance",
+                                           "title":  "MoRTH/PIB - recognition and validation of digital driving documents",
+                                           "url":  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=1595070\u0026lang=2\u0026reg=3",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "transfer_property_1882",
+                                           "title":  "Transfer of Property Act, 1882",
+                                           "url":  "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2338/1/A1882-04.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:33:13.816827+00:00"
+                                       },
+                                       {
+                                           "document_id":  "model_tenancy_2021",
+                                           "title":  "Model Tenancy Act, 2021 - nonbinding model for State/UT adoption",
+                                           "url":  "https://cdnbbsr.s3waas.gov.in/s3ac1ad983e08ad3304a97e147f522747e/uploads/2025/02/20250424706312871.pdf",
+                                           "version_status":  "2021 model text on official government archive; NOT an enacted nationwide tenancy law; clauses and schedules are illustrations only",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "tenancy_scope",
+                                           "title":  "MoHUA/PIB - State/UT tenancy laws and Model Tenancy Act adoption",
+                                           "url":  "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=1779681\u0026lang=1\u0026reg=3",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "posh_2013",
+                                           "title":  "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act, 2013",
+                                           "url":  "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2104/1/A2013-14.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:33:13.816139+00:00"
+                                       },
+                                       {
+                                           "document_id":  "domestic_violence_2005",
+                                           "title":  "Protection of Women from Domestic Violence Act, 2005",
+                                           "url":  "https://www.indiacode.nic.in/indiacode/bitstream/123456789/2021/5/A2005-43.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:37:16.668951+00:00"
+                                       },
+                                       {
+                                           "document_id":  "pocso_2012",
+                                           "title":  "Protection of Children from Sexual Offences Act, 2012",
+                                           "url":  "https://www.ncpcr.gov.in/public/viewPdf/17829716116a45fcdbe84e2_1764750002692ff2b28d2b7_pocso-act.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:35:42.057889+00:00"
+                                       },
+                                       {
+                                           "document_id":  "bns_2023",
+                                           "title":  "Bharatiya Nyaya Sanhita, 2023",
+                                           "url":  "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:33:14.860787+00:00"
+                                       },
+                                       {
+                                           "document_id":  "bnss_2023",
+                                           "title":  "Bharatiya Nagarik Suraksha Sanhita, 2023",
+                                           "url":  "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:33:15.341651+00:00"
+                                       },
+                                       {
+                                           "document_id":  "pocso_rules_2020",
+                                           "title":  "Protection of Children from Sexual Offences Rules, 2020",
+                                           "url":  "https://www.ncpcr.gov.in/public/viewPdf/165648753162bbfe6bea3ba_pocso-rules-merged_2.pdf",
+                                           "version_status":  "Official bilingual Gazette including 2020 Rules and corrigendum; English slices only",
+                                           "effective_date_status":  "Rule 1 commencement retained in source; current-law activation review pending",
+                                           "verified_at":  "2026-12-06T03:35:42.057889+00:00"
+                                       },
+                                       {
+                                           "document_id":  "domestic_violence_rules_2006",
+                                           "title":  "Protection of Women from Domestic Violence Rules, 2006 - official Act/Rules compilation",
+                                           "url":  "https://goaprintingpress.gov.in/wp-content/uploads/2025/02/Protection-of-women-from-Domestic-Violence-Act-2005.pdf",
+                                           "version_status":  "Official government compilation; selected central Rules only; not proof of current judicial interpretation",
+                                           "effective_date_status":  "Rule 1 commencement retained; version/current-law answer review pending",
+                                           "verified_at":  "2026-12-06T03:49:57.722629+00:00"
+                                       },
+                                       {
+                                           "document_id":  "posh_rules_2013",
+                                           "title":  "Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Rules, 2013",
+                                           "url":  "https://www.nrsc.gov.in/nrscnew/assets/pdf/SH_Rules,_2013.pdf",
+                                           "version_status":  "Official 2013 Gazette PDF published by NRSC; selected English rules only",
+                                           "effective_date_status":  "Rule 1 provides commencement on Gazette publication; source date 9 December 2013; current-law activation review pending",
+                                           "verified_at":  "2026-12-06T03:56:03.811793+00:00"
+                                       },
+                                       {
+                                           "document_id":  "bns_2023",
+                                           "title":  "Bharatiya Nyaya Sanhita, 2023",
+                                           "url":  "https://www.mha.gov.in/files/documents/250883_english01042024.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:33:14.860787+00:00"
+                                       },
+                                       {
+                                           "document_id":  "bnss_2023",
+                                           "title":  "Bharatiya Nagarik Suraksha Sanhita, 2023",
+                                           "url":  "https://www.mha.gov.in/files/documents/250884_2english_01042024.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:33:15.341651+00:00"
+                                       },
+                                       {
+                                           "document_id":  "legal_services_1987",
+                                           "title":  "Legal Services Authorities Act, 1987",
+                                           "url":  "https://cdnbbsr.s3waas.gov.in/s32e45f93088c7db59767efef516b306aa/uploads/2025/04/202504081796627129.pdf",
+                                           "version_status":  "Official English source linked by NALSA; selected definitions, local authorities and eligibility provisions",
+                                           "effective_date_status":  "Source commencement footnote records 9 November 1995; applicable income limits and current-law activation review pending",
+                                           "verified_at":  "2026-12-06T04:09:11.956430+00:00"
+                                       },
+                                       {
+                                           "document_id":  "cyber_matrimonial_fraud",
+                                           "title":  "MHA/I4C matrimonial-fraud awareness brochure hosted by NCH",
+                                           "url":  "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Matrimonial%20fraud%20brochure%20final%2003.pdf",
+                                           "version_status":  "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "women_support_guidance",
+                                           "title":  "MWCD/PIB - One Stop Centres and women in distress, 12 December 2025",
+                                           "url":  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203027\u0026lang=1\u0026reg=3",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "women_workplace_guidance",
+                                           "title":  "MWCD/PIB - workplace protections and SHe-Box official explainer",
+                                           "url":  "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3\u0026NoteId=157323\u0026id=157323\u0026lang=1\u0026reg=3",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "nalsa_legal_aid",
+                                           "title":  "NALSA - practical legal-aid services and application guidance",
+                                           "url":  "https://nalsa.gov.in/legal-aid/",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "police_emergency_guidance",
+                                           "title":  "Ministry of Home Affairs - Emergency Response Support System 112",
+                                           "url":  "https://www.mha.gov.in/index.php/hi/nirbhayaerss-section",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "it_2000",
+                                           "title":  "Information Technology Act, 2000",
+                                           "url":  "https://www.indiacode.nic.in/bitstream/123456789/13116/1/it_act_2000_updated.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:26:57.453893+00:00"
+                                       },
+                                       {
+                                           "document_id":  "bsa_2023",
+                                           "title":  "Bharatiya Sakshya Adhiniyam, 2023",
+                                           "url":  "https://www.mha.gov.in/files/documents/250882_english_01042024_0.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:33:16.754044+00:00"
+                                       },
+                                       {
+                                           "document_id":  "cyber_dos_donts",
+                                           "title":  "CERT-In Cyber Security Do\u0027s and Don\u0027ts",
+                                           "url":  "https://cert-in.org.in/PDF/Dos_and_Donts.pdf",
+                                           "version_status":  "Official CERT-In booklet linked from Awareness Booklets on acquisition date; not bank/platform policy",
+                                           "effective_date_status":  "Practical security guidance; does not establish legal deadlines or guarantee recovery",
+                                           "verified_at":  "2026-12-06T03:43:51.646107+00:00"
+                                       },
+                                       {
+                                           "document_id":  "cyber_social_media",
+                                           "title":  "MHA/I4C safe use of social media brochure hosted by NCH",
+                                           "url":  "https://www.consumerhelpline.gov.in/public/assets/docs/cyber-crime-faqs/Safe%20Use%20of%20social%20Media%20Platform%20Brochure%20final%2004.pdf",
+                                           "version_status":  "Undated official awareness brochure acquired 2026-12-07; practical precautions, not legal duties or proof that an individual is fraudulent; outdated emergency-number page excluded",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "cyber_reporting_guidance",
+                                           "title":  "MHA/PIB - cybercrime reporting and 1930, 11 February 2026",
+                                           "url":  "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2226441\u0026lang=1\u0026reg=1",
+                                           "version_status":  "Saved official source snapshot acquired 2026-12-07; bytes and excerpt boundaries checked, not a consolidated current-law certification",
+                                           "effective_date_status":  "Source-specific dates and qualifications apply; current state/local adoption and all amendments are not independently established",
+                                           "verified_at":  "2026-12-09T05:49:20.987406+00:00"
+                                       },
+                                       {
+                                           "document_id":  "constitution",
+                                           "title":  "Constitution of India",
+                                           "url":  "https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf",
+                                           "version_status":  "Official source snapshot acquired and checksum-pinned; selected provision currency review pending",
+                                           "effective_date_status":  "Provision-specific commencement/transition review pending; not a blanket current-law claim",
+                                           "verified_at":  "2026-12-06T03:27:18.109933+00:00"
+                                       }
+                                   ]
+                 }
+}

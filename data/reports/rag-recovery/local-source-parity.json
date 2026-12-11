@@ -1,0 +1,14 @@
+{
+  "original_local_nonsecret_env": {
+    "API_ENABLE_LOCAL_CORPUS": "1",
+    "API_CORPUS_RELEASE": "(unset)",
+    "EMBEDDING_MODEL": "(unset)",
+    "OPENAI_GENERATION_MODEL": "(unset)"
+  },
+  "original_database_host_is_local": true,
+  "local_services_were_not_running_at_start": true,
+  "probe": "Load unchanged worktree sources via explicit local-preview path; no DB or provider calls. This is not a running local API.",
+  "corpus_ids_match_production_bundle": true,
+  "parent_records_match_production_bundle": true,
+  "chunk_records_match_production_bundle": true
+}

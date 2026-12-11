@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-11",
+  "focused_pytest": {
+    "command": "python -m pytest backend/tests/test_collections.py backend/tests/test_awareness_context.py backend/tests/test_source_spans.py backend/tests/test_openai_generation.py backend/tests/test_production_release.py backend/tests/test_source_scope.py -q -p no:cacheprovider",
+    "passed": 55,
+    "skipped": 3,
+    "skip_reason": "Database-dependent test fixtures not supplied to this host pytest run; the diagnostic itself separately exercised read-only local PostgreSQL.",
+    "duration_seconds": 58.04,
+    "paid_calls": 0
+  },
+  "git_web_snapshot_bytes": {"passed": true, "snapshots": 9},
+  "artifact_validation": "See artifact-validation.json; all 24 cases checked without provider calls.",
+  "full_legal_or_semantic_validation_performed": false
+}

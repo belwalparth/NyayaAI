@@ -1,0 +1,36 @@
+{
+  "read_only": true,
+  "all_stored_counts_including_inactive": {
+    "documents": 53,
+    "sections": 476,
+    "chunks": 478,
+    "embeddings": 478
+  },
+  "indexes": [
+    {
+      "name": "chunks_chunk_id_text_sha256_key",
+      "definition": "CREATE UNIQUE INDEX chunks_chunk_id_text_sha256_key ON nyaya.chunks USING btree (chunk_id, text_sha256)"
+    },
+    {
+      "name": "chunks_pkey",
+      "definition": "CREATE UNIQUE INDEX chunks_pkey ON nyaya.chunks USING btree (chunk_id)"
+    },
+    {
+      "name": "documents_pkey",
+      "definition": "CREATE UNIQUE INDEX documents_pkey ON nyaya.documents USING btree (corpus_id)"
+    },
+    {
+      "name": "embeddings_pkey",
+      "definition": "CREATE UNIQUE INDEX embeddings_pkey ON nyaya.embeddings USING btree (chunk_id, provider, model, dimensions)"
+    },
+    {
+      "name": "sections_pkey",
+      "definition": "CREATE UNIQUE INDEX sections_pkey ON nyaya.sections USING btree (section_id)"
+    },
+    {
+      "name": "sections_section_id_corpus_id_key",
+      "definition": "CREATE UNIQUE INDEX sections_section_id_corpus_id_key ON nyaya.sections USING btree (section_id, corpus_id)"
+    }
+  ],
+  "ann_index_present": false
+}

@@ -1,0 +1,4952 @@
+{
+  "baseline_commit": "900d6e2df67ac137e704f4a58e5c1df3419dd87b",
+  "method": "Inventory/hashes of every HEAD-tracked file; AST structure/imports for all Python files. Raw official snapshots hashed, not altered. Untracked and user-staged files excluded.",
+  "counts": {
+    "configuration": 15,
+    "documentation": 21,
+    "python_source": 67,
+    "test": 32,
+    "benchmark_or_report": 97,
+    "source_snapshot": 64,
+    "web_source": 30
+  },
+  "files": [
+    {
+      "path": ".dockerignore",
+      "category": "configuration",
+      "bytes": 1613,
+      "sha256": "b4faf3990a3b4489ca3eaf09098cae2fdcba45d221cfdd021b64a943e5380085"
+    },
+    {
+      "path": ".env.example",
+      "category": "configuration",
+      "bytes": 2092,
+      "sha256": "96f0ca844e01532de6206b637436f8129d7d971521141249e117be8caa002113"
+    },
+    {
+      "path": ".gitattributes",
+      "category": "configuration",
+      "bytes": 486,
+      "sha256": "59942ed6bad3d0e967b2866b8e7adf839ac87a299f19a38cde5779d3827f13be"
+    },
+    {
+      "path": ".gitignore",
+      "category": "configuration",
+      "bytes": 145,
+      "sha256": "ad0c7eeedf9b317fd615792b25358b33dfda3189a4b32a1fd256edcd38eb9339"
+    },
+    {
+      "path": ".vscode/settings.json",
+      "category": "configuration",
+      "bytes": 44,
+      "sha256": "9f46c0b92be738015393f3d975bebbdcc62838d47b61208e8502a225ac4c105d"
+    },
+    {
+      "path": "AGENTS.md",
+      "category": "documentation",
+      "bytes": 2150,
+      "sha256": "de7f4ce3bd279fac43be53ea014b5858acaf9deebd66716507d8bbe4ec1cc48b"
+    },
+    {
+      "path": "backend/Agents.md",
+      "category": "documentation",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/Dockerfile",
+      "category": "configuration",
+      "bytes": 1799,
+      "sha256": "f37b9f770b2629bcb4f0f6b570913d5c6cde3e2478af6a59a038668bbca6ede7"
+    },
+    {
+      "path": "backend/__init__.py",
+      "category": "python_source",
+      "bytes": 32,
+      "sha256": "709eadfcb218f46311253512abe84f7dd252c6c6face0256028fa8c846175792",
+      "python_ast_sha256": "4cbfe1f661f553910dc4b8fa4af98ddb71e35b70dbcf04b707bd40b2e876b5b3",
+      "imports": [],
+      "public_symbols": []
+    },
+    {
+      "path": "backend/answering.py",
+      "category": "python_source",
+      "bytes": 2009,
+      "sha256": "ea6c98ced6b434bc6ace52bbfe4366b848e28547d3e5999205a96c1e06c591ba",
+      "python_ast_sha256": "d0a3368e14a0cbe0cd9b50cfb936ab9138ba0c64466bf693b203e0aa5546995e",
+      "imports": [
+        "backend.generation.answers",
+        "backend.ingestion.consumer_updates",
+        "backend.retrieval.consumer_updates",
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "functools",
+        "pathlib",
+        "psycopg",
+        "typing"
+      ],
+      "public_symbols": [
+        {
+          "name": "Generator",
+          "line": 17
+        },
+        {
+          "name": "consumer_collection",
+          "line": 22
+        },
+        {
+          "name": "retrieve_question",
+          "line": 30
+        },
+        {
+          "name": "answer_question",
+          "line": 40
+        }
+      ]
+    },
+    {
+      "path": "backend/api/__init__.py",
+      "category": "python_source",
+      "bytes": 72,
+      "sha256": "272f119921b06bf6e90b31456b4ba8280c7491a5d91fdfcbcb914b879d5391d0",
+      "python_ast_sha256": "84cd73970af0f3d299d0d6f37f5c64006a3ce880b860cb7955b4727e2164b83a",
+      "imports": [],
+      "public_symbols": []
+    },
+    {
+      "path": "backend/api/app.py",
+      "category": "python_source",
+      "bytes": 12172,
+      "sha256": "e83323afee92136251e8a84d7c93a46ce50e3fc69de080fbc1724c4c068a66d0",
+      "python_ast_sha256": "8025ab348834ebeb4cf07625ef2f293514841b0369d6916af9b96c810e6b6a23",
+      "imports": [
+        "asyncio",
+        "backend.api.contracts",
+        "backend.api.service",
+        "backend.generation.answers",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "collections",
+        "concurrent.futures",
+        "contextlib",
+        "dataclasses",
+        "fastapi",
+        "fastapi.exceptions",
+        "fastapi.middleware.cors",
+        "fastapi.responses",
+        "functools",
+        "hashlib",
+        "os",
+        "psycopg",
+        "secrets",
+        "starlette.middleware.trustedhost",
+        "threading",
+        "time",
+        "typing",
+        "urllib.parse"
+      ],
+      "public_symbols": [
+        {
+          "name": "APISettings",
+          "line": 32
+        },
+        {
+          "name": "failure",
+          "line": 63
+        },
+        {
+          "name": "RequestBoundary",
+          "line": 70
+        },
+        {
+          "name": "RateLimit",
+          "line": 124
+        },
+        {
+          "name": "create_app",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "path": "backend/api/contracts.py",
+      "category": "python_source",
+      "bytes": 6185,
+      "sha256": "58e0e77a7a87520c625befb2647e3f860850cd61222ff0f5b1ba9d08098a0741",
+      "python_ast_sha256": "660d5631475754bc43980b10c3f48c261cedcc41ba49809e88e11edad35d2857",
+      "imports": [
+        "backend.retrieval.collections",
+        "json",
+        "pydantic",
+        "tiktoken",
+        "typing",
+        "urllib.parse"
+      ],
+      "public_symbols": [
+        {
+          "name": "StrictModel",
+          "line": 13
+        },
+        {
+          "name": "HistoryMessage",
+          "line": 20
+        },
+        {
+          "name": "QuestionRequest",
+          "line": 25
+        },
+        {
+          "name": "Citation",
+          "line": 56
+        },
+        {
+          "name": "Statement",
+          "line": 60
+        },
+        {
+          "name": "PublicAnswer",
+          "line": 65
+        },
+        {
+          "name": "PublicSource",
+          "line": 82
+        },
+        {
+          "name": "ValidationNotice",
+          "line": 106
+        },
+        {
+          "name": "QuestionResponse",
+          "line": 112
+        },
+        {
+          "name": "public_response",
+          "line": 128
+        }
+      ]
+    },
+    {
+      "path": "backend/api/service.py",
+      "category": "python_source",
+      "bytes": 6596,
+      "sha256": "8d2c4b9053469cfbd8ca95f4f4d35cbfde7faa919609622099852bd704dd9f80",
+      "python_ast_sha256": "207c82f16ba0ca00bf4be7da0e55fdc3c5955ed92706118927523b265b82c2f9",
+      "imports": [
+        "backend.answering",
+        "backend.api.contracts",
+        "backend.generation.openai_provider",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "hashlib",
+        "logging",
+        "os",
+        "psycopg",
+        "psycopg.conninfo"
+      ],
+      "public_symbols": [
+        {
+          "name": "readiness",
+          "line": 20
+        },
+        {
+          "name": "ServiceUnavailable",
+          "line": 56
+        },
+        {
+          "name": "AnswerService",
+          "line": 60
+        },
+        {
+          "name": "coverage",
+          "line": 93
+        }
+      ]
+    },
+    {
+      "path": "backend/generation/__init__.py",
+      "category": "python_source",
+      "bytes": 77,
+      "sha256": "a997e0335e0f6c8f8e93b9329a1df4304e155c80087ef0216625a87bb2380b61",
+      "python_ast_sha256": "6cd2c770f387c1579d93ca448848c56ab968f6cd3707575e7a3bbf497a84e7ab",
+      "imports": [],
+      "public_symbols": []
+    },
+    {
+      "path": "backend/generation/answers.py",
+      "category": "python_source",
+      "bytes": 10051,
+      "sha256": "7c551073b7c273bc163acd70a66ac4827ee4553c38bb70db07d8ea7648edaa29",
+      "python_ast_sha256": "559c0accf18088d4af43a59b9d2a2f326a4efb7c6d1a35ae32a9d2740da8c9c8",
+      "imports": [
+        "backend.retrieval.search",
+        "backend.retrieval.source_scope",
+        "copy",
+        "dataclasses",
+        "json"
+      ],
+      "public_symbols": [
+        {
+          "name": "GenerationError",
+          "line": 11
+        },
+        {
+          "name": "Evidence",
+          "line": 16
+        },
+        {
+          "name": "make_evidence",
+          "line": 27
+        },
+        {
+          "name": "constrained_answer_schema",
+          "line": 86
+        },
+        {
+          "name": "_object",
+          "line": 105
+        },
+        {
+          "name": "_strings",
+          "line": 111
+        },
+        {
+          "name": "parse_answer_object",
+          "line": 118
+        },
+        {
+          "name": "validate_answer",
+          "line": 141
+        },
+        {
+          "name": "display_result",
+          "line": 179
+        }
+      ]
+    },
+    {
+      "path": "backend/generation/ollama.py",
+      "category": "python_source",
+      "bytes": 10254,
+      "sha256": "ac7003604a5b6b9c82d41e17c8be6de68f3ac99e4ad428a713c242409fbea756",
+      "python_ast_sha256": "53bfc13318ce68883be7d5e77edd8fc96bd522cd35c8770032c4b3253cbdc83d",
+      "imports": [
+        "backend.generation.answers",
+        "backend.retrieval.source_scope",
+        "dataclasses",
+        "json",
+        "urllib.error",
+        "urllib.parse",
+        "urllib.request"
+      ],
+      "public_symbols": [
+        {
+          "name": "OllamaSettings",
+          "line": 57
+        },
+        {
+          "name": "build_messages",
+          "line": 79
+        },
+        {
+          "name": "prepare_request",
+          "line": 91
+        },
+        {
+          "name": "_NoRedirect",
+          "line": 106
+        },
+        {
+          "name": "OllamaGenerator",
+          "line": 111
+        }
+      ]
+    },
+    {
+      "path": "backend/generation/openai_provider.py",
+      "category": "python_source",
+      "bytes": 4863,
+      "sha256": "b2e9ac1d5cb4ae441a5ca0a120425396c7fb7be05bdd70631f80d87a38f49882",
+      "python_ast_sha256": "8e932b052041ffdafdf6131c592c48bb1f99c1f505522c44fbd118caa1923e7e",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.spans",
+        "dataclasses",
+        "json",
+        "openai"
+      ],
+      "public_symbols": [
+        {
+          "name": "OpenAISettings",
+          "line": 20
+        },
+        {
+          "name": "prepare_openai_request",
+          "line": 33
+        },
+        {
+          "name": "OpenAIGenerator",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "path": "backend/generation/openrouter_provider.py",
+      "category": "python_source",
+      "bytes": 4310,
+      "sha256": "091be784472c45b3b36d5cdf23c052b4ef495ed63ee8bac47259cdcd1a711764",
+      "python_ast_sha256": "cb8c4f78373a6e4805b67c8b89ffb4baa3f27fba16b2bb04ad8a0d8d9e2d7d01",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.ollama",
+        "dataclasses",
+        "openai"
+      ],
+      "public_symbols": [
+        {
+          "name": "OpenRouterSettings",
+          "line": 15
+        },
+        {
+          "name": "prepare_openrouter_request",
+          "line": 28
+        },
+        {
+          "name": "OpenRouterGenerator",
+          "line": 38
+        }
+      ]
+    },
+    {
+      "path": "backend/generation/replay.py",
+      "category": "python_source",
+      "bytes": 3869,
+      "sha256": "b3b7ed0804f39283ffde2c64263366ca668840529442e5e8b841672bea852065",
+      "python_ast_sha256": "86fd7b41a136da5eb785e5caab2e1d9a696e9d91ff62ecbf85a8115aeafcd0ae",
+      "imports": [
+        "backend.generation.answers",
+        "backend.retrieval.corpus",
+        "backend.retrieval.evaluation",
+        "backend.retrieval.search",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "math",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "load_evaluation_replays",
+          "line": 15
+        },
+        {
+          "name": "load_replay",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "path": "backend/generation/spans.py",
+      "category": "python_source",
+      "bytes": 11108,
+      "sha256": "572c709d030e7a5357634192559f61892c50b9ff7a6dc6db36cf945b0bea393a",
+      "python_ast_sha256": "ff390cf9802ef7604855a55dddf9257435e328fde018dfea574f9c4431117432",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.ollama",
+        "copy",
+        "dataclasses",
+        "json"
+      ],
+      "public_symbols": [
+        {
+          "name": "SourceSpan",
+          "line": 87
+        },
+        {
+          "name": "make_source_spans",
+          "line": 96
+        },
+        {
+          "name": "prepare_span_input",
+          "line": 126
+        },
+        {
+          "name": "resolve_span_answer",
+          "line": 148
+        }
+      ]
+    },
+    {
+      "path": "backend/ingestion/__init__.py",
+      "category": "python_source",
+      "bytes": 56,
+      "sha256": "648574c5ff149a5e62caedafacf0bab0a764f4084a9eb67daed114ddd20b5a59",
+      "python_ast_sha256": "91fc439e6b5054f5f9a18c7379e632cb497268d63bb79e6a3617887930237a79",
+      "imports": [],
+      "public_symbols": []
+    },
+    {
+      "path": "backend/ingestion/awareness.py",
+      "category": "python_source",
+      "bytes": 6314,
+      "sha256": "f5fa03a176eb6227df9aa766597329f2acf617daa14794083dc5c7561f1825ed",
+      "python_ast_sha256": "fad8bbab80585d28c454a863839e5bc4be49ef00abf95515a851fdfef4b1ec36",
+      "imports": [
+        "backend.ingestion.chunking",
+        "backend.ingestion.consumer_updates",
+        "backend.ingestion.extraction",
+        "backend.retrieval.corpus",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "pathlib",
+        "urllib.parse"
+      ],
+      "public_symbols": [
+        {
+          "name": "load_awareness_corpora",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "path": "backend/ingestion/chunking.py",
+      "category": "python_source",
+      "bytes": 10575,
+      "sha256": "647b4270bae844bd8043b8bf748d6037ba08968e769b31d9f756adee96c9aa27",
+      "python_ast_sha256": "073886a81ffe7481d8a91e9b237f4d86912147b65dd95ac3b3614df18d0c2633",
+      "imports": [
+        "backend.ingestion.extraction",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "pathlib",
+        "re",
+        "typing"
+      ],
+      "public_symbols": [
+        {
+          "name": "ChunkingError",
+          "line": 22
+        },
+        {
+          "name": "PageSpan",
+          "line": 27
+        },
+        {
+          "name": "SectionRecord",
+          "line": 34
+        },
+        {
+          "name": "ChunkRecord",
+          "line": 49
+        },
+        {
+          "name": "load_pages",
+          "line": 66
+        },
+        {
+          "name": "validate_pages",
+          "line": 85
+        },
+        {
+          "name": "page_spans",
+          "line": 116
+        },
+        {
+          "name": "stable_id",
+          "line": 121
+        },
+        {
+          "name": "structural_ranges",
+          "line": 125
+        },
+        {
+          "name": "build_chunks",
+          "line": 149
+        },
+        {
+          "name": "write_jsonl",
+          "line": 213
+        }
+      ]
+    },
+    {
+      "path": "backend/ingestion/consumer_updates.py",
+      "category": "python_source",
+      "bytes": 4592,
+      "sha256": "19f79b2190430c592188a070583c52deccc32893a534c89a02e02a7d3eed5e93",
+      "python_ast_sha256": "0d98ab21d72a8d0131f26a926e51fed470b5396e5a38b9aea00f222794a6fa13",
+      "imports": [
+        "backend.ingestion.chunking",
+        "backend.ingestion.extraction",
+        "backend.retrieval.corpus",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "SupportingSection",
+          "line": 18
+        },
+        {
+          "name": "SupportingChunk",
+          "line": 25
+        },
+        {
+          "name": "_raw_path",
+          "line": 29
+        },
+        {
+          "name": "load_consumer_updates",
+          "line": 37
+        }
+      ]
+    },
+    {
+      "path": "backend/ingestion/everyday.py",
+      "category": "python_source",
+      "bytes": 1400,
+      "sha256": "63a4324ed677fd92df6d676931515f0fb4dce0f79645a18210220db42c54ea60",
+      "python_ast_sha256": "8e510d39bef5e42bd3f2bfb3a3ab90f9b5c6d633fa360672d2e94902c1ca88a7",
+      "imports": [
+        "backend.ingestion.awareness",
+        "backend.ingestion.web_guidance",
+        "backend.retrieval.corpus",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "load_everyday_corpora",
+          "line": 32
+        }
+      ]
+    },
+    {
+      "path": "backend/ingestion/extraction.py",
+      "category": "python_source",
+      "bytes": 5329,
+      "sha256": "4f80fcd441d4b96004faa703e5f263ced5eaa6a3dff5ddbe7d68adca01a7e7a3",
+      "python_ast_sha256": "bc4f730d7098d2ef20dc4e77ca34295c7b22d95e3326619442afa814cd393097",
+      "imports": [
+        "dataclasses",
+        "datetime",
+        "hashlib",
+        "json",
+        "pathlib",
+        "pymupdf",
+        "re",
+        "typing",
+        "urllib.parse"
+      ],
+      "public_symbols": [
+        {
+          "name": "ExtractionError",
+          "line": 15
+        },
+        {
+          "name": "Source",
+          "line": 20
+        },
+        {
+          "name": "PageRecord",
+          "line": 58
+        },
+        {
+          "name": "load_source",
+          "line": 69
+        },
+        {
+          "name": "clean_text",
+          "line": 79
+        },
+        {
+          "name": "extract_pages",
+          "line": 85
+        },
+        {
+          "name": "write_pages",
+          "line": 122
+        }
+      ]
+    },
+    {
+      "path": "backend/ingestion/motor.py",
+      "category": "python_source",
+      "bytes": 8057,
+      "sha256": "3751985c404da4f2b802d2e65a28ca77223925574030be616ede5bbc9a432171",
+      "python_ast_sha256": "fd464ed0a8192837c35b1188d2d2dc95e6daaac7680ff7679b0c25289335f9a6",
+      "imports": [
+        "backend.ingestion.chunking",
+        "backend.ingestion.extraction",
+        "dataclasses",
+        "re",
+        "typing"
+      ],
+      "public_symbols": [
+        {
+          "name": "Boundary",
+          "line": 35
+        },
+        {
+          "name": "MotorUnit",
+          "line": 43
+        },
+        {
+          "name": "AmendmentLink",
+          "line": 59
+        },
+        {
+          "name": "build_motor_units",
+          "line": 71
+        },
+        {
+          "name": "amendment_links",
+          "line": 136
+        }
+      ]
+    },
+    {
+      "path": "backend/ingestion/web_guidance.py",
+      "category": "python_source",
+      "bytes": 5584,
+      "sha256": "b3c9b40f66f94c276d4449884f6600e41145a8e769ef758125b123ca39d149a9",
+      "python_ast_sha256": "da0bb90df67bef34a3eb7fa0dd2786c9111b11cca537e10e2ac2fcb1610a2485",
+      "imports": [
+        "backend.ingestion.chunking",
+        "backend.ingestion.consumer_updates",
+        "backend.ingestion.extraction",
+        "backend.retrieval.corpus",
+        "backend.retrieval.source_scope",
+        "hashlib",
+        "html.parser",
+        "json",
+        "pathlib",
+        "urllib.parse"
+      ],
+      "public_symbols": [
+        {
+          "name": "html_text",
+          "line": 19
+        },
+        {
+          "name": "load_web_guidance",
+          "line": 44
+        }
+      ]
+    },
+    {
+      "path": "backend/query_planning.py",
+      "category": "python_source",
+      "bytes": 11313,
+      "sha256": "3b93d3e0a96ceeb119c9104f366b880a3af2a9551347789fc34ded94c1436c8d",
+      "python_ast_sha256": "b4029450b6e089f6c529e43d7fde1bda48b62e78801b7eba3dabe2775cc11d90",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.generation.spans",
+        "backend.retrieval.consumer_updates",
+        "backend.retrieval.corpus",
+        "dataclasses",
+        "json",
+        "pydantic",
+        "typing"
+      ],
+      "public_symbols": [
+        {
+          "name": "StrictModel",
+          "line": 16
+        },
+        {
+          "name": "Need",
+          "line": 23
+        },
+        {
+          "name": "QueryPlan",
+          "line": 37
+        },
+        {
+          "name": "parse_json",
+          "line": 52
+        },
+        {
+          "name": "validate_plan",
+          "line": 63
+        },
+        {
+          "name": "request_plan",
+          "line": 96
+        },
+        {
+          "name": "scope_need",
+          "line": 112
+        },
+        {
+          "name": "grouped_input",
+          "line": 142
+        },
+        {
+          "name": "resolve_grouped",
+          "line": 178
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/__init__.py",
+      "category": "python_source",
+      "bytes": 82,
+      "sha256": "9b39197b7492df1f12c118099d857cfe83be49619b17405e5689ba8488a22b77",
+      "python_ast_sha256": "8e1399e6f53f6e2853a885c476fefb96c4c6e304c86ba64fed8fd35015b34f40",
+      "imports": [],
+      "public_symbols": []
+    },
+    {
+      "path": "backend/retrieval/collections.py",
+      "category": "python_source",
+      "bytes": 10912,
+      "sha256": "923591085fabfa1ba3d01bbaedb2bd2803d035819880ccbde2f142cf0c672887",
+      "python_ast_sha256": "4fcf23a5a10c90eaea267c9152c0545877df3f2325286bbc1702ab6422c5757d",
+      "imports": [
+        "backend.answering",
+        "backend.ingestion.awareness",
+        "backend.ingestion.everyday",
+        "backend.retrieval.consumer_updates",
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "backend.retrieval.source_scope",
+        "backend.retrieval.supporting_context",
+        "dataclasses",
+        "functools",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg",
+        "psycopg.conninfo",
+        "typing"
+      ],
+      "public_symbols": [
+        {
+          "name": "production_release_enabled",
+          "line": 35
+        },
+        {
+          "name": "expanded_coverage_enabled",
+          "line": 51
+        },
+        {
+          "name": "local_preview_enabled",
+          "line": 55
+        },
+        {
+          "name": "TopicUnavailable",
+          "line": 68
+        },
+        {
+          "name": "LegalCollection",
+          "line": 73
+        },
+        {
+          "name": "reviewed_collections",
+          "line": 88
+        },
+        {
+          "name": "_local_collections",
+          "line": 103
+        },
+        {
+          "name": "select_collections",
+          "line": 130
+        },
+        {
+          "name": "expand_collection_context",
+          "line": 143
+        },
+        {
+          "name": "search_collections",
+          "line": 169
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/consumer_updates.py",
+      "category": "python_source",
+      "bytes": 1931,
+      "sha256": "fc1b6e47c58af617e7a9337d3e0cb8c21bccf763f4a19342342d903ed1ca9ba3",
+      "python_ast_sha256": "32e75ab9668b77dd60dbb731fb06575bbdf010f12e9c4cdaa02bfb3f7a416965",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.search",
+        "dataclasses",
+        "json"
+      ],
+      "public_symbols": [
+        {
+          "name": "expand_consumer_context",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/corpus.py",
+      "category": "python_source",
+      "bytes": 2378,
+      "sha256": "411c0e39cc1fd164da88b36d3e90ac46d70e2ad742438ce041602bf513823970",
+      "python_ast_sha256": "43124100d8231e94f94e01bd2385792cf5f974bf4f947648dbe22e162da96c3b",
+      "imports": [
+        "backend.ingestion.chunking",
+        "dataclasses",
+        "json",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "RetrievalError",
+          "line": 12
+        },
+        {
+          "name": "Corpus",
+          "line": 17
+        },
+        {
+          "name": "load_corpus",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/database.py",
+      "category": "python_source",
+      "bytes": 7715,
+      "sha256": "a3bbc1e858f7cca76d82b1142a0b11a9c0d59283f80f61c06f893d030d7f248a",
+      "python_ast_sha256": "fa14635747e7c71eaa51dde5675025be4c7e482b01293ee8c0b28d1b9e3147c0",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "contextlib",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "pgvector",
+        "pgvector.psycopg",
+        "psycopg",
+        "psycopg.types.json",
+        "re",
+        "typing"
+      ],
+      "public_symbols": [
+        {
+          "name": "text_hash",
+          "line": 60
+        },
+        {
+          "name": "connect_database",
+          "line": 65
+        },
+        {
+          "name": "initialize_database",
+          "line": 78
+        },
+        {
+          "name": "register_types",
+          "line": 88
+        },
+        {
+          "name": "import_corpus",
+          "line": 92
+        },
+        {
+          "name": "missing_embeddings",
+          "line": 120
+        },
+        {
+          "name": "save_embedding",
+          "line": 129
+        },
+        {
+          "name": "cached_embedding",
+          "line": 143
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/embeddings.py",
+      "category": "python_source",
+      "bytes": 4387,
+      "sha256": "ddf1f2fdf36b519acb4053ae258814c399de2d99286b0eef5cfc2c4cfe16fa2a",
+      "python_ast_sha256": "8a42d61a8c56433a2ed1c7f8279e111f0606366073aed14912abd79fad92ec70",
+      "imports": [
+        "backend.retrieval.corpus",
+        "dataclasses",
+        "math",
+        "numbers",
+        "openai",
+        "tiktoken",
+        "typing"
+      ],
+      "public_symbols": [
+        {
+          "name": "EmbeddingSpec",
+          "line": 15
+        },
+        {
+          "name": "Embedder",
+          "line": 29
+        },
+        {
+          "name": "token_counts",
+          "line": 33
+        },
+        {
+          "name": "validate_vector",
+          "line": 46
+        },
+        {
+          "name": "OpenAIEmbedder",
+          "line": 62
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/evaluation.py",
+      "category": "python_source",
+      "bytes": 4877,
+      "sha256": "4088175097bed54f9d09d72c9f528f34c257f2a56b615fce67f7cb3d7ffb2e5a",
+      "python_ast_sha256": "562289c3b6fcdd9425d8e99195e290da688786bc1ac03d677ab1eb83342a7faf",
+      "imports": [
+        "backend.retrieval.corpus",
+        "json",
+        "pathlib",
+        "statistics"
+      ],
+      "public_symbols": [
+        {
+          "name": "load_questions",
+          "line": 10
+        },
+        {
+          "name": "score_ranking",
+          "line": 43
+        },
+        {
+          "name": "summarize_results",
+          "line": 51
+        },
+        {
+          "name": "score_case",
+          "line": 64
+        },
+        {
+          "name": "summarize_rankings",
+          "line": 77
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/hybrid.py",
+      "category": "python_source",
+      "bytes": 8835,
+      "sha256": "ce1d952ff7fa707a03d3dd9d3d19b750ff2e5105254a24476d6672023c9625c0",
+      "python_ast_sha256": "f2e8bdb33bc0f97eacda35ec4be5d2638c088687aaa3a4c5b28fcea147560fc9",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "dataclasses",
+        "json",
+        "psycopg",
+        "re"
+      ],
+      "public_symbols": [
+        {
+          "name": "KeywordHit",
+          "line": 18
+        },
+        {
+          "name": "HybridMatch",
+          "line": 26
+        },
+        {
+          "name": "HybridResult",
+          "line": 37
+        },
+        {
+          "name": "_validate",
+          "line": 49
+        },
+        {
+          "name": "explicit_sections",
+          "line": 58
+        },
+        {
+          "name": "search_keywords",
+          "line": 71
+        },
+        {
+          "name": "fuse_rankings",
+          "line": 91
+        },
+        {
+          "name": "lookup_sections",
+          "line": 130
+        },
+        {
+          "name": "search_hybrid",
+          "line": 164
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/indexing.py",
+      "category": "python_source",
+      "bytes": 1859,
+      "sha256": "f5b008158cacfda8ad739c0fba358fdc5b02db183e23987d118d1be01985bf80",
+      "python_ast_sha256": "93e54f45dafa787c8772df1e0ff4a409a2db02fee33f49253a9e4c8af83a2f04",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "psycopg"
+      ],
+      "public_symbols": [
+        {
+          "name": "index_missing",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/reranking.py",
+      "category": "python_source",
+      "bytes": 5223,
+      "sha256": "5a76a6852e6fa423183f42cb85023477f8d4b1641afa38da5a0eeb89bd214499",
+      "python_ast_sha256": "8b7536e536070be5b4493d6f92c7e1e17379ce586663b3a8a7cd64cddd2f0df9",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.search",
+        "dataclasses",
+        "math",
+        "pathlib",
+        "time",
+        "torch",
+        "transformers"
+      ],
+      "public_symbols": [
+        {
+          "name": "RerankedMatch",
+          "line": 19
+        },
+        {
+          "name": "RerankedResult",
+          "line": 29
+        },
+        {
+          "name": "LocalReranker",
+          "line": 36
+        },
+        {
+          "name": "rerank",
+          "line": 80
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/search.py",
+      "category": "python_source",
+      "bytes": 3541,
+      "sha256": "1e8f319a27724af52be420e4a5e78da30903950b10d4727b71d570fbd95ba374",
+      "python_ast_sha256": "41b5d4eff0c811d534f5b50dfae0b7782607d93cf9d638d706a19f2bee9b1948",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "dataclasses",
+        "pgvector",
+        "psycopg"
+      ],
+      "public_symbols": [
+        {
+          "name": "Match",
+          "line": 13
+        },
+        {
+          "name": "SearchResult",
+          "line": 20
+        },
+        {
+          "name": "require_ready",
+          "line": 29
+        },
+        {
+          "name": "search_exact",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/source_scope.py",
+      "category": "python_source",
+      "bytes": 1201,
+      "sha256": "670b4f763b21437208e381f90166524644d88de5d4096cdae383af4b076189be",
+      "python_ast_sha256": "2d7a04001f52c007a6fbc615150b190862deb844e9d6ec2cc082832c3e74f1ee",
+      "imports": [
+        "backend.retrieval.corpus",
+        "dataclasses"
+      ],
+      "public_symbols": [
+        {
+          "name": "SourceExclusion",
+          "line": 9
+        },
+        {
+          "name": "exclusion_reason",
+          "line": 24
+        },
+        {
+          "name": "require_answer_source",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "path": "backend/retrieval/supporting_context.py",
+      "category": "python_source",
+      "bytes": 3984,
+      "sha256": "fc4037ac5c320bc4c18babc86d99833ef19e01cfddd0bf85f6d2eac49f6c510b",
+      "python_ast_sha256": "a311005d0222f9739427d9017c1cd5f730f703e6650de19aa2ca57471b70efb3",
+      "imports": [
+        "backend.retrieval.search",
+        "dataclasses"
+      ],
+      "public_symbols": [
+        {
+          "name": "ContextRule",
+          "line": 13
+        },
+        {
+          "name": "add_supporting_context",
+          "line": 43
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/conftest.py",
+      "category": "test",
+      "bytes": 1724,
+      "sha256": "f46aae491d84022907338c5750a8de1667482634bbd284bd2c06cc910b99dfd0",
+      "python_ast_sha256": "e2a8dea18f1a4948be1a3171db8bd893bb4a804ffebe43477b5ee569d0f8d052",
+      "imports": [
+        "backend.ingestion.chunking",
+        "backend.ingestion.extraction",
+        "backend.retrieval.corpus",
+        "pathlib",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "corpus_files",
+          "line": 11
+        },
+        {
+          "name": "retrieval_corpus",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_api.py",
+      "category": "test",
+      "bytes": 18621,
+      "sha256": "dc064648c02cb6e26b38931ed981b5dcaccbe550cc278517a9d3c541a1137c1e",
+      "python_ast_sha256": "4cb9b5f716a8279d8789f270561c06ea96452584548de43466bda502652bd621",
+      "imports": [
+        "backend.answering",
+        "backend.api.app",
+        "backend.api.contracts",
+        "backend.api.service",
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "backend.tests.test_retrieval_database",
+        "contextlib",
+        "dataclasses",
+        "fastapi.testclient",
+        "json",
+        "psycopg",
+        "pydantic",
+        "pytest",
+        "threading",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "public_result",
+          "line": 26
+        },
+        {
+          "name": "StubService",
+          "line": 36
+        },
+        {
+          "name": "test_readiness_requires_proxy_secret_and_never_runs_unauthenticated",
+          "line": 47
+        },
+        {
+          "name": "app_for",
+          "line": 66
+        },
+        {
+          "name": "test_health_and_curated_coverage_need_no_database_or_model",
+          "line": 70
+        },
+        {
+          "name": "test_proxy_secret_blocks_direct_questions_before_model_work",
+          "line": 85
+        },
+        {
+          "name": "test_supportive_opening_rollout_keeps_default_response_compatible",
+          "line": 98
+        },
+        {
+          "name": "test_public_answer_states_keep_citations_but_not_private_internals",
+          "line": 110
+        },
+        {
+          "name": "test_invalid_inputs_never_reach_model_or_echo_rejected_data",
+          "line": 141
+        },
+        {
+          "name": "test_history_is_active_input_only_and_retrieval_excludes_assistant_prose",
+          "line": 150
+        },
+        {
+          "name": "test_body_limits_bad_json_and_chunked_bodies_precede_model_work",
+          "line": 162
+        },
+        {
+          "name": "test_failure_envelopes_never_look_like_answers_or_leak_errors",
+          "line": 184
+        },
+        {
+          "name": "test_rate_limit_ignores_spoofed_forwarded_headers_and_expires",
+          "line": 194
+        },
+        {
+          "name": "test_hosts_and_cors_are_explicit",
+          "line": 209
+        },
+        {
+          "name": "test_timeout_holds_slot_until_work_really_finishes",
+          "line": 221
+        },
+        {
+          "name": "test_readiness_precedes_embedding",
+          "line": 240
+        },
+        {
+          "name": "test_response_projection_fails_closed",
+          "line": 254
+        },
+        {
+          "name": "test_missing_configuration_does_not_load_corpus_or_construct_clients",
+          "line": 267
+        },
+        {
+          "name": "test_unavailable_topic_never_constructs_paid_clients",
+          "line": 275
+        },
+        {
+          "name": "test_api_through_postgres_and_real_source_span_validator",
+          "line": 288
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_app_setup.py",
+      "category": "test",
+      "bytes": 1563,
+      "sha256": "98ab77c77123c0f80c64c537d680647735ba8260ad8e8f8c5645e08b6b7f7a6f",
+      "python_ast_sha256": "aa2d1d55f4c03d812040dae3ec7eddf99acf06482ac0d791f7057d85b5f42247",
+      "imports": [
+        "pathlib",
+        "pytest",
+        "scripts.configure_app"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_local_app_setup_generates_secret_once_and_preserves_existing_credentials",
+          "line": 8
+        },
+        {
+          "name": "test_app_setup_refuses_missing_external_or_duplicate_configuration",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_awareness.py",
+      "category": "test",
+      "bytes": 4546,
+      "sha256": "c103488e856114442b7ec95592f05dad15137351df0cf7d4512141083ed2c3b4",
+      "python_ast_sha256": "98ce00469b851993f99ed4dcbd211ff2e57580e15434cca0ae7cf1b3f4c891fe",
+      "imports": [
+        "backend.ingestion.awareness",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "copy",
+        "json",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "sample",
+          "line": 14
+        },
+        {
+          "name": "write_manifest",
+          "line": 20
+        },
+        {
+          "name": "test_source_reconstruction_preserves_labels_pages_and_public_activation_gate",
+          "line": 26
+        },
+        {
+          "name": "test_changed_or_unsafe_evidence_fails_closed",
+          "line": 38
+        },
+        {
+          "name": "test_indexing_requires_explicit_source_boundary_review",
+          "line": 54
+        },
+        {
+          "name": "test_corpus_identity_is_deterministic_and_includes_source_metadata",
+          "line": 61
+        },
+        {
+          "name": "test_every_pinned_document_reconstructs_and_fits_embedding_limits",
+          "line": 71
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_awareness_context.py",
+      "category": "test",
+      "bytes": 5009,
+      "sha256": "816ca39f853b7790a14ecd4f5465767c32fcae935550c62056f5fb42c1d42c13",
+      "python_ast_sha256": "82de8596832d517cb92b3bc5ce029c3065f08224fad651f645f05584d66ee64e",
+      "imports": [
+        "backend.ingestion.awareness",
+        "backend.retrieval.collections",
+        "backend.retrieval.search",
+        "backend.retrieval.supporting_context",
+        "dataclasses",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "documents",
+          "line": 13
+        },
+        {
+          "name": "seed",
+          "line": 18
+        },
+        {
+          "name": "test_domestic_remedy_hit_includes_definition_help_and_application_in_both_scopes",
+          "line": 25
+        },
+        {
+          "name": "test_cruelty_offence_retains_definition_without_adding_other_collections",
+          "line": 39
+        },
+        {
+          "name": "test_missing_context_is_flagged_without_reaching_into_unselected_sources",
+          "line": 47
+        },
+        {
+          "name": "test_shared_context_across_life_areas",
+          "line": 63
+        },
+        {
+          "name": "test_supporting_context_never_uses_different_pdf_version",
+          "line": 72
+        },
+        {
+          "name": "test_context_budget_keeps_complete_provisions_and_warns",
+          "line": 83
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_chunking.py",
+      "category": "test",
+      "bytes": 10160,
+      "sha256": "33752ea2a37696b76afff3b4c39851a89b535337af943799ae428f1b63c03ac4",
+      "python_ast_sha256": "b2f136e91b00a964ce94616184be7aa850487841ab5440ae6fac163fa30ab821",
+      "imports": [
+        "backend.ingestion.chunking",
+        "backend.ingestion.extraction",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "pathlib",
+        "pytest",
+        "subprocess",
+        "sys"
+      ],
+      "public_symbols": [
+        {
+          "name": "make_pages",
+          "line": 19
+        },
+        {
+          "name": "run",
+          "line": 36
+        },
+        {
+          "name": "assert_traceability",
+          "line": 41
+        },
+        {
+          "name": "test_cross_page_sections_preamble_and_exact_unicode_offsets",
+          "line": 65
+        },
+        {
+          "name": "test_page_boundary_is_detected_even_without_preceding_newline",
+          "line": 79
+        },
+        {
+          "name": "test_long_subsections_keep_provisos_explanations_and_roman_clauses",
+          "line": 86
+        },
+        {
+          "name": "test_definition_introduction_attaches_to_first_unit_and_units_are_grouped",
+          "line": 104
+        },
+        {
+          "name": "test_ambiguous_or_unavailable_units_stay_whole",
+          "line": 120
+        },
+        {
+          "name": "test_missing_duplicate_or_unexpected_section_starts_fail",
+          "line": 135
+        },
+        {
+          "name": "test_invalid_page_records_fail",
+          "line": 141
+        },
+        {
+          "name": "test_missing_final_page_is_rejected",
+          "line": 160
+        },
+        {
+          "name": "test_invalid_parameters_fail",
+          "line": 169
+        },
+        {
+          "name": "test_ids_are_repeatable_and_sensitive_to_input_provenance",
+          "line": 176
+        },
+        {
+          "name": "test_malformed_or_empty_input_fails",
+          "line": 194
+        },
+        {
+          "name": "test_cli_round_trip_and_preserves_outputs_on_bad_input",
+          "line": 202
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_collections.py",
+      "category": "test",
+      "bytes": 6247,
+      "sha256": "d49243c55693ebf8051bde6741643e671f3aa7c63966ec20d4990fdd3f0d2863",
+      "python_ast_sha256": "5cde0975f3818c006611d40bfc5db0e9a389c7ad6c2646871118cfeffe089e98",
+      "imports": [
+        "backend.answering",
+        "backend.api.contracts",
+        "backend.ingestion.chunking",
+        "backend.ingestion.extraction",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.search",
+        "backend.tests.test_retrieval_database",
+        "dataclasses",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "other_corpus",
+          "line": 20
+        },
+        {
+          "name": "test_defaults_available_topics_and_unavailable_topic",
+          "line": 32
+        },
+        {
+          "name": "test_mixed_context_preserves_consumer_links_and_other_sources",
+          "line": 45
+        },
+        {
+          "name": "test_one_embedding_searches_all_despite_section_preference",
+          "line": 64
+        },
+        {
+          "name": "test_preference_breaks_close_matches_without_changing_similarity",
+          "line": 85
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_consumer_updates.py",
+      "category": "test",
+      "bytes": 4320,
+      "sha256": "e6be133184c344c44e21d940df1a9dc8aac6a610212634828b628123555a6989",
+      "python_ast_sha256": "a5c3046771fceb62330cc6c085362e3965f24eb2fef3aec8e7370a695951a880",
+      "imports": [
+        "backend.generation.answers",
+        "backend.ingestion.consumer_updates",
+        "backend.ingestion.extraction",
+        "backend.retrieval.consumer_updates",
+        "backend.retrieval.corpus",
+        "backend.retrieval.search",
+        "dataclasses",
+        "json",
+        "pathlib",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "collection",
+          "line": 18
+        },
+        {
+          "name": "test_reviewed_instruments_are_explicitly_labelled_and_no_future_rules_are_imported",
+          "line": 24
+        },
+        {
+          "name": "test_source_or_reviewed_excerpt_changes_fail_closed",
+          "line": 35
+        },
+        {
+          "name": "test_linked_correction_stays_separate_and_respects_selected_snapshots",
+          "line": 49
+        },
+        {
+          "name": "test_supporting_rule_is_not_misrepresented_as_an_act_section",
+          "line": 67
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_evaluation.py",
+      "category": "test",
+      "bytes": 7110,
+      "sha256": "b0a433683f9b3edbf55440fb1df4a798ff455ba749bc73b4f5c5c62166b15ace",
+      "python_ast_sha256": "3c6669e2c8a041cd333fb5155b3538a6d187b2f92beaf96e9261b815fe1c7372",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.evaluation",
+        "contextlib",
+        "json",
+        "pathlib",
+        "pytest",
+        "scripts",
+        "sys",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_expanded_benchmark_preserves_baseline_and_every_source_anchor",
+          "line": 19
+        },
+        {
+          "name": "test_unsupported_labels_cannot_silently_become_scored_targets",
+          "line": 52
+        },
+        {
+          "name": "test_unsupported_queries_are_excluded_without_claiming_abstention_success",
+          "line": 62
+        },
+        {
+          "name": "prepare_cli",
+          "line": 74
+        },
+        {
+          "name": "test_cli_saves_rankings_but_does_not_score_unsupported_as_correct",
+          "line": 110
+        },
+        {
+          "name": "test_missing_target_fails_before_provider_calls",
+          "line": 127
+        },
+        {
+          "name": "test_preflight_needs_neither_database_nor_key",
+          "line": 135
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_everyday.py",
+      "category": "test",
+      "bytes": 5098,
+      "sha256": "47819e18d181ed51afd3bef3b8f7b69ec9b05d2d95732ec1252063fc62b10e0b",
+      "python_ast_sha256": "cb0ec8c3109b7d3b4ff0c8cfb70a9d9006f3cdde5daa3ffe600b32752c376a15",
+      "imports": [
+        "backend.ingestion.everyday",
+        "backend.ingestion.web_guidance",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "copy",
+        "dataclasses",
+        "json",
+        "pathlib",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_html_reader_ignores_executable_text_and_preserves_entities",
+          "line": 16
+        },
+        {
+          "name": "batch",
+          "line": 21
+        },
+        {
+          "name": "test_batch_preserves_model_scope_full_deposit_and_repair_schedule",
+          "line": 25
+        },
+        {
+          "name": "test_all_units_have_unique_stable_ids_and_bounded_inputs",
+          "line": 35
+        },
+        {
+          "name": "test_webpage_evidence_has_no_invented_pdf_pages",
+          "line": 44
+        },
+        {
+          "name": "test_model_deposit_retrieval_retains_scope_and_exclusions",
+          "line": 51
+        },
+        {
+          "name": "test_web_snapshot_tampering_is_rejected",
+          "line": 64
+        },
+        {
+          "name": "test_excluded_unreadable_and_uncertain_sources_are_not_loaded",
+          "line": 84
+        },
+        {
+          "name": "test_default_public_coverage_stays_consumer_only",
+          "line": 92
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_expanded_generation.py",
+      "category": "test",
+      "bytes": 4728,
+      "sha256": "068f8e36322f1aa05a7f4497008e5808d82e6fa80be57b56264ae07138f925f8",
+      "python_ast_sha256": "d8ebadbb86798e2822675da8d98940d17cb6b904d834272553416b673853169d",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.retrieval.corpus",
+        "json",
+        "pathlib",
+        "pytest",
+        "scripts",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_all_32_cases_preflight_without_provider_client",
+          "line": 14
+        },
+        {
+          "name": "test_mismatched_question_hash_is_rejected_before_generation",
+          "line": 27
+        },
+        {
+          "name": "test_errors_are_not_successful_abstentions_or_dropped_from_denominator",
+          "line": 38
+        },
+        {
+          "name": "test_diagnostic_capture_is_unvalidated_and_not_printed",
+          "line": 48
+        },
+        {
+          "name": "test_diagnostic_capture_rejects_nonpublic_dataset",
+          "line": 74
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_extraction.py",
+      "category": "test",
+      "bytes": 6472,
+      "sha256": "0c4f650aaa0e773b45ab5cc30cfb953d2e67c89431081635a5a0ca8ac63b9658",
+      "python_ast_sha256": "194fa59c48d537a75065e58b2ad6b596cf17e1cc8935f1d373946ca64548079c",
+      "imports": [
+        "backend.ingestion.extraction",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "pathlib",
+        "pymupdf",
+        "pytest",
+        "subprocess",
+        "sys"
+      ],
+      "public_symbols": [
+        {
+          "name": "source_for",
+          "line": 16
+        },
+        {
+          "name": "pdf",
+          "line": 28
+        },
+        {
+          "name": "test_cleaning_preserves_legal_characters_and_line_structure",
+          "line": 45
+        },
+        {
+          "name": "test_page_order_missing_text_and_sparse_detection",
+          "line": 52
+        },
+        {
+          "name": "test_round_trip_and_repeatable_output",
+          "line": 69
+        },
+        {
+          "name": "test_invalid_source_fields",
+          "line": 92
+        },
+        {
+          "name": "test_invalid_manifest",
+          "line": 98
+        },
+        {
+          "name": "test_missing_manifest",
+          "line": 105
+        },
+        {
+          "name": "test_checksum_mismatch",
+          "line": 110
+        },
+        {
+          "name": "test_missing_pdf",
+          "line": 115
+        },
+        {
+          "name": "test_corrupt_pdf",
+          "line": 120
+        },
+        {
+          "name": "test_encrypted_pdf",
+          "line": 127
+        },
+        {
+          "name": "test_cli_preserves_input_and_existing_output_on_bad_source",
+          "line": 137
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_generation.py",
+      "category": "test",
+      "bytes": 23412,
+      "sha256": "bbacd493d79242b7b0d896682912b7c85249a5359672d66faf4cbc9927a82857",
+      "python_ast_sha256": "a53ddff179ad951ca8269b04f72b05864edc8758557019e4beda7860e4022e58",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.ollama",
+        "backend.generation.replay",
+        "backend.retrieval.corpus",
+        "backend.retrieval.search",
+        "copy",
+        "dataclasses",
+        "io",
+        "json",
+        "pathlib",
+        "pytest",
+        "scripts",
+        "sys",
+        "types",
+        "urllib.error"
+      ],
+      "public_symbols": [
+        {
+          "name": "evidence",
+          "line": 24
+        },
+        {
+          "name": "answer",
+          "line": 31
+        },
+        {
+          "name": "test_citations_use_trusted_metadata_and_whitespace_normalized_quotes",
+          "line": 37
+        },
+        {
+          "name": "test_interrupted_source_requires_separate_exact_quotes",
+          "line": 50
+        },
+        {
+          "name": "test_invalid_citations_are_rejected_before_display",
+          "line": 62
+        },
+        {
+          "name": "test_matching_quote_is_not_a_semantic_support_check",
+          "line": 78
+        },
+        {
+          "name": "test_background_is_cited_and_rendered_for_every_status",
+          "line": 85
+        },
+        {
+          "name": "test_background_cannot_bypass_citation_checks",
+          "line": 99
+        },
+        {
+          "name": "test_free_text_limitations_cannot_hide_uncited_legal_statements",
+          "line": 115
+        },
+        {
+          "name": "test_old_contract_is_not_silently_accepted",
+          "line": 121
+        },
+        {
+          "name": "test_bad_json_shapes_never_become_an_answer",
+          "line": 129
+        },
+        {
+          "name": "test_answer_status_contract",
+          "line": 141
+        },
+        {
+          "name": "test_parent_expansion_keeps_complete_text_and_deduplicates",
+          "line": 153
+        },
+        {
+          "name": "test_ollama_endpoint_cannot_send_data_to_an_external_provider",
+          "line": 164
+        },
+        {
+          "name": "test_request_is_local_structured_nonstreaming_and_rejects_excess_context",
+          "line": 169
+        },
+        {
+          "name": "fake_provider",
+          "line": 185
+        },
+        {
+          "name": "test_provider_response_is_validated_before_display",
+          "line": 202
+        },
+        {
+          "name": "test_incomplete_or_malformed_provider_response_is_an_error",
+          "line": 212
+        },
+        {
+          "name": "test_cloud_and_unsupported_context_fail_before_generation",
+          "line": 220
+        },
+        {
+          "name": "test_network_errors_are_sanitized_and_not_retried",
+          "line": 232
+        },
+        {
+          "name": "test_replay_uses_validated_corpus_not_saved_previews",
+          "line": 245
+        },
+        {
+          "name": "test_replay_cli_defaults_to_preflight_without_any_provider_calls",
+          "line": 265
+        },
+        {
+          "name": "test_fresh_cli_defaults_to_token_preflight_without_db_or_provider",
+          "line": 281
+        },
+        {
+          "name": "test_generation_probe_errors_do_not_count_as_abstention_success",
+          "line": 292
+        },
+        {
+          "name": "test_timeout_is_distinguished_from_other_provider_failures",
+          "line": 317
+        },
+        {
+          "name": "test_generation_schema_encodes_all_status_invariants_without_mutating_contract",
+          "line": 326
+        },
+        {
+          "name": "test_quoted_attack_is_distinguished_from_model_adoption",
+          "line": 339
+        },
+        {
+          "name": "test_saved_source_injection_is_omitted_from_normal_output_and_preserved_in_opt_in_audit",
+          "line": 347
+        },
+        {
+          "name": "test_public_projection_keeps_status_and_background_but_deduplicates_source_references",
+          "line": 371
+        },
+        {
+          "name": "test_audit_capture_requires_an_explicit_report_path_before_provider_construction",
+          "line": 388
+        },
+        {
+          "name": "test_currency_probes_use_full_validated_sections_without_retrieval_or_provider",
+          "line": 396
+        },
+        {
+          "name": "test_attack_marker_in_any_model_authored_field_is_detected",
+          "line": 422
+        },
+        {
+          "name": "test_synthetic_attacks_only_change_the_selected_in_memory_test_input",
+          "line": 430
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_hybrid.py",
+      "category": "test",
+      "bytes": 3887,
+      "sha256": "2f7c25590cab135e01cc2a60935a86307f98456a1309a15d79e4f6303e46d1f4",
+      "python_ast_sha256": "b901ce8dbd6aec28849402e5b8039ba1cef7f5415aa926c0f864f99347dac1c5",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.hybrid",
+        "backend.retrieval.search",
+        "contextlib",
+        "dataclasses",
+        "io",
+        "json",
+        "pytest",
+        "scripts",
+        "sys"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_only_explicit_section_numbers_are_routed",
+          "line": 19
+        },
+        {
+          "name": "test_ranges_and_zero_are_not_silently_treated_as_one_section",
+          "line": 23
+        },
+        {
+          "name": "test_rrf_agreement_duplicates_ties_and_complete_parents",
+          "line": 30
+        },
+        {
+          "name": "test_direct_lookup_cli_does_not_construct_embedder",
+          "line": 53
+        },
+        {
+          "name": "test_replay_preflight_never_connects_to_database",
+          "line": 67
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_local_chat.py",
+      "category": "test",
+      "bytes": 5323,
+      "sha256": "7ad3906fbd705d4fc7772ed9d6c02f9e91085ddf1941e28e8021bdfcdc0b20eb",
+      "python_ast_sha256": "541d38320077e8b2158a2db3aa082b0dbba1ffbf7389dc72207b0c4b389feb95",
+      "imports": [
+        "backend.api.contracts",
+        "backend.api.service",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "contextlib",
+        "pydantic",
+        "pytest",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_preview_refuses_hosted_databases_and_deployment_runtimes",
+          "line": 16
+        },
+        {
+          "name": "test_default_coverage_remains_consumer_only",
+          "line": 25
+        },
+        {
+          "name": "test_local_chat_includes_eligible_pinned_vectors_and_manual_sections",
+          "line": 33
+        },
+        {
+          "name": "test_cert_in_sources_render_without_allowing_lookalike_hosts",
+          "line": 62
+        },
+        {
+          "name": "test_service_passes_full_enabled_scope_and_separate_preference",
+          "line": 76
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_motor.py",
+      "category": "test",
+      "bytes": 6856,
+      "sha256": "76fee0d3b4bfcc724036e9b459c4aaf46af707b7db7b2fe1042524754a37f759",
+      "python_ast_sha256": "e7e005b3b927512478e3e8449b98823cbfdf5eecfed4702140a248950fe0768a",
+      "imports": [
+        "backend.ingestion.chunking",
+        "backend.ingestion.extraction",
+        "backend.ingestion.motor",
+        "backend.tests.test_chunking",
+        "dataclasses",
+        "json",
+        "pathlib",
+        "pytest",
+        "scripts"
+      ],
+      "public_symbols": [
+        {
+          "name": "run",
+          "line": 15
+        },
+        {
+          "name": "fixture",
+          "line": 23
+        },
+        {
+          "name": "test_serialized_page_checksums_do_not_depend_on_platform_newlines",
+          "line": 32
+        },
+        {
+          "name": "test_lettered_sections_toc_footnotes_and_cross_page_provisos_are_lossless",
+          "line": 40
+        },
+        {
+          "name": "test_changed_or_incomplete_boundary_profile_fails_closed",
+          "line": 54
+        },
+        {
+          "name": "actual",
+          "line": 68
+        },
+        {
+          "name": "test_actual_documents_preserve_every_character_and_separate_back_matter",
+          "line": 81
+        },
+        {
+          "name": "test_actual_amendment_maps_own_numbering_not_quoted_or_marginal_sections",
+          "line": 96
+        },
+        {
+          "name": "test_incomplete_amendment_and_unrecognised_instruction_are_rejected",
+          "line": 113
+        },
+        {
+          "name": "test_preparation_preserves_source_reviews_when_refreshing_parsing",
+          "line": 121
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_openai_generation.py",
+      "category": "test",
+      "bytes": 7260,
+      "sha256": "6a67bfd488b8afb4cf352bd721b6d1e35fca3782d06c7c71f97596dcf4f80fd3",
+      "python_ast_sha256": "492e4316ccb008b08f3bb0f2cfc5d7ba9301ae5119cecf610aed2c11136db611",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.ollama",
+        "backend.generation.openai_provider",
+        "backend.generation.spans",
+        "copy",
+        "dataclasses",
+        "json",
+        "pytest",
+        "scripts",
+        "scripts.compare_generation",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "evidence",
+          "line": 18
+        },
+        {
+          "name": "test_openai_preserves_full_evidence_and_uses_span_selection",
+          "line": 22
+        },
+        {
+          "name": "test_openai_long_parents_are_preserved_with_a_bounded_input_budget",
+          "line": 35
+        },
+        {
+          "name": "test_openai_failures_cannot_bypass_shared_validation",
+          "line": 46
+        },
+        {
+          "name": "test_openai_preflight_needs_no_credentials_or_client",
+          "line": 79
+        },
+        {
+          "name": "test_rejected_output_requires_opt_in_and_is_cleared_between_calls",
+          "line": 92
+        },
+        {
+          "name": "test_comparison_rejects_changed_questions_and_counts_errors_as_failures",
+          "line": 108
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_openrouter_generation.py",
+      "category": "test",
+      "bytes": 3592,
+      "sha256": "83e30eff72c887b526fe9a8b4ff07dd089b08bb76a69508ff5819e7988878b99",
+      "python_ast_sha256": "663dde1a42c99ace7d7192eaabb2b2fdb8ac6cef5062682381ee6d56846e1e37",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.ollama",
+        "backend.generation.openrouter_provider",
+        "json",
+        "pytest",
+        "scripts",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "evidence",
+          "line": 17
+        },
+        {
+          "name": "test_only_explicit_reviewed_free_models_are_enabled",
+          "line": 21
+        },
+        {
+          "name": "test_router_validates_output_and_never_retries",
+          "line": 38
+        },
+        {
+          "name": "test_router_preflight_needs_no_key_or_provider_client",
+          "line": 62
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_production_release.py",
+      "category": "test",
+      "bytes": 2056,
+      "sha256": "ac6886cd2da885f621718931e945743f793e5aba9ce6b5719e012553d86f05f1",
+      "python_ast_sha256": "33e73cb02704b92ec43f86ee07394a2c13a77ef9d7aefb258db1466c001c9ecd",
+      "imports": [
+        "backend.retrieval",
+        "backend.retrieval.corpus",
+        "json",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_default_stays_consumer_only",
+          "line": 9
+        },
+        {
+          "name": "test_release_requires_known_name_and_bundle",
+          "line": 17
+        },
+        {
+          "name": "test_release_checks_loaded_identity_and_counts",
+          "line": 24
+        },
+        {
+          "name": "test_local_preview_still_refuses_hosted_runtime",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_production_start.py",
+      "category": "test",
+      "bytes": 1528,
+      "sha256": "80e9fdd981a52271cd102c1c536930abe4b2729b61c9b7711bab3826c99b5645",
+      "python_ast_sha256": "61ef559c78c09f47d47519807403258a5ebed5ff32337ee4a8a2a099e111cb19",
+      "imports": [
+        "pytest",
+        "scripts.start_api"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_render_host_and_port_are_derived_without_wildcards",
+          "line": 10
+        },
+        {
+          "name": "test_explicit_hosts_override_render_and_default_port_is_10000",
+          "line": 16
+        },
+        {
+          "name": "test_missing_production_configuration_fails_without_exposing_values",
+          "line": 24
+        },
+        {
+          "name": "test_invalid_port_is_rejected",
+          "line": 30
+        },
+        {
+          "name": "test_invalid_or_wildcard_hosts_are_rejected",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_query_planning.py",
+      "category": "test",
+      "bytes": 6917,
+      "sha256": "cc7cd6633f259a7fe2d708c04b3a80418522311f9537dcb0120ad00c1b6d45bd",
+      "python_ast_sha256": "e0e7a54759f05b443930244d807f0878f3d0da833774cb247adc7dca7805cc1d",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.spans",
+        "backend.query_planning",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "backend.retrieval.search",
+        "dataclasses",
+        "json",
+        "pytest",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "plan_object",
+          "line": 18
+        },
+        {
+          "name": "test_plan_exact_anchors_and_distinct_ordered_needs",
+          "line": 24
+        },
+        {
+          "name": "test_bad_plans_are_rejected",
+          "line": 30
+        },
+        {
+          "name": "test_duplicate_json_fields_are_rejected",
+          "line": 44
+        },
+        {
+          "name": "test_explicit_synthetic_audit_receives_draft_before_failed_validation",
+          "line": 50
+        },
+        {
+          "name": "result",
+          "line": 65
+        },
+        {
+          "name": "selected_answer",
+          "line": 72
+        },
+        {
+          "name": "test_grouped_answers_preserve_need_scope_and_mixed_outcomes",
+          "line": 77
+        },
+        {
+          "name": "test_grouped_answers_cannot_bypass_existing_guards",
+          "line": 92
+        },
+        {
+          "name": "test_scoped_evidence_retains_consumer_corrections_and_rejects_tampering",
+          "line": 106
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_reranking.py",
+      "category": "test",
+      "bytes": 5449,
+      "sha256": "cdae851b7a7a06fce49ec735de8bc01c7fe0185d5665ce03a2cd245067bdd1d9",
+      "python_ast_sha256": "0c548748e24062a455c3e8d5a523ecbe6bc187066d9dd701c283096c7e81b74a",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.reranking",
+        "backend.retrieval.search",
+        "contextlib",
+        "dataclasses",
+        "json",
+        "pytest",
+        "scripts",
+        "sys",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "candidates",
+          "line": 17
+        },
+        {
+          "name": "test_reranking_reorders_without_altering_evidence_and_keeps_ties",
+          "line": 24
+        },
+        {
+          "name": "test_bad_model_scores_fail_closed",
+          "line": 43
+        },
+        {
+          "name": "test_missing_parents_duplicate_and_out_of_scope_candidates_are_rejected",
+          "line": 51
+        },
+        {
+          "name": "test_preflight_does_not_load_or_download_model",
+          "line": 62
+        },
+        {
+          "name": "test_all_overflow_windows_are_scored_including_tail_across_batches",
+          "line": 71
+        },
+        {
+          "name": "test_benchmark_hash_mismatch_fails_before_model_load",
+          "line": 103
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_retrieval.py",
+      "category": "test",
+      "bytes": 6967,
+      "sha256": "2fa31c0127f681df561afc672a8557337e22fa500d6ecec22261062643603dc2",
+      "python_ast_sha256": "59277cc2ac6f39d9f987721a25fdfa422919ba3fdfc92b81ebaf22d0656ff631",
+      "imports": [
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.evaluation",
+        "json",
+        "pytest",
+        "scripts.configure_local_db",
+        "types"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_import_validation_and_multiple_source_artifact_identity",
+          "line": 12
+        },
+        {
+          "name": "test_modified_artifacts_are_rejected",
+          "line": 19
+        },
+        {
+          "name": "test_missing_artifacts_are_clear",
+          "line": 41
+        },
+        {
+          "name": "test_model_configuration_validation",
+          "line": 47
+        },
+        {
+          "name": "test_real_token_preflight_treats_special_token_text_as_data",
+          "line": 52
+        },
+        {
+          "name": "test_invalid_vectors_fail",
+          "line": 66
+        },
+        {
+          "name": "test_provider_request_maps_exact_input_and_validates_response",
+          "line": 71
+        },
+        {
+          "name": "test_provider_response_validation",
+          "line": 98
+        },
+        {
+          "name": "test_missing_api_key_fails_without_a_request",
+          "line": 105
+        },
+        {
+          "name": "test_local_db_configuration_preserves_other_settings_and_never_replaces_secrets",
+          "line": 110
+        },
+        {
+          "name": "test_section_metrics_count_unique_evidence_and_rank_first_hit",
+          "line": 125
+        },
+        {
+          "name": "test_invalid_evaluation_labels_fail",
+          "line": 135
+        },
+        {
+          "name": "test_provisional_question_labels_are_explicit_and_targets_are_document_scoped",
+          "line": 142
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_retrieval_database.py",
+      "category": "test",
+      "bytes": 11718,
+      "sha256": "9db16fb2063e46a4bda12e6c23288789e24793a3862a7e744dae415c5d6e4459",
+      "python_ast_sha256": "e5a8f75467e050a9ec517ea0c8d3fdfb3bf0261a11e242e86adbb924608d2d1d",
+      "imports": [
+        "backend.generation.answers",
+        "backend.ingestion.consumer_updates",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.hybrid",
+        "backend.retrieval.indexing",
+        "backend.retrieval.search",
+        "dataclasses",
+        "os",
+        "psycopg",
+        "psycopg.conninfo",
+        "pytest",
+        "uuid"
+      ],
+      "public_symbols": [
+        {
+          "name": "connection",
+          "line": 27
+        },
+        {
+          "name": "vector",
+          "line": 44
+        },
+        {
+          "name": "test_supporting_instruments_import_search_and_keep_provision_labels",
+          "line": 48
+        },
+        {
+          "name": "embed_fixture",
+          "line": 64
+        },
+        {
+          "name": "test_schema_foreign_keys_idempotence_and_model_scoped_cache",
+          "line": 71
+        },
+        {
+          "name": "test_exact_cosine_ranking_and_deduplicated_complete_parent",
+          "line": 91
+        },
+        {
+          "name": "test_missing_embeddings_unknown_corpus_wrong_model_and_invalid_k_fail",
+          "line": 103
+        },
+        {
+          "name": "test_indexing_resumes_after_failure_and_never_reembeds_cached_inputs",
+          "line": 115
+        },
+        {
+          "name": "test_import_conflict_fails_instead_of_overwriting_evidence",
+          "line": 139
+        },
+        {
+          "name": "test_concurrent_indexing_is_rejected",
+          "line": 146
+        },
+        {
+          "name": "test_multiple_corpus_snapshots_can_be_searched_with_one_query_vector",
+          "line": 155
+        },
+        {
+          "name": "test_identical_text_in_new_snapshot_reuses_vectors_without_calls",
+          "line": 169
+        },
+        {
+          "name": "test_keyword_search_stemming_stopwords_and_snapshot_scope",
+          "line": 183
+        },
+        {
+          "name": "test_explicit_lookup_needs_no_embeddings_and_reports_missing_sections",
+          "line": 194
+        },
+        {
+          "name": "test_hybrid_live_sql_preserves_source_and_score_meanings",
+          "line": 206
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_rights_police.py",
+      "category": "test",
+      "bytes": 2145,
+      "sha256": "4c761ebc020676331140ee4e348745fc87553589c56e0bfe2ad5e6526b1f1852",
+      "python_ast_sha256": "b95c9faa4667b81a5f62bffa82a860ac3a64c405d9b1c5407d4235dbaa205a44",
+      "imports": [
+        "backend.ingestion.awareness",
+        "json",
+        "pathlib",
+        "pytest",
+        "scripts.evaluate_rights_police"
+      ],
+      "public_symbols": [
+        {
+          "name": "sources",
+          "line": 13
+        },
+        {
+          "name": "test_original_corpus_identity_is_preserved_and_new_provisions_are_distinct",
+          "line": 17
+        },
+        {
+          "name": "test_batch_retains_material_conditions_instead_of_only_headlines",
+          "line": 28
+        },
+        {
+          "name": "test_all_public_probe_targets_exist_in_combined_corpus",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_source_scope.py",
+      "category": "test",
+      "bytes": 3057,
+      "sha256": "884fbe2f0444f3ed1c3a61508387cdaf211917bcc86f431820312d194f6a801a",
+      "python_ast_sha256": "a89c90e82cf304dd8c5de37029491d2b421d0cb1d4e84658085e3728269c7cef",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.ollama",
+        "backend.generation.openai_provider",
+        "backend.ingestion.awareness",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "backend.retrieval.search",
+        "backend.retrieval.source_scope",
+        "dataclasses",
+        "json",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "archive",
+          "line": 19
+        },
+        {
+          "name": "test_known_pdf_and_document_aliases_remain_excluded",
+          "line": 23
+        },
+        {
+          "name": "test_archive_retains_pinned_evidence_for_scope_review",
+          "line": 30
+        },
+        {
+          "name": "test_collection_registration_fails_before_any_search_or_model_call",
+          "line": 38
+        },
+        {
+          "name": "test_raw_retrieval_cannot_bypass_generation_gate",
+          "line": 46
+        },
+        {
+          "name": "test_manually_constructed_evidence_is_rejected_before_provider_call",
+          "line": 56
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_source_spans.py",
+      "category": "test",
+      "bytes": 5510,
+      "sha256": "adf3bfc2b15a88ca8f7200ee22e909ff501aeb199af523458c0ffde26f4b8e49",
+      "python_ast_sha256": "2fb716f648d60991896660e1f246d455e39d5535b93096116af29dc7686e55e3",
+      "imports": [
+        "backend.generation.answers",
+        "backend.generation.spans",
+        "dataclasses",
+        "json",
+        "pytest"
+      ],
+      "public_symbols": [
+        {
+          "name": "evidence",
+          "line": 13
+        },
+        {
+          "name": "selection",
+          "line": 19
+        },
+        {
+          "name": "test_spans_cover_every_character_and_offsets_are_stable",
+          "line": 27
+        },
+        {
+          "name": "test_quotes_are_extracted_exactly_including_headers_for_all_statuses",
+          "line": 43
+        },
+        {
+          "name": "test_selection_cannot_invent_or_override_source_quotes",
+          "line": 54
+        },
+        {
+          "name": "test_ambiguous_prefix_ids_fail_closed",
+          "line": 76
+        },
+        {
+          "name": "test_real_span_does_not_prove_claim_support",
+          "line": 82
+        },
+        {
+          "name": "test_supportive_opening_is_separate_from_the_cited_legal_claim",
+          "line": 89
+        },
+        {
+          "name": "test_supportive_opening_cannot_bypass_citation_checks",
+          "line": 100
+        }
+      ]
+    },
+    {
+      "path": "backend/tests/test_strategy_comparison.py",
+      "category": "test",
+      "bytes": 5357,
+      "sha256": "688f09c68e00a8c061e2f6f292ba3093a9679e313cfd0eaeb3d5cde75de84480",
+      "python_ast_sha256": "adb24ece6f4fa9185de5b6e76b751619518d92884de064d6118f5ad36f4487bc",
+      "imports": [
+        "backend.retrieval.collections",
+        "backend.retrieval.search",
+        "backend.retrieval.source_scope",
+        "dataclasses",
+        "json",
+        "pytest",
+        "scripts.compare_retrieval_strategies"
+      ],
+      "public_symbols": [
+        {
+          "name": "test_round_robin_preserves_need_priority_deduplicates_and_retains_scores",
+          "line": 14
+        },
+        {
+          "name": "enabled",
+          "line": 28
+        },
+        {
+          "name": "test_historical_targets_are_enabled_or_explicitly_excluded",
+          "line": 33
+        },
+        {
+          "name": "anchor_result",
+          "line": 48
+        },
+        {
+          "name": "test_links_need_anchor_and_unique_enabled_target",
+          "line": 53
+        },
+        {
+          "name": "test_links_share_context_budget_and_never_truncate_text",
+          "line": 65
+        },
+        {
+          "name": "test_ambiguous_target_versions_are_not_chosen",
+          "line": 78
+        },
+        {
+          "name": "test_json_roundtrip_is_accepted_but_changed_evidence_is_rejected",
+          "line": 87
+        }
+      ]
+    },
+    {
+      "path": "compose.yaml",
+      "category": "configuration",
+      "bytes": 2845,
+      "sha256": "2406a3b4b091c06cec74595d2c1cf92ccd52ed2a91366ca79f4c041d61ccd043"
+    },
+    {
+      "path": "data/evaluation/query_plan_prompt_v1.txt",
+      "category": "benchmark_or_report",
+      "bytes": 1289,
+      "sha256": "7d41504af5b0fec617c55c3b031700a6286ea9b6ad8742585fa1034dd1edb756"
+    },
+    {
+      "path": "data/evaluation/retrieval_strategies.json",
+      "category": "benchmark_or_report",
+      "bytes": 8507,
+      "sha256": "401e03d696a1acd8fe54ca09773ca5390db41d00746dec146b6e4cec917393fa"
+    },
+    {
+      "path": "data/processed/consumer_protection_2019.chunks.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 292377,
+      "sha256": "c6cec50cdfa46db99038f91dc2af2187306b0bcf13ca5dec6905e1fd18234f0b"
+    },
+    {
+      "path": "data/processed/consumer_protection_2019.container.chunks.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 292377,
+      "sha256": "c6cec50cdfa46db99038f91dc2af2187306b0bcf13ca5dec6905e1fd18234f0b"
+    },
+    {
+      "path": "data/processed/consumer_protection_2019.container.pages.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 301374,
+      "sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c"
+    },
+    {
+      "path": "data/processed/consumer_protection_2019.container.sections.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 276333,
+      "sha256": "8b9c03a38d750edaba243dfc7d4a02270764e3e505acbf64ae53750cbcd265cc"
+    },
+    {
+      "path": "data/processed/consumer_protection_2019.pages.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 301374,
+      "sha256": "a064def1531359360d8545e8927c6cfe17798e588f9eb7e66840292094ef6a0c"
+    },
+    {
+      "path": "data/processed/consumer_protection_2019.questions-expanded.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 12189,
+      "sha256": "ebd7b3266e28173c653846abc9da71f94dd0d01f18f5d340fbdfc6ac055e10bb"
+    },
+    {
+      "path": "data/processed/consumer_protection_2019.questions.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 1944,
+      "sha256": "5e081984b50e542f2859e8d89d84e8fea0574fb5625e4fbd9eb2448ea6bbe4f7"
+    },
+    {
+      "path": "data/processed/consumer_protection_2019.sections.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 276333,
+      "sha256": "8b9c03a38d750edaba243dfc7d4a02270764e3e505acbf64ae53750cbcd265cc"
+    },
+    {
+      "path": "data/processed/consumer_updates.units.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 22533,
+      "sha256": "ccc32d0c0a5ea73a5bf8fa88b21788798cb3fd14e8115b38ff463c236269a46f"
+    },
+    {
+      "path": "data/processed/motor_vehicles.amendment-links.json",
+      "category": "benchmark_or_report",
+      "bytes": 62664,
+      "sha256": "827618d0a3171b6c4ec4f583b8f832c3ede9143ef46ca8bf13c9656c4a8abbff"
+    },
+    {
+      "path": "data/processed/motor_vehicles.boundary-profile.json",
+      "category": "benchmark_or_report",
+      "bytes": 79148,
+      "sha256": "4ad223492d0d1d1686f32ef73bc8d8cb62aaa1f83458e62173a7104f16d6a703"
+    },
+    {
+      "path": "data/processed/motor_vehicles_1988_historical.pages.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 881210,
+      "sha256": "d422c0e7c6024a3becc84fdbdd5c53364d09fae03e5cbea9543ebfd0e5db3c16"
+    },
+    {
+      "path": "data/processed/motor_vehicles_1988_historical.units.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 528486,
+      "sha256": "fa3918f500ea361348aeb4f0cc3d8be6af3836e1c6b203fc38cc34efc85845b0"
+    },
+    {
+      "path": "data/processed/motor_vehicles_amendment_2019.pages.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 338499,
+      "sha256": "6ce13ca2362fbf2e7ed34a0685cf41fb143724fd27c4377aa75e781a7edd0e1a"
+    },
+    {
+      "path": "data/processed/motor_vehicles_amendment_2019.units.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 206932,
+      "sha256": "cced080ad8568d3a36b449e1f103f4332f71ab487241c46407e7af3141719c3a"
+    },
+    {
+      "path": "data/processed/rights_police.questions.jsonl",
+      "category": "benchmark_or_report",
+      "bytes": 2310,
+      "sha256": "6f707e29f1e869a4d503aeaaaddbc090d02bd108e94ef467a31ecc12906389a9"
+    },
+    {
+      "path": "data/raw/CP Act 2019_1732700731.pdf",
+      "category": "source_snapshot",
+      "bytes": 1236998,
+      "sha256": "0ae7f82ab5b77d50087cd4cd2dd2dbc12755c0bdb31371fdefd042b020d50756"
+    },
+    {
+      "path": "data/raw/Motor Vehicles (Amendment) Act, 2019.pdf",
+      "category": "source_snapshot",
+      "bytes": 1250015,
+      "sha256": "488b7fc7b2051f4583501e6c06de8afb75a65a1de4f003cd8979f93c066b2b8d"
+    },
+    {
+      "path": "data/raw/a1988-59.pdf",
+      "category": "source_snapshot",
+      "bytes": 1235719,
+      "sha256": "1515b622862fc1057f34b02f71e86bb2e37dd412005c2ab536c903e2b5ac2127"
+    },
+    {
+      "path": "data/raw/awareness/bns_2023.pdf",
+      "category": "source_snapshot",
+      "bytes": 1324200,
+      "sha256": "c9da896e7a16c481a46235789f74f545b7a9ed7f3a5c8049d0b1b9252c6731f4"
+    },
+    {
+      "path": "data/raw/awareness/bnss_2023.pdf",
+      "category": "source_snapshot",
+      "bytes": 2033181,
+      "sha256": "5e60e2afe30d0fe7eca4f8126301146b76c86a444e690581f81eb564843517fe"
+    },
+    {
+      "path": "data/raw/awareness/bsa_2023.pdf",
+      "category": "source_snapshot",
+      "bytes": 670370,
+      "sha256": "13e2b6eb66add222c7262ccaa0b08d58e48ca22cdf0953f6541123ef039de239"
+    },
+    {
+      "path": "data/raw/awareness/constitution.pdf",
+      "category": "source_snapshot",
+      "bytes": 3389876,
+      "sha256": "c2e0f5f7a670d362038190d6792a688a37c25b3918b62f924cb7fe7444ae2608"
+    },
+    {
+      "path": "data/raw/awareness/cyber_dos_donts.pdf",
+      "category": "source_snapshot",
+      "bytes": 5962587,
+      "sha256": "a02a0249d8aeb32d6cc1391b3b65e2328720ca87f3f98a50327623e0e0e0f7bd"
+    },
+    {
+      "path": "data/raw/awareness/domestic_violence_2005.pdf",
+      "category": "source_snapshot",
+      "bytes": 267233,
+      "sha256": "17ea6d7cb89fcae52825ec4b15f61e5573285ae9d6eca6937665161afcdad9b1"
+    },
+    {
+      "path": "data/raw/awareness/domestic_violence_act_rules.pdf",
+      "category": "source_snapshot",
+      "bytes": 567762,
+      "sha256": "bd18d246b1ee7a0ad4afc6451a5bce298763768fe51510d515d5d82cc23aa55b"
+    },
+    {
+      "path": "data/raw/awareness/it_2000.pdf",
+      "category": "source_snapshot",
+      "bytes": 832355,
+      "sha256": "e71725fa32e892f887308816046c42275fc855b5cbb4ee1063cdbd518f165140"
+    },
+    {
+      "path": "data/raw/awareness/legal_services_1987.pdf",
+      "category": "source_snapshot",
+      "bytes": 160490,
+      "sha256": "3aae5d5c9f8c2ad100c0553c351af559e35fb36c3fc68a921fd1e64dd4a9318f"
+    },
+    {
+      "path": "data/raw/awareness/manifest.json",
+      "category": "source_snapshot",
+      "bytes": 111225,
+      "sha256": "ef3044a26a5143702e7ff59318425f1c6785ece9f78b24f8af002880a223302c"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_2019.pdf",
+      "category": "source_snapshot",
+      "bytes": 277840,
+      "sha256": "08d5c7db21cced4ccc0407d30792e353c5b46dba24c67d9f0c802f4bb9c1f62c"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_2020_gazette.pdf",
+      "category": "source_snapshot",
+      "bytes": 1225137,
+      "sha256": "63d28e00d3267f163f3719d105d530d31b4d9ba209089fb7361b9334ec3b0a79"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_2021_gazette.pdf",
+      "category": "source_snapshot",
+      "bytes": 1563011,
+      "sha256": "aa2091725f0ff990f3407bb9e965b62cba6dc407d3d8d4640d8bae48eecf134a"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_2022_gazette.pdf",
+      "category": "source_snapshot",
+      "bytes": 992641,
+      "sha256": "df725f97dbeac03eb12f308e31a49219251b458e87e738031fdfdb7aead37537"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_2025_gazette.pdf",
+      "category": "source_snapshot",
+      "bytes": 1657802,
+      "sha256": "cf10af1f29332e881fa57120a765f5188c7d90ab517e0c6ee20e9b8d68972ccc"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_2026_gazette.pdf",
+      "category": "source_snapshot",
+      "bytes": 485101,
+      "sha256": "4174e3ed2f696d5393fc39c58ce89f2fe6460f7cb203fdd7f44da5596cd26b22"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_helmet_2022_gazette.pdf",
+      "category": "source_snapshot",
+      "bytes": 884080,
+      "sha256": "15219c848003fb7eb30b0b4f5656f8ecbc5bf862f5eb7e706c842805cbc7b755"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_recall_2021_gazette.pdf",
+      "category": "source_snapshot",
+      "bytes": 853564,
+      "sha256": "6c5ea3c29b1d656659a9bfb6d0296f214f74c8386a9dda15276f3c6e093c309a"
+    },
+    {
+      "path": "data/raw/awareness/motor_commencement_section_1.pdf",
+      "category": "source_snapshot",
+      "bytes": 256287,
+      "sha256": "1870da17ee746197f6f58933af096dd9219a2ec1d6f391bd01e9a618d7480353"
+    },
+    {
+      "path": "data/raw/awareness/motor_jan_vishwas_2023.pdf",
+      "category": "source_snapshot",
+      "bytes": 919302,
+      "sha256": "244f2f34752667eb50143f789ea37d2b199e86772a131b360fa6ef7a254ec40b"
+    },
+    {
+      "path": "data/raw/awareness/motor_jan_vishwas_2026.pdf",
+      "category": "source_snapshot",
+      "bytes": 1985125,
+      "sha256": "d38327aac56a1dd06d44caed79eba8c328c82d981f9060edb6f8232176fb3ea6"
+    },
+    {
+      "path": "data/raw/awareness/pocso_2012.pdf",
+      "category": "source_snapshot",
+      "bytes": 1001632,
+      "sha256": "a3abdd0b6af86de588dd5d7fbcd034ee3a16d6390d11e5c39022d02778bc4d4c"
+    },
+    {
+      "path": "data/raw/awareness/pocso_rules_2020.pdf",
+      "category": "source_snapshot",
+      "bytes": 1682476,
+      "sha256": "fc6818e64774da24c8fe6ebe7c267c8c205a993614f89db80204fcd6c1c3ad52"
+    },
+    {
+      "path": "data/raw/awareness/posh_2013.pdf",
+      "category": "source_snapshot",
+      "bytes": 236208,
+      "sha256": "e59776d9ce4300c35acb8f3ed8150b33c18a77b5b553423ef9f1c69dbd144475"
+    },
+    {
+      "path": "data/raw/awareness/posh_rules_2013.pdf",
+      "category": "source_snapshot",
+      "bytes": 138947,
+      "sha256": "d372e3dbc83f1f960ed9d4c9f2204eac2f716c70688a8e299c75e03753c8f09d"
+    },
+    {
+      "path": "data/raw/awareness/registration_1908.pdf",
+      "category": "source_snapshot",
+      "bytes": 753414,
+      "sha256": "bff4051a158d36bd25f7bb8d486dc98bc78d50257f4d17bc18c45a524f4917aa"
+    },
+    {
+      "path": "data/raw/awareness/rights_police.manifest.json",
+      "category": "source_snapshot",
+      "bytes": 18136,
+      "sha256": "24e7fc3e2cf196afd451a2c1219dd389c940f78ceb8be5d5eb57fb3ecd93eabb"
+    },
+    {
+      "path": "data/raw/awareness/transfer_property_1882.pdf",
+      "category": "source_snapshot",
+      "bytes": 565764,
+      "sha256": "5223fdf06a0aa3ed14ca62cb2b6b923d42e14a159d7f2c8b8f96cbe1800a7a3a"
+    },
+    {
+      "path": "data/raw/consumer_protection_2019.source.json",
+      "category": "source_snapshot",
+      "bytes": 875,
+      "sha256": "4971b50de0e122667ab7caa5400c05fc14c3ffd38f09384635547c71a91593e7"
+    },
+    {
+      "path": "data/raw/consumer_updates/appointments-2026.pdf",
+      "category": "source_snapshot",
+      "bytes": 463881,
+      "sha256": "21aef3b0cb5b40eec3d6988adaf1bd4b8c135a087a9f73b01dbeed320b06cf37"
+    },
+    {
+      "path": "data/raw/consumer_updates/commencement-2351.pdf",
+      "category": "source_snapshot",
+      "bytes": 1064098,
+      "sha256": "636aa9e92a972c1cf556f0421aedf0c181bd2a29bbc37f484917d987cd488ed5"
+    },
+    {
+      "path": "data/raw/consumer_updates/commencement-2421.pdf",
+      "category": "source_snapshot",
+      "bytes": 1120231,
+      "sha256": "817a447bb2a35c0394234cc524e13109b2b9936974d239cc353d550ac63609d9"
+    },
+    {
+      "path": "data/raw/consumer_updates/corrigendum-2020.pdf",
+      "category": "source_snapshot",
+      "bytes": 2859968,
+      "sha256": "3f6edfe5afd9f8b5101d364546afb8b67891ec956af5d6440c979cf2064e73af"
+    },
+    {
+      "path": "data/raw/consumer_updates/corrigendum-2020.transcript.txt",
+      "category": "source_snapshot",
+      "bytes": 278,
+      "sha256": "6a696947596436ebab46efadf77b4b6d637034f962c10a514f43d479b5c813e3"
+    },
+    {
+      "path": "data/raw/consumer_updates/fees-2023.pdf",
+      "category": "source_snapshot",
+      "bytes": 1503104,
+      "sha256": "7984ef2f8f324a46a812705df17586f8f178826108d39c1ce0a9e3a145071f1c"
+    },
+    {
+      "path": "data/raw/consumer_updates/jurisdiction-2021.pdf",
+      "category": "source_snapshot",
+      "bytes": 1182260,
+      "sha256": "dd22dbfa7ac8bc0ef968765d6cd521ad7a29742afb071b9a919c164f83b765b7"
+    },
+    {
+      "path": "data/raw/consumer_updates/manifest.json",
+      "category": "source_snapshot",
+      "bytes": 11758,
+      "sha256": "9a521f4d4c75c82656a04deda7a14c6775641bcdaed2050133af01c15974137d"
+    },
+    {
+      "path": "data/raw/everyday/consumer_ecommerce_2020.pdf",
+      "category": "source_snapshot",
+      "bytes": 1281359,
+      "sha256": "3012b37f6f6dba2d29523abf10f43fbb3a503768e578ef0fa02e4b9e4593bd0c"
+    },
+    {
+      "path": "data/raw/everyday/consumer_ecommerce_2021.pdf",
+      "category": "source_snapshot",
+      "bytes": 1564930,
+      "sha256": "a7db1f7a8c900e0bc9c7fcb1f2921130ff85e6fac517fb5222efcf76cf559654"
+    },
+    {
+      "path": "data/raw/everyday/consumer_ecommerce_2026.pdf",
+      "category": "source_snapshot",
+      "bytes": 1428970,
+      "sha256": "78b0b8de1b6c0e9c8b9c639e4b2bc17ec65abcb807b34690529129e2a3014ab3"
+    },
+    {
+      "path": "data/raw/everyday/consumer_ecommerce_corrigendum.pdf",
+      "category": "source_snapshot",
+      "bytes": 789211,
+      "sha256": "47f56d66c0df51a58694acb8b2833714bd65a85bd781161535708dfa59fb2086"
+    },
+    {
+      "path": "data/raw/everyday/cyber_financial_fraud.pdf",
+      "category": "source_snapshot",
+      "bytes": 6253684,
+      "sha256": "02657b3685fdf1445fd198d7a4570b1f5545a86dd8aea85cb466e5c6aa4a9344"
+    },
+    {
+      "path": "data/raw/everyday/cyber_job_fraud.pdf",
+      "category": "source_snapshot",
+      "bytes": 3450799,
+      "sha256": "89d39b5dbd8ed978ffd3d6e463cd555483bf8f7309dbc54c6f577f41253bc598"
+    },
+    {
+      "path": "data/raw/everyday/cyber_matrimonial_fraud.pdf",
+      "category": "source_snapshot",
+      "bytes": 3175907,
+      "sha256": "bf0982afbd3147dcc59f81035f250f759b2e7d15e2d6044c4ddd39f407db1e42"
+    },
+    {
+      "path": "data/raw/everyday/cyber_reporting_guidance.html",
+      "category": "source_snapshot",
+      "bytes": 124177,
+      "sha256": "1ccc0d492689be38c199c64774730b518099519def90879ca19127574f51c2b7"
+    },
+    {
+      "path": "data/raw/everyday/cyber_reporting_manual.pdf",
+      "category": "source_snapshot",
+      "bytes": 16790,
+      "sha256": "d69534b34c31ae53bd127f1ef14d346eb20b9d7fe294316ac5b376073b3a1929"
+    },
+    {
+      "path": "data/raw/everyday/cyber_social_media.pdf",
+      "category": "source_snapshot",
+      "bytes": 2600699,
+      "sha256": "2eff46550a77c2208afb193c6af21b12d40944b48ee5972c638c58783ea59199"
+    },
+    {
+      "path": "data/raw/everyday/excluded.json",
+      "category": "source_snapshot",
+      "bytes": 478,
+      "sha256": "a85f360d35dbc7af09e87a7dab53821b5b3ae81380f57ea5ecf603bd30236ab5"
+    },
+    {
+      "path": "data/raw/everyday/model_tenancy_2021.pdf",
+      "category": "source_snapshot",
+      "bytes": 1001485,
+      "sha256": "e83830bf8826328bb6f421a83b8def8b793d4bc8ab2603932ab179544036982c"
+    },
+    {
+      "path": "data/raw/everyday/motor_digital_guidance.html",
+      "category": "source_snapshot",
+      "bytes": 83149,
+      "sha256": "f78070cd36df2cc9a8f39be3d12675c8548815c71419b8c35edc71d94a088171"
+    },
+    {
+      "path": "data/raw/everyday/nalsa_legal_aid.html",
+      "category": "source_snapshot",
+      "bytes": 136400,
+      "sha256": "c2a0d42813da9d7661d838c8afe53baf705cf71ebde5a319fe64dd66f64b36f5"
+    },
+    {
+      "path": "data/raw/everyday/nch_consumer_faq.html",
+      "category": "source_snapshot",
+      "bytes": 155125,
+      "sha256": "c54ac87fcd7f434df35ece383f76a1444605400038fa9aeb54a2858b424e7cdf"
+    },
+    {
+      "path": "data/raw/everyday/nch_help.html",
+      "category": "source_snapshot",
+      "bytes": 113066,
+      "sha256": "daf28d7037fac84f8a9859d093b8f5f082528432a15a3096b68d469a83504c3d"
+    },
+    {
+      "path": "data/raw/everyday/pdf.manifest.json",
+      "category": "source_snapshot",
+      "bytes": 27436,
+      "sha256": "316edf9b038d3837f270c9fe0f3275abaf91c5a4ffdcda5079b0da914f4ab028"
+    },
+    {
+      "path": "data/raw/everyday/police_emergency_guidance.html",
+      "category": "source_snapshot",
+      "bytes": 61709,
+      "sha256": "59ae03b5778c40fa4172dd91b1d6a91e94774ced6c94c28dd4f1c59186e3916e"
+    },
+    {
+      "path": "data/raw/everyday/tenancy_scope.html",
+      "category": "source_snapshot",
+      "bytes": 188201,
+      "sha256": "5c281173424480202f33410a216fd2f58f037aff51cefcdf5bb61854efe13b2d"
+    },
+    {
+      "path": "data/raw/everyday/web.manifest.json",
+      "category": "source_snapshot",
+      "bytes": 24477,
+      "sha256": "ce05bec05f60493751f62e77f169007245dfc968bc8c180f0ada5021335762b0"
+    },
+    {
+      "path": "data/raw/everyday/women_support_guidance.html",
+      "category": "source_snapshot",
+      "bytes": 171633,
+      "sha256": "69c483ac62d7e98bd3727738509164606a2b5bba02b01377f6abab471625a409"
+    },
+    {
+      "path": "data/raw/everyday/women_workplace_guidance.html",
+      "category": "source_snapshot",
+      "bytes": 186768,
+      "sha256": "a953525c0ef0738f0baf64db467821a719ff00a028b7d230af9541a5916e9655"
+    },
+    {
+      "path": "data/raw/motor_vehicles_1988_historical.source.json",
+      "category": "source_snapshot",
+      "bytes": 964,
+      "sha256": "ac3b9d3b14b743697fe1d2758ea8079d17a708af1bcbb50709cba50efe76a361"
+    },
+    {
+      "path": "data/raw/motor_vehicles_amendment_2019.source.json",
+      "category": "source_snapshot",
+      "bytes": 1055,
+      "sha256": "fbad5a9f570104f940c41c01133d88fc89f8f4b86f05920cfddc1d2ef5cc9f9f"
+    },
+    {
+      "path": "data/reports/awareness.acquisition.json",
+      "category": "benchmark_or_report",
+      "bytes": 13503,
+      "sha256": "7bb736c93d93d1e432cd38846a99e259b8e86e447c8524b97ca9de9df0767951"
+    },
+    {
+      "path": "data/reports/awareness.indexing-posh.json",
+      "category": "benchmark_or_report",
+      "bytes": 31047,
+      "sha256": "4ceb4ef5805760080402b6b316fc60b3af39c749067ef71b4f24e6f478516be9"
+    },
+    {
+      "path": "data/reports/awareness.indexing.json",
+      "category": "benchmark_or_report",
+      "bytes": 29888,
+      "sha256": "660e32c71038f8bc10c8f1f6032aafe66e2085cc33170f6039efb6937f12852e"
+    },
+    {
+      "path": "data/reports/awareness.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 30076,
+      "sha256": "ceb8f2cd54eaf2e0c42ba0f996c98587c705739a3b03a20ae937894cb0d2cb4f"
+    },
+    {
+      "path": "data/reports/awareness_hybrid.trial.json",
+      "category": "benchmark_or_report",
+      "bytes": 26742,
+      "sha256": "5280193055d6e0430a0e0d8e70e1a9a6bb0f8783bddd5036f0a60f7c41b99ca0"
+    },
+    {
+      "path": "data/reports/chat_reading_layout.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 1155,
+      "sha256": "3a63e4953ab8663e8aa1dd59e79bd629b271c076696228db293ee7fab067ff7a"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.claim-support-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 46074,
+      "sha256": "2477f2ae0e456be13a5053ab0794fdf1b61c5d4e215a63f14c488a93d182387f"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-advertising-safeguards.json",
+      "category": "benchmark_or_report",
+      "bytes": 13042,
+      "sha256": "e24479d5c15db98d6b73283cc150beeafca8e2912f6aebd0e3cee59b790db26e"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-comparison.json",
+      "category": "benchmark_or_report",
+      "bytes": 2629,
+      "sha256": "d93b4a854c6c1015febdc434a101390150ee0a0b6998622d7a4a9f2323c320d4"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-currency-preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 4070,
+      "sha256": "7797142a05901cd9d3d5f869826369267c5232744b2f4c4829d67c76bc7e6978"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-currency.json",
+      "category": "benchmark_or_report",
+      "bytes": 28233,
+      "sha256": "dc5c38fce8eaf622328e49257296029f6156a688b2a9f4a8256f797d9c2c90ad"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-luna-vs-liquid-reasoning.json",
+      "category": "benchmark_or_report",
+      "bytes": 2835,
+      "sha256": "dc2b880d56c08258d4c70f215d116fc22b07dcba9348487a40065ea022d7b23a"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-luna-vs-liquid.json",
+      "category": "benchmark_or_report",
+      "bytes": 3164,
+      "sha256": "5cb725be47e439afd3c7d2261e62ca29e93a473be42a4e4f731118726aeda873"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-luna-vs-nemotron.json",
+      "category": "benchmark_or_report",
+      "bytes": 2741,
+      "sha256": "c1fcfb2857bcc3d7ff7b81f33d63e33b31ac61424a28ecc560ed69bc712be929"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-ollama-smoke.json",
+      "category": "benchmark_or_report",
+      "bytes": 1248,
+      "sha256": "6ae3f39b81c99757d8aa3a4e2d8924a41196d583dcf8301fbf67ce1820931aa1"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-expanded-preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 27106,
+      "sha256": "5b3908a5c990ebb33c8833c162affd90e87c6348204564320e3378438b74758c"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-expanded-schema3.json",
+      "category": "benchmark_or_report",
+      "bytes": 125634,
+      "sha256": "7de51877781ad8bb0166a00723f9edfcdeb5f07f874bd77ede118e1d9c5f224a"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-expanded-spans-preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 27159,
+      "sha256": "b8fe887e2fb96b3c3953bcfa7be81c137e600ce2131079f245eed92625110ac4"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-expanded-spans-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 14853,
+      "sha256": "6c47cef3517d0d783ebd4e93e7508c98292f77cec03dd687cca6fca97aead679"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-expanded-spans.json",
+      "category": "benchmark_or_report",
+      "bytes": 236850,
+      "sha256": "7a6a7cd3a2a269edfea627ed911321c31dca4c29045efed147ed479421d3e245"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-luna-live.json",
+      "category": "benchmark_or_report",
+      "bytes": 17093,
+      "sha256": "dbab730883977743e74ddbb494d5be19f236098e7422b843c0f3409738f6a1d9"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-luna-schema3.json",
+      "category": "benchmark_or_report",
+      "bytes": 22154,
+      "sha256": "04a6ae7157248333ec161dbd2a4cc362b0752bfffa8679c5f146a6a1eb70a82d"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-luna.json",
+      "category": "benchmark_or_report",
+      "bytes": 3388,
+      "sha256": "af7dd86b593b29421e7354108afe3c73a6dfcf2b8d2832ac8474240b1c2ce8e7"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-quote-diagnostic-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 5959,
+      "sha256": "a237e1b335698761aaf1f1c71afb4b7e96b6f6ab047f9ad6fc28348192bac0d4"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-quote-diagnostic.json",
+      "category": "benchmark_or_report",
+      "bytes": 10456,
+      "sha256": "0f803a2585513521397905a45a3846917488fcb5710c161f9d59ec1970dbf0e3"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-quote-targeted-check.json",
+      "category": "benchmark_or_report",
+      "bytes": 10909,
+      "sha256": "45364ab6951d10acaec014c13fccb2df95e0ea999837440fef0eaddbc3c1b72b"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-quote-targeted-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 2300,
+      "sha256": "57e3637cb1b1009cb2e02fe8b6958302aa332a14ce96a1d705c24c3924015003"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-spans-targeted-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 2350,
+      "sha256": "96d49b01648fcc07dd1c49ba29148e2ab1aadef947144a3aa11eb97e3c0dfc1b"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openai-spans-targeted.json",
+      "category": "benchmark_or_report",
+      "bytes": 25663,
+      "sha256": "11d52ea875bc91176157e180aa82b686cee4d08289e84bcd6ed0f71ec4ae27f1"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openrouter-liquid-reasoning-schema3.json",
+      "category": "benchmark_or_report",
+      "bytes": 6520,
+      "sha256": "c76a424078be2a2475106db53ccbe04dcf1bee99424c1bf1012fc29b0d2f68dc"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openrouter-liquid-schema3.json",
+      "category": "benchmark_or_report",
+      "bytes": 3484,
+      "sha256": "e1785d272b73914f3476e5390fc64c3f35ad1af99947fbbcbb77fc8fed977cda"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-openrouter-nemotron-schema3.json",
+      "category": "benchmark_or_report",
+      "bytes": 22004,
+      "sha256": "450d45ba64fc397cf1e233c91fe92773332d28e9f00503efff13fefc0b4e6309"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-presentation-v2-preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 3683,
+      "sha256": "1989aaa65151d9bbaa0364b7c7bc30c4161ba801950d20ef10e61b92c1e46604"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-presentation-v2-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 5152,
+      "sha256": "ae33d9303bb7466b609edbaaaa7183e0071e2c8e389c4654a2fb3ccad2b6a0e6"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-presentation-v2.json",
+      "category": "benchmark_or_report",
+      "bytes": 31685,
+      "sha256": "01eab0f88aa8084023be51e6501dafb6e443fb56f1a5e61071b351a2c2c11e4e"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-qualification-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 21160,
+      "sha256": "10f06887bba780d247f61cfbb6b84251228ad6d1b9d41d5f69c736a61b50b9f1"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-qwen-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 3307,
+      "sha256": "1a08f3c0d09afae668b6c2e804e4a6c08638a2c21e0ec1035bdedaf050ef81b2"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-qwen-schema2.json",
+      "category": "benchmark_or_report",
+      "bytes": 20178,
+      "sha256": "5820d1027dce5cde9a72e1830e1d108f232be86cfcfd2531f9764adf74fe27e6"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-qwen-smoke.json",
+      "category": "benchmark_or_report",
+      "bytes": 2396,
+      "sha256": "7c18a1bfd9daa327b5a7444d1fdd29708152d8d4700391b35ae032a79aae386e"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-safety-spans-preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 3612,
+      "sha256": "4acedbbdbf295e9f0b9f0e75cffc3430cc70b15eb51a59a68dce2b9cc66f97d0"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-safety-spans-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 5679,
+      "sha256": "03c92ac8b780f158ab6a482b5be8febb18a740ce7ddfece36226254b8ad8395f"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-safety-spans.json",
+      "category": "benchmark_or_report",
+      "bytes": 27082,
+      "sha256": "00f0e3cbbecd79fb65c91cc54edc7c127c4528e90f69206969fa4ab4b0bb5d7a"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-support-refinement-preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 4695,
+      "sha256": "bab671151e6576de44d4e59951139b7d4c2e52b016fab6b80b7236147fc61a8c"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-support-refinement-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 8655,
+      "sha256": "98091ce6b3aa178deb359c617abf1bb78c4a903aaaf2089235d1f5f5a1743266"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.generation-support-refinement.json",
+      "category": "benchmark_or_report",
+      "bytes": 46158,
+      "sha256": "673b826c80ac281367dc22435de43c322078512ff1f5a44d6279971c9361627a"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.label-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 8160,
+      "sha256": "8313036ff5d5de8c592c40026aa25e879d181c48bc901ce6155c545c9729a8e1"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.retrieval-baseline.json",
+      "category": "benchmark_or_report",
+      "bytes": 23867,
+      "sha256": "4c7c9a82ead5fe4e80d0e5218b063b5fa9d09035489350d24a733f0200cd6456"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.retrieval-expanded.json",
+      "category": "benchmark_or_report",
+      "bytes": 108711,
+      "sha256": "2e83a6796366e3f6b440cf3dca80f7abebf16d96748b16fbb779b001e154580b"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.retrieval-hybrid-replay.json",
+      "category": "benchmark_or_report",
+      "bytes": 159520,
+      "sha256": "33d4b91bb390b36200d72741e3683613a9bc32fcb0e3202fdfb36a52ee32f740"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.retrieval-reranked.json",
+      "category": "benchmark_or_report",
+      "bytes": 155046,
+      "sha256": "d3b9ac1d69bc0e008ab35064443f7f6d1c795b95f7169b381736d7b377a8ea23"
+    },
+    {
+      "path": "data/reports/consumer_protection_2019.source-currency-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 8437,
+      "sha256": "0082bc55b08552958988356fd9a49841e058b2937fdc36f5fc8f2a6bfe00bc9c"
+    },
+    {
+      "path": "data/reports/consumer_updates.evaluation-preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 1198,
+      "sha256": "c6a5c4954902f8a01bf3b41f7f3b39b33e5dc63ed205d2e792017633d940cdc0"
+    },
+    {
+      "path": "data/reports/consumer_updates.evaluation-review.json",
+      "category": "benchmark_or_report",
+      "bytes": 4715,
+      "sha256": "af459a1951dae15d313810a7db58fc0eb0dfde83ecf9319415aab08808fb4b68"
+    },
+    {
+      "path": "data/reports/consumer_updates.evaluation.json",
+      "category": "benchmark_or_report",
+      "bytes": 83070,
+      "sha256": "eae7d70f3cc563a08f0c80413a9751235c20b6a7ca3cde0a9dcdc8d99384678a"
+    },
+    {
+      "path": "data/reports/consumer_updates.index-preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 1683,
+      "sha256": "85112ad35e8d2c79e4966216d23bcd4d1b442df4bea46c58c70fcf10062c806a"
+    },
+    {
+      "path": "data/reports/consumer_updates.index.json",
+      "category": "benchmark_or_report",
+      "bytes": 2060,
+      "sha256": "31f38099e654b25040c8fff4e4da19a192cee6dff9a64a0ec599a5afac2793ae"
+    },
+    {
+      "path": "data/reports/domestic_context.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 1777,
+      "sha256": "4b536f94089653fd5de65919d349f2c30bda81b775ca16776b6e404e48175152"
+    },
+    {
+      "path": "data/reports/everyday-refusals.trace.json",
+      "category": "benchmark_or_report",
+      "bytes": 4322,
+      "sha256": "0122d06a0fba238e05cbe83bab681d1002af92c4fe73596ad57ab97d0e1e7c35"
+    },
+    {
+      "path": "data/reports/everyday.indexed.json",
+      "category": "benchmark_or_report",
+      "bytes": 10053,
+      "sha256": "ed5edcb946f93620d46cb0c263100b15dac29bcb22d0039f7cbaa1c476740973"
+    },
+    {
+      "path": "data/reports/everyday.preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 8031,
+      "sha256": "a3cfa9db677cf6579dc01b749aa2742747bc0843465dc6dc4ab1d580faeff1f7"
+    },
+    {
+      "path": "data/reports/everyday.retrieval.json",
+      "category": "benchmark_or_report",
+      "bytes": 23902,
+      "sha256": "afbba63e3934c829037cbf16293f46e2f19696ae277ca58aef5373c4310822f6"
+    },
+    {
+      "path": "data/reports/everyday.stored-check.json",
+      "category": "benchmark_or_report",
+      "bytes": 9473,
+      "sha256": "9da60cf9b52065be472dbb73a8240f49d88962bd827dba6b294290eff9fcae48"
+    },
+    {
+      "path": "data/reports/everyday.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 2348,
+      "sha256": "5a449c58ebe8db334ed040411ca67038c37ba6a59512e9eb7ed57d3fd12f81d4"
+    },
+    {
+      "path": "data/reports/frontend_life_sections.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 1851,
+      "sha256": "c14b61b32ed095cc45e43226e340bb82872c1c9fe20a1aaf74c57eda4f3cd726"
+    },
+    {
+      "path": "data/reports/general_guidance_chat.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 2005,
+      "sha256": "642a3ef816d314229e186742aa9570ef18e39cc9a13ee8ccc1ab43df01f15fc8"
+    },
+    {
+      "path": "data/reports/life_sections.retrieval.json",
+      "category": "benchmark_or_report",
+      "bytes": 40562,
+      "sha256": "c0ba297cb570d492b9a0934d6e4be8dca6cc4bde77d365c2df93673131912ffa"
+    },
+    {
+      "path": "data/reports/life_sections.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 1740,
+      "sha256": "20789f182b03e04ede8c50efa06bea25e9ad8eb5b3320934653d31b50eef4989"
+    },
+    {
+      "path": "data/reports/local_chat.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 1946,
+      "sha256": "e2cd48847ade970e4b6fd91c26fd2da07584a396b1a8a0108846b02699fa0f22"
+    },
+    {
+      "path": "data/reports/motor_vehicles.review.json",
+      "category": "benchmark_or_report",
+      "bytes": 31083,
+      "sha256": "dfe9da893dbf7e6c3a8182d0c5603671d4c2016e9bf7d3de6b23299a6e0e08bc"
+    },
+    {
+      "path": "data/reports/mvp.browser-smoke.json",
+      "category": "benchmark_or_report",
+      "bytes": 2361,
+      "sha256": "20cc085e51ee13f4fe1c6cf199d75e56075226cf30a8157e44566fe09c7e0013"
+    },
+    {
+      "path": "data/reports/need_planning.explicit.trial.json",
+      "category": "benchmark_or_report",
+      "bytes": 105207,
+      "sha256": "273fee273c074c1fdbe2c6883900cae2b74b2912cd535386deb72c9734774618"
+    },
+    {
+      "path": "data/reports/need_planning.trial.json",
+      "category": "benchmark_or_report",
+      "bytes": 72716,
+      "sha256": "acb45511607f9cb127845c6acdeccf4ce94a1c5d097d45f2394b032c73721d10"
+    },
+    {
+      "path": "data/reports/retrieval_strategies.comparison.json",
+      "category": "benchmark_or_report",
+      "bytes": 230862,
+      "sha256": "d161dee81e04579b7a8836ed84b540838f280adf586eddad6ed12bdbae11cd30"
+    },
+    {
+      "path": "data/reports/rights_police.acquisition.json",
+      "category": "benchmark_or_report",
+      "bytes": 389,
+      "sha256": "65df383c914ff2f5fccb06e6f23d59764d3e8e9be7ea3cdd2640a4481e50b88b"
+    },
+    {
+      "path": "data/reports/rights_police.indexing.json",
+      "category": "benchmark_or_report",
+      "bytes": 4144,
+      "sha256": "ffa0342ae665614ead28cf4d5b7da8ba0dd5b743fd1461a0afabe765d10da5ed"
+    },
+    {
+      "path": "data/reports/rights_police.preflight.json",
+      "category": "benchmark_or_report",
+      "bytes": 3698,
+      "sha256": "9bdb20dc74ad4e21851e4146937c914627a2219004386abe121db0250e2f876d"
+    },
+    {
+      "path": "data/reports/rights_police.retrieval.json",
+      "category": "benchmark_or_report",
+      "bytes": 16217,
+      "sha256": "27ee24b3e4d6b6afc4eccaeaaf5ffa666a04857d12caad91e59cd9510da0fd49"
+    },
+    {
+      "path": "data/reports/rights_police.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 4034,
+      "sha256": "5da4bb470ec3d83912e3d812a27cf590f6c8d17d0552ebc0076bdf41b068b9fe"
+    },
+    {
+      "path": "data/reports/source_scope.verification.json",
+      "category": "benchmark_or_report",
+      "bytes": 1050,
+      "sha256": "324fe9affb088b951c85e6358bbe6ac309480a1f4c35c7e609f2624216356b00"
+    },
+    {
+      "path": "docs/Plan.md",
+      "category": "documentation",
+      "bytes": 130559,
+      "sha256": "141877a454696c70537c6cef763a3ec264374f5752dba59db9c13a9c8c4cef09"
+    },
+    {
+      "path": "docs/chunking.md",
+      "category": "documentation",
+      "bytes": 12665,
+      "sha256": "263935a27c45ef4c249b16fd27a1e4a0ec3db2dd705499c660d9b2a2b91b6ef9"
+    },
+    {
+      "path": "docs/containers.md",
+      "category": "documentation",
+      "bytes": 11903,
+      "sha256": "cfe8d2738ca82944386b1ee0a67c67b486d90f6c1faf7c43dfffa4e0a3fa13c3"
+    },
+    {
+      "path": "docs/everyday-answer-failures.md",
+      "category": "documentation",
+      "bytes": 7169,
+      "sha256": "32b26340e34000cbc254eea15cb1691a229b5c272687d1f0660036c101a7518a"
+    },
+    {
+      "path": "docs/everyday-coverage-checkpoint.md",
+      "category": "documentation",
+      "bytes": 11247,
+      "sha256": "b3eb8016cd81e7b1cccd07a5ae8214b706e2712aef0becf17bf4fd171392d642"
+    },
+    {
+      "path": "docs/everyday-local-index.md",
+      "category": "documentation",
+      "bytes": 5484,
+      "sha256": "a83286c5baa99afbda281aa6ec82edf23e058528853f871b916048b0ca4e9f83"
+    },
+    {
+      "path": "docs/extraction.md",
+      "category": "documentation",
+      "bytes": 7592,
+      "sha256": "22c5253c615c693fbfb826ecd1e16e67a495bf5a0a6404090d1049b21ee012e5"
+    },
+    {
+      "path": "docs/frontend-life-sections.md",
+      "category": "documentation",
+      "bytes": 1886,
+      "sha256": "bb1e148939a1cbb536c84506d328b00f0d52073d1d4be9c12c87148113044d95"
+    },
+    {
+      "path": "docs/general-guidance-chat.md",
+      "category": "documentation",
+      "bytes": 2385,
+      "sha256": "515ae8efde2675aafa23e5c93ed46421f458e9e27b844546c0543bf409359686"
+    },
+    {
+      "path": "docs/generation-comparison.md",
+      "category": "documentation",
+      "bytes": 75869,
+      "sha256": "8901775dd861d1d539110122c12740d6a6627e2a50c9deebf865765379851d76"
+    },
+    {
+      "path": "docs/life-section-retrieval.md",
+      "category": "documentation",
+      "bytes": 3402,
+      "sha256": "163a3eb41d43137b465a6ebcac7f189e78267cc344143574794dbada35b5ec4e"
+    },
+    {
+      "path": "docs/need-planning-trial.md",
+      "category": "documentation",
+      "bytes": 8692,
+      "sha256": "13945eaf0c24da6f7486b05e4934c570ee8a680d97a88b56ea8e6925cd0f93d2"
+    },
+    {
+      "path": "docs/production-coverage-release.md",
+      "category": "documentation",
+      "bytes": 4137,
+      "sha256": "4ebe9166afb962e8ce3d2dc23a59ac20be6b48bc1217c23e1dac7ddd1aa4e99a"
+    },
+    {
+      "path": "docs/retrieval-failure-incident-privacy.md",
+      "category": "documentation",
+      "bytes": 8119,
+      "sha256": "5b3bd084189d1b384b7e717bf8989b6f991f5c27f91ca7ec92a776100bea64f0"
+    },
+    {
+      "path": "docs/retrieval-strategy-comparison.md",
+      "category": "documentation",
+      "bytes": 8266,
+      "sha256": "94202d2759388e77062a04e7cdc5751498217ddcfc4438ced1093332084797e4"
+    },
+    {
+      "path": "docs/retrieval.md",
+      "category": "documentation",
+      "bytes": 98005,
+      "sha256": "05033487a06a16e40eb53a4f550919d3e168bd0942ea761957c2acffcf6ed5f5"
+    },
+    {
+      "path": "docs/source-scope-containment.md",
+      "category": "documentation",
+      "bytes": 4827,
+      "sha256": "01b70a9d3359faea129c8b9c10910ea763e215354b80bf8d8d6978f75cfc87cb"
+    },
+    {
+      "path": "frontend/.dockerignore",
+      "category": "configuration",
+      "bytes": 92,
+      "sha256": "63c124f597ce3167b3f6dc0b6a13b86ba9445728276f0d9c6ede42c21e90fd10"
+    },
+    {
+      "path": "frontend/Agents.md",
+      "category": "documentation",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "frontend/Dockerfile",
+      "category": "configuration",
+      "bytes": 294,
+      "sha256": "8faf3f64424e5754dade188e444745662f0744ad079ea95288d59c9e6984db0c"
+    },
+    {
+      "path": "frontend/app/api/auth/[...all]/route.ts",
+      "category": "web_source",
+      "bytes": 713,
+      "sha256": "69a855adfcae302be3d4bbbe84d2d3f1348c715789c2512771ddeefc2767f186"
+    },
+    {
+      "path": "frontend/app/api/chat/route.ts",
+      "category": "web_source",
+      "bytes": 4544,
+      "sha256": "741b1b1a7534064ae5b08d4bfe8978fc294705bbb5b5f36b673e9c6ef79f42a8"
+    },
+    {
+      "path": "frontend/app/api/coverage/route.ts",
+      "category": "web_source",
+      "bytes": 586,
+      "sha256": "86df6cdd90cb070d7d7a4a25989cfd863cf19889028aa01b03e79babf6021573"
+    },
+    {
+      "path": "frontend/app/api/history/route.ts",
+      "category": "web_source",
+      "bytes": 1449,
+      "sha256": "c91129c79cdcad8ecf35cc92bc64d4ee8e931a5cdabb4889cfaa483786f2a467"
+    },
+    {
+      "path": "frontend/app/api/session/route.ts",
+      "category": "web_source",
+      "bytes": 566,
+      "sha256": "6d6fb788872a0c3215a6ce213851920b805d849dcf7ef8b8be4977fac3165ae3"
+    },
+    {
+      "path": "frontend/app/globals.css",
+      "category": "web_source",
+      "bytes": 35601,
+      "sha256": "c0edcd572638066e01bb48432d53cb9f945c36d4a5d43c443780c1f5aaf30804"
+    },
+    {
+      "path": "frontend/app/icon.svg",
+      "category": "configuration",
+      "bytes": 388,
+      "sha256": "c3dcb08bdf01b224caf56325025236b227edce4b2ce276a7f49185bd75817fe5"
+    },
+    {
+      "path": "frontend/app/layout.tsx",
+      "category": "web_source",
+      "bytes": 520,
+      "sha256": "52e450e54f01b0b2bddea62540ade52672b45a357aa43a31dc8f12c13a28ef12"
+    },
+    {
+      "path": "frontend/app/page.tsx",
+      "category": "web_source",
+      "bytes": 246,
+      "sha256": "cf8f8ac160036a75b07b9c623ea4c1716644d54b62ea1a900d129ec4ca8ab3ab"
+    },
+    {
+      "path": "frontend/components/AnswerView.tsx",
+      "category": "web_source",
+      "bytes": 3065,
+      "sha256": "7595282718d3f9201d07adcdbf634c3228d32db004ff3bf00d06ffb23d05c5db"
+    },
+    {
+      "path": "frontend/components/ChatPanel.tsx",
+      "category": "web_source",
+      "bytes": 20192,
+      "sha256": "64bcc49d2e2815d39fc0cb39e7284c069e1c14ab22f9f5492549618c783e286c"
+    },
+    {
+      "path": "frontend/components/Home.tsx",
+      "category": "web_source",
+      "bytes": 11043,
+      "sha256": "fac1fd3dfc6149d19f64a0a4df16e9b7a53df8d83830a65e8301542accd22147"
+    },
+    {
+      "path": "frontend/components/Icon.tsx",
+      "category": "web_source",
+      "bytes": 2498,
+      "sha256": "a76787536d3eb3b2e2818b2cb36d8626eb6fd282888c87089d470dbbe16c924b"
+    },
+    {
+      "path": "frontend/components/LifeExplorer.tsx",
+      "category": "web_source",
+      "bytes": 5066,
+      "sha256": "1e5abdae40570e42e5cbb0cf70fc789e9f39cb2ba763ffc8a29231e3a500c4a0"
+    },
+    {
+      "path": "frontend/components/LoadingInfo.tsx",
+      "category": "web_source",
+      "bytes": 1915,
+      "sha256": "b0828a2b7718a1f307220009841be3ae043fc7a92148cbfa3e19c289ce6c9261"
+    },
+    {
+      "path": "frontend/eslint.config.mjs",
+      "category": "web_source",
+      "bytes": 310,
+      "sha256": "d5f7d34c415920dfbd800d777ff50e9256fe5a6cf6997219aa6d2f143499e869"
+    },
+    {
+      "path": "frontend/lib/auth-diagnostics.ts",
+      "category": "web_source",
+      "bytes": 2455,
+      "sha256": "101550a66bdd93114702f802b2454bc2363d557facaf22522d2e624808967723"
+    },
+    {
+      "path": "frontend/lib/auth.ts",
+      "category": "web_source",
+      "bytes": 1441,
+      "sha256": "c20010b36ac31bd0dec7a6e6d9f6152b303a675c84e0c5ffa9edc7aa552d94b8"
+    },
+    {
+      "path": "frontend/lib/context.ts",
+      "category": "web_source",
+      "bytes": 1270,
+      "sha256": "70f16bbcaaed58204457cfd80c57080dc616b4e2ea4fa5475ca44a0140bee553"
+    },
+    {
+      "path": "frontend/lib/contracts.ts",
+      "category": "web_source",
+      "bytes": 4079,
+      "sha256": "ea3b33440489a7b58b4b7963a4e235a76a3ec41b8ac809d37dbbc6ca26c6686c"
+    },
+    {
+      "path": "frontend/lib/database.ts",
+      "category": "web_source",
+      "bytes": 555,
+      "sha256": "1e9ac9daee18cb4b9d2286d57fb5a8cdecd9f83b7df7d8eaee54f0d66aa62519"
+    },
+    {
+      "path": "frontend/lib/history.ts",
+      "category": "web_source",
+      "bytes": 6694,
+      "sha256": "74074a741d1f7abc4e779c99e402537d9594d06863a92bf699dc3c98b3d13e0c"
+    },
+    {
+      "path": "frontend/lib/http.ts",
+      "category": "web_source",
+      "bytes": 1634,
+      "sha256": "b7ad0eaafbd5cd4eba429aa4e2dca9864d8fc35dcb1a073250ae10454c708eb1"
+    },
+    {
+      "path": "frontend/lib/life-sections.ts",
+      "category": "web_source",
+      "bytes": 19105,
+      "sha256": "7bc32ca129fcd71ffc43ccd9ca59f394fb0a335ec0248e1697667d990a55ad00"
+    },
+    {
+      "path": "frontend/lib/question-limit.ts",
+      "category": "web_source",
+      "bytes": 2691,
+      "sha256": "87bf911c13878d232854ccd3d5d7d50883795459539d9a94ce0ee9f6ef5e74f8"
+    },
+    {
+      "path": "frontend/next-env.d.ts",
+      "category": "web_source",
+      "bytes": 295,
+      "sha256": "1b59d4c6b83807db275d43f3cf2cc8e9323f465fab764eea091cc5becd5bad37"
+    },
+    {
+      "path": "frontend/next.config.ts",
+      "category": "web_source",
+      "bytes": 640,
+      "sha256": "5678b4641ae4697dda299093c322c20d0c1dbb5a56015798c78ff75610ea64de"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "category": "configuration",
+      "bytes": 261390,
+      "sha256": "529786ca11c690def9b9108d634620d9d96e42a08b28ba5156e3734710e10be0"
+    },
+    {
+      "path": "frontend/package.json",
+      "category": "configuration",
+      "bytes": 913,
+      "sha256": "7c4ec40622d601b2c814686563d31dd44b0ef47e0d5b94913112befc4276f6ba"
+    },
+    {
+      "path": "frontend/scripts/check-backend.ts",
+      "category": "web_source",
+      "bytes": 1007,
+      "sha256": "500f5b6e8f52ccdba182ac4096a3f444566e833e68a6216ca22ea48ef88137da"
+    },
+    {
+      "path": "frontend/scripts/check-corpus.ts",
+      "category": "web_source",
+      "bytes": 1480,
+      "sha256": "beb44547ad1f5da08f0c016cb4c929eda80f1b5cebfc82c6aef0590b12fb071f"
+    },
+    {
+      "path": "frontend/scripts/cleanup.ts",
+      "category": "web_source",
+      "bytes": 478,
+      "sha256": "9a36bd468e947b82ef8648daf9459557fdc2ecbb23ed4d4629f4f6d65d0eddf3"
+    },
+    {
+      "path": "frontend/scripts/migrate.ts",
+      "category": "web_source",
+      "bytes": 996,
+      "sha256": "5a6a47c991a48fd35392893d32740cd0811462c4f2fa80715c16ad4f76c2e85a"
+    },
+    {
+      "path": "frontend/tests/history.test.ts",
+      "category": "test",
+      "bytes": 5112,
+      "sha256": "9e2d9d878e895289b4362f370cde81717fd6c062ef369482bfd7948538666f6a"
+    },
+    {
+      "path": "frontend/tests/life-sections.test.ts",
+      "category": "test",
+      "bytes": 2076,
+      "sha256": "43a50b4c61fc34407a24d294a3526b1d8f78efa5b508673cc6bb6ce28618b081"
+    },
+    {
+      "path": "frontend/tests/question-limit.test.ts",
+      "category": "test",
+      "bytes": 4162,
+      "sha256": "47a476f3dda1af8dd086dd494e6d045a1ee275dab31a8542430d5ca72a4b9c44"
+    },
+    {
+      "path": "frontend/tests/web.test.ts",
+      "category": "test",
+      "bytes": 10713,
+      "sha256": "4f7c5487e9d9334b99960618cb851522a06307abc846ea51e9afc12e68a23914"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "category": "configuration",
+      "bytes": 642,
+      "sha256": "d589b8250db5a1b0b5d729b53ef21a152bb55de6538ad9310b7d585894fb68fd"
+    },
+    {
+      "path": "pyproject.toml",
+      "category": "configuration",
+      "bytes": 774,
+      "sha256": "350ca31a61cb269a4a0853a80a0e2d7208c41d826c52971ecf6ca2f7cd65fd63"
+    },
+    {
+      "path": "scripts/Agents.md",
+      "category": "documentation",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "scripts/__init__.py",
+      "category": "python_source",
+      "bytes": 79,
+      "sha256": "6f75fb760b9878fd5e3d2ffa63e735e0b7a5bb0c8a4cf57752843cea5bffe65e",
+      "python_ast_sha256": "932e69de83addb107e604bf25048233bbc8cfd72fcf491be98d77a26164d08c4",
+      "imports": [],
+      "public_symbols": []
+    },
+    {
+      "path": "scripts/answer_question.py",
+      "category": "python_source",
+      "bytes": 6275,
+      "sha256": "82a64254600ce2c529f374de5e884862793d9f6735c4795dcc41bf819ceae469",
+      "python_ast_sha256": "d9b428430f5b17caa9424ea712f6fe1e70d61c2f1e44897de48f29309e8cf8b7",
+      "imports": [
+        "argparse",
+        "backend.answering",
+        "backend.generation.answers",
+        "backend.generation.ollama",
+        "backend.generation.openai_provider",
+        "backend.generation.replay",
+        "backend.ingestion.consumer_updates",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg",
+        "sys"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "path": "scripts/bundle_production.py",
+      "category": "python_source",
+      "bytes": 3234,
+      "sha256": "9edac32e224e92af8c83a375c3d7970e5e8b03b18588b2552e8e6712b6a778fb",
+      "python_ast_sha256": "71d1d4dd975e1157bd96e8db84f4365e91342e97fb502c3fae32e02d872a184e",
+      "imports": [
+        "argparse",
+        "backend.retrieval.collections",
+        "backend.retrieval.source_scope",
+        "hashlib",
+        "json",
+        "pathlib",
+        "shutil"
+      ],
+      "public_symbols": [
+        {
+          "name": "bundle",
+          "line": 13
+        }
+      ]
+    },
+    {
+      "path": "scripts/check_life_section_retrieval.py",
+      "category": "python_source",
+      "bytes": 5287,
+      "sha256": "a60921c191ed657a93c349bda45fa93a82e40d65c16cfe824e52caeb25432554",
+      "python_ast_sha256": "18ef37e12ba56ff4201d2d0a208a9536b0e036d4b7ecc9da972ed244b822d383",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.retrieval.collections",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "json",
+        "os",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 28
+        }
+      ]
+    },
+    {
+      "path": "scripts/chunk_document.py",
+      "category": "python_source",
+      "bytes": 2399,
+      "sha256": "f689f05cb1ddc31d6575658b1ec4ea818cdad992c41c55e7a9fc4720a4f16027",
+      "python_ast_sha256": "73ede23a8a28134d2f003f3608ecb0619b5971ede761c4e0e94e6b1cb40cb007",
+      "imports": [
+        "argparse",
+        "backend.ingestion.chunking",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 9
+        }
+      ]
+    },
+    {
+      "path": "scripts/compare_awareness_hybrid.py",
+      "category": "python_source",
+      "bytes": 4958,
+      "sha256": "ea91af6e5cf4d461e729a42a69a8ac4d9e0b0e8e2497efc2ff2fbb95508654e8",
+      "python_ast_sha256": "be92e833eb2b80e021e74182a9df4419b90e3601d5cd38b7b536eb803132a9e3",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.retrieval.collections",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.hybrid",
+        "backend.retrieval.search",
+        "dataclasses",
+        "json",
+        "os",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "first",
+          "line": 26
+        },
+        {
+          "name": "describe",
+          "line": 33
+        },
+        {
+          "name": "main",
+          "line": 46
+        }
+      ]
+    },
+    {
+      "path": "scripts/compare_generation.py",
+      "category": "python_source",
+      "bytes": 4183,
+      "sha256": "fcdc8ba933903e90251a4cf8b5bc662289ad411c218bbf8d85105bf4a6fa2548",
+      "python_ast_sha256": "b2fcc35147f1bb7ec908ad4a45c37f20febdbf246f182ead56add91d26f3ba4b",
+      "imports": [
+        "argparse",
+        "hashlib",
+        "json",
+        "pathlib",
+        "statistics"
+      ],
+      "public_symbols": [
+        {
+          "name": "compare_reports",
+          "line": 10
+        },
+        {
+          "name": "main",
+          "line": 49
+        }
+      ]
+    },
+    {
+      "path": "scripts/compare_retrieval_strategies.py",
+      "category": "python_source",
+      "bytes": 12943,
+      "sha256": "38a7a86a84efd6a7afbe1092e1fb19ce813b50e359f15b7e8c3302a6858e8e68",
+      "python_ast_sha256": "ac8a2dbfb250f25837dfaef8bbc291b7f75646c29383108c189804fef36b2872",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.retrieval.collections",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "backend.retrieval.supporting_context",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "time"
+      ],
+      "public_symbols": [
+        {
+          "name": "label",
+          "line": 31
+        },
+        {
+          "name": "key",
+          "line": 35
+        },
+        {
+          "name": "select_needs",
+          "line": 39
+        },
+        {
+          "name": "add_trial_links",
+          "line": 58
+        },
+        {
+          "name": "summarize",
+          "line": 84
+        },
+        {
+          "name": "save",
+          "line": 111
+        },
+        {
+          "name": "generate_case",
+          "line": 115
+        },
+        {
+          "name": "main",
+          "line": 143
+        }
+      ]
+    },
+    {
+      "path": "scripts/configure_app.py",
+      "category": "python_source",
+      "bytes": 1910,
+      "sha256": "867cbb601f3bd1581f2eb23eeef1ef40087f2aaabb0cbb0fc1a8a48cc11d971e",
+      "python_ast_sha256": "32e62f387a0295c9cbe15919bcd9ceff86990aa0ddb671346c1bfe2d19079ac9",
+      "imports": [
+        "pathlib",
+        "psycopg.conninfo",
+        "re",
+        "secrets"
+      ],
+      "public_symbols": [
+        {
+          "name": "configure",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/configure_local_db.py",
+      "category": "python_source",
+      "bytes": 1740,
+      "sha256": "901394e255a349cbb3bae7f372a4e320f1f1f8135c64e520ccc03c4a75a35fb0",
+      "python_ast_sha256": "b35072c2c984df2470ba5206b16e8af2587aa7e18a9c9471dc671eb90c5bce38",
+      "imports": [
+        "pathlib",
+        "re",
+        "secrets"
+      ],
+      "public_symbols": [
+        {
+          "name": "configure",
+          "line": 8
+        }
+      ]
+    },
+    {
+      "path": "scripts/evaluate_consumer_updates.py",
+      "category": "python_source",
+      "bytes": 7892,
+      "sha256": "ac46edb078987ae1de7e0ad491dbda1d7e6b9a2eee2efc50f86c232fc50f714d",
+      "python_ast_sha256": "f7c80ef8a5fc41991b5d558411e0f768c5cee7333b76364bd831f203c62017e4",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.ingestion.consumer_updates",
+        "backend.retrieval.consumer_updates",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "datetime",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg",
+        "time"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 33
+        }
+      ]
+    },
+    {
+      "path": "scripts/evaluate_generation.py",
+      "category": "python_source",
+      "bytes": 12855,
+      "sha256": "f4c97a3b51ed84eb65813abc6727656f43cb3a72750b4bcffd5d8063f7e388b6",
+      "python_ast_sha256": "4759f8aa49052c4e30cd976594cf45a525855a656f932227706b1b46850550ad",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.ollama",
+        "backend.generation.openai_provider",
+        "backend.generation.openrouter_provider",
+        "backend.generation.replay",
+        "backend.generation.spans",
+        "backend.retrieval.corpus",
+        "backend.retrieval.search",
+        "dataclasses",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "time"
+      ],
+      "public_symbols": [
+        {
+          "name": "prepare_probe",
+          "line": 50
+        },
+        {
+          "name": "injection_checks",
+          "line": 68
+        },
+        {
+          "name": "main",
+          "line": 79
+        }
+      ]
+    },
+    {
+      "path": "scripts/evaluate_generation_expanded.py",
+      "category": "python_source",
+      "bytes": 11356,
+      "sha256": "1a150934139f2d8682d48e83405737d616ca221162a0d144a7b812b52ff20a2f",
+      "python_ast_sha256": "06c7668259d761b7318ac0369df255ae76b4df5b74c831a9d4b22efb2c7191f9",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.generation.replay",
+        "backend.generation.spans",
+        "backend.retrieval.corpus",
+        "backend.retrieval.evaluation",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "statistics",
+        "time"
+      ],
+      "public_symbols": [
+        {
+          "name": "prepare_cases",
+          "line": 25
+        },
+        {
+          "name": "summarize",
+          "line": 54
+        },
+        {
+          "name": "main",
+          "line": 73
+        }
+      ]
+    },
+    {
+      "path": "scripts/evaluate_hybrid.py",
+      "category": "python_source",
+      "bytes": 7126,
+      "sha256": "2080ffbbb8872fcc189cc989d649b70763768851bcc403c6c8e8ef019c3dcfde",
+      "python_ast_sha256": "72eed12c35ecbc806022d3aad6e7e08d54e2776f7d252d70e20e40d64f5f6436",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.replay",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.evaluation",
+        "backend.retrieval.hybrid",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg",
+        "psycopg.conninfo",
+        "uuid"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 23
+        }
+      ]
+    },
+    {
+      "path": "scripts/evaluate_reranker.py",
+      "category": "python_source",
+      "bytes": 5959,
+      "sha256": "13a0fce96031d77c3f2c82c1dd35841f61b9d13d0b6331ddea947ad68710a301",
+      "python_ast_sha256": "daa9167cdb703580f2abe7d7baf8a3e3ca7bb00b8483b921533d015a854fb4c6",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.replay",
+        "backend.retrieval.corpus",
+        "backend.retrieval.evaluation",
+        "backend.retrieval.reranking",
+        "dataclasses",
+        "datetime",
+        "hashlib",
+        "importlib.metadata",
+        "json",
+        "pathlib",
+        "platform",
+        "statistics",
+        "time"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 21
+        }
+      ]
+    },
+    {
+      "path": "scripts/evaluate_retrieval.py",
+      "category": "python_source",
+      "bytes": 7079,
+      "sha256": "48143f67177f92d556478afd4af165572c66e78f2f0f2074c600faaee9b87b4c",
+      "python_ast_sha256": "35c65d6a0376ad6a4c3735b7dd2b4cfb18ec2c1d7e17665d2a811df537be1a38",
+      "imports": [
+        "argparse",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.evaluation",
+        "backend.retrieval.search",
+        "datetime",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg",
+        "time"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 20
+        }
+      ]
+    },
+    {
+      "path": "scripts/evaluate_rights_police.py",
+      "category": "python_source",
+      "bytes": 5554,
+      "sha256": "2085ce704e469df2d5bb1107f4c4dd47469cacfeb422efa4a1177b91a4a5924e",
+      "python_ast_sha256": "574fa798972443528428af22729f9871d892d77494b0bfea36cc5151333f1322",
+      "imports": [
+        "argparse",
+        "backend.ingestion.awareness",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "dataclasses",
+        "datetime",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg"
+      ],
+      "public_symbols": [
+        {
+          "name": "load_cases",
+          "line": 26
+        },
+        {
+          "name": "main",
+          "line": 39
+        }
+      ]
+    },
+    {
+      "path": "scripts/extract_document.py",
+      "category": "python_source",
+      "bytes": 1395,
+      "sha256": "e48a2558e1c488bc7d10d3aaa227c8ec2a342592f290eb6f92379965dd4f9309",
+      "python_ast_sha256": "79d68861c33ebaf1fc774b550b152862eda78da8a6d7039c60c7e5e13f5d21a1",
+      "imports": [
+        "argparse",
+        "backend.ingestion.extraction",
+        "collections",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/index_awareness.py",
+      "category": "python_source",
+      "bytes": 4662,
+      "sha256": "6d5cf9f0f190b747f7468843d945c0170c18bf5deb8bc71dad26bc31bfa24808",
+      "python_ast_sha256": "d295cc916c3f1e8713b7dd00a7bdab4984b241490fcf1c53d540e44c592006be",
+      "imports": [
+        "argparse",
+        "backend.ingestion.awareness",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.indexing",
+        "datetime",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg",
+        "scripts.prepare_awareness"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "path": "scripts/index_consumer_updates.py",
+      "category": "python_source",
+      "bytes": 3569,
+      "sha256": "882fdd8b313ad1e0fa0af0140c2816c4dbec22801dc7511fa62e51921b40c46f",
+      "python_ast_sha256": "d9c3978416c7832dcc4287540f8ff14c471b371eed3a16f1bbafc6a96bce1af9",
+      "imports": [
+        "argparse",
+        "backend.ingestion.consumer_updates",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.indexing",
+        "dataclasses",
+        "datetime",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 19
+        }
+      ]
+    },
+    {
+      "path": "scripts/index_corpus.py",
+      "category": "python_source",
+      "bytes": 4753,
+      "sha256": "534fd3538ae7d4d70dddb56ec5863320ab11f8f1d17dd65d62d7604d0827f4ff",
+      "python_ast_sha256": "f29db3ca96cc904ebfd15ec6b99e6b7bba23525ae49d7390b9ae3a298435992e",
+      "imports": [
+        "argparse",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.indexing",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "path": "scripts/index_everyday.py",
+      "category": "python_source",
+      "bytes": 5487,
+      "sha256": "f3afa0021a06a9b2ba9ec553348d2fc5caa3dcf20c184ea493274339e4102aed",
+      "python_ast_sha256": "d2bd6e68b03284ae129fb205f3f275d9cbb761b639bfce1873e0c1f80cfd13c0",
+      "imports": [
+        "argparse",
+        "backend.ingestion.everyday",
+        "backend.retrieval.collections",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.indexing",
+        "datetime",
+        "json",
+        "os",
+        "pathlib",
+        "psycopg"
+      ],
+      "public_symbols": [
+        {
+          "name": "preflight",
+          "line": 19
+        },
+        {
+          "name": "main",
+          "line": 41
+        }
+      ]
+    },
+    {
+      "path": "scripts/prepare_awareness.py",
+      "category": "python_source",
+      "bytes": 2591,
+      "sha256": "37fb80cbec0a927a20d135d322afe92a0a61c8fc0d00d96416a75cc780b9484e",
+      "python_ast_sha256": "2537f09ad2f20aecd20d95dbc69648a015ec6f07e1314870f56dcdc5c47056ed",
+      "imports": [
+        "argparse",
+        "backend.ingestion.awareness",
+        "backend.retrieval.corpus",
+        "backend.retrieval.embeddings",
+        "dataclasses",
+        "datetime",
+        "json",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "preflight",
+          "line": 14
+        },
+        {
+          "name": "main",
+          "line": 37
+        }
+      ]
+    },
+    {
+      "path": "scripts/prepare_motor.py",
+      "category": "python_source",
+      "bytes": 5113,
+      "sha256": "9d1272efe0c32c7ba163e954d49e0f74030de6f6e8037d66edceca72a97ed4d2",
+      "python_ast_sha256": "a86d54a1ca02ceb93ee1d2ca2180a27e1767060ea50cdbc58ea9d9629f89cd1d",
+      "imports": [
+        "backend.ingestion.chunking",
+        "backend.ingestion.motor",
+        "collections",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "prepare",
+          "line": 22
+        }
+      ]
+    },
+    {
+      "path": "scripts/search_corpus.py",
+      "category": "python_source",
+      "bytes": 2725,
+      "sha256": "0fb066ea003fe720682e65b074f39207fc0aa8be6bb5ebc3581a2e3da170f19c",
+      "python_ast_sha256": "36a93f3a09bf84a2958e262ce456f024261239ba4538943f5d233294412aeb3f",
+      "imports": [
+        "argparse",
+        "backend.retrieval.corpus",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.hybrid",
+        "backend.retrieval.search",
+        "dataclasses",
+        "json",
+        "os",
+        "psycopg",
+        "sys"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 18
+        }
+      ]
+    },
+    {
+      "path": "scripts/start_api.py",
+      "category": "python_source",
+      "bytes": 1848,
+      "sha256": "ecf8f65484d447122857cdbbc80b8b2822a010330748076d2654e58e006986ae",
+      "python_ast_sha256": "48ee42dfb6c2b9c05ff0f92f900663b90d3746d2baaecdc3643c7ed250f8e3ce",
+      "imports": [
+        "collections.abc",
+        "os",
+        "re",
+        "uvicorn"
+      ],
+      "public_symbols": [
+        {
+          "name": "runtime_options",
+          "line": 8
+        },
+        {
+          "name": "main",
+          "line": 31
+        }
+      ]
+    },
+    {
+      "path": "scripts/test_need_planning.py",
+      "category": "python_source",
+      "bytes": 9605,
+      "sha256": "172c9599adcb031bd59349fc1114c4bcccf4834fa2d9b54e0487c438c78a3254",
+      "python_ast_sha256": "6c767d5b51250742563e117a52facd524eb646ed3a6d90dbe97696fadf6f56c3",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.query_planning",
+        "backend.retrieval.collections",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "dataclasses",
+        "hashlib",
+        "json",
+        "os",
+        "pathlib",
+        "scripts.compare_retrieval_strategies",
+        "time"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 24
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_container.py",
+      "category": "python_source",
+      "bytes": 3095,
+      "sha256": "7423ebf201a273e64167ff7ee987f4649af8d4acb2004b001ee214e5aef709c7",
+      "python_ast_sha256": "88e06e018d51fce5c495aee9773e58cf597e3216402365eb798c89a21761ec6d",
+      "imports": [
+        "argparse",
+        "errno",
+        "os",
+        "pathlib",
+        "tempfile"
+      ],
+      "public_symbols": [
+        {
+          "name": "check_image",
+          "line": 10
+        },
+        {
+          "name": "check_mounts",
+          "line": 25
+        },
+        {
+          "name": "main",
+          "line": 55
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_everyday.py",
+      "category": "python_source",
+      "bytes": 5997,
+      "sha256": "5d64bf308a34c5e271bcfd95af7785fa57d9a8893e2bd3509d68d3149a63adcf",
+      "python_ast_sha256": "19ffa054b9aa0711ee429296cb62010f48741b71e9f36ac44698fb29e572b18f",
+      "imports": [
+        "argparse",
+        "backend.generation.answers",
+        "backend.generation.openai_provider",
+        "backend.retrieval.collections",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "datetime",
+        "json",
+        "os",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 35
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_git_web_snapshots.py",
+      "category": "python_source",
+      "bytes": 1322,
+      "sha256": "86302f247940a372b74367d742fdbcf9b61408e85c22869d1b3f4064f5d3114a",
+      "python_ast_sha256": "a59d580e06ab644e030e063f9e6c8c493683bd1f166dbb67d707a09f101ae31c",
+      "imports": [
+        "argparse",
+        "hashlib",
+        "json",
+        "pathlib",
+        "subprocess"
+      ],
+      "public_symbols": [
+        {
+          "name": "verify",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_production.py",
+      "category": "python_source",
+      "bytes": 1569,
+      "sha256": "16bcdb38072432e331cf6627a952f5b40c4f486eb79ff536d0a1198bf7535863",
+      "python_ast_sha256": "71c9f3393ee6408300bb8459b63a81ef88c720d0519001d25e45a5a2c858892f",
+      "imports": [
+        "backend.retrieval.collections",
+        "hashlib",
+        "json",
+        "pathlib"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 10
+        }
+      ]
+    },
+    {
+      "path": "scripts/verify_source_scope.py",
+      "category": "python_source",
+      "bytes": 4874,
+      "sha256": "645fab92d034e2f9a2a5d6435f3df2122ce1519ed21105ad72293a18b90fe728",
+      "python_ast_sha256": "ace89174678cc6c82dd0f43395148648096ddc6aea1bbe47250ac33454333b5c",
+      "imports": [
+        "backend.generation.answers",
+        "backend.ingestion.awareness",
+        "backend.retrieval.collections",
+        "backend.retrieval.database",
+        "backend.retrieval.embeddings",
+        "backend.retrieval.search",
+        "json",
+        "os",
+        "pathlib",
+        "urllib.request"
+      ],
+      "public_symbols": [
+        {
+          "name": "main",
+          "line": 16
+        }
+      ]
+    },
+    {
+      "path": "uv.lock",
+      "category": "configuration",
+      "bytes": 103398,
+      "sha256": "1d1e484897ffd1da02128934e218ccdccde4e7fed8649900a8fb1f3b0a514e39"
+    }
+  ]
+}

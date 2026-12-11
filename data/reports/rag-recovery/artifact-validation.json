@@ -1,0 +1,16 @@
+{
+  "cases_validated": 24,
+  "full_parent_text_preserved_in_spans_and_request": true,
+  "all_used_span_ids_known": true,
+  "all_provider_statuses_preserved": true,
+  "no_projection_claim_background_loss": true,
+  "provider_token_totals_verified": {
+    "input_tokens": 170391,
+    "output_tokens": 5330
+  },
+  "no_seed_parent_removed_by_expansion": true,
+  "context_budget_warnings": [],
+  "production_browser_claim_render_verified": true,
+  "paid_calls": 0,
+  "semantic_claim_support_verified": false
+}
